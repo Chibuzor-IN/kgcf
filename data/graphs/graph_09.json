@@ -2,152 +2,235 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Dune orbiter surveys the lunar surface from orbit."
+      "summary": "Dune orbiter surveys the lunar surface from orbit.",
+      "edges": [
+        "e1"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Cedar landing module carries instruments to a landing site."
+      "summary": "Cedar landing module carries instruments to a landing site.",
+      "edges": [
+        "e2"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Amber navigation team calculates trajectories and corrections."
+      "summary": "Amber navigation team calculates trajectories and corrections.",
+      "edges": [
+        "e3",
+        "e4"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Flint sample rover collects small rock samples."
+      "summary": "Flint sample rover collects small rock samples.",
+      "edges": [
+        "e5"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Cobalt communications array relays signals over long distances."
+      "summary": "Cobalt communications array relays signals over long distances.",
+      "edges": [
+        "e6"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Aster thermal lab tests hardware under extreme temperatures."
+      "summary": "Aster thermal lab tests hardware under extreme temperatures.",
+      "edges": [
+        "e7"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Solace mission control coordinates mission operations."
+      "summary": "Solace mission control coordinates mission operations.",
+      "edges": [
+        "e8",
+        "e9",
+        "e10"
+      ]
     },
     {
       "id": "n8",
-      "summary": "North power unit stores and distributes electrical energy."
+      "summary": "North power unit stores and distributes electrical energy.",
+      "edges": [
+        "e11",
+        "e12"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Yarrow mapping camera captures high-resolution terrain images."
+      "summary": "Yarrow mapping camera captures high-resolution terrain images.",
+      "edges": [
+        "e13"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Drift simulation group rehearses procedures before launch."
+      "summary": "Drift simulation group rehearses procedures before launch.",
+      "edges": [
+        "e14"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Xenia orbiter surveys the lunar surface from orbit."
+      "summary": "Xenia orbiter surveys the lunar surface from orbit.",
+      "edges": [
+        "e15"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Zephyr landing module carries instruments to a landing site."
+      "summary": "Zephyr landing module carries instruments to a landing site.",
+      "edges": [
+        "e16",
+        "e17"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Umber navigation team calculates trajectories and corrections."
+      "summary": "Umber navigation team calculates trajectories and corrections.",
+      "edges": [
+        "e18",
+        "e19"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n3",
-      "summary": "Dune orbiter relays telemetry to Amber navigation team."
+      "e1": {
+        "source": "n1",
+        "target": "n3",
+        "summary": "Dune orbiter relays telemetry to Amber navigation team."
+      }
     },
     {
-      "source": "n2",
-      "target": "n7",
-      "summary": "Cedar landing module receives navigation updates from Solace mission control."
+      "e2": {
+        "source": "n2",
+        "target": "n7",
+        "summary": "Cedar landing module receives navigation updates from Solace mission control."
+      }
     },
     {
-      "source": "n3",
-      "target": "n8",
-      "summary": "Amber navigation team supplies power to North power unit."
+      "e3": {
+        "source": "n3",
+        "target": "n8",
+        "summary": "Amber navigation team supplies power to North power unit."
+      }
     },
     {
-      "source": "n3",
-      "target": "n10",
-      "summary": "Amber navigation team provides images for Drift simulation group."
+      "e4": {
+        "source": "n3",
+        "target": "n10",
+        "summary": "Amber navigation team provides images for Drift simulation group."
+      }
     },
     {
-      "source": "n4",
-      "target": "n12",
-      "summary": "Flint sample rover tests components from Zephyr landing module."
+      "e5": {
+        "source": "n4",
+        "target": "n12",
+        "summary": "Flint sample rover tests components from Zephyr landing module."
+      }
     },
     {
-      "source": "n5",
-      "target": "n1",
-      "summary": "Cobalt communications array sends samples toward Dune orbiter."
+      "e6": {
+        "source": "n5",
+        "target": "n1",
+        "summary": "Cobalt communications array sends samples toward Dune orbiter."
+      }
     },
     {
-      "source": "n6",
-      "target": "n2",
-      "summary": "Aster thermal lab rehearses procedures with Cedar landing module."
+      "e7": {
+        "source": "n6",
+        "target": "n2",
+        "summary": "Aster thermal lab rehearses procedures with Cedar landing module."
+      }
     },
     {
-      "source": "n7",
-      "target": "n1",
-      "summary": "Solace mission control reports operating status to Dune orbiter."
+      "e8": {
+        "source": "n7",
+        "target": "n1",
+        "summary": "Solace mission control reports operating status to Dune orbiter."
+      }
     },
     {
-      "source": "n7",
-      "target": "n9",
-      "summary": "Solace mission control relays telemetry to Yarrow mapping camera."
+      "e9": {
+        "source": "n7",
+        "target": "n9",
+        "summary": "Solace mission control relays telemetry to Yarrow mapping camera."
+      }
     },
     {
-      "source": "n7",
-      "target": "n13",
-      "summary": "Solace mission control receives navigation updates from Umber navigation team."
+      "e10": {
+        "source": "n7",
+        "target": "n13",
+        "summary": "Solace mission control receives navigation updates from Umber navigation team."
+      }
     },
     {
-      "source": "n8",
-      "target": "n2",
-      "summary": "North power unit supplies power to Cedar landing module."
+      "e11": {
+        "source": "n8",
+        "target": "n2",
+        "summary": "North power unit supplies power to Cedar landing module."
+      }
     },
     {
-      "source": "n8",
-      "target": "n13",
-      "summary": "North power unit provides images for Umber navigation team."
+      "e12": {
+        "source": "n8",
+        "target": "n13",
+        "summary": "North power unit provides images for Umber navigation team."
+      }
     },
     {
-      "source": "n9",
-      "target": "n5",
-      "summary": "Yarrow mapping camera tests components from Cobalt communications array."
+      "e13": {
+        "source": "n9",
+        "target": "n5",
+        "summary": "Yarrow mapping camera tests components from Cobalt communications array."
+      }
     },
     {
-      "source": "n10",
-      "target": "n11",
-      "summary": "Drift simulation group sends samples toward Xenia orbiter."
+      "e14": {
+        "source": "n10",
+        "target": "n11",
+        "summary": "Drift simulation group sends samples toward Xenia orbiter."
+      }
     },
     {
-      "source": "n11",
-      "target": "n4",
-      "summary": "Xenia orbiter rehearses procedures with Flint sample rover."
+      "e15": {
+        "source": "n11",
+        "target": "n4",
+        "summary": "Xenia orbiter rehearses procedures with Flint sample rover."
+      }
     },
     {
-      "source": "n12",
-      "target": "n8",
-      "summary": "Zephyr landing module reports operating status to North power unit."
+      "e16": {
+        "source": "n12",
+        "target": "n8",
+        "summary": "Zephyr landing module reports operating status to North power unit."
+      }
     },
     {
-      "source": "n12",
-      "target": "n11",
-      "summary": "Zephyr landing module relays telemetry to Xenia orbiter."
+      "e17": {
+        "source": "n12",
+        "target": "n11",
+        "summary": "Zephyr landing module relays telemetry to Xenia orbiter."
+      }
     },
     {
-      "source": "n13",
-      "target": "n6",
-      "summary": "Umber navigation team receives navigation updates from Aster thermal lab."
+      "e18": {
+        "source": "n13",
+        "target": "n6",
+        "summary": "Umber navigation team receives navigation updates from Aster thermal lab."
+      }
     },
     {
-      "source": "n13",
-      "target": "n7",
-      "summary": "Umber navigation team supplies power to Solace mission control."
+      "e19": {
+        "source": "n13",
+        "target": "n7",
+        "summary": "Umber navigation team supplies power to Solace mission control."
+      }
     }
   ]
 }

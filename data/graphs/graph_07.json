@@ -2,189 +2,293 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Mica production office coordinates a low-budget feature film."
+      "summary": "Mica production office coordinates a low-budget feature film.",
+      "edges": [
+        "e1"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Cobalt camera unit captures principal photography."
+      "summary": "Cobalt camera unit captures principal photography.",
+      "edges": [
+        "e2",
+        "e3"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Orchid editing suite assembles picture cuts."
+      "summary": "Orchid editing suite assembles picture cuts.",
+      "edges": [
+        "e4"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Aster casting group organizes performer auditions."
+      "summary": "Aster casting group organizes performer auditions.",
+      "edges": [
+        "e5"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Umber location desk secures permission for filming sites."
+      "summary": "Umber location desk secures permission for filming sites.",
+      "edges": [
+        "e6"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Bracken costume workshop makes and maintains character wardrobes."
+      "summary": "Bracken costume workshop makes and maintains character wardrobes.",
+      "edges": [
+        "e7",
+        "e8",
+        "e9"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Drift sound studio records dialogue and ambient sound."
+      "summary": "Drift sound studio records dialogue and ambient sound.",
+      "edges": [
+        "e10",
+        "e11"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Solace festival team prepares submissions for screenings."
+      "summary": "Solace festival team prepares submissions for screenings.",
+      "edges": [
+        "e12",
+        "e13",
+        "e14"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Zephyr animation shop creates short visual effects sequences."
+      "summary": "Zephyr animation shop creates short visual effects sequences.",
+      "edges": [
+        "e15",
+        "e16"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Flint community cinema hosts preview events for local audiences."
+      "summary": "Flint community cinema hosts preview events for local audiences.",
+      "edges": [
+        "e17"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Vale production office coordinates a low-budget feature film."
+      "summary": "Vale production office coordinates a low-budget feature film.",
+      "edges": [
+        "e18",
+        "e19"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Amber camera unit captures principal photography."
+      "summary": "Amber camera unit captures principal photography.",
+      "edges": [
+        "e20"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Dune editing suite assembles picture cuts."
+      "summary": "Dune editing suite assembles picture cuts.",
+      "edges": [
+        "e21"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Cedar casting group organizes performer auditions."
+      "summary": "Cedar casting group organizes performer auditions.",
+      "edges": [
+        "e22"
+      ]
     },
     {
       "id": "n15",
-      "summary": "Pine location desk secures permission for filming sites."
+      "summary": "Pine location desk secures permission for filming sites.",
+      "edges": [
+        "e23"
+      ]
     },
     {
       "id": "n16",
-      "summary": "Xenia costume workshop makes and maintains character wardrobes."
+      "summary": "Xenia costume workshop makes and maintains character wardrobes.",
+      "edges": [
+        "e24"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n5",
-      "summary": "Mica production office delivers footage to Umber location desk."
+      "e1": {
+        "source": "n1",
+        "target": "n5",
+        "summary": "Mica production office delivers footage to Umber location desk."
+      }
     },
     {
-      "source": "n2",
-      "target": "n8",
-      "summary": "Cobalt camera unit books facilities through Solace festival team."
+      "e2": {
+        "source": "n2",
+        "target": "n8",
+        "summary": "Cobalt camera unit books facilities through Solace festival team."
+      }
     },
     {
-      "source": "n2",
-      "target": "n9",
-      "summary": "Cobalt camera unit reviews drafts with Zephyr animation shop."
+      "e3": {
+        "source": "n2",
+        "target": "n9",
+        "summary": "Cobalt camera unit reviews drafts with Zephyr animation shop."
+      }
     },
     {
-      "source": "n3",
-      "target": "n16",
-      "summary": "Orchid editing suite provides design references to Xenia costume workshop."
+      "e4": {
+        "source": "n3",
+        "target": "n16",
+        "summary": "Orchid editing suite provides design references to Xenia costume workshop."
+      }
     },
     {
-      "source": "n4",
-      "target": "n13",
-      "summary": "Aster casting group records sessions for Dune editing suite."
+      "e5": {
+        "source": "n4",
+        "target": "n13",
+        "summary": "Aster casting group records sessions for Dune editing suite."
+      }
     },
     {
-      "source": "n5",
-      "target": "n11",
-      "summary": "Umber location desk organizes screenings with Vale production office."
+      "e6": {
+        "source": "n5",
+        "target": "n11",
+        "summary": "Umber location desk organizes screenings with Vale production office."
+      }
     },
     {
-      "source": "n6",
-      "target": "n1",
-      "summary": "Bracken costume workshop hires crew through Mica production office."
+      "e7": {
+        "source": "n6",
+        "target": "n1",
+        "summary": "Bracken costume workshop hires crew through Mica production office."
+      }
     },
     {
-      "source": "n6",
-      "target": "n8",
-      "summary": "Bracken costume workshop shares production schedules with Solace festival team."
+      "e8": {
+        "source": "n6",
+        "target": "n8",
+        "summary": "Bracken costume workshop shares production schedules with Solace festival team."
+      }
     },
     {
-      "source": "n6",
-      "target": "n16",
-      "summary": "Bracken costume workshop delivers footage to Xenia costume workshop."
+      "e9": {
+        "source": "n6",
+        "target": "n16",
+        "summary": "Bracken costume workshop delivers footage to Xenia costume workshop."
+      }
     },
     {
-      "source": "n7",
-      "target": "n2",
-      "summary": "Drift sound studio books facilities through Cobalt camera unit."
+      "e10": {
+        "source": "n7",
+        "target": "n2",
+        "summary": "Drift sound studio books facilities through Cobalt camera unit."
+      }
     },
     {
-      "source": "n7",
-      "target": "n4",
-      "summary": "Drift sound studio reviews drafts with Aster casting group."
+      "e11": {
+        "source": "n7",
+        "target": "n4",
+        "summary": "Drift sound studio reviews drafts with Aster casting group."
+      }
     },
     {
-      "source": "n8",
-      "target": "n4",
-      "summary": "Solace festival team provides design references to Aster casting group."
+      "e12": {
+        "source": "n8",
+        "target": "n4",
+        "summary": "Solace festival team provides design references to Aster casting group."
+      }
     },
     {
-      "source": "n8",
-      "target": "n12",
-      "summary": "Solace festival team records sessions for Amber camera unit."
+      "e13": {
+        "source": "n8",
+        "target": "n12",
+        "summary": "Solace festival team records sessions for Amber camera unit."
+      }
     },
     {
-      "source": "n8",
-      "target": "n15",
-      "summary": "Solace festival team organizes screenings with Pine location desk."
+      "e14": {
+        "source": "n8",
+        "target": "n15",
+        "summary": "Solace festival team organizes screenings with Pine location desk."
+      }
     },
     {
-      "source": "n9",
-      "target": "n2",
-      "summary": "Zephyr animation shop hires crew through Cobalt camera unit."
+      "e15": {
+        "source": "n9",
+        "target": "n2",
+        "summary": "Zephyr animation shop hires crew through Cobalt camera unit."
+      }
     },
     {
-      "source": "n9",
-      "target": "n3",
-      "summary": "Zephyr animation shop shares production schedules with Orchid editing suite."
+      "e16": {
+        "source": "n9",
+        "target": "n3",
+        "summary": "Zephyr animation shop shares production schedules with Orchid editing suite."
+      }
     },
     {
-      "source": "n10",
-      "target": "n4",
-      "summary": "Flint community cinema delivers footage to Aster casting group."
+      "e17": {
+        "source": "n10",
+        "target": "n4",
+        "summary": "Flint community cinema delivers footage to Aster casting group."
+      }
     },
     {
-      "source": "n11",
-      "target": "n7",
-      "summary": "Vale production office books facilities through Drift sound studio."
+      "e18": {
+        "source": "n11",
+        "target": "n7",
+        "summary": "Vale production office books facilities through Drift sound studio."
+      }
     },
     {
-      "source": "n11",
-      "target": "n14",
-      "summary": "Vale production office reviews drafts with Cedar casting group."
+      "e19": {
+        "source": "n11",
+        "target": "n14",
+        "summary": "Vale production office reviews drafts with Cedar casting group."
+      }
     },
     {
-      "source": "n12",
-      "target": "n10",
-      "summary": "Amber camera unit provides design references to Flint community cinema."
+      "e20": {
+        "source": "n12",
+        "target": "n10",
+        "summary": "Amber camera unit provides design references to Flint community cinema."
+      }
     },
     {
-      "source": "n13",
-      "target": "n6",
-      "summary": "Dune editing suite records sessions for Bracken costume workshop."
+      "e21": {
+        "source": "n13",
+        "target": "n6",
+        "summary": "Dune editing suite records sessions for Bracken costume workshop."
+      }
     },
     {
-      "source": "n14",
-      "target": "n7",
-      "summary": "Cedar casting group organizes screenings with Drift sound studio."
+      "e22": {
+        "source": "n14",
+        "target": "n7",
+        "summary": "Cedar casting group organizes screenings with Drift sound studio."
+      }
     },
     {
-      "source": "n15",
-      "target": "n9",
-      "summary": "Pine location desk hires crew through Zephyr animation shop."
+      "e23": {
+        "source": "n15",
+        "target": "n9",
+        "summary": "Pine location desk hires crew through Zephyr animation shop."
+      }
     },
     {
-      "source": "n16",
-      "target": "n12",
-      "summary": "Xenia costume workshop shares production schedules with Amber camera unit."
+      "e24": {
+        "source": "n16",
+        "target": "n12",
+        "summary": "Xenia costume workshop shares production schedules with Amber camera unit."
+      }
     }
   ]
 }

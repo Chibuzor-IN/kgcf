@@ -2,129 +2,199 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Orchid editorial desk selects and develops new manuscripts."
+      "summary": "Orchid editorial desk selects and develops new manuscripts.",
+      "edges": [
+        "e1",
+        "e2"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Pine author group connects writers for peer feedback."
+      "summary": "Pine author group connects writers for peer feedback.",
+      "edges": [
+        "e3",
+        "e4"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Willow print shop produces short-run printed books."
+      "summary": "Willow print shop produces short-run printed books.",
+      "edges": [
+        "e5",
+        "e6",
+        "e7"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Solace bookstore stocks titles from independent publishers."
+      "summary": "Solace bookstore stocks titles from independent publishers.",
+      "edges": [
+        "e8"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Reed design studio creates covers and page layouts."
+      "summary": "Reed design studio creates covers and page layouts.",
+      "edges": [
+        "e9"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Cedar review journal publishes criticism of new work."
+      "summary": "Cedar review journal publishes criticism of new work.",
+      "edges": [
+        "e10"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Bracken rights office manages translation and reprint agreements."
+      "summary": "Bracken rights office manages translation and reprint agreements.",
+      "edges": [
+        "e11"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Umber distribution van delivers books to regional sellers."
+      "summary": "Umber distribution van delivers books to regional sellers.",
+      "edges": [
+        "e12"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Dune reading series organizes public author events."
+      "summary": "Dune reading series organizes public author events.",
+      "edges": [
+        "e13",
+        "e14"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Drift digital archive preserves electronic editions."
+      "summary": "Drift digital archive preserves electronic editions.",
+      "edges": [
+        "e15"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Harbor editorial desk selects and develops new manuscripts."
+      "summary": "Harbor editorial desk selects and develops new manuscripts.",
+      "edges": [
+        "e16"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n2",
-      "summary": "Orchid editorial desk edits manuscripts from Pine author group."
+      "e1": {
+        "source": "n1",
+        "target": "n2",
+        "summary": "Orchid editorial desk edits manuscripts from Pine author group."
+      }
     },
     {
-      "source": "n1",
-      "target": "n3",
-      "summary": "Orchid editorial desk sends print files to Willow print shop."
+      "e2": {
+        "source": "n1",
+        "target": "n3",
+        "summary": "Orchid editorial desk sends print files to Willow print shop."
+      }
     },
     {
-      "source": "n2",
-      "target": "n1",
-      "summary": "Pine author group delivers titles to Orchid editorial desk."
+      "e3": {
+        "source": "n2",
+        "target": "n1",
+        "summary": "Pine author group delivers titles to Orchid editorial desk."
+      }
     },
     {
-      "source": "n2",
-      "target": "n6",
-      "summary": "Pine author group commissions artwork from Cedar review journal."
+      "e4": {
+        "source": "n2",
+        "target": "n6",
+        "summary": "Pine author group commissions artwork from Cedar review journal."
+      }
     },
     {
-      "source": "n3",
-      "target": "n1",
-      "summary": "Willow print shop submits review copies to Orchid editorial desk."
+      "e5": {
+        "source": "n3",
+        "target": "n1",
+        "summary": "Willow print shop submits review copies to Orchid editorial desk."
+      }
     },
     {
-      "source": "n3",
-      "target": "n10",
-      "summary": "Willow print shop negotiates agreements with Drift digital archive."
+      "e6": {
+        "source": "n3",
+        "target": "n10",
+        "summary": "Willow print shop negotiates agreements with Drift digital archive."
+      }
     },
     {
-      "source": "n3",
-      "target": "n11",
-      "summary": "Willow print shop hosts readings for Harbor editorial desk."
+      "e7": {
+        "source": "n3",
+        "target": "n11",
+        "summary": "Willow print shop hosts readings for Harbor editorial desk."
+      }
     },
     {
-      "source": "n4",
-      "target": "n6",
-      "summary": "Solace bookstore deposits editions in Cedar review journal."
+      "e8": {
+        "source": "n4",
+        "target": "n6",
+        "summary": "Solace bookstore deposits editions in Cedar review journal."
+      }
     },
     {
-      "source": "n5",
-      "target": "n4",
-      "summary": "Reed design studio edits manuscripts from Solace bookstore."
+      "e9": {
+        "source": "n5",
+        "target": "n4",
+        "summary": "Reed design studio edits manuscripts from Solace bookstore."
+      }
     },
     {
-      "source": "n6",
-      "target": "n9",
-      "summary": "Cedar review journal sends print files to Dune reading series."
+      "e10": {
+        "source": "n6",
+        "target": "n9",
+        "summary": "Cedar review journal sends print files to Dune reading series."
+      }
     },
     {
-      "source": "n7",
-      "target": "n2",
-      "summary": "Bracken rights office delivers titles to Pine author group."
+      "e11": {
+        "source": "n7",
+        "target": "n2",
+        "summary": "Bracken rights office delivers titles to Pine author group."
+      }
     },
     {
-      "source": "n8",
-      "target": "n7",
-      "summary": "Umber distribution van commissions artwork from Bracken rights office."
+      "e12": {
+        "source": "n8",
+        "target": "n7",
+        "summary": "Umber distribution van commissions artwork from Bracken rights office."
+      }
     },
     {
-      "source": "n9",
-      "target": "n4",
-      "summary": "Dune reading series submits review copies to Solace bookstore."
+      "e13": {
+        "source": "n9",
+        "target": "n4",
+        "summary": "Dune reading series submits review copies to Solace bookstore."
+      }
     },
     {
-      "source": "n9",
-      "target": "n8",
-      "summary": "Dune reading series negotiates agreements with Umber distribution van."
+      "e14": {
+        "source": "n9",
+        "target": "n8",
+        "summary": "Dune reading series negotiates agreements with Umber distribution van."
+      }
     },
     {
-      "source": "n10",
-      "target": "n5",
-      "summary": "Drift digital archive hosts readings for Reed design studio."
+      "e15": {
+        "source": "n10",
+        "target": "n5",
+        "summary": "Drift digital archive hosts readings for Reed design studio."
+      }
     },
     {
-      "source": "n11",
-      "target": "n10",
-      "summary": "Harbor editorial desk deposits editions in Drift digital archive."
+      "e16": {
+        "source": "n11",
+        "target": "n10",
+        "summary": "Harbor editorial desk deposits editions in Drift digital archive."
+      }
     }
   ]
 }

@@ -2,166 +2,257 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Birch training field hosts structured practice sessions."
+      "summary": "Birch training field hosts structured practice sessions.",
+      "edges": [
+        "e1",
+        "e2"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Willow coaching team teaches age-appropriate techniques."
+      "summary": "Willow coaching team teaches age-appropriate techniques.",
+      "edges": [
+        "e3",
+        "e4"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Drift medical room assesses minor sports injuries."
+      "summary": "Drift medical room assesses minor sports injuries.",
+      "edges": [
+        "e5",
+        "e6"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Grove equipment store issues and maintains shared gear."
+      "summary": "Grove equipment store issues and maintains shared gear.",
+      "edges": [
+        "e7",
+        "e8",
+        "e9"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Cobalt school liaison coordinates academic support."
+      "summary": "Cobalt school liaison coordinates academic support.",
+      "edges": [
+        "e10"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Tern nutrition desk plans balanced meals for athletes."
+      "summary": "Tern nutrition desk plans balanced meals for athletes.",
+      "edges": [
+        "e11"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Elm transport van takes players to away fixtures."
+      "summary": "Elm transport van takes players to away fixtures.",
+      "edges": [
+        "e12"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Indigo match office organizes leagues and friendly games."
+      "summary": "Indigo match office organizes leagues and friendly games.",
+      "edges": [
+        "e13",
+        "e14"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Juniper mentor group supports confidence and teamwork."
+      "summary": "Juniper mentor group supports confidence and teamwork.",
+      "edges": [
+        "e15"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Yarrow community club provides local competition opportunities."
+      "summary": "Yarrow community club provides local competition opportunities.",
+      "edges": [
+        "e16"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Umber training field hosts structured practice sessions."
+      "summary": "Umber training field hosts structured practice sessions.",
+      "edges": [
+        "e17"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Flint coaching team teaches age-appropriate techniques."
+      "summary": "Flint coaching team teaches age-appropriate techniques.",
+      "edges": [
+        "e18"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Orchid medical room assesses minor sports injuries."
+      "summary": "Orchid medical room assesses minor sports injuries.",
+      "edges": [
+        "e19"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Solace equipment store issues and maintains shared gear."
+      "summary": "Solace equipment store issues and maintains shared gear.",
+      "edges": [
+        "e20",
+        "e21"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n9",
-      "summary": "Birch training field schedules practice with Juniper mentor group."
+      "e1": {
+        "source": "n1",
+        "target": "n9",
+        "summary": "Birch training field schedules practice with Juniper mentor group."
+      }
     },
     {
-      "source": "n1",
-      "target": "n11",
-      "summary": "Birch training field refers injured players to Umber training field."
+      "e2": {
+        "source": "n1",
+        "target": "n11",
+        "summary": "Birch training field refers injured players to Umber training field."
+      }
     },
     {
-      "source": "n2",
-      "target": "n8",
-      "summary": "Willow coaching team borrows equipment from Indigo match office."
+      "e3": {
+        "source": "n2",
+        "target": "n8",
+        "summary": "Willow coaching team borrows equipment from Indigo match office."
+      }
     },
     {
-      "source": "n2",
-      "target": "n9",
-      "summary": "Willow coaching team coordinates study plans with Juniper mentor group."
+      "e4": {
+        "source": "n2",
+        "target": "n9",
+        "summary": "Willow coaching team coordinates study plans with Juniper mentor group."
+      }
     },
     {
-      "source": "n3",
-      "target": "n7",
-      "summary": "Drift medical room books transport through Elm transport van."
+      "e5": {
+        "source": "n3",
+        "target": "n7",
+        "summary": "Drift medical room books transport through Elm transport van."
+      }
     },
     {
-      "source": "n3",
-      "target": "n12",
-      "summary": "Drift medical room registers fixtures with Flint coaching team."
+      "e6": {
+        "source": "n3",
+        "target": "n12",
+        "summary": "Drift medical room registers fixtures with Flint coaching team."
+      }
     },
     {
-      "source": "n4",
-      "target": "n1",
-      "summary": "Grove equipment store recruits mentors from Birch training field."
+      "e7": {
+        "source": "n4",
+        "target": "n1",
+        "summary": "Grove equipment store recruits mentors from Birch training field."
+      }
     },
     {
-      "source": "n4",
-      "target": "n2",
-      "summary": "Grove equipment store shares facilities with Willow coaching team."
+      "e8": {
+        "source": "n4",
+        "target": "n2",
+        "summary": "Grove equipment store shares facilities with Willow coaching team."
+      }
     },
     {
-      "source": "n4",
-      "target": "n14",
-      "summary": "Grove equipment store schedules practice with Solace equipment store."
+      "e9": {
+        "source": "n4",
+        "target": "n14",
+        "summary": "Grove equipment store schedules practice with Solace equipment store."
+      }
     },
     {
-      "source": "n5",
-      "target": "n14",
-      "summary": "Cobalt school liaison refers injured players to Solace equipment store."
+      "e10": {
+        "source": "n5",
+        "target": "n14",
+        "summary": "Cobalt school liaison refers injured players to Solace equipment store."
+      }
     },
     {
-      "source": "n6",
-      "target": "n1",
-      "summary": "Tern nutrition desk borrows equipment from Birch training field."
+      "e11": {
+        "source": "n6",
+        "target": "n1",
+        "summary": "Tern nutrition desk borrows equipment from Birch training field."
+      }
     },
     {
-      "source": "n7",
-      "target": "n4",
-      "summary": "Elm transport van coordinates study plans with Grove equipment store."
+      "e12": {
+        "source": "n7",
+        "target": "n4",
+        "summary": "Elm transport van coordinates study plans with Grove equipment store."
+      }
     },
     {
-      "source": "n8",
-      "target": "n3",
-      "summary": "Indigo match office books transport through Drift medical room."
+      "e13": {
+        "source": "n8",
+        "target": "n3",
+        "summary": "Indigo match office books transport through Drift medical room."
+      }
     },
     {
-      "source": "n8",
-      "target": "n10",
-      "summary": "Indigo match office registers fixtures with Yarrow community club."
+      "e14": {
+        "source": "n8",
+        "target": "n10",
+        "summary": "Indigo match office registers fixtures with Yarrow community club."
+      }
     },
     {
-      "source": "n9",
-      "target": "n8",
-      "summary": "Juniper mentor group recruits mentors from Indigo match office."
+      "e15": {
+        "source": "n9",
+        "target": "n8",
+        "summary": "Juniper mentor group recruits mentors from Indigo match office."
+      }
     },
     {
-      "source": "n10",
-      "target": "n5",
-      "summary": "Yarrow community club shares facilities with Cobalt school liaison."
+      "e16": {
+        "source": "n10",
+        "target": "n5",
+        "summary": "Yarrow community club shares facilities with Cobalt school liaison."
+      }
     },
     {
-      "source": "n11",
-      "target": "n13",
-      "summary": "Umber training field schedules practice with Orchid medical room."
+      "e17": {
+        "source": "n11",
+        "target": "n13",
+        "summary": "Umber training field schedules practice with Orchid medical room."
+      }
     },
     {
-      "source": "n12",
-      "target": "n3",
-      "summary": "Flint coaching team refers injured players to Drift medical room."
+      "e18": {
+        "source": "n12",
+        "target": "n3",
+        "summary": "Flint coaching team refers injured players to Drift medical room."
+      }
     },
     {
-      "source": "n13",
-      "target": "n12",
-      "summary": "Orchid medical room borrows equipment from Flint coaching team."
+      "e19": {
+        "source": "n13",
+        "target": "n12",
+        "summary": "Orchid medical room borrows equipment from Flint coaching team."
+      }
     },
     {
-      "source": "n14",
-      "target": "n1",
-      "summary": "Solace equipment store coordinates study plans with Birch training field."
+      "e20": {
+        "source": "n14",
+        "target": "n1",
+        "summary": "Solace equipment store coordinates study plans with Birch training field."
+      }
     },
     {
-      "source": "n14",
-      "target": "n6",
-      "summary": "Solace equipment store books transport through Tern nutrition desk."
+      "e21": {
+        "source": "n14",
+        "target": "n6",
+        "summary": "Solace equipment store books transport through Tern nutrition desk."
+      }
     }
   ]
 }

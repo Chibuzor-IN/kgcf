@@ -2,120 +2,185 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Willow route office designs routes and timetables."
+      "summary": "Willow route office designs routes and timetables.",
+      "edges": [
+        "e1",
+        "e2"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Harbor bus depot dispatches vehicles for daily service."
+      "summary": "Harbor bus depot dispatches vehicles for daily service.",
+      "edges": [
+        "e3"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Xenia passenger panel represents regular riders."
+      "summary": "Xenia passenger panel represents regular riders.",
+      "edges": [
+        "e4",
+        "e5"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Kestrel traffic desk tracks congestion and road closures."
+      "summary": "Kestrel traffic desk tracks congestion and road closures.",
+      "edges": [
+        "e6",
+        "e7"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Mica ticket system processes fares and travel passes."
+      "summary": "Mica ticket system processes fares and travel passes.",
+      "edges": [
+        "e8"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Umber maintenance garage inspects and repairs buses."
+      "summary": "Umber maintenance garage inspects and repairs buses.",
+      "edges": [
+        "e9",
+        "e10"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Zephyr driver school trains new operators."
+      "summary": "Zephyr driver school trains new operators.",
+      "edges": [
+        "e11"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Cedar accessibility group audits stops and vehicles for access."
+      "summary": "Cedar accessibility group audits stops and vehicles for access.",
+      "edges": [
+        "e12"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Tern data unit analyzes ridership patterns."
+      "summary": "Tern data unit analyzes ridership patterns.",
+      "edges": [
+        "e13"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Lumen transfer station connects several high-frequency routes."
+      "summary": "Lumen transfer station connects several high-frequency routes.",
+      "edges": [
+        "e14",
+        "e15"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n6",
-      "summary": "Willow route office sends service data to Umber maintenance garage."
+      "e1": {
+        "source": "n1",
+        "target": "n6",
+        "summary": "Willow route office sends service data to Umber maintenance garage."
+      }
     },
     {
-      "source": "n1",
-      "target": "n10",
-      "summary": "Willow route office requests schedule changes from Lumen transfer station."
+      "e2": {
+        "source": "n1",
+        "target": "n10",
+        "summary": "Willow route office requests schedule changes from Lumen transfer station."
+      }
     },
     {
-      "source": "n2",
-      "target": "n5",
-      "summary": "Harbor bus depot dispatches buses through Mica ticket system."
+      "e3": {
+        "source": "n2",
+        "target": "n5",
+        "summary": "Harbor bus depot dispatches buses through Mica ticket system."
+      }
     },
     {
-      "source": "n3",
-      "target": "n1",
-      "summary": "Xenia passenger panel reports barriers to Willow route office."
+      "e4": {
+        "source": "n3",
+        "target": "n1",
+        "summary": "Xenia passenger panel reports barriers to Willow route office."
+      }
     },
     {
-      "source": "n3",
-      "target": "n7",
-      "summary": "Xenia passenger panel trains drivers for Zephyr driver school."
+      "e5": {
+        "source": "n3",
+        "target": "n7",
+        "summary": "Xenia passenger panel trains drivers for Zephyr driver school."
+      }
     },
     {
-      "source": "n4",
-      "target": "n5",
-      "summary": "Kestrel traffic desk issues maintenance requests to Mica ticket system."
+      "e6": {
+        "source": "n4",
+        "target": "n5",
+        "summary": "Kestrel traffic desk issues maintenance requests to Mica ticket system."
+      }
     },
     {
-      "source": "n4",
-      "target": "n6",
-      "summary": "Kestrel traffic desk shares congestion alerts with Umber maintenance garage."
+      "e7": {
+        "source": "n4",
+        "target": "n6",
+        "summary": "Kestrel traffic desk shares congestion alerts with Umber maintenance garage."
+      }
     },
     {
-      "source": "n5",
-      "target": "n9",
-      "summary": "Mica ticket system evaluates proposals from Tern data unit."
+      "e8": {
+        "source": "n5",
+        "target": "n9",
+        "summary": "Mica ticket system evaluates proposals from Tern data unit."
+      }
     },
     {
-      "source": "n6",
-      "target": "n3",
-      "summary": "Umber maintenance garage sends service data to Xenia passenger panel."
+      "e9": {
+        "source": "n6",
+        "target": "n3",
+        "summary": "Umber maintenance garage sends service data to Xenia passenger panel."
+      }
     },
     {
-      "source": "n6",
-      "target": "n4",
-      "summary": "Umber maintenance garage requests schedule changes from Kestrel traffic desk."
+      "e10": {
+        "source": "n6",
+        "target": "n4",
+        "summary": "Umber maintenance garage requests schedule changes from Kestrel traffic desk."
+      }
     },
     {
-      "source": "n7",
-      "target": "n2",
-      "summary": "Zephyr driver school dispatches buses through Harbor bus depot."
+      "e11": {
+        "source": "n7",
+        "target": "n2",
+        "summary": "Zephyr driver school dispatches buses through Harbor bus depot."
+      }
     },
     {
-      "source": "n8",
-      "target": "n4",
-      "summary": "Cedar accessibility group reports barriers to Kestrel traffic desk."
+      "e12": {
+        "source": "n8",
+        "target": "n4",
+        "summary": "Cedar accessibility group reports barriers to Kestrel traffic desk."
+      }
     },
     {
-      "source": "n9",
-      "target": "n1",
-      "summary": "Tern data unit trains drivers for Willow route office."
+      "e13": {
+        "source": "n9",
+        "target": "n1",
+        "summary": "Tern data unit trains drivers for Willow route office."
+      }
     },
     {
-      "source": "n10",
-      "target": "n1",
-      "summary": "Lumen transfer station issues maintenance requests to Willow route office."
+      "e14": {
+        "source": "n10",
+        "target": "n1",
+        "summary": "Lumen transfer station issues maintenance requests to Willow route office."
+      }
     },
     {
-      "source": "n10",
-      "target": "n8",
-      "summary": "Lumen transfer station shares congestion alerts with Cedar accessibility group."
+      "e15": {
+        "source": "n10",
+        "target": "n8",
+        "summary": "Lumen transfer station shares congestion alerts with Cedar accessibility group."
+      }
     }
   ]
 }

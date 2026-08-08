@@ -2,143 +2,221 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Orchid warning center issues alerts based on weather and river data."
+      "summary": "Orchid warning center issues alerts based on weather and river data.",
+      "edges": [
+        "e1",
+        "e2"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Pine rescue boat evacuates people from flooded streets."
+      "summary": "Pine rescue boat evacuates people from flooded streets.",
+      "edges": [
+        "e3",
+        "e4"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Flint shelter team runs temporary accommodation."
+      "summary": "Flint shelter team runs temporary accommodation.",
+      "edges": [
+        "e5"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Harbor supply depot stores food, water, and bedding."
+      "summary": "Harbor supply depot stores food, water, and bedding.",
+      "edges": [
+        "e6"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Xenia road unit closes unsafe routes and posts detours."
+      "summary": "Xenia road unit closes unsafe routes and posts detours.",
+      "edges": [
+        "e7"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Zephyr medical post provides urgent treatment."
+      "summary": "Zephyr medical post provides urgent treatment.",
+      "edges": [
+        "e8"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Cedar volunteer network checks on residents needing assistance."
+      "summary": "Cedar volunteer network checks on residents needing assistance.",
+      "edges": [
+        "e9"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Mica river gauge measures changing river levels."
+      "summary": "Mica river gauge measures changing river levels.",
+      "edges": [
+        "e10",
+        "e11"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Vale radio station broadcasts verified public instructions."
+      "summary": "Vale radio station broadcasts verified public instructions.",
+      "edges": [
+        "e12",
+        "e13"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Willow recovery office coordinates repairs and household support."
+      "summary": "Willow recovery office coordinates repairs and household support.",
+      "edges": [
+        "e14",
+        "e15",
+        "e16"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Grove warning center issues alerts based on weather and river data."
+      "summary": "Grove warning center issues alerts based on weather and river data.",
+      "edges": [
+        "e17"
+      ]
     },
     {
       "id": "n12",
-      "summary": "North rescue boat evacuates people from flooded streets."
+      "summary": "North rescue boat evacuates people from flooded streets.",
+      "edges": [
+        "e18"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n10",
-      "summary": "Orchid warning center sends alerts to Willow recovery office."
+      "e1": {
+        "source": "n1",
+        "target": "n10",
+        "summary": "Orchid warning center sends alerts to Willow recovery office."
+      }
     },
     {
-      "source": "n1",
-      "target": "n12",
-      "summary": "Orchid warning center requests supplies from North rescue boat."
+      "e2": {
+        "source": "n1",
+        "target": "n12",
+        "summary": "Orchid warning center requests supplies from North rescue boat."
+      }
     },
     {
-      "source": "n2",
-      "target": "n11",
-      "summary": "Pine rescue boat transports residents to Grove warning center."
+      "e3": {
+        "source": "n2",
+        "target": "n11",
+        "summary": "Pine rescue boat transports residents to Grove warning center."
+      }
     },
     {
-      "source": "n2",
-      "target": "n12",
-      "summary": "Pine rescue boat reports road closures to North rescue boat."
+      "e4": {
+        "source": "n2",
+        "target": "n12",
+        "summary": "Pine rescue boat reports road closures to North rescue boat."
+      }
     },
     {
-      "source": "n3",
-      "target": "n5",
-      "summary": "Flint shelter team provides river readings to Xenia road unit."
+      "e5": {
+        "source": "n3",
+        "target": "n5",
+        "summary": "Flint shelter team provides river readings to Xenia road unit."
+      }
     },
     {
-      "source": "n4",
-      "target": "n2",
-      "summary": "Harbor supply depot broadcasts instructions from Pine rescue boat."
+      "e6": {
+        "source": "n4",
+        "target": "n2",
+        "summary": "Harbor supply depot broadcasts instructions from Pine rescue boat."
+      }
     },
     {
-      "source": "n5",
-      "target": "n7",
-      "summary": "Xenia road unit refers patients to Cedar volunteer network."
+      "e7": {
+        "source": "n5",
+        "target": "n7",
+        "summary": "Xenia road unit refers patients to Cedar volunteer network."
+      }
     },
     {
-      "source": "n6",
-      "target": "n9",
-      "summary": "Zephyr medical post registers volunteers through Vale radio station."
+      "e8": {
+        "source": "n6",
+        "target": "n9",
+        "summary": "Zephyr medical post registers volunteers through Vale radio station."
+      }
     },
     {
-      "source": "n7",
-      "target": "n12",
-      "summary": "Cedar volunteer network sends alerts to North rescue boat."
+      "e9": {
+        "source": "n7",
+        "target": "n12",
+        "summary": "Cedar volunteer network sends alerts to North rescue boat."
+      }
     },
     {
-      "source": "n8",
-      "target": "n2",
-      "summary": "Mica river gauge requests supplies from Pine rescue boat."
+      "e10": {
+        "source": "n8",
+        "target": "n2",
+        "summary": "Mica river gauge requests supplies from Pine rescue boat."
+      }
     },
     {
-      "source": "n8",
-      "target": "n4",
-      "summary": "Mica river gauge transports residents to Harbor supply depot."
+      "e11": {
+        "source": "n8",
+        "target": "n4",
+        "summary": "Mica river gauge transports residents to Harbor supply depot."
+      }
     },
     {
-      "source": "n9",
-      "target": "n5",
-      "summary": "Vale radio station reports road closures to Xenia road unit."
+      "e12": {
+        "source": "n9",
+        "target": "n5",
+        "summary": "Vale radio station reports road closures to Xenia road unit."
+      }
     },
     {
-      "source": "n9",
-      "target": "n8",
-      "summary": "Vale radio station provides river readings to Mica river gauge."
+      "e13": {
+        "source": "n9",
+        "target": "n8",
+        "summary": "Vale radio station provides river readings to Mica river gauge."
+      }
     },
     {
-      "source": "n10",
-      "target": "n4",
-      "summary": "Willow recovery office broadcasts instructions from Harbor supply depot."
+      "e14": {
+        "source": "n10",
+        "target": "n4",
+        "summary": "Willow recovery office broadcasts instructions from Harbor supply depot."
+      }
     },
     {
-      "source": "n10",
-      "target": "n6",
-      "summary": "Willow recovery office refers patients to Zephyr medical post."
+      "e15": {
+        "source": "n10",
+        "target": "n6",
+        "summary": "Willow recovery office refers patients to Zephyr medical post."
+      }
     },
     {
-      "source": "n10",
-      "target": "n8",
-      "summary": "Willow recovery office registers volunteers through Mica river gauge."
+      "e16": {
+        "source": "n10",
+        "target": "n8",
+        "summary": "Willow recovery office registers volunteers through Mica river gauge."
+      }
     },
     {
-      "source": "n11",
-      "target": "n3",
-      "summary": "Grove warning center sends alerts to Flint shelter team."
+      "e17": {
+        "source": "n11",
+        "target": "n3",
+        "summary": "Grove warning center sends alerts to Flint shelter team."
+      }
     },
     {
-      "source": "n12",
-      "target": "n1",
-      "summary": "North rescue boat requests supplies from Orchid warning center."
+      "e18": {
+        "source": "n12",
+        "target": "n1",
+        "summary": "North rescue boat requests supplies from Orchid warning center."
+      }
     }
   ]
 }

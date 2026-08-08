@@ -2,281 +2,437 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "North solar field generates electricity during daylight."
+      "summary": "North solar field generates electricity during daylight.",
+      "edges": [
+        "e1"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Indigo wind turbine produces power during coastal winds."
+      "summary": "Indigo wind turbine produces power during coastal winds.",
+      "edges": [
+        "e2",
+        "e3"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Drift battery house stores surplus electricity."
+      "summary": "Drift battery house stores surplus electricity.",
+      "edges": [
+        "e4"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Cedar control room balances supply and demand."
+      "summary": "Cedar control room balances supply and demand.",
+      "edges": [
+        "e5",
+        "e6"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Kestrel fishing cooperative shifts refrigeration use away from peak hours."
+      "summary": "Kestrel fishing cooperative shifts refrigeration use away from peak hours.",
+      "edges": [
+        "e7"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Xenia health center requires uninterrupted power for essential care."
+      "summary": "Xenia health center requires uninterrupted power for essential care.",
+      "edges": [
+        "e8"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Pine weather station forecasts short-term renewable output."
+      "summary": "Pine weather station forecasts short-term renewable output.",
+      "edges": [
+        "e9",
+        "e10",
+        "e11"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Solace repair crew maintains local energy equipment."
+      "summary": "Solace repair crew maintains local energy equipment.",
+      "edges": [
+        "e12",
+        "e13",
+        "e14"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Grove training school trains electrical technicians."
+      "summary": "Grove training school trains electrical technicians.",
+      "edges": [
+        "e15"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Birch desalination plant uses electricity to produce fresh water."
+      "summary": "Birch desalination plant uses electricity to produce fresh water.",
+      "edges": [
+        "e16"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Orchid solar field generates electricity during daylight."
+      "summary": "Orchid solar field generates electricity during daylight.",
+      "edges": [
+        "e17",
+        "e18"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Dune wind turbine produces power during coastal winds."
+      "summary": "Dune wind turbine produces power during coastal winds.",
+      "edges": [
+        "e19"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Vale battery house stores surplus electricity."
+      "summary": "Vale battery house stores surplus electricity.",
+      "edges": [
+        "e20"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Yarrow control room balances supply and demand."
+      "summary": "Yarrow control room balances supply and demand.",
+      "edges": [
+        "e21",
+        "e22",
+        "e23"
+      ]
     },
     {
       "id": "n15",
-      "summary": "Harbor fishing cooperative shifts refrigeration use away from peak hours."
+      "summary": "Harbor fishing cooperative shifts refrigeration use away from peak hours.",
+      "edges": [
+        "e24"
+      ]
     },
     {
       "id": "n16",
-      "summary": "Quartz health center requires uninterrupted power for essential care."
+      "summary": "Quartz health center requires uninterrupted power for essential care.",
+      "edges": [
+        "e25"
+      ]
     },
     {
       "id": "n17",
-      "summary": "Tern weather station forecasts short-term renewable output."
+      "summary": "Tern weather station forecasts short-term renewable output.",
+      "edges": [
+        "e26"
+      ]
     },
     {
       "id": "n18",
-      "summary": "Cobalt repair crew maintains local energy equipment."
+      "summary": "Cobalt repair crew maintains local energy equipment.",
+      "edges": [
+        "e27"
+      ]
     },
     {
       "id": "n19",
-      "summary": "Reed training school trains electrical technicians."
+      "summary": "Reed training school trains electrical technicians.",
+      "edges": [
+        "e28"
+      ]
     },
     {
       "id": "n20",
-      "summary": "Willow desalination plant uses electricity to produce fresh water."
+      "summary": "Willow desalination plant uses electricity to produce fresh water.",
+      "edges": [
+        "e29"
+      ]
     },
     {
       "id": "n21",
-      "summary": "Mica solar field generates electricity during daylight."
+      "summary": "Mica solar field generates electricity during daylight.",
+      "edges": [
+        "e30",
+        "e31"
+      ]
     },
     {
       "id": "n22",
-      "summary": "Zephyr wind turbine produces power during coastal winds."
+      "summary": "Zephyr wind turbine produces power during coastal winds.",
+      "edges": [
+        "e32",
+        "e33"
+      ]
     },
     {
       "id": "n23",
-      "summary": "Amber battery house stores surplus electricity."
+      "summary": "Amber battery house stores surplus electricity.",
+      "edges": [
+        "e34",
+        "e35"
+      ]
     },
     {
       "id": "n24",
-      "summary": "Umber control room balances supply and demand."
+      "summary": "Umber control room balances supply and demand.",
+      "edges": [
+        "e36"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n21",
-      "summary": "North solar field supplies electricity to Mica solar field."
+      "e1": {
+        "source": "n1",
+        "target": "n21",
+        "summary": "North solar field supplies electricity to Mica solar field."
+      }
     },
     {
-      "source": "n2",
-      "target": "n6",
-      "summary": "Indigo wind turbine sends output readings to Xenia health center."
+      "e2": {
+        "source": "n2",
+        "target": "n6",
+        "summary": "Indigo wind turbine sends output readings to Xenia health center."
+      }
     },
     {
-      "source": "n2",
-      "target": "n16",
-      "summary": "Indigo wind turbine receives forecasts from Quartz health center."
+      "e3": {
+        "source": "n2",
+        "target": "n16",
+        "summary": "Indigo wind turbine receives forecasts from Quartz health center."
+      }
     },
     {
-      "source": "n3",
-      "target": "n9",
-      "summary": "Drift battery house schedules maintenance with Grove training school."
+      "e4": {
+        "source": "n3",
+        "target": "n9",
+        "summary": "Drift battery house schedules maintenance with Grove training school."
+      }
     },
     {
-      "source": "n4",
-      "target": "n10",
-      "summary": "Cedar control room stores surplus power from Birch desalination plant."
+      "e5": {
+        "source": "n4",
+        "target": "n10",
+        "summary": "Cedar control room stores surplus power from Birch desalination plant."
+      }
     },
     {
-      "source": "n4",
-      "target": "n19",
-      "summary": "Cedar control room provides technical training to Reed training school."
+      "e6": {
+        "source": "n4",
+        "target": "n19",
+        "summary": "Cedar control room provides technical training to Reed training school."
+      }
     },
     {
-      "source": "n5",
-      "target": "n3",
-      "summary": "Kestrel fishing cooperative reduces peak demand for Drift battery house."
+      "e7": {
+        "source": "n5",
+        "target": "n3",
+        "summary": "Kestrel fishing cooperative reduces peak demand for Drift battery house."
+      }
     },
     {
-      "source": "n6",
-      "target": "n12",
-      "summary": "Xenia health center reports equipment faults to Dune wind turbine."
+      "e8": {
+        "source": "n6",
+        "target": "n12",
+        "summary": "Xenia health center reports equipment faults to Dune wind turbine."
+      }
     },
     {
-      "source": "n7",
-      "target": "n4",
-      "summary": "Pine weather station supplies electricity to Cedar control room."
+      "e9": {
+        "source": "n7",
+        "target": "n4",
+        "summary": "Pine weather station supplies electricity to Cedar control room."
+      }
     },
     {
-      "source": "n7",
-      "target": "n14",
-      "summary": "Pine weather station sends output readings to Yarrow control room."
+      "e10": {
+        "source": "n7",
+        "target": "n14",
+        "summary": "Pine weather station sends output readings to Yarrow control room."
+      }
     },
     {
-      "source": "n7",
-      "target": "n23",
-      "summary": "Pine weather station receives forecasts from Amber battery house."
+      "e11": {
+        "source": "n7",
+        "target": "n23",
+        "summary": "Pine weather station receives forecasts from Amber battery house."
+      }
     },
     {
-      "source": "n8",
-      "target": "n3",
-      "summary": "Solace repair crew schedules maintenance with Drift battery house."
+      "e12": {
+        "source": "n8",
+        "target": "n3",
+        "summary": "Solace repair crew schedules maintenance with Drift battery house."
+      }
     },
     {
-      "source": "n8",
-      "target": "n22",
-      "summary": "Solace repair crew stores surplus power from Zephyr wind turbine."
+      "e13": {
+        "source": "n8",
+        "target": "n22",
+        "summary": "Solace repair crew stores surplus power from Zephyr wind turbine."
+      }
     },
     {
-      "source": "n8",
-      "target": "n23",
-      "summary": "Solace repair crew provides technical training to Amber battery house."
+      "e14": {
+        "source": "n8",
+        "target": "n23",
+        "summary": "Solace repair crew provides technical training to Amber battery house."
+      }
     },
     {
-      "source": "n9",
-      "target": "n22",
-      "summary": "Grove training school reduces peak demand for Zephyr wind turbine."
+      "e15": {
+        "source": "n9",
+        "target": "n22",
+        "summary": "Grove training school reduces peak demand for Zephyr wind turbine."
+      }
     },
     {
-      "source": "n10",
-      "target": "n1",
-      "summary": "Birch desalination plant reports equipment faults to North solar field."
+      "e16": {
+        "source": "n10",
+        "target": "n1",
+        "summary": "Birch desalination plant reports equipment faults to North solar field."
+      }
     },
     {
-      "source": "n11",
-      "target": "n14",
-      "summary": "Orchid solar field supplies electricity to Yarrow control room."
+      "e17": {
+        "source": "n11",
+        "target": "n14",
+        "summary": "Orchid solar field supplies electricity to Yarrow control room."
+      }
     },
     {
-      "source": "n11",
-      "target": "n24",
-      "summary": "Orchid solar field sends output readings to Umber control room."
+      "e18": {
+        "source": "n11",
+        "target": "n24",
+        "summary": "Orchid solar field sends output readings to Umber control room."
+      }
     },
     {
-      "source": "n12",
-      "target": "n10",
-      "summary": "Dune wind turbine receives forecasts from Birch desalination plant."
+      "e19": {
+        "source": "n12",
+        "target": "n10",
+        "summary": "Dune wind turbine receives forecasts from Birch desalination plant."
+      }
     },
     {
-      "source": "n13",
-      "target": "n4",
-      "summary": "Vale battery house schedules maintenance with Cedar control room."
+      "e20": {
+        "source": "n13",
+        "target": "n4",
+        "summary": "Vale battery house schedules maintenance with Cedar control room."
+      }
     },
     {
-      "source": "n14",
-      "target": "n6",
-      "summary": "Yarrow control room stores surplus power from Xenia health center."
+      "e21": {
+        "source": "n14",
+        "target": "n6",
+        "summary": "Yarrow control room stores surplus power from Xenia health center."
+      }
     },
     {
-      "source": "n14",
-      "target": "n19",
-      "summary": "Yarrow control room provides technical training to Reed training school."
+      "e22": {
+        "source": "n14",
+        "target": "n19",
+        "summary": "Yarrow control room provides technical training to Reed training school."
+      }
     },
     {
-      "source": "n14",
-      "target": "n24",
-      "summary": "Yarrow control room reduces peak demand for Umber control room."
+      "e23": {
+        "source": "n14",
+        "target": "n24",
+        "summary": "Yarrow control room reduces peak demand for Umber control room."
+      }
     },
     {
-      "source": "n15",
-      "target": "n17",
-      "summary": "Harbor fishing cooperative reports equipment faults to Tern weather station."
+      "e24": {
+        "source": "n15",
+        "target": "n17",
+        "summary": "Harbor fishing cooperative reports equipment faults to Tern weather station."
+      }
     },
     {
-      "source": "n16",
-      "target": "n7",
-      "summary": "Quartz health center supplies electricity to Pine weather station."
+      "e25": {
+        "source": "n16",
+        "target": "n7",
+        "summary": "Quartz health center supplies electricity to Pine weather station."
+      }
     },
     {
-      "source": "n17",
-      "target": "n13",
-      "summary": "Tern weather station sends output readings to Vale battery house."
+      "e26": {
+        "source": "n17",
+        "target": "n13",
+        "summary": "Tern weather station sends output readings to Vale battery house."
+      }
     },
     {
-      "source": "n18",
-      "target": "n15",
-      "summary": "Cobalt repair crew receives forecasts from Harbor fishing cooperative."
+      "e27": {
+        "source": "n18",
+        "target": "n15",
+        "summary": "Cobalt repair crew receives forecasts from Harbor fishing cooperative."
+      }
     },
     {
-      "source": "n19",
-      "target": "n20",
-      "summary": "Reed training school schedules maintenance with Willow desalination plant."
+      "e28": {
+        "source": "n19",
+        "target": "n20",
+        "summary": "Reed training school schedules maintenance with Willow desalination plant."
+      }
     },
     {
-      "source": "n20",
-      "target": "n11",
-      "summary": "Willow desalination plant stores surplus power from Orchid solar field."
+      "e29": {
+        "source": "n20",
+        "target": "n11",
+        "summary": "Willow desalination plant stores surplus power from Orchid solar field."
+      }
     },
     {
-      "source": "n21",
-      "target": "n18",
-      "summary": "Mica solar field provides technical training to Cobalt repair crew."
+      "e30": {
+        "source": "n21",
+        "target": "n18",
+        "summary": "Mica solar field provides technical training to Cobalt repair crew."
+      }
     },
     {
-      "source": "n21",
-      "target": "n23",
-      "summary": "Mica solar field reduces peak demand for Amber battery house."
+      "e31": {
+        "source": "n21",
+        "target": "n23",
+        "summary": "Mica solar field reduces peak demand for Amber battery house."
+      }
     },
     {
-      "source": "n22",
-      "target": "n2",
-      "summary": "Zephyr wind turbine reports equipment faults to Indigo wind turbine."
+      "e32": {
+        "source": "n22",
+        "target": "n2",
+        "summary": "Zephyr wind turbine reports equipment faults to Indigo wind turbine."
+      }
     },
     {
-      "source": "n22",
-      "target": "n16",
-      "summary": "Zephyr wind turbine supplies electricity to Quartz health center."
+      "e33": {
+        "source": "n22",
+        "target": "n16",
+        "summary": "Zephyr wind turbine supplies electricity to Quartz health center."
+      }
     },
     {
-      "source": "n23",
-      "target": "n5",
-      "summary": "Amber battery house sends output readings to Kestrel fishing cooperative."
+      "e34": {
+        "source": "n23",
+        "target": "n5",
+        "summary": "Amber battery house sends output readings to Kestrel fishing cooperative."
+      }
     },
     {
-      "source": "n23",
-      "target": "n6",
-      "summary": "Amber battery house receives forecasts from Xenia health center."
+      "e35": {
+        "source": "n23",
+        "target": "n6",
+        "summary": "Amber battery house receives forecasts from Xenia health center."
+      }
     },
     {
-      "source": "n24",
-      "target": "n8",
-      "summary": "Umber control room schedules maintenance with Solace repair crew."
+      "e36": {
+        "source": "n24",
+        "target": "n8",
+        "summary": "Umber control room schedules maintenance with Solace repair crew."
+      }
     }
   ]
 }

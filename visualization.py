@@ -3,9 +3,17 @@
 The expected graph format is::
 
     {
-        "nodes": [{"id": "n1", "summary": "A node description."}],
+        "nodes": [
+            {"id": "n1", "summary": "A node description.", "edges": ["e1"]}
+        ],
         "edges": [
-            {"source": "n1", "target": "n2", "summary": "A relationship."}
+            {
+                "e1": {
+                    "source": "n1",
+                    "target": "n2",
+                    "summary": "A relationship."
+                }
+            }
         ],
     }
 """
@@ -56,7 +64,8 @@ def visualize_graph(
             shape="dot",
         )
 
-    for edge in graph["edges"]:
+    for edge_entry in graph["edges"]:
+        _, edge = next(iter(edge_entry.items()))
         network.add_edge(
             edge["source"],
             edge["target"],

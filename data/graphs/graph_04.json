@@ -2,267 +2,415 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Orchid packing depot packs perishable goods for shipment."
+      "summary": "Orchid packing depot packs perishable goods for shipment.",
+      "edges": [
+        "e1",
+        "e2"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Reed refrigerated truck moves chilled cargo between facilities."
+      "summary": "Reed refrigerated truck moves chilled cargo between facilities.",
+      "edges": [
+        "e3",
+        "e4"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Cedar quality desk reviews handling records."
+      "summary": "Cedar quality desk reviews handling records.",
+      "edges": [
+        "e5"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Cobalt distribution center sorts deliveries by destination."
+      "summary": "Cobalt distribution center sorts deliveries by destination.",
+      "edges": [
+        "e6",
+        "e7",
+        "e8"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Juniper temperature sensor logs cargo temperature during transit."
+      "summary": "Juniper temperature sensor logs cargo temperature during transit.",
+      "edges": [
+        "e9",
+        "e10"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Lumen farm collective aggregates produce from small farms."
+      "summary": "Lumen farm collective aggregates produce from small farms.",
+      "edges": [
+        "e11"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Harbor retail warehouse holds inventory for regional shops."
+      "summary": "Harbor retail warehouse holds inventory for regional shops.",
+      "edges": [
+        "e12"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Mica route office adjusts routes around delays."
+      "summary": "Mica route office adjusts routes around delays.",
+      "edges": [
+        "e13"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Zephyr maintenance bay services refrigeration equipment."
+      "summary": "Zephyr maintenance bay services refrigeration equipment.",
+      "edges": [
+        "e14",
+        "e15"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Bracken inspection unit checks shipments for safety compliance."
+      "summary": "Bracken inspection unit checks shipments for safety compliance.",
+      "edges": [
+        "e16"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Solace packing depot packs perishable goods for shipment."
+      "summary": "Solace packing depot packs perishable goods for shipment.",
+      "edges": [
+        "e17"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Willow refrigerated truck moves chilled cargo between facilities."
+      "summary": "Willow refrigerated truck moves chilled cargo between facilities.",
+      "edges": [
+        "e18",
+        "e19"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Dune quality desk reviews handling records."
+      "summary": "Dune quality desk reviews handling records.",
+      "edges": [
+        "e20"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Kestrel distribution center sorts deliveries by destination."
+      "summary": "Kestrel distribution center sorts deliveries by destination.",
+      "edges": [
+        "e21"
+      ]
     },
     {
       "id": "n15",
-      "summary": "Indigo temperature sensor logs cargo temperature during transit."
+      "summary": "Indigo temperature sensor logs cargo temperature during transit.",
+      "edges": [
+        "e22"
+      ]
     },
     {
       "id": "n16",
-      "summary": "Tern farm collective aggregates produce from small farms."
+      "summary": "Tern farm collective aggregates produce from small farms.",
+      "edges": [
+        "e23"
+      ]
     },
     {
       "id": "n17",
-      "summary": "Elm retail warehouse holds inventory for regional shops."
+      "summary": "Elm retail warehouse holds inventory for regional shops.",
+      "edges": [
+        "e24"
+      ]
     },
     {
       "id": "n18",
-      "summary": "Pine route office adjusts routes around delays."
+      "summary": "Pine route office adjusts routes around delays.",
+      "edges": [
+        "e25"
+      ]
     },
     {
       "id": "n19",
-      "summary": "Aster maintenance bay services refrigeration equipment."
+      "summary": "Aster maintenance bay services refrigeration equipment.",
+      "edges": [
+        "e26",
+        "e27"
+      ]
     },
     {
       "id": "n20",
-      "summary": "Flint inspection unit checks shipments for safety compliance."
+      "summary": "Flint inspection unit checks shipments for safety compliance.",
+      "edges": [
+        "e28",
+        "e29",
+        "e30"
+      ]
     },
     {
       "id": "n21",
-      "summary": "Grove packing depot packs perishable goods for shipment."
+      "summary": "Grove packing depot packs perishable goods for shipment.",
+      "edges": [
+        "e31"
+      ]
     },
     {
       "id": "n22",
-      "summary": "Xenia refrigerated truck moves chilled cargo between facilities."
+      "summary": "Xenia refrigerated truck moves chilled cargo between facilities.",
+      "edges": [
+        "e32",
+        "e33"
+      ]
     },
     {
       "id": "n23",
-      "summary": "Yarrow quality desk reviews handling records."
+      "summary": "Yarrow quality desk reviews handling records.",
+      "edges": [
+        "e34"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n5",
-      "summary": "Orchid packing depot dispatches shipments to Juniper temperature sensor."
+      "e1": {
+        "source": "n1",
+        "target": "n5",
+        "summary": "Orchid packing depot dispatches shipments to Juniper temperature sensor."
+      }
     },
     {
-      "source": "n1",
-      "target": "n19",
-      "summary": "Orchid packing depot receives temperature reports from Aster maintenance bay."
+      "e2": {
+        "source": "n1",
+        "target": "n19",
+        "summary": "Orchid packing depot receives temperature reports from Aster maintenance bay."
+      }
     },
     {
-      "source": "n2",
-      "target": "n7",
-      "summary": "Reed refrigerated truck schedules deliveries with Harbor retail warehouse."
+      "e3": {
+        "source": "n2",
+        "target": "n7",
+        "summary": "Reed refrigerated truck schedules deliveries with Harbor retail warehouse."
+      }
     },
     {
-      "source": "n2",
-      "target": "n13",
-      "summary": "Reed refrigerated truck flags handling issues for Dune quality desk."
+      "e4": {
+        "source": "n2",
+        "target": "n13",
+        "summary": "Reed refrigerated truck flags handling issues for Dune quality desk."
+      }
     },
     {
-      "source": "n3",
-      "target": "n21",
-      "summary": "Cedar quality desk transfers inventory to Grove packing depot."
+      "e5": {
+        "source": "n3",
+        "target": "n21",
+        "summary": "Cedar quality desk transfers inventory to Grove packing depot."
+      }
     },
     {
-      "source": "n4",
-      "target": "n11",
-      "summary": "Cobalt distribution center requests repairs from Solace packing depot."
+      "e6": {
+        "source": "n4",
+        "target": "n11",
+        "summary": "Cobalt distribution center requests repairs from Solace packing depot."
+      }
     },
     {
-      "source": "n4",
-      "target": "n16",
-      "summary": "Cobalt distribution center provides traceability records to Tern farm collective."
+      "e7": {
+        "source": "n4",
+        "target": "n16",
+        "summary": "Cobalt distribution center provides traceability records to Tern farm collective."
+      }
     },
     {
-      "source": "n4",
-      "target": "n17",
-      "summary": "Cobalt distribution center consolidates orders for Elm retail warehouse."
+      "e8": {
+        "source": "n4",
+        "target": "n17",
+        "summary": "Cobalt distribution center consolidates orders for Elm retail warehouse."
+      }
     },
     {
-      "source": "n5",
-      "target": "n11",
-      "summary": "Juniper temperature sensor dispatches shipments to Solace packing depot."
+      "e9": {
+        "source": "n5",
+        "target": "n11",
+        "summary": "Juniper temperature sensor dispatches shipments to Solace packing depot."
+      }
     },
     {
-      "source": "n5",
-      "target": "n14",
-      "summary": "Juniper temperature sensor receives temperature reports from Kestrel distribution center."
+      "e10": {
+        "source": "n5",
+        "target": "n14",
+        "summary": "Juniper temperature sensor receives temperature reports from Kestrel distribution center."
+      }
     },
     {
-      "source": "n6",
-      "target": "n12",
-      "summary": "Lumen farm collective schedules deliveries with Willow refrigerated truck."
+      "e11": {
+        "source": "n6",
+        "target": "n12",
+        "summary": "Lumen farm collective schedules deliveries with Willow refrigerated truck."
+      }
     },
     {
-      "source": "n7",
-      "target": "n22",
-      "summary": "Harbor retail warehouse flags handling issues for Xenia refrigerated truck."
+      "e12": {
+        "source": "n7",
+        "target": "n22",
+        "summary": "Harbor retail warehouse flags handling issues for Xenia refrigerated truck."
+      }
     },
     {
-      "source": "n8",
-      "target": "n4",
-      "summary": "Mica route office transfers inventory to Cobalt distribution center."
+      "e13": {
+        "source": "n8",
+        "target": "n4",
+        "summary": "Mica route office transfers inventory to Cobalt distribution center."
+      }
     },
     {
-      "source": "n9",
-      "target": "n3",
-      "summary": "Zephyr maintenance bay requests repairs from Cedar quality desk."
+      "e14": {
+        "source": "n9",
+        "target": "n3",
+        "summary": "Zephyr maintenance bay requests repairs from Cedar quality desk."
+      }
     },
     {
-      "source": "n9",
-      "target": "n14",
-      "summary": "Zephyr maintenance bay provides traceability records to Kestrel distribution center."
+      "e15": {
+        "source": "n9",
+        "target": "n14",
+        "summary": "Zephyr maintenance bay provides traceability records to Kestrel distribution center."
+      }
     },
     {
-      "source": "n10",
-      "target": "n19",
-      "summary": "Bracken inspection unit consolidates orders for Aster maintenance bay."
+      "e16": {
+        "source": "n10",
+        "target": "n19",
+        "summary": "Bracken inspection unit consolidates orders for Aster maintenance bay."
+      }
     },
     {
-      "source": "n11",
-      "target": "n16",
-      "summary": "Solace packing depot dispatches shipments to Tern farm collective."
+      "e17": {
+        "source": "n11",
+        "target": "n16",
+        "summary": "Solace packing depot dispatches shipments to Tern farm collective."
+      }
     },
     {
-      "source": "n12",
-      "target": "n4",
-      "summary": "Willow refrigerated truck receives temperature reports from Cobalt distribution center."
+      "e18": {
+        "source": "n12",
+        "target": "n4",
+        "summary": "Willow refrigerated truck receives temperature reports from Cobalt distribution center."
+      }
     },
     {
-      "source": "n12",
-      "target": "n8",
-      "summary": "Willow refrigerated truck schedules deliveries with Mica route office."
+      "e19": {
+        "source": "n12",
+        "target": "n8",
+        "summary": "Willow refrigerated truck schedules deliveries with Mica route office."
+      }
     },
     {
-      "source": "n13",
-      "target": "n9",
-      "summary": "Dune quality desk flags handling issues for Zephyr maintenance bay."
+      "e20": {
+        "source": "n13",
+        "target": "n9",
+        "summary": "Dune quality desk flags handling issues for Zephyr maintenance bay."
+      }
     },
     {
-      "source": "n14",
-      "target": "n11",
-      "summary": "Kestrel distribution center transfers inventory to Solace packing depot."
+      "e21": {
+        "source": "n14",
+        "target": "n11",
+        "summary": "Kestrel distribution center transfers inventory to Solace packing depot."
+      }
     },
     {
-      "source": "n15",
-      "target": "n18",
-      "summary": "Indigo temperature sensor requests repairs from Pine route office."
+      "e22": {
+        "source": "n15",
+        "target": "n18",
+        "summary": "Indigo temperature sensor requests repairs from Pine route office."
+      }
     },
     {
-      "source": "n16",
-      "target": "n23",
-      "summary": "Tern farm collective provides traceability records to Yarrow quality desk."
+      "e23": {
+        "source": "n16",
+        "target": "n23",
+        "summary": "Tern farm collective provides traceability records to Yarrow quality desk."
+      }
     },
     {
-      "source": "n17",
-      "target": "n20",
-      "summary": "Elm retail warehouse consolidates orders for Flint inspection unit."
+      "e24": {
+        "source": "n17",
+        "target": "n20",
+        "summary": "Elm retail warehouse consolidates orders for Flint inspection unit."
+      }
     },
     {
-      "source": "n18",
-      "target": "n1",
-      "summary": "Pine route office dispatches shipments to Orchid packing depot."
+      "e25": {
+        "source": "n18",
+        "target": "n1",
+        "summary": "Pine route office dispatches shipments to Orchid packing depot."
+      }
     },
     {
-      "source": "n19",
-      "target": "n7",
-      "summary": "Aster maintenance bay receives temperature reports from Harbor retail warehouse."
+      "e26": {
+        "source": "n19",
+        "target": "n7",
+        "summary": "Aster maintenance bay receives temperature reports from Harbor retail warehouse."
+      }
     },
     {
-      "source": "n19",
-      "target": "n17",
-      "summary": "Aster maintenance bay schedules deliveries with Elm retail warehouse."
+      "e27": {
+        "source": "n19",
+        "target": "n17",
+        "summary": "Aster maintenance bay schedules deliveries with Elm retail warehouse."
+      }
     },
     {
-      "source": "n20",
-      "target": "n8",
-      "summary": "Flint inspection unit flags handling issues for Mica route office."
+      "e28": {
+        "source": "n20",
+        "target": "n8",
+        "summary": "Flint inspection unit flags handling issues for Mica route office."
+      }
     },
     {
-      "source": "n20",
-      "target": "n10",
-      "summary": "Flint inspection unit transfers inventory to Bracken inspection unit."
+      "e29": {
+        "source": "n20",
+        "target": "n10",
+        "summary": "Flint inspection unit transfers inventory to Bracken inspection unit."
+      }
     },
     {
-      "source": "n20",
-      "target": "n17",
-      "summary": "Flint inspection unit requests repairs from Elm retail warehouse."
+      "e30": {
+        "source": "n20",
+        "target": "n17",
+        "summary": "Flint inspection unit requests repairs from Elm retail warehouse."
+      }
     },
     {
-      "source": "n21",
-      "target": "n6",
-      "summary": "Grove packing depot provides traceability records to Lumen farm collective."
+      "e31": {
+        "source": "n21",
+        "target": "n6",
+        "summary": "Grove packing depot provides traceability records to Lumen farm collective."
+      }
     },
     {
-      "source": "n22",
-      "target": "n4",
-      "summary": "Xenia refrigerated truck consolidates orders for Cobalt distribution center."
+      "e32": {
+        "source": "n22",
+        "target": "n4",
+        "summary": "Xenia refrigerated truck consolidates orders for Cobalt distribution center."
+      }
     },
     {
-      "source": "n22",
-      "target": "n15",
-      "summary": "Xenia refrigerated truck dispatches shipments to Indigo temperature sensor."
+      "e33": {
+        "source": "n22",
+        "target": "n15",
+        "summary": "Xenia refrigerated truck dispatches shipments to Indigo temperature sensor."
+      }
     },
     {
-      "source": "n23",
-      "target": "n2",
-      "summary": "Yarrow quality desk receives temperature reports from Reed refrigerated truck."
+      "e34": {
+        "source": "n23",
+        "target": "n2",
+        "summary": "Yarrow quality desk receives temperature reports from Reed refrigerated truck."
+      }
     }
   ]
 }

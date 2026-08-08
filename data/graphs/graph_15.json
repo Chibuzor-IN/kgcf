@@ -2,258 +2,401 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Grove design studio creates garments for long service life."
+      "summary": "Grove design studio creates garments for long service life.",
+      "edges": [
+        "e1"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Mica repair cafe mends damaged clothing."
+      "summary": "Mica repair cafe mends damaged clothing.",
+      "edges": [
+        "e2"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Quartz textile sorter separates used textiles by fiber type."
+      "summary": "Quartz textile sorter separates used textiles by fiber type.",
+      "edges": [
+        "e3",
+        "e4",
+        "e5"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Amber dye workshop colors fabric with low-water processes."
+      "summary": "Amber dye workshop colors fabric with low-water processes.",
+      "edges": [
+        "e6",
+        "e7"
+      ]
     },
     {
       "id": "n5",
-      "summary": "Birch rental shop loans occasion wear."
+      "summary": "Birch rental shop loans occasion wear.",
+      "edges": [
+        "e8"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Flint fiber mill turns recovered material into yarn."
+      "summary": "Flint fiber mill turns recovered material into yarn.",
+      "edges": [
+        "e9"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Cedar collection point accepts unwanted clothing."
+      "summary": "Cedar collection point accepts unwanted clothing.",
+      "edges": [
+        "e10",
+        "e11"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Solace tailoring class teaches alteration and repair skills."
+      "summary": "Solace tailoring class teaches alteration and repair skills.",
+      "edges": [
+        "e12",
+        "e13"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Reed resale market sells inspected secondhand garments."
+      "summary": "Reed resale market sells inspected secondhand garments.",
+      "edges": [
+        "e14"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Lumen traceability desk records material origins and processing steps."
+      "summary": "Lumen traceability desk records material origins and processing steps.",
+      "edges": [
+        "e15"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Orchid design studio creates garments for long service life."
+      "summary": "Orchid design studio creates garments for long service life.",
+      "edges": [
+        "e16"
+      ]
     },
     {
       "id": "n12",
-      "summary": "North repair cafe mends damaged clothing."
+      "summary": "North repair cafe mends damaged clothing.",
+      "edges": [
+        "e17",
+        "e18"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Umber textile sorter separates used textiles by fiber type."
+      "summary": "Umber textile sorter separates used textiles by fiber type.",
+      "edges": [
+        "e19",
+        "e20"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Aster dye workshop colors fabric with low-water processes."
+      "summary": "Aster dye workshop colors fabric with low-water processes.",
+      "edges": [
+        "e21"
+      ]
     },
     {
       "id": "n15",
-      "summary": "Yarrow rental shop loans occasion wear."
+      "summary": "Yarrow rental shop loans occasion wear.",
+      "edges": [
+        "e22"
+      ]
     },
     {
       "id": "n16",
-      "summary": "Kestrel fiber mill turns recovered material into yarn."
+      "summary": "Kestrel fiber mill turns recovered material into yarn.",
+      "edges": [
+        "e23"
+      ]
     },
     {
       "id": "n17",
-      "summary": "Dune collection point accepts unwanted clothing."
+      "summary": "Dune collection point accepts unwanted clothing.",
+      "edges": [
+        "e24",
+        "e25"
+      ]
     },
     {
       "id": "n18",
-      "summary": "Juniper tailoring class teaches alteration and repair skills."
+      "summary": "Juniper tailoring class teaches alteration and repair skills.",
+      "edges": [
+        "e26"
+      ]
     },
     {
       "id": "n19",
-      "summary": "Cobalt resale market sells inspected secondhand garments."
+      "summary": "Cobalt resale market sells inspected secondhand garments.",
+      "edges": [
+        "e27",
+        "e28",
+        "e29"
+      ]
     },
     {
       "id": "n20",
-      "summary": "Vale traceability desk records material origins and processing steps."
+      "summary": "Vale traceability desk records material origins and processing steps.",
+      "edges": [
+        "e30"
+      ]
     },
     {
       "id": "n21",
-      "summary": "Pine design studio creates garments for long service life."
+      "summary": "Pine design studio creates garments for long service life.",
+      "edges": [
+        "e31",
+        "e32"
+      ]
     },
     {
       "id": "n22",
-      "summary": "Zephyr repair cafe mends damaged clothing."
+      "summary": "Zephyr repair cafe mends damaged clothing.",
+      "edges": [
+        "e33"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n8",
-      "summary": "Grove design studio sends used material to Solace tailoring class."
+      "e1": {
+        "source": "n1",
+        "target": "n8",
+        "summary": "Grove design studio sends used material to Solace tailoring class."
+      }
     },
     {
-      "source": "n2",
-      "target": "n22",
-      "summary": "Mica repair cafe repairs items for Zephyr repair cafe."
+      "e2": {
+        "source": "n2",
+        "target": "n22",
+        "summary": "Mica repair cafe repairs items for Zephyr repair cafe."
+      }
     },
     {
-      "source": "n3",
-      "target": "n7",
-      "summary": "Quartz textile sorter supplies recovered yarn to Cedar collection point."
+      "e3": {
+        "source": "n3",
+        "target": "n7",
+        "summary": "Quartz textile sorter supplies recovered yarn to Cedar collection point."
+      }
     },
     {
-      "source": "n3",
-      "target": "n10",
-      "summary": "Quartz textile sorter records processing data from Lumen traceability desk."
+      "e4": {
+        "source": "n3",
+        "target": "n10",
+        "summary": "Quartz textile sorter records processing data from Lumen traceability desk."
+      }
     },
     {
-      "source": "n3",
-      "target": "n11",
-      "summary": "Quartz textile sorter hosts classes with Orchid design studio."
+      "e5": {
+        "source": "n3",
+        "target": "n11",
+        "summary": "Quartz textile sorter hosts classes with Orchid design studio."
+      }
     },
     {
-      "source": "n4",
-      "target": "n10",
-      "summary": "Amber dye workshop collects returns from Lumen traceability desk."
+      "e6": {
+        "source": "n4",
+        "target": "n10",
+        "summary": "Amber dye workshop collects returns from Lumen traceability desk."
+      }
     },
     {
-      "source": "n4",
-      "target": "n19",
-      "summary": "Amber dye workshop lists garments through Cobalt resale market."
+      "e7": {
+        "source": "n4",
+        "target": "n19",
+        "summary": "Amber dye workshop lists garments through Cobalt resale market."
+      }
     },
     {
-      "source": "n5",
-      "target": "n14",
-      "summary": "Birch rental shop commissions fabric from Aster dye workshop."
+      "e8": {
+        "source": "n5",
+        "target": "n14",
+        "summary": "Birch rental shop commissions fabric from Aster dye workshop."
+      }
     },
     {
-      "source": "n6",
-      "target": "n20",
-      "summary": "Flint fiber mill sends used material to Vale traceability desk."
+      "e9": {
+        "source": "n6",
+        "target": "n20",
+        "summary": "Flint fiber mill sends used material to Vale traceability desk."
+      }
     },
     {
-      "source": "n7",
-      "target": "n5",
-      "summary": "Cedar collection point repairs items for Birch rental shop."
+      "e10": {
+        "source": "n7",
+        "target": "n5",
+        "summary": "Cedar collection point repairs items for Birch rental shop."
+      }
     },
     {
-      "source": "n7",
-      "target": "n17",
-      "summary": "Cedar collection point supplies recovered yarn to Dune collection point."
+      "e11": {
+        "source": "n7",
+        "target": "n17",
+        "summary": "Cedar collection point supplies recovered yarn to Dune collection point."
+      }
     },
     {
-      "source": "n8",
-      "target": "n13",
-      "summary": "Solace tailoring class records processing data from Umber textile sorter."
+      "e12": {
+        "source": "n8",
+        "target": "n13",
+        "summary": "Solace tailoring class records processing data from Umber textile sorter."
+      }
     },
     {
-      "source": "n8",
-      "target": "n16",
-      "summary": "Solace tailoring class hosts classes with Kestrel fiber mill."
+      "e13": {
+        "source": "n8",
+        "target": "n16",
+        "summary": "Solace tailoring class hosts classes with Kestrel fiber mill."
+      }
     },
     {
-      "source": "n9",
-      "target": "n1",
-      "summary": "Reed resale market collects returns from Grove design studio."
+      "e14": {
+        "source": "n9",
+        "target": "n1",
+        "summary": "Reed resale market collects returns from Grove design studio."
+      }
     },
     {
-      "source": "n10",
-      "target": "n12",
-      "summary": "Lumen traceability desk lists garments through North repair cafe."
+      "e15": {
+        "source": "n10",
+        "target": "n12",
+        "summary": "Lumen traceability desk lists garments through North repair cafe."
+      }
     },
     {
-      "source": "n11",
-      "target": "n18",
-      "summary": "Orchid design studio commissions fabric from Juniper tailoring class."
+      "e16": {
+        "source": "n11",
+        "target": "n18",
+        "summary": "Orchid design studio commissions fabric from Juniper tailoring class."
+      }
     },
     {
-      "source": "n12",
-      "target": "n5",
-      "summary": "North repair cafe sends used material to Birch rental shop."
+      "e17": {
+        "source": "n12",
+        "target": "n5",
+        "summary": "North repair cafe sends used material to Birch rental shop."
+      }
     },
     {
-      "source": "n12",
-      "target": "n13",
-      "summary": "North repair cafe repairs items for Umber textile sorter."
+      "e18": {
+        "source": "n12",
+        "target": "n13",
+        "summary": "North repair cafe repairs items for Umber textile sorter."
+      }
     },
     {
-      "source": "n13",
-      "target": "n9",
-      "summary": "Umber textile sorter supplies recovered yarn to Reed resale market."
+      "e19": {
+        "source": "n13",
+        "target": "n9",
+        "summary": "Umber textile sorter supplies recovered yarn to Reed resale market."
+      }
     },
     {
-      "source": "n13",
-      "target": "n21",
-      "summary": "Umber textile sorter records processing data from Pine design studio."
+      "e20": {
+        "source": "n13",
+        "target": "n21",
+        "summary": "Umber textile sorter records processing data from Pine design studio."
+      }
     },
     {
-      "source": "n14",
-      "target": "n2",
-      "summary": "Aster dye workshop hosts classes with Mica repair cafe."
+      "e21": {
+        "source": "n14",
+        "target": "n2",
+        "summary": "Aster dye workshop hosts classes with Mica repair cafe."
+      }
     },
     {
-      "source": "n15",
-      "target": "n11",
-      "summary": "Yarrow rental shop collects returns from Orchid design studio."
+      "e22": {
+        "source": "n15",
+        "target": "n11",
+        "summary": "Yarrow rental shop collects returns from Orchid design studio."
+      }
     },
     {
-      "source": "n16",
-      "target": "n15",
-      "summary": "Kestrel fiber mill lists garments through Yarrow rental shop."
+      "e23": {
+        "source": "n16",
+        "target": "n15",
+        "summary": "Kestrel fiber mill lists garments through Yarrow rental shop."
+      }
     },
     {
-      "source": "n17",
-      "target": "n5",
-      "summary": "Dune collection point commissions fabric from Birch rental shop."
+      "e24": {
+        "source": "n17",
+        "target": "n5",
+        "summary": "Dune collection point commissions fabric from Birch rental shop."
+      }
     },
     {
-      "source": "n17",
-      "target": "n21",
-      "summary": "Dune collection point sends used material to Pine design studio."
+      "e25": {
+        "source": "n17",
+        "target": "n21",
+        "summary": "Dune collection point sends used material to Pine design studio."
+      }
     },
     {
-      "source": "n18",
-      "target": "n6",
-      "summary": "Juniper tailoring class repairs items for Flint fiber mill."
+      "e26": {
+        "source": "n18",
+        "target": "n6",
+        "summary": "Juniper tailoring class repairs items for Flint fiber mill."
+      }
     },
     {
-      "source": "n19",
-      "target": "n5",
-      "summary": "Cobalt resale market supplies recovered yarn to Birch rental shop."
+      "e27": {
+        "source": "n19",
+        "target": "n5",
+        "summary": "Cobalt resale market supplies recovered yarn to Birch rental shop."
+      }
     },
     {
-      "source": "n19",
-      "target": "n11",
-      "summary": "Cobalt resale market records processing data from Orchid design studio."
+      "e28": {
+        "source": "n19",
+        "target": "n11",
+        "summary": "Cobalt resale market records processing data from Orchid design studio."
+      }
     },
     {
-      "source": "n19",
-      "target": "n21",
-      "summary": "Cobalt resale market hosts classes with Pine design studio."
+      "e29": {
+        "source": "n19",
+        "target": "n21",
+        "summary": "Cobalt resale market hosts classes with Pine design studio."
+      }
     },
     {
-      "source": "n20",
-      "target": "n4",
-      "summary": "Vale traceability desk collects returns from Amber dye workshop."
+      "e30": {
+        "source": "n20",
+        "target": "n4",
+        "summary": "Vale traceability desk collects returns from Amber dye workshop."
+      }
     },
     {
-      "source": "n21",
-      "target": "n3",
-      "summary": "Pine design studio lists garments through Quartz textile sorter."
+      "e31": {
+        "source": "n21",
+        "target": "n3",
+        "summary": "Pine design studio lists garments through Quartz textile sorter."
+      }
     },
     {
-      "source": "n21",
-      "target": "n8",
-      "summary": "Pine design studio commissions fabric from Solace tailoring class."
+      "e32": {
+        "source": "n21",
+        "target": "n8",
+        "summary": "Pine design studio commissions fabric from Solace tailoring class."
+      }
     },
     {
-      "source": "n22",
-      "target": "n10",
-      "summary": "Zephyr repair cafe sends used material to Lumen traceability desk."
+      "e33": {
+        "source": "n22",
+        "target": "n10",
+        "summary": "Zephyr repair cafe sends used material to Lumen traceability desk."
+      }
     }
   ]
 }

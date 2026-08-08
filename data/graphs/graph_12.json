@@ -2,290 +2,451 @@
   "nodes": [
     {
       "id": "n1",
-      "summary": "Quartz monitoring desk reviews alerts from business systems."
+      "summary": "Quartz monitoring desk reviews alerts from business systems.",
+      "edges": [
+        "e1",
+        "e2",
+        "e3"
+      ]
     },
     {
       "id": "n2",
-      "summary": "Grove identity service manages employee access credentials."
+      "summary": "Grove identity service manages employee access credentials.",
+      "edges": [
+        "e4"
+      ]
     },
     {
       "id": "n3",
-      "summary": "Flint backup vault stores isolated recovery copies."
+      "summary": "Flint backup vault stores isolated recovery copies.",
+      "edges": [
+        "e5"
+      ]
     },
     {
       "id": "n4",
-      "summary": "Indigo response team contains and investigates incidents."
+      "summary": "Indigo response team contains and investigates incidents.",
+      "edges": [
+        "e6",
+        "e7"
+      ]
     },
     {
       "id": "n5",
-      "summary": "North mail gateway filters suspicious email."
+      "summary": "North mail gateway filters suspicious email.",
+      "edges": [
+        "e8",
+        "e9"
+      ]
     },
     {
       "id": "n6",
-      "summary": "Dune asset register tracks approved devices and software."
+      "summary": "Dune asset register tracks approved devices and software.",
+      "edges": [
+        "e10"
+      ]
     },
     {
       "id": "n7",
-      "summary": "Zephyr training group runs security exercises for staff."
+      "summary": "Zephyr training group runs security exercises for staff.",
+      "edges": [
+        "e11",
+        "e12"
+      ]
     },
     {
       "id": "n8",
-      "summary": "Bracken legal desk assesses notification obligations."
+      "summary": "Bracken legal desk assesses notification obligations.",
+      "edges": [
+        "e13",
+        "e14",
+        "e15"
+      ]
     },
     {
       "id": "n9",
-      "summary": "Mica network sensor observes unusual network traffic."
+      "summary": "Mica network sensor observes unusual network traffic.",
+      "edges": [
+        "e16"
+      ]
     },
     {
       "id": "n10",
-      "summary": "Vale recovery lab tests restoration procedures."
+      "summary": "Vale recovery lab tests restoration procedures.",
+      "edges": [
+        "e17"
+      ]
     },
     {
       "id": "n11",
-      "summary": "Yarrow monitoring desk reviews alerts from business systems."
+      "summary": "Yarrow monitoring desk reviews alerts from business systems.",
+      "edges": [
+        "e18"
+      ]
     },
     {
       "id": "n12",
-      "summary": "Orchid identity service manages employee access credentials."
+      "summary": "Orchid identity service manages employee access credentials.",
+      "edges": [
+        "e19"
+      ]
     },
     {
       "id": "n13",
-      "summary": "Reed backup vault stores isolated recovery copies."
+      "summary": "Reed backup vault stores isolated recovery copies.",
+      "edges": [
+        "e20",
+        "e21"
+      ]
     },
     {
       "id": "n14",
-      "summary": "Xenia response team contains and investigates incidents."
+      "summary": "Xenia response team contains and investigates incidents.",
+      "edges": [
+        "e22"
+      ]
     },
     {
       "id": "n15",
-      "summary": "Cobalt mail gateway filters suspicious email."
+      "summary": "Cobalt mail gateway filters suspicious email.",
+      "edges": [
+        "e23"
+      ]
     },
     {
       "id": "n16",
-      "summary": "Willow asset register tracks approved devices and software."
+      "summary": "Willow asset register tracks approved devices and software.",
+      "edges": [
+        "e24",
+        "e25"
+      ]
     },
     {
       "id": "n17",
-      "summary": "Umber training group runs security exercises for staff."
+      "summary": "Umber training group runs security exercises for staff.",
+      "edges": [
+        "e26",
+        "e27"
+      ]
     },
     {
       "id": "n18",
-      "summary": "Drift legal desk assesses notification obligations."
+      "summary": "Drift legal desk assesses notification obligations.",
+      "edges": [
+        "e28"
+      ]
     },
     {
       "id": "n19",
-      "summary": "Tern network sensor observes unusual network traffic."
+      "summary": "Tern network sensor observes unusual network traffic.",
+      "edges": [
+        "e29"
+      ]
     },
     {
       "id": "n20",
-      "summary": "Juniper recovery lab tests restoration procedures."
+      "summary": "Juniper recovery lab tests restoration procedures.",
+      "edges": [
+        "e30"
+      ]
     },
     {
       "id": "n21",
-      "summary": "Lumen monitoring desk reviews alerts from business systems."
+      "summary": "Lumen monitoring desk reviews alerts from business systems.",
+      "edges": [
+        "e31"
+      ]
     },
     {
       "id": "n22",
-      "summary": "Aster identity service manages employee access credentials."
+      "summary": "Aster identity service manages employee access credentials.",
+      "edges": [
+        "e32"
+      ]
     },
     {
       "id": "n23",
-      "summary": "Amber backup vault stores isolated recovery copies."
+      "summary": "Amber backup vault stores isolated recovery copies.",
+      "edges": [
+        "e33",
+        "e34",
+        "e35"
+      ]
     },
     {
       "id": "n24",
-      "summary": "Harbor response team contains and investigates incidents."
+      "summary": "Harbor response team contains and investigates incidents.",
+      "edges": [
+        "e36"
+      ]
     },
     {
       "id": "n25",
-      "summary": "Pine mail gateway filters suspicious email."
+      "summary": "Pine mail gateway filters suspicious email.",
+      "edges": [
+        "e37"
+      ]
     }
   ],
   "edges": [
     {
-      "source": "n1",
-      "target": "n5",
-      "summary": "Quartz monitoring desk forwards alerts to North mail gateway."
+      "e1": {
+        "source": "n1",
+        "target": "n5",
+        "summary": "Quartz monitoring desk forwards alerts to North mail gateway."
+      }
     },
     {
-      "source": "n1",
-      "target": "n17",
-      "summary": "Quartz monitoring desk verifies accounts through Umber training group."
+      "e2": {
+        "source": "n1",
+        "target": "n17",
+        "summary": "Quartz monitoring desk verifies accounts through Umber training group."
+      }
     },
     {
-      "source": "n1",
-      "target": "n19",
-      "summary": "Quartz monitoring desk requests records from Tern network sensor."
+      "e3": {
+        "source": "n1",
+        "target": "n19",
+        "summary": "Quartz monitoring desk requests records from Tern network sensor."
+      }
     },
     {
-      "source": "n2",
-      "target": "n6",
-      "summary": "Grove identity service isolates devices listed by Dune asset register."
+      "e4": {
+        "source": "n2",
+        "target": "n6",
+        "summary": "Grove identity service isolates devices listed by Dune asset register."
+      }
     },
     {
-      "source": "n3",
-      "target": "n13",
-      "summary": "Flint backup vault restores data from Reed backup vault."
+      "e5": {
+        "source": "n3",
+        "target": "n13",
+        "summary": "Flint backup vault restores data from Reed backup vault."
+      }
     },
     {
-      "source": "n4",
-      "target": "n3",
-      "summary": "Indigo response team reports findings to Flint backup vault."
+      "e6": {
+        "source": "n4",
+        "target": "n3",
+        "summary": "Indigo response team reports findings to Flint backup vault."
+      }
     },
     {
-      "source": "n4",
-      "target": "n11",
-      "summary": "Indigo response team runs exercises with Yarrow monitoring desk."
+      "e7": {
+        "source": "n4",
+        "target": "n11",
+        "summary": "Indigo response team runs exercises with Yarrow monitoring desk."
+      }
     },
     {
-      "source": "n5",
-      "target": "n3",
-      "summary": "North mail gateway shares indicators with Flint backup vault."
+      "e8": {
+        "source": "n5",
+        "target": "n3",
+        "summary": "North mail gateway shares indicators with Flint backup vault."
+      }
     },
     {
-      "source": "n5",
-      "target": "n8",
-      "summary": "North mail gateway forwards alerts to Bracken legal desk."
+      "e9": {
+        "source": "n5",
+        "target": "n8",
+        "summary": "North mail gateway forwards alerts to Bracken legal desk."
+      }
     },
     {
-      "source": "n6",
-      "target": "n16",
-      "summary": "Dune asset register verifies accounts through Willow asset register."
+      "e10": {
+        "source": "n6",
+        "target": "n16",
+        "summary": "Dune asset register verifies accounts through Willow asset register."
+      }
     },
     {
-      "source": "n7",
-      "target": "n2",
-      "summary": "Zephyr training group requests records from Grove identity service."
+      "e11": {
+        "source": "n7",
+        "target": "n2",
+        "summary": "Zephyr training group requests records from Grove identity service."
+      }
     },
     {
-      "source": "n7",
-      "target": "n22",
-      "summary": "Zephyr training group isolates devices listed by Aster identity service."
+      "e12": {
+        "source": "n7",
+        "target": "n22",
+        "summary": "Zephyr training group isolates devices listed by Aster identity service."
+      }
     },
     {
-      "source": "n8",
-      "target": "n12",
-      "summary": "Bracken legal desk restores data from Orchid identity service."
+      "e13": {
+        "source": "n8",
+        "target": "n12",
+        "summary": "Bracken legal desk restores data from Orchid identity service."
+      }
     },
     {
-      "source": "n8",
-      "target": "n18",
-      "summary": "Bracken legal desk reports findings to Drift legal desk."
+      "e14": {
+        "source": "n8",
+        "target": "n18",
+        "summary": "Bracken legal desk reports findings to Drift legal desk."
+      }
     },
     {
-      "source": "n8",
-      "target": "n22",
-      "summary": "Bracken legal desk runs exercises with Aster identity service."
+      "e15": {
+        "source": "n8",
+        "target": "n22",
+        "summary": "Bracken legal desk runs exercises with Aster identity service."
+      }
     },
     {
-      "source": "n9",
-      "target": "n1",
-      "summary": "Mica network sensor shares indicators with Quartz monitoring desk."
+      "e16": {
+        "source": "n9",
+        "target": "n1",
+        "summary": "Mica network sensor shares indicators with Quartz monitoring desk."
+      }
     },
     {
-      "source": "n10",
-      "target": "n20",
-      "summary": "Vale recovery lab forwards alerts to Juniper recovery lab."
+      "e17": {
+        "source": "n10",
+        "target": "n20",
+        "summary": "Vale recovery lab forwards alerts to Juniper recovery lab."
+      }
     },
     {
-      "source": "n11",
-      "target": "n15",
-      "summary": "Yarrow monitoring desk verifies accounts through Cobalt mail gateway."
+      "e18": {
+        "source": "n11",
+        "target": "n15",
+        "summary": "Yarrow monitoring desk verifies accounts through Cobalt mail gateway."
+      }
     },
     {
-      "source": "n12",
-      "target": "n14",
-      "summary": "Orchid identity service requests records from Xenia response team."
+      "e19": {
+        "source": "n12",
+        "target": "n14",
+        "summary": "Orchid identity service requests records from Xenia response team."
+      }
     },
     {
-      "source": "n13",
-      "target": "n24",
-      "summary": "Reed backup vault isolates devices listed by Harbor response team."
+      "e20": {
+        "source": "n13",
+        "target": "n24",
+        "summary": "Reed backup vault isolates devices listed by Harbor response team."
+      }
     },
     {
-      "source": "n13",
-      "target": "n25",
-      "summary": "Reed backup vault restores data from Pine mail gateway."
+      "e21": {
+        "source": "n13",
+        "target": "n25",
+        "summary": "Reed backup vault restores data from Pine mail gateway."
+      }
     },
     {
-      "source": "n14",
-      "target": "n7",
-      "summary": "Xenia response team reports findings to Zephyr training group."
+      "e22": {
+        "source": "n14",
+        "target": "n7",
+        "summary": "Xenia response team reports findings to Zephyr training group."
+      }
     },
     {
-      "source": "n15",
-      "target": "n24",
-      "summary": "Cobalt mail gateway runs exercises with Harbor response team."
+      "e23": {
+        "source": "n15",
+        "target": "n24",
+        "summary": "Cobalt mail gateway runs exercises with Harbor response team."
+      }
     },
     {
-      "source": "n16",
-      "target": "n2",
-      "summary": "Willow asset register shares indicators with Grove identity service."
+      "e24": {
+        "source": "n16",
+        "target": "n2",
+        "summary": "Willow asset register shares indicators with Grove identity service."
+      }
     },
     {
-      "source": "n16",
-      "target": "n17",
-      "summary": "Willow asset register forwards alerts to Umber training group."
+      "e25": {
+        "source": "n16",
+        "target": "n17",
+        "summary": "Willow asset register forwards alerts to Umber training group."
+      }
     },
     {
-      "source": "n17",
-      "target": "n5",
-      "summary": "Umber training group verifies accounts through North mail gateway."
+      "e26": {
+        "source": "n17",
+        "target": "n5",
+        "summary": "Umber training group verifies accounts through North mail gateway."
+      }
     },
     {
-      "source": "n17",
-      "target": "n19",
-      "summary": "Umber training group requests records from Tern network sensor."
+      "e27": {
+        "source": "n17",
+        "target": "n19",
+        "summary": "Umber training group requests records from Tern network sensor."
+      }
     },
     {
-      "source": "n18",
-      "target": "n21",
-      "summary": "Drift legal desk isolates devices listed by Lumen monitoring desk."
+      "e28": {
+        "source": "n18",
+        "target": "n21",
+        "summary": "Drift legal desk isolates devices listed by Lumen monitoring desk."
+      }
     },
     {
-      "source": "n19",
-      "target": "n8",
-      "summary": "Tern network sensor restores data from Bracken legal desk."
+      "e29": {
+        "source": "n19",
+        "target": "n8",
+        "summary": "Tern network sensor restores data from Bracken legal desk."
+      }
     },
     {
-      "source": "n20",
-      "target": "n9",
-      "summary": "Juniper recovery lab reports findings to Mica network sensor."
+      "e30": {
+        "source": "n20",
+        "target": "n9",
+        "summary": "Juniper recovery lab reports findings to Mica network sensor."
+      }
     },
     {
-      "source": "n21",
-      "target": "n12",
-      "summary": "Lumen monitoring desk runs exercises with Orchid identity service."
+      "e31": {
+        "source": "n21",
+        "target": "n12",
+        "summary": "Lumen monitoring desk runs exercises with Orchid identity service."
+      }
     },
     {
-      "source": "n22",
-      "target": "n10",
-      "summary": "Aster identity service shares indicators with Vale recovery lab."
+      "e32": {
+        "source": "n22",
+        "target": "n10",
+        "summary": "Aster identity service shares indicators with Vale recovery lab."
+      }
     },
     {
-      "source": "n23",
-      "target": "n4",
-      "summary": "Amber backup vault forwards alerts to Indigo response team."
+      "e33": {
+        "source": "n23",
+        "target": "n4",
+        "summary": "Amber backup vault forwards alerts to Indigo response team."
+      }
     },
     {
-      "source": "n23",
-      "target": "n8",
-      "summary": "Amber backup vault verifies accounts through Bracken legal desk."
+      "e34": {
+        "source": "n23",
+        "target": "n8",
+        "summary": "Amber backup vault verifies accounts through Bracken legal desk."
+      }
     },
     {
-      "source": "n23",
-      "target": "n21",
-      "summary": "Amber backup vault requests records from Lumen monitoring desk."
+      "e35": {
+        "source": "n23",
+        "target": "n21",
+        "summary": "Amber backup vault requests records from Lumen monitoring desk."
+      }
     },
     {
-      "source": "n24",
-      "target": "n18",
-      "summary": "Harbor response team isolates devices listed by Drift legal desk."
+      "e36": {
+        "source": "n24",
+        "target": "n18",
+        "summary": "Harbor response team isolates devices listed by Drift legal desk."
+      }
     },
     {
-      "source": "n25",
-      "target": "n23",
-      "summary": "Pine mail gateway restores data from Amber backup vault."
+      "e37": {
+        "source": "n25",
+        "target": "n23",
+        "summary": "Pine mail gateway restores data from Amber backup vault."
+      }
     }
   ]
 }
