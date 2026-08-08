@@ -7,9 +7,13 @@ MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507"
 tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
 model = AutoModelForCausalLM.from_pretrained(MODEL_ID, dtype=torch.bfloat16, device_map="auto")
 
-def generate(model, prompt: str):
+def generate(model, prompt: str, system_prompt: str = None, max_new_tokens: int = 2048) -> str:
+    messages = []
+    if system_prompt:
+        messages.append({"role": "system", "content": system_prompt})
+    messages.append({"role": "user", "content": prompt})
     inputs = tokenizer.apply_chat_template(
-        [{"role": "user", "content": prompt}],
+        messages,
         add_generation_prompt=True,
         tokenize=True,
         return_dict=True,
@@ -19,7 +23,7 @@ def generate(model, prompt: str):
     with torch.inference_mode():
         outputs = model.generate(
             **inputs,
-            max_new_tokens=100,
+            max_new_tokens=max_new_tokens,
             num_beams=1,
             do_sample=False
         )
