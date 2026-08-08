@@ -21,6 +21,7 @@ training_args = SFTConfig(
     learning_rate=2e-4,
     logging_steps=1,
     save_strategy="no",
+    eval_strategy="epoch",
     bf16=True,
     max_length=512,
     report_to="none",
@@ -30,13 +31,14 @@ training_args = SFTConfig(
 trainer = SFTTrainer(
     model=peft_model,
     args=training_args,
-    train_dataset=dataset,
+    train_dataset=dataset["train"],
+    eval_dataset=dataset["validation"],
     processing_class=tokenizer
 )
 
-checkpoint_model = PeftModel.from_pretrained(model, "outputs/test/adapter")
+checkpoint_model = PeftModel.from_pretrained(model, "outputs/sft/adapter")
 
 if __name__ == "__main__":
     trainer.train()
-    peft_model.save_pretrained("outputs/test/adapter")
-    tokenizer.save_pretrained("outputs/test/adapter")
+    peft_model.save_pretrained("outputs/sft/adapter")
+    tokenizer.save_pretrained("outputs/sft/adapter")

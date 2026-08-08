@@ -1,10 +1,13 @@
 import json
 from pathlib import Path
 
-from datasets import Dataset
+from datasets import Dataset, DatasetDict
 
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
+TRAIN_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(1, 16))
+VAL_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(16, 18))
+TEST_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(18, 21))
 SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
     "neighbors, emit any nodes needed to answer the query, update what is still "
@@ -112,23 +115,23 @@ def load_examples_by_graph_id(graph_id: str) -> list[dict]:
     return load_examples_by_graph(graph, episode_file["episodes"])
 
 
-examples = [
-    {
-        "messages": [
-            {
-                "role": "system",
-                "content": "Follow the instruction and answer concisely.",
-            },
-            {
-                "role": "user",
-                "content": "What is the capital of France?",
-            },
-            {
-                "role": "assistant",
-                "content": "Paris.",
-            },
-        ]
-    }
-]
+def load_examples_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
+    """Return the combined examples for a sequence of graph IDs."""
+    return [
+        example
+        for graph_id in graph_ids
+        for example in load_examples_by_graph_id(graph_id)
+    ]
 
-dataset = Dataset.from_list(examples)
+
+train_examples = load_examples_by_graph_ids(TRAIN_GRAPH_IDS)
+val_examples = load_examples_by_graph_ids(VAL_GRAPH_IDS)
+test_examples = load_examples_by_graph_ids(TEST_GRAPH_IDS)
+
+dataset = DatasetDict(
+    {
+        "train": Dataset.from_list(train_examples),
+        "validation": Dataset.from_list(val_examples),
+        "test": Dataset.from_list(test_examples),
+    }
+)
