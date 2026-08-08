@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Quartz field camp supports a seasonal excavation."
+    },
+    {
+      "id": "n2",
+      "summary": "Mica ceramics team classifies pottery fragments."
+    },
+    {
+      "id": "n3",
+      "summary": "Grove survey grid organizes surface observations."
+    },
+    {
+      "id": "n4",
+      "summary": "Birch conservation lab stabilizes fragile finds."
+    },
+    {
+      "id": "n5",
+      "summary": "Cedar local museum interprets discoveries for visitors."
+    },
+    {
+      "id": "n6",
+      "summary": "Indigo dating unit estimates the age of recovered material."
+    },
+    {
+      "id": "n7",
+      "summary": "Reed drone crew photographs terrain from above."
+    },
+    {
+      "id": "n8",
+      "summary": "Flint archive room stores excavation records."
+    },
+    {
+      "id": "n9",
+      "summary": "Zephyr soil team analyzes sediment layers."
+    },
+    {
+      "id": "n10",
+      "summary": "Tern heritage council reviews plans affecting protected sites."
+    },
+    {
+      "id": "n11",
+      "summary": "Orchid field camp supports a seasonal excavation."
+    },
+    {
+      "id": "n12",
+      "summary": "Amber ceramics team classifies pottery fragments."
+    },
+    {
+      "id": "n13",
+      "summary": "Xenia survey grid organizes surface observations."
+    },
+    {
+      "id": "n14",
+      "summary": "Bracken conservation lab stabilizes fragile finds."
+    },
+    {
+      "id": "n15",
+      "summary": "Umber local museum interprets discoveries for visitors."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n2",
+      "summary": "Quartz field camp submits finds to Mica ceramics team."
+    },
+    {
+      "source": "n1",
+      "target": "n3",
+      "summary": "Quartz field camp shares location records with Grove survey grid."
+    },
+    {
+      "source": "n2",
+      "target": "n10",
+      "summary": "Mica ceramics team requests analysis from Tern heritage council."
+    },
+    {
+      "source": "n3",
+      "target": "n8",
+      "summary": "Grove survey grid provides images to Flint archive room."
+    },
+    {
+      "source": "n4",
+      "target": "n15",
+      "summary": "Birch conservation lab consults with Umber local museum."
+    },
+    {
+      "source": "n5",
+      "target": "n6",
+      "summary": "Cedar local museum loans reference material to Indigo dating unit."
+    },
+    {
+      "source": "n6",
+      "target": "n11",
+      "summary": "Indigo dating unit documents samples for Orchid field camp."
+    },
+    {
+      "source": "n7",
+      "target": "n9",
+      "summary": "Reed drone crew reports field results to Zephyr soil team."
+    },
+    {
+      "source": "n8",
+      "target": "n14",
+      "summary": "Flint archive room submits finds to Bracken conservation lab."
+    },
+    {
+      "source": "n9",
+      "target": "n5",
+      "summary": "Zephyr soil team shares location records with Cedar local museum."
+    },
+    {
+      "source": "n9",
+      "target": "n13",
+      "summary": "Zephyr soil team requests analysis from Xenia survey grid."
+    },
+    {
+      "source": "n10",
+      "target": "n7",
+      "summary": "Tern heritage council provides images to Reed drone crew."
+    },
+    {
+      "source": "n10",
+      "target": "n12",
+      "summary": "Tern heritage council consults with Amber ceramics team."
+    },
+    {
+      "source": "n11",
+      "target": "n12",
+      "summary": "Orchid field camp loans reference material to Amber ceramics team."
+    },
+    {
+      "source": "n12",
+      "target": "n2",
+      "summary": "Amber ceramics team documents samples for Mica ceramics team."
+    },
+    {
+      "source": "n12",
+      "target": "n10",
+      "summary": "Amber ceramics team reports field results to Tern heritage council."
+    },
+    {
+      "source": "n13",
+      "target": "n4",
+      "summary": "Xenia survey grid submits finds to Birch conservation lab."
+    },
+    {
+      "source": "n13",
+      "target": "n9",
+      "summary": "Xenia survey grid shares location records with Zephyr soil team."
+    },
+    {
+      "source": "n14",
+      "target": "n4",
+      "summary": "Bracken conservation lab requests analysis from Birch conservation lab."
+    },
+    {
+      "source": "n14",
+      "target": "n5",
+      "summary": "Bracken conservation lab provides images to Cedar local museum."
+    },
+    {
+      "source": "n15",
+      "target": "n1",
+      "summary": "Umber local museum consults with Quartz field camp."
+    },
+    {
+      "source": "n15",
+      "target": "n8",
+      "summary": "Umber local museum loans reference material to Flint archive room."
+    }
+  ]
+}

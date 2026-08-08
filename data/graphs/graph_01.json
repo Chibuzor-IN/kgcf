@@ -1,0 +1,222 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "North greenhouse grows leafy vegetables in stacked beds."
+    },
+    {
+      "id": "n2",
+      "summary": "Reed seed library stores regionally adapted seeds."
+    },
+    {
+      "id": "n3",
+      "summary": "Pine market sells produce from neighborhood growers."
+    },
+    {
+      "id": "n4",
+      "summary": "Amber compost hub turns food scraps into soil amendments."
+    },
+    {
+      "id": "n5",
+      "summary": "Harbor garden offers shared plots to residents."
+    },
+    {
+      "id": "n6",
+      "summary": "Flint kitchen prepares low-cost seasonal meals."
+    },
+    {
+      "id": "n7",
+      "summary": "Yarrow orchard tests compact fruit varieties."
+    },
+    {
+      "id": "n8",
+      "summary": "Cedar nursery raises seedlings for community plots."
+    },
+    {
+      "id": "n9",
+      "summary": "Kestrel water tank captures rainwater for irrigation."
+    },
+    {
+      "id": "n10",
+      "summary": "Xenia food cooperative coordinates weekly produce subscriptions."
+    },
+    {
+      "id": "n11",
+      "summary": "Mica greenhouse grows leafy vegetables in stacked beds."
+    },
+    {
+      "id": "n12",
+      "summary": "Cobalt seed library stores regionally adapted seeds."
+    },
+    {
+      "id": "n13",
+      "summary": "Elm market sells produce from neighborhood growers."
+    },
+    {
+      "id": "n14",
+      "summary": "Drift compost hub turns food scraps into soil amendments."
+    },
+    {
+      "id": "n15",
+      "summary": "Orchid garden offers shared plots to residents."
+    },
+    {
+      "id": "n16",
+      "summary": "Vale kitchen prepares low-cost seasonal meals."
+    },
+    {
+      "id": "n17",
+      "summary": "Indigo orchard tests compact fruit varieties."
+    },
+    {
+      "id": "n18",
+      "summary": "Bracken nursery raises seedlings for community plots."
+    },
+    {
+      "id": "n19",
+      "summary": "Solace water tank captures rainwater for irrigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n17",
+      "summary": "North greenhouse delivers fresh produce to Indigo orchard."
+    },
+    {
+      "source": "n2",
+      "target": "n15",
+      "summary": "Reed seed library supplies seedlings to Orchid garden."
+    },
+    {
+      "source": "n3",
+      "target": "n1",
+      "summary": "Pine market sends organic waste to North greenhouse."
+    },
+    {
+      "source": "n4",
+      "target": "n11",
+      "summary": "Amber compost hub shares irrigation data with Mica greenhouse."
+    },
+    {
+      "source": "n4",
+      "target": "n18",
+      "summary": "Amber compost hub hosts workshops for Bracken nursery."
+    },
+    {
+      "source": "n5",
+      "target": "n10",
+      "summary": "Harbor garden buys seasonal crops from Xenia food cooperative."
+    },
+    {
+      "source": "n5",
+      "target": "n13",
+      "summary": "Harbor garden provides compost to Elm market."
+    },
+    {
+      "source": "n5",
+      "target": "n16",
+      "summary": "Harbor garden coordinates harvest schedules with Vale kitchen."
+    },
+    {
+      "source": "n6",
+      "target": "n3",
+      "summary": "Flint kitchen delivers fresh produce to Pine market."
+    },
+    {
+      "source": "n6",
+      "target": "n8",
+      "summary": "Flint kitchen supplies seedlings to Cedar nursery."
+    },
+    {
+      "source": "n7",
+      "target": "n10",
+      "summary": "Yarrow orchard sends organic waste to Xenia food cooperative."
+    },
+    {
+      "source": "n7",
+      "target": "n18",
+      "summary": "Yarrow orchard shares irrigation data with Bracken nursery."
+    },
+    {
+      "source": "n8",
+      "target": "n16",
+      "summary": "Cedar nursery hosts workshops for Vale kitchen."
+    },
+    {
+      "source": "n9",
+      "target": "n3",
+      "summary": "Kestrel water tank buys seasonal crops from Pine market."
+    },
+    {
+      "source": "n9",
+      "target": "n16",
+      "summary": "Kestrel water tank provides compost to Vale kitchen."
+    },
+    {
+      "source": "n10",
+      "target": "n19",
+      "summary": "Xenia food cooperative coordinates harvest schedules with Solace water tank."
+    },
+    {
+      "source": "n11",
+      "target": "n5",
+      "summary": "Mica greenhouse delivers fresh produce to Harbor garden."
+    },
+    {
+      "source": "n12",
+      "target": "n10",
+      "summary": "Cobalt seed library supplies seedlings to Xenia food cooperative."
+    },
+    {
+      "source": "n12",
+      "target": "n11",
+      "summary": "Cobalt seed library sends organic waste to Mica greenhouse."
+    },
+    {
+      "source": "n13",
+      "target": "n2",
+      "summary": "Elm market shares irrigation data with Reed seed library."
+    },
+    {
+      "source": "n14",
+      "target": "n3",
+      "summary": "Drift compost hub hosts workshops for Pine market."
+    },
+    {
+      "source": "n14",
+      "target": "n9",
+      "summary": "Drift compost hub buys seasonal crops from Kestrel water tank."
+    },
+    {
+      "source": "n15",
+      "target": "n7",
+      "summary": "Orchid garden provides compost to Yarrow orchard."
+    },
+    {
+      "source": "n16",
+      "target": "n14",
+      "summary": "Vale kitchen coordinates harvest schedules with Drift compost hub."
+    },
+    {
+      "source": "n17",
+      "target": "n4",
+      "summary": "Indigo orchard delivers fresh produce to Amber compost hub."
+    },
+    {
+      "source": "n17",
+      "target": "n7",
+      "summary": "Indigo orchard supplies seedlings to Yarrow orchard."
+    },
+    {
+      "source": "n18",
+      "target": "n12",
+      "summary": "Bracken nursery sends organic waste to Cobalt seed library."
+    },
+    {
+      "source": "n19",
+      "target": "n6",
+      "summary": "Solace water tank shares irrigation data with Flint kitchen."
+    }
+  ]
+}

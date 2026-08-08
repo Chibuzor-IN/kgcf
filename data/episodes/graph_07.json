@@ -1,0 +1,514 @@
+{
+  "graph_id": "graph_07",
+  "episodes": [
+    {
+      "id": "episode_001",
+      "query": "What does the entity that Bracken costume workshop hires crew through do?",
+      "start_node": "n6",
+      "steps": [
+        {
+          "current_node": "n6",
+          "still_needed": "What does the entity that Bracken costume workshop hires crew through do?",
+          "reasoning": "The outgoing relationship 'Bracken costume workshop hires crew through Mica production office.' directly identifies n1 as Mica production office, making it the strongest lead.",
+          "scores": {
+            "n1": 0.86,
+            "n8": 0.093333,
+            "n16": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Mica production office.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The role or activity of Mica production office.",
+          "reasoning": "n1 is Mica production office. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [
+            "n1"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_002",
+      "query": "What role does the entity that Solace festival team provides design references to play?",
+      "start_node": "n8",
+      "steps": [
+        {
+          "current_node": "n8",
+          "still_needed": "What role does the entity that Solace festival team provides design references to play?",
+          "reasoning": "The outgoing relationship 'Solace festival team provides design references to Aster casting group.' directly identifies n4 as Aster casting group, making it the strongest lead.",
+          "scores": {
+            "n4": 0.86,
+            "n12": 0.093333,
+            "n15": 0.046667
+          },
+          "emit": [
+            "n8"
+          ],
+          "next_still_needed": "The role or activity of Aster casting group.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The role or activity of Aster casting group.",
+          "reasoning": "n4 is Aster casting group. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n13": 1.0
+          },
+          "emit": [
+            "n4"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_003",
+      "query": "How is the entity that Cobalt camera unit books facilities through described?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "How is the entity that Cobalt camera unit books facilities through described?",
+          "reasoning": "The outgoing relationship 'Cobalt camera unit books facilities through Solace festival team.' directly identifies n8 as Solace festival team, making it the strongest lead.",
+          "scores": {
+            "n8": 0.86,
+            "n9": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Solace festival team.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The role or activity of Solace festival team.",
+          "reasoning": "n8 is Solace festival team. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n4": 0.642857,
+            "n12": 0.285714,
+            "n15": 0.071429
+          },
+          "emit": [
+            "n2",
+            "n8"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_004",
+      "query": "How is Cobalt camera unit described?",
+      "start_node": "n7",
+      "steps": [
+        {
+          "current_node": "n7",
+          "still_needed": "How is Cobalt camera unit described?",
+          "reasoning": "The outgoing relationship 'Drift sound studio books facilities through Cobalt camera unit.' directly identifies n2 as Cobalt camera unit, making it the strongest lead.",
+          "scores": {
+            "n2": 0.86,
+            "n4": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Cobalt camera unit.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The role or activity of Cobalt camera unit.",
+          "reasoning": "n2 is Cobalt camera unit. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n8": 0.8,
+            "n9": 0.2
+          },
+          "emit": [
+            "n2"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_005",
+      "query": "What is the function of Orchid editing suite?",
+      "start_node": "n9",
+      "steps": [
+        {
+          "current_node": "n9",
+          "still_needed": "What is the function of Orchid editing suite?",
+          "reasoning": "The outgoing relationship 'Zephyr animation shop shares production schedules with Orchid editing suite.' directly identifies n3 as Orchid editing suite, making it the strongest lead.",
+          "scores": {
+            "n2": 0.14,
+            "n3": 0.86
+          },
+          "emit": [
+            "n9"
+          ],
+          "next_still_needed": "The role or activity of Orchid editing suite.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The role or activity of Orchid editing suite.",
+          "reasoning": "n3 is Orchid editing suite. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n16": 1.0
+          },
+          "emit": [
+            "n3"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_006",
+      "query": "What does the graph say about Drift sound studio?",
+      "start_node": "n11",
+      "steps": [
+        {
+          "current_node": "n11",
+          "still_needed": "What does the graph say about Drift sound studio?",
+          "reasoning": "The outgoing relationship 'Vale production office books facilities through Drift sound studio.' directly identifies n7 as Drift sound studio, making it the strongest lead.",
+          "scores": {
+            "n7": 0.86,
+            "n14": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Drift sound studio.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The role or activity of Drift sound studio.",
+          "reasoning": "n7 is Drift sound studio. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n2": 0.8,
+            "n4": 0.2
+          },
+          "emit": [
+            "n11",
+            "n7"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_007",
+      "query": "What is Umber location desk's role?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "What is Umber location desk's role?",
+          "reasoning": "The outgoing relationship 'Mica production office delivers footage to Umber location desk.' directly identifies n5 as Umber location desk, making it the strongest lead.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Umber location desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Umber location desk.",
+          "reasoning": "n5 is Umber location desk. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_008",
+      "query": "Within this network, how is the entity that Umber location desk organizes screenings with described?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, how is the entity that Umber location desk organizes screenings with described?",
+          "reasoning": "The query refers to Umber location desk. The outgoing relationship 'Mica production office delivers footage to Umber location desk.' directly identifies n5, making it the strongest lead.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Umber location desk organizes screenings with.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The identity and role of the entity that Umber location desk organizes screenings with.",
+          "reasoning": "The outgoing relationship 'Umber location desk organizes screenings with Vale production office.' directly identifies n11 as Vale production office, making it the strongest lead.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "The role or activity of Vale production office.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The role or activity of Vale production office.",
+          "reasoning": "n11 is Vale production office. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n7": 0.8,
+            "n14": 0.2
+          },
+          "emit": [
+            "n11"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_009",
+      "query": "Within this network, what is the function of the entity that Solace festival team provides design references to?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "Within this network, what is the function of the entity that Solace festival team provides design references to?",
+          "reasoning": "The query refers to Solace festival team. The outgoing relationship 'Cobalt camera unit books facilities through Solace festival team.' directly identifies n8, making it the strongest lead.",
+          "scores": {
+            "n8": 0.86,
+            "n9": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Solace festival team provides design references to.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The identity and role of the entity that Solace festival team provides design references to.",
+          "reasoning": "The outgoing relationship 'Solace festival team provides design references to Aster casting group.' directly identifies n4 as Aster casting group, making it the strongest lead.",
+          "scores": {
+            "n4": 0.86,
+            "n12": 0.093333,
+            "n15": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Aster casting group.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The role or activity of Aster casting group.",
+          "reasoning": "n4 is Aster casting group. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n13": 1.0
+          },
+          "emit": [
+            "n2",
+            "n8",
+            "n4"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_010",
+      "query": "How many people worked at Xenia costume workshop in 2025?",
+      "start_node": "n16",
+      "steps": [
+        {
+          "current_node": "n16",
+          "still_needed": "How many people worked at Xenia costume workshop in 2025?",
+          "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n10": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n13": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n1": 0.8,
+            "n8": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n7": 0.8,
+            "n14": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n8": 0.8,
+            "n9": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n15",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {
+            "n3": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        },
+        {
+          "current_node": "n14",
+          "still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
+          "stop": false
+        }
+      ]
+    }
+  ]
+}

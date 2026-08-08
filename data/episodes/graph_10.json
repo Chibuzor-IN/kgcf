@@ -1,0 +1,629 @@
+{
+  "graph_id": "graph_10",
+  "episodes": [
+    {
+      "id": "episode_001",
+      "query": "What does the entity that Aster spice farm buys fresh goods from do?",
+      "start_node": "n21",
+      "steps": [
+        {
+          "current_node": "n21",
+          "still_needed": "What does the entity that Aster spice farm buys fresh goods from do?",
+          "reasoning": "The outgoing relationship 'Aster spice farm buys fresh goods from Pine spice farm.' directly identifies n1 as Pine spice farm, making it the strongest lead.",
+          "scores": {
+            "n1": 0.86,
+            "n5": 0.093333,
+            "n16": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Pine spice farm.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The role or activity of Pine spice farm.",
+          "reasoning": "n1 is Pine spice farm. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n18": 1.0
+          },
+          "emit": [
+            "n1"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_002",
+      "query": "What role does the entity that Vale grain mill commissions cookware from play?",
+      "start_node": "n27",
+      "steps": [
+        {
+          "current_node": "n27",
+          "still_needed": "What role does the entity that Vale grain mill commissions cookware from play?",
+          "reasoning": "The outgoing relationship 'Vale grain mill commissions cookware from Zephyr cooking school.' directly identifies n13 as Zephyr cooking school, making it the strongest lead.",
+          "scores": {
+            "n13": 0.86,
+            "n14": 0.093333,
+            "n18": 0.046667
+          },
+          "emit": [
+            "n27"
+          ],
+          "next_still_needed": "The role or activity of Zephyr cooking school.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The role or activity of Zephyr cooking school.",
+          "reasoning": "n13 is Zephyr cooking school. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n17": 1.0
+          },
+          "emit": [
+            "n13"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_003",
+      "query": "How is the entity that Flint cooking school delivers orders for described?",
+      "start_node": "n3",
+      "steps": [
+        {
+          "current_node": "n3",
+          "still_needed": "How is the entity that Flint cooking school delivers orders for described?",
+          "reasoning": "The outgoing relationship 'Flint cooking school delivers orders for Willow spice farm.' directly identifies n11 as Willow spice farm, making it the strongest lead.",
+          "scores": {
+            "n11": 0.86,
+            "n12": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Willow spice farm.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The role or activity of Willow spice farm.",
+          "reasoning": "n11 is Willow spice farm. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n7": 0.8,
+            "n15": 0.2
+          },
+          "emit": [
+            "n3",
+            "n11"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_004",
+      "query": "How is Juniper restaurant described?",
+      "start_node": "n4",
+      "steps": [
+        {
+          "current_node": "n4",
+          "still_needed": "How is Juniper restaurant described?",
+          "reasoning": "The outgoing relationship 'Lumen fish market buys fresh goods from Juniper restaurant.' directly identifies n16 as Juniper restaurant, making it the strongest lead.",
+          "scores": {
+            "n16": 0.86,
+            "n22": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Juniper restaurant.",
+          "stop": false
+        },
+        {
+          "current_node": "n16",
+          "still_needed": "The role or activity of Juniper restaurant.",
+          "reasoning": "n16 is Juniper restaurant. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n19": 0.8,
+            "n27": 0.2
+          },
+          "emit": [
+            "n16"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_005",
+      "query": "What is the function of Reed fermentation room?",
+      "start_node": "n8",
+      "steps": [
+        {
+          "current_node": "n8",
+          "still_needed": "What is the function of Reed fermentation room?",
+          "reasoning": "The outgoing relationship 'Harbor recipe archive documents techniques used by Reed fermentation room.' directly identifies n5 as Reed fermentation room, making it the strongest lead.",
+          "scores": {
+            "n5": 0.86,
+            "n25": 0.14
+          },
+          "emit": [
+            "n8"
+          ],
+          "next_still_needed": "The role or activity of Reed fermentation room.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Reed fermentation room.",
+          "reasoning": "n5 is Reed fermentation room. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_006",
+      "query": "What does the graph say about Solace grain mill?",
+      "start_node": "n11",
+      "steps": [
+        {
+          "current_node": "n11",
+          "still_needed": "What does the graph say about Solace grain mill?",
+          "reasoning": "The outgoing relationship 'Willow spice farm develops recipes with Solace grain mill.' directly identifies n7 as Solace grain mill, making it the strongest lead.",
+          "scores": {
+            "n7": 0.86,
+            "n15": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Solace grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The role or activity of Solace grain mill.",
+          "reasoning": "n7 is Solace grain mill. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [
+            "n11",
+            "n7"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_007",
+      "query": "What is Umber cooking school's role?",
+      "start_node": "n14",
+      "steps": [
+        {
+          "current_node": "n14",
+          "still_needed": "What is Umber cooking school's role?",
+          "reasoning": "The outgoing relationship 'Grove fish market delivers orders for Umber cooking school.' directly identifies n23 as Umber cooking school, making it the strongest lead.",
+          "scores": {
+            "n23": 0.86,
+            "n26": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Umber cooking school.",
+          "stop": false
+        },
+        {
+          "current_node": "n23",
+          "still_needed": "The role or activity of Umber cooking school.",
+          "reasoning": "n23 is Umber cooking school. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n21": 1.0
+          },
+          "emit": [
+            "n23"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_008",
+      "query": "Within this network, how is the entity that Dune recipe archive documents techniques used by described?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, how is the entity that Dune recipe archive documents techniques used by described?",
+          "reasoning": "The query refers to Dune recipe archive. The outgoing relationship 'Pine spice farm supplies ingredients to Dune recipe archive.' directly identifies n18, making it the strongest lead.",
+          "scores": {
+            "n18": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Dune recipe archive documents techniques used by.",
+          "stop": false
+        },
+        {
+          "current_node": "n18",
+          "still_needed": "The identity and role of the entity that Dune recipe archive documents techniques used by.",
+          "reasoning": "The outgoing relationship 'Dune recipe archive documents techniques used by Mica bakery.' directly identifies n12 as Mica bakery, making it the strongest lead.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [
+            "n18"
+          ],
+          "next_still_needed": "The role or activity of Mica bakery.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The role or activity of Mica bakery.",
+          "reasoning": "n12 is Mica bakery. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [
+            "n12"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_009",
+      "query": "Within this network, what is the function of the entity that Harbor recipe archive documents techniques used by?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "Within this network, what is the function of the entity that Harbor recipe archive documents techniques used by?",
+          "reasoning": "The query refers to Harbor recipe archive. The outgoing relationship 'Cedar bakery documents techniques used by Harbor recipe archive.' directly identifies n8, making it the strongest lead.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Harbor recipe archive documents techniques used by.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The identity and role of the entity that Harbor recipe archive documents techniques used by.",
+          "reasoning": "The outgoing relationship 'Harbor recipe archive documents techniques used by Reed fermentation room.' directly identifies n5 as Reed fermentation room, making it the strongest lead.",
+          "scores": {
+            "n5": 0.86,
+            "n25": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Reed fermentation room.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Reed fermentation room.",
+          "reasoning": "n5 is Reed fermentation room. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {},
+          "emit": [
+            "n2",
+            "n8",
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_010",
+      "query": "What is the street address of Vale grain mill?",
+      "start_node": "n27",
+      "steps": [
+        {
+          "current_node": "n27",
+          "still_needed": "What is the street address of Vale grain mill?",
+          "reasoning": "Neither n27's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n13": 0.642857,
+            "n14": 0.285714,
+            "n18": 0.071429
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n17": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n17",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n10": 0.8,
+            "n20": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n5": 0.8,
+            "n16": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n25": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n25",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n15",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n19": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n19",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n14": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n14",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n23": 0.8,
+            "n26": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n23",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n21": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n21",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n1": 0.8,
+            "n16": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n18": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n18",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n24": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n24",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n16": 0.8,
+            "n22": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n16",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n20",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n26",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n26's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n22",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n3": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n7": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The street address of Vale grain mill.",
+          "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Vale grain mill.",
+          "stop": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Birch research vessel collects offshore water samples."
+    },
+    {
+      "id": "n2",
+      "summary": "Xenia reef station monitors changes in coral health."
+    },
+    {
+      "id": "n3",
+      "summary": "Solace sensor buoy records temperature and salinity."
+    },
+    {
+      "id": "n4",
+      "summary": "Umber dive team documents species along fixed transects."
+    },
+    {
+      "id": "n5",
+      "summary": "Quartz sample archive preserves biological samples."
+    },
+    {
+      "id": "n6",
+      "summary": "Yarrow mapping lab produces maps of shallow habitats."
+    },
+    {
+      "id": "n7",
+      "summary": "Lumen turtle clinic rehabilitates injured sea turtles."
+    },
+    {
+      "id": "n8",
+      "summary": "Flint weather mast measures local wind and rainfall."
+    },
+    {
+      "id": "n9",
+      "summary": "Indigo acoustics unit tracks underwater animal calls."
+    },
+    {
+      "id": "n10",
+      "summary": "North coastal observatory maintains long-term shoreline records."
+    },
+    {
+      "id": "n11",
+      "summary": "Willow research vessel collects offshore water samples."
+    },
+    {
+      "id": "n12",
+      "summary": "Pine reef station monitors changes in coral health."
+    },
+    {
+      "id": "n13",
+      "summary": "Harbor sensor buoy records temperature and salinity."
+    },
+    {
+      "id": "n14",
+      "summary": "Grove dive team documents species along fixed transects."
+    },
+    {
+      "id": "n15",
+      "summary": "Bracken sample archive preserves biological samples."
+    },
+    {
+      "id": "n16",
+      "summary": "Vale mapping lab produces maps of shallow habitats."
+    },
+    {
+      "id": "n17",
+      "summary": "Dune turtle clinic rehabilitates injured sea turtles."
+    },
+    {
+      "id": "n18",
+      "summary": "Orchid weather mast measures local wind and rainfall."
+    },
+    {
+      "id": "n19",
+      "summary": "Drift acoustics unit tracks underwater animal calls."
+    },
+    {
+      "id": "n20",
+      "summary": "Amber coastal observatory maintains long-term shoreline records."
+    },
+    {
+      "id": "n21",
+      "summary": "Kestrel research vessel collects offshore water samples."
+    },
+    {
+      "id": "n22",
+      "summary": "Juniper reef station monitors changes in coral health."
+    },
+    {
+      "id": "n23",
+      "summary": "Tern sensor buoy records temperature and salinity."
+    },
+    {
+      "id": "n24",
+      "summary": "Aster dive team documents species along fixed transects."
+    },
+    {
+      "id": "n25",
+      "summary": "Cedar sample archive preserves biological samples."
+    },
+    {
+      "id": "n26",
+      "summary": "Elm mapping lab produces maps of shallow habitats."
+    },
+    {
+      "id": "n27",
+      "summary": "Cobalt turtle clinic rehabilitates injured sea turtles."
+    },
+    {
+      "id": "n28",
+      "summary": "Zephyr weather mast measures local wind and rainfall."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n11",
+      "summary": "Birch research vessel transmits observations to Willow research vessel."
+    },
+    {
+      "source": "n1",
+      "target": "n16",
+      "summary": "Birch research vessel collects samples for Vale mapping lab."
+    },
+    {
+      "source": "n2",
+      "target": "n10",
+      "summary": "Xenia reef station calibrates instruments at North coastal observatory."
+    },
+    {
+      "source": "n3",
+      "target": "n20",
+      "summary": "Solace sensor buoy shares survey routes with Amber coastal observatory."
+    },
+    {
+      "source": "n4",
+      "target": "n26",
+      "summary": "Umber dive team archives material from Elm mapping lab."
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "summary": "Quartz sample archive provides forecasts to Birch research vessel."
+    },
+    {
+      "source": "n6",
+      "target": "n13",
+      "summary": "Yarrow mapping lab compares findings with Harbor sensor buoy."
+    },
+    {
+      "source": "n7",
+      "target": "n8",
+      "summary": "Lumen turtle clinic coordinates fieldwork with Flint weather mast."
+    },
+    {
+      "source": "n7",
+      "target": "n10",
+      "summary": "Lumen turtle clinic transmits observations to North coastal observatory."
+    },
+    {
+      "source": "n7",
+      "target": "n28",
+      "summary": "Lumen turtle clinic collects samples for Zephyr weather mast."
+    },
+    {
+      "source": "n8",
+      "target": "n27",
+      "summary": "Flint weather mast calibrates instruments at Cobalt turtle clinic."
+    },
+    {
+      "source": "n9",
+      "target": "n10",
+      "summary": "Indigo acoustics unit shares survey routes with North coastal observatory."
+    },
+    {
+      "source": "n9",
+      "target": "n25",
+      "summary": "Indigo acoustics unit archives material from Cedar sample archive."
+    },
+    {
+      "source": "n10",
+      "target": "n22",
+      "summary": "North coastal observatory provides forecasts to Juniper reef station."
+    },
+    {
+      "source": "n11",
+      "target": "n10",
+      "summary": "Willow research vessel compares findings with North coastal observatory."
+    },
+    {
+      "source": "n11",
+      "target": "n12",
+      "summary": "Willow research vessel coordinates fieldwork with Pine reef station."
+    },
+    {
+      "source": "n12",
+      "target": "n5",
+      "summary": "Pine reef station transmits observations to Quartz sample archive."
+    },
+    {
+      "source": "n12",
+      "target": "n8",
+      "summary": "Pine reef station collects samples for Flint weather mast."
+    },
+    {
+      "source": "n13",
+      "target": "n14",
+      "summary": "Harbor sensor buoy calibrates instruments at Grove dive team."
+    },
+    {
+      "source": "n13",
+      "target": "n19",
+      "summary": "Harbor sensor buoy shares survey routes with Drift acoustics unit."
+    },
+    {
+      "source": "n14",
+      "target": "n2",
+      "summary": "Grove dive team archives material from Xenia reef station."
+    },
+    {
+      "source": "n15",
+      "target": "n7",
+      "summary": "Bracken sample archive provides forecasts to Lumen turtle clinic."
+    },
+    {
+      "source": "n15",
+      "target": "n11",
+      "summary": "Bracken sample archive compares findings with Willow research vessel."
+    },
+    {
+      "source": "n15",
+      "target": "n23",
+      "summary": "Bracken sample archive coordinates fieldwork with Tern sensor buoy."
+    },
+    {
+      "source": "n16",
+      "target": "n14",
+      "summary": "Vale mapping lab transmits observations to Grove dive team."
+    },
+    {
+      "source": "n17",
+      "target": "n24",
+      "summary": "Dune turtle clinic collects samples for Aster dive team."
+    },
+    {
+      "source": "n17",
+      "target": "n26",
+      "summary": "Dune turtle clinic calibrates instruments at Elm mapping lab."
+    },
+    {
+      "source": "n18",
+      "target": "n9",
+      "summary": "Orchid weather mast shares survey routes with Indigo acoustics unit."
+    },
+    {
+      "source": "n19",
+      "target": "n3",
+      "summary": "Drift acoustics unit archives material from Solace sensor buoy."
+    },
+    {
+      "source": "n20",
+      "target": "n17",
+      "summary": "Amber coastal observatory provides forecasts to Dune turtle clinic."
+    },
+    {
+      "source": "n20",
+      "target": "n22",
+      "summary": "Amber coastal observatory compares findings with Juniper reef station."
+    },
+    {
+      "source": "n21",
+      "target": "n6",
+      "summary": "Kestrel research vessel coordinates fieldwork with Yarrow mapping lab."
+    },
+    {
+      "source": "n22",
+      "target": "n5",
+      "summary": "Juniper reef station transmits observations to Quartz sample archive."
+    },
+    {
+      "source": "n23",
+      "target": "n1",
+      "summary": "Tern sensor buoy collects samples for Birch research vessel."
+    },
+    {
+      "source": "n23",
+      "target": "n18",
+      "summary": "Tern sensor buoy calibrates instruments at Orchid weather mast."
+    },
+    {
+      "source": "n24",
+      "target": "n15",
+      "summary": "Aster dive team shares survey routes with Bracken sample archive."
+    },
+    {
+      "source": "n24",
+      "target": "n21",
+      "summary": "Aster dive team archives material from Kestrel research vessel."
+    },
+    {
+      "source": "n25",
+      "target": "n4",
+      "summary": "Cedar sample archive provides forecasts to Umber dive team."
+    },
+    {
+      "source": "n26",
+      "target": "n16",
+      "summary": "Elm mapping lab compares findings with Vale mapping lab."
+    },
+    {
+      "source": "n27",
+      "target": "n7",
+      "summary": "Cobalt turtle clinic coordinates fieldwork with Lumen turtle clinic."
+    },
+    {
+      "source": "n28",
+      "target": "n4",
+      "summary": "Zephyr weather mast transmits observations to Umber dive team."
+    },
+    {
+      "source": "n28",
+      "target": "n21",
+      "summary": "Zephyr weather mast collects samples for Kestrel research vessel."
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Harbor learning center hosts evening courses for adults."
+    },
+    {
+      "id": "n2",
+      "summary": "Quartz language class teaches practical conversational language."
+    },
+    {
+      "id": "n3",
+      "summary": "Amber childcare room supervises children during class hours."
+    },
+    {
+      "id": "n4",
+      "summary": "Vale career desk helps learners plan job searches."
+    },
+    {
+      "id": "n5",
+      "summary": "Lumen computer lab provides access to learning software."
+    },
+    {
+      "id": "n6",
+      "summary": "Bracken library branch lends study materials."
+    },
+    {
+      "id": "n7",
+      "summary": "Solace skills workshop offers hands-on vocational practice."
+    },
+    {
+      "id": "n8",
+      "summary": "Aster exam office administers competency assessments."
+    },
+    {
+      "id": "n9",
+      "summary": "Tern mentor group pairs learners with volunteer guides."
+    },
+    {
+      "id": "n10",
+      "summary": "Elm transit program provides discounted travel to lessons."
+    },
+    {
+      "id": "n11",
+      "summary": "Dune learning center hosts evening courses for adults."
+    },
+    {
+      "id": "n12",
+      "summary": "Grove language class teaches practical conversational language."
+    },
+    {
+      "id": "n13",
+      "summary": "Yarrow childcare room supervises children during class hours."
+    },
+    {
+      "id": "n14",
+      "summary": "Juniper career desk helps learners plan job searches."
+    },
+    {
+      "id": "n15",
+      "summary": "Xenia computer lab provides access to learning software."
+    },
+    {
+      "id": "n16",
+      "summary": "Flint library branch lends study materials."
+    },
+    {
+      "id": "n17",
+      "summary": "Mica skills workshop offers hands-on vocational practice."
+    },
+    {
+      "id": "n18",
+      "summary": "Indigo exam office administers competency assessments."
+    },
+    {
+      "id": "n19",
+      "summary": "Drift mentor group pairs learners with volunteer guides."
+    },
+    {
+      "id": "n20",
+      "summary": "North transit program provides discounted travel to lessons."
+    },
+    {
+      "id": "n21",
+      "summary": "Willow learning center hosts evening courses for adults."
+    },
+    {
+      "id": "n22",
+      "summary": "Kestrel language class teaches practical conversational language."
+    },
+    {
+      "id": "n23",
+      "summary": "Cedar childcare room supervises children during class hours."
+    },
+    {
+      "id": "n24",
+      "summary": "Pine career desk helps learners plan job searches."
+    },
+    {
+      "id": "n25",
+      "summary": "Zephyr computer lab provides access to learning software."
+    },
+    {
+      "id": "n26",
+      "summary": "Orchid library branch lends study materials."
+    },
+    {
+      "id": "n27",
+      "summary": "Birch skills workshop offers hands-on vocational practice."
+    },
+    {
+      "id": "n28",
+      "summary": "Cobalt exam office administers competency assessments."
+    },
+    {
+      "id": "n29",
+      "summary": "Umber mentor group pairs learners with volunteer guides."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n24",
+      "summary": "Harbor learning center refers learners to Pine career desk."
+    },
+    {
+      "source": "n2",
+      "target": "n5",
+      "summary": "Quartz language class shares teaching materials with Lumen computer lab."
+    },
+    {
+      "source": "n2",
+      "target": "n10",
+      "summary": "Quartz language class books sessions in Elm transit program."
+    },
+    {
+      "source": "n2",
+      "target": "n19",
+      "summary": "Quartz language class arranges support through Drift mentor group."
+    },
+    {
+      "source": "n3",
+      "target": "n8",
+      "summary": "Amber childcare room prepares candidates for Aster exam office."
+    },
+    {
+      "source": "n4",
+      "target": "n15",
+      "summary": "Vale career desk recruits mentors from Xenia computer lab."
+    },
+    {
+      "source": "n4",
+      "target": "n25",
+      "summary": "Vale career desk provides passes to Zephyr computer lab."
+    },
+    {
+      "source": "n5",
+      "target": "n23",
+      "summary": "Lumen computer lab hosts workshops with Cedar childcare room."
+    },
+    {
+      "source": "n6",
+      "target": "n17",
+      "summary": "Bracken library branch refers learners to Mica skills workshop."
+    },
+    {
+      "source": "n7",
+      "target": "n13",
+      "summary": "Solace skills workshop shares teaching materials with Yarrow childcare room."
+    },
+    {
+      "source": "n8",
+      "target": "n20",
+      "summary": "Aster exam office books sessions in North transit program."
+    },
+    {
+      "source": "n9",
+      "target": "n22",
+      "summary": "Tern mentor group arranges support through Kestrel language class."
+    },
+    {
+      "source": "n10",
+      "target": "n9",
+      "summary": "Elm transit program prepares candidates for Tern mentor group."
+    },
+    {
+      "source": "n11",
+      "target": "n12",
+      "summary": "Dune learning center recruits mentors from Grove language class."
+    },
+    {
+      "source": "n12",
+      "target": "n6",
+      "summary": "Grove language class provides passes to Bracken library branch."
+    },
+    {
+      "source": "n12",
+      "target": "n19",
+      "summary": "Grove language class hosts workshops with Drift mentor group."
+    },
+    {
+      "source": "n13",
+      "target": "n15",
+      "summary": "Yarrow childcare room refers learners to Xenia computer lab."
+    },
+    {
+      "source": "n13",
+      "target": "n18",
+      "summary": "Yarrow childcare room shares teaching materials with Indigo exam office."
+    },
+    {
+      "source": "n14",
+      "target": "n29",
+      "summary": "Juniper career desk books sessions in Umber mentor group."
+    },
+    {
+      "source": "n15",
+      "target": "n7",
+      "summary": "Xenia computer lab arranges support through Solace skills workshop."
+    },
+    {
+      "source": "n15",
+      "target": "n9",
+      "summary": "Xenia computer lab prepares candidates for Tern mentor group."
+    },
+    {
+      "source": "n15",
+      "target": "n27",
+      "summary": "Xenia computer lab recruits mentors from Birch skills workshop."
+    },
+    {
+      "source": "n16",
+      "target": "n1",
+      "summary": "Flint library branch provides passes to Harbor learning center."
+    },
+    {
+      "source": "n17",
+      "target": "n4",
+      "summary": "Mica skills workshop hosts workshops with Vale career desk."
+    },
+    {
+      "source": "n17",
+      "target": "n9",
+      "summary": "Mica skills workshop refers learners to Tern mentor group."
+    },
+    {
+      "source": "n17",
+      "target": "n29",
+      "summary": "Mica skills workshop shares teaching materials with Umber mentor group."
+    },
+    {
+      "source": "n18",
+      "target": "n27",
+      "summary": "Indigo exam office books sessions in Birch skills workshop."
+    },
+    {
+      "source": "n19",
+      "target": "n11",
+      "summary": "Drift mentor group arranges support through Dune learning center."
+    },
+    {
+      "source": "n20",
+      "target": "n28",
+      "summary": "North transit program prepares candidates for Cobalt exam office."
+    },
+    {
+      "source": "n21",
+      "target": "n16",
+      "summary": "Willow learning center recruits mentors from Flint library branch."
+    },
+    {
+      "source": "n21",
+      "target": "n23",
+      "summary": "Willow learning center provides passes to Cedar childcare room."
+    },
+    {
+      "source": "n22",
+      "target": "n2",
+      "summary": "Kestrel language class hosts workshops with Quartz language class."
+    },
+    {
+      "source": "n22",
+      "target": "n4",
+      "summary": "Kestrel language class refers learners to Vale career desk."
+    },
+    {
+      "source": "n23",
+      "target": "n19",
+      "summary": "Cedar childcare room shares teaching materials with Drift mentor group."
+    },
+    {
+      "source": "n23",
+      "target": "n21",
+      "summary": "Cedar childcare room books sessions in Willow learning center."
+    },
+    {
+      "source": "n24",
+      "target": "n14",
+      "summary": "Pine career desk arranges support through Juniper career desk."
+    },
+    {
+      "source": "n25",
+      "target": "n12",
+      "summary": "Zephyr computer lab prepares candidates for Grove language class."
+    },
+    {
+      "source": "n25",
+      "target": "n26",
+      "summary": "Zephyr computer lab recruits mentors from Orchid library branch."
+    },
+    {
+      "source": "n26",
+      "target": "n3",
+      "summary": "Orchid library branch provides passes to Amber childcare room."
+    },
+    {
+      "source": "n27",
+      "target": "n25",
+      "summary": "Birch skills workshop hosts workshops with Zephyr computer lab."
+    },
+    {
+      "source": "n28",
+      "target": "n5",
+      "summary": "Cobalt exam office refers learners to Lumen computer lab."
+    },
+    {
+      "source": "n28",
+      "target": "n17",
+      "summary": "Cobalt exam office shares teaching materials with Mica skills workshop."
+    },
+    {
+      "source": "n29",
+      "target": "n10",
+      "summary": "Umber mentor group books sessions in Elm transit program."
+    }
+  ]
+}

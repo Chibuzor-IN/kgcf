@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Orchid warning center issues alerts based on weather and river data."
+    },
+    {
+      "id": "n2",
+      "summary": "Pine rescue boat evacuates people from flooded streets."
+    },
+    {
+      "id": "n3",
+      "summary": "Flint shelter team runs temporary accommodation."
+    },
+    {
+      "id": "n4",
+      "summary": "Harbor supply depot stores food, water, and bedding."
+    },
+    {
+      "id": "n5",
+      "summary": "Xenia road unit closes unsafe routes and posts detours."
+    },
+    {
+      "id": "n6",
+      "summary": "Zephyr medical post provides urgent treatment."
+    },
+    {
+      "id": "n7",
+      "summary": "Cedar volunteer network checks on residents needing assistance."
+    },
+    {
+      "id": "n8",
+      "summary": "Mica river gauge measures changing river levels."
+    },
+    {
+      "id": "n9",
+      "summary": "Vale radio station broadcasts verified public instructions."
+    },
+    {
+      "id": "n10",
+      "summary": "Willow recovery office coordinates repairs and household support."
+    },
+    {
+      "id": "n11",
+      "summary": "Grove warning center issues alerts based on weather and river data."
+    },
+    {
+      "id": "n12",
+      "summary": "North rescue boat evacuates people from flooded streets."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n10",
+      "summary": "Orchid warning center sends alerts to Willow recovery office."
+    },
+    {
+      "source": "n1",
+      "target": "n12",
+      "summary": "Orchid warning center requests supplies from North rescue boat."
+    },
+    {
+      "source": "n2",
+      "target": "n11",
+      "summary": "Pine rescue boat transports residents to Grove warning center."
+    },
+    {
+      "source": "n2",
+      "target": "n12",
+      "summary": "Pine rescue boat reports road closures to North rescue boat."
+    },
+    {
+      "source": "n3",
+      "target": "n5",
+      "summary": "Flint shelter team provides river readings to Xenia road unit."
+    },
+    {
+      "source": "n4",
+      "target": "n2",
+      "summary": "Harbor supply depot broadcasts instructions from Pine rescue boat."
+    },
+    {
+      "source": "n5",
+      "target": "n7",
+      "summary": "Xenia road unit refers patients to Cedar volunteer network."
+    },
+    {
+      "source": "n6",
+      "target": "n9",
+      "summary": "Zephyr medical post registers volunteers through Vale radio station."
+    },
+    {
+      "source": "n7",
+      "target": "n12",
+      "summary": "Cedar volunteer network sends alerts to North rescue boat."
+    },
+    {
+      "source": "n8",
+      "target": "n2",
+      "summary": "Mica river gauge requests supplies from Pine rescue boat."
+    },
+    {
+      "source": "n8",
+      "target": "n4",
+      "summary": "Mica river gauge transports residents to Harbor supply depot."
+    },
+    {
+      "source": "n9",
+      "target": "n5",
+      "summary": "Vale radio station reports road closures to Xenia road unit."
+    },
+    {
+      "source": "n9",
+      "target": "n8",
+      "summary": "Vale radio station provides river readings to Mica river gauge."
+    },
+    {
+      "source": "n10",
+      "target": "n4",
+      "summary": "Willow recovery office broadcasts instructions from Harbor supply depot."
+    },
+    {
+      "source": "n10",
+      "target": "n6",
+      "summary": "Willow recovery office refers patients to Zephyr medical post."
+    },
+    {
+      "source": "n10",
+      "target": "n8",
+      "summary": "Willow recovery office registers volunteers through Mica river gauge."
+    },
+    {
+      "source": "n11",
+      "target": "n3",
+      "summary": "Grove warning center sends alerts to Flint shelter team."
+    },
+    {
+      "source": "n12",
+      "target": "n1",
+      "summary": "North rescue boat requests supplies from Orchid warning center."
+    }
+  ]
+}

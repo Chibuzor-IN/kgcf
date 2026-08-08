@@ -1,0 +1,42 @@
+from base import model, tokenizer
+from data import dataset
+
+from peft import PeftModel, LoraConfig, TaskType, get_peft_model
+from trl import SFTConfig, SFTTrainer
+
+lora_config = LoraConfig(
+    task_type=TaskType.CAUSAL_LM,
+    r=16,
+    lora_alpha=32,
+    lora_dropout=0.05,
+    target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]
+)
+
+peft_model = get_peft_model(model, lora_config)
+
+training_args = SFTConfig(
+    output_dir="outputs/test",
+    num_train_epochs=1,
+    per_device_train_batch_size=2,
+    learning_rate=2e-4,
+    logging_steps=1,
+    save_strategy="no",
+    bf16=True,
+    max_length=512,
+    report_to="none",
+    assistant_only_loss=True
+)
+
+trainer = SFTTrainer(
+    model=peft_model,
+    args=training_args,
+    train_dataset=dataset,
+    processing_class=tokenizer
+)
+
+checkpoint_model = PeftModel.from_pretrained(model, "outputs/test/adapter")
+
+if __name__ == "__main__":
+    trainer.train()
+    peft_model.save_pretrained("outputs/test/adapter")
+    tokenizer.save_pretrained("outputs/test/adapter")

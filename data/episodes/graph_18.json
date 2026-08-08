@@ -1,0 +1,451 @@
+{
+  "graph_id": "graph_18",
+  "episodes": [
+    {
+      "id": "episode_001",
+      "query": "What does the entity that Willow print shop submits review copies to do?",
+      "start_node": "n3",
+      "steps": [
+        {
+          "current_node": "n3",
+          "still_needed": "What does the entity that Willow print shop submits review copies to do?",
+          "reasoning": "The outgoing relationship 'Willow print shop submits review copies to Orchid editorial desk.' directly identifies n1 as Orchid editorial desk, making it the strongest lead.",
+          "scores": {
+            "n1": 0.86,
+            "n10": 0.093333,
+            "n11": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Orchid editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The role or activity of Orchid editorial desk.",
+          "reasoning": "n1 is Orchid editorial desk. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [
+            "n1"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_002",
+      "query": "What role does the entity that Orchid editorial desk edits manuscripts from play?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "What role does the entity that Orchid editorial desk edits manuscripts from play?",
+          "reasoning": "The outgoing relationship 'Orchid editorial desk edits manuscripts from Pine author group.' directly identifies n2 as Pine author group, making it the strongest lead.",
+          "scores": {
+            "n2": 0.86,
+            "n3": 0.14
+          },
+          "emit": [
+            "n1"
+          ],
+          "next_still_needed": "The role or activity of Pine author group.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The role or activity of Pine author group.",
+          "reasoning": "n2 is Pine author group. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [
+            "n2"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_003",
+      "query": "How is the entity that Pine author group commissions artwork from described?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "How is the entity that Pine author group commissions artwork from described?",
+          "reasoning": "The outgoing relationship 'Pine author group commissions artwork from Cedar review journal.' directly identifies n6 as Cedar review journal, making it the strongest lead.",
+          "scores": {
+            "n1": 0.14,
+            "n6": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Cedar review journal.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The role or activity of Cedar review journal.",
+          "reasoning": "n6 is Cedar review journal. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [
+            "n2",
+            "n6"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_004",
+      "query": "How is Solace bookstore described?",
+      "start_node": "n9",
+      "steps": [
+        {
+          "current_node": "n9",
+          "still_needed": "How is Solace bookstore described?",
+          "reasoning": "The outgoing relationship 'Dune reading series submits review copies to Solace bookstore.' directly identifies n4 as Solace bookstore, making it the strongest lead.",
+          "scores": {
+            "n4": 0.86,
+            "n8": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Solace bookstore.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The role or activity of Solace bookstore.",
+          "reasoning": "n4 is Solace bookstore. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [
+            "n4"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_005",
+      "query": "What is the function of Dune reading series?",
+      "start_node": "n6",
+      "steps": [
+        {
+          "current_node": "n6",
+          "still_needed": "What is the function of Dune reading series?",
+          "reasoning": "The outgoing relationship 'Cedar review journal sends print files to Dune reading series.' directly identifies n9 as Dune reading series, making it the strongest lead.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [
+            "n6"
+          ],
+          "next_still_needed": "The role or activity of Dune reading series.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The role or activity of Dune reading series.",
+          "reasoning": "n9 is Dune reading series. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n4": 0.8,
+            "n8": 0.2
+          },
+          "emit": [
+            "n9"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_006",
+      "query": "What does the graph say about Bracken rights office?",
+      "start_node": "n8",
+      "steps": [
+        {
+          "current_node": "n8",
+          "still_needed": "What does the graph say about Bracken rights office?",
+          "reasoning": "The outgoing relationship 'Umber distribution van commissions artwork from Bracken rights office.' directly identifies n7 as Bracken rights office, making it the strongest lead.",
+          "scores": {
+            "n7": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Bracken rights office.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The role or activity of Bracken rights office.",
+          "reasoning": "n7 is Bracken rights office. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [
+            "n8",
+            "n7"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_007",
+      "query": "What is Reed design studio's role?",
+      "start_node": "n10",
+      "steps": [
+        {
+          "current_node": "n10",
+          "still_needed": "What is Reed design studio's role?",
+          "reasoning": "The outgoing relationship 'Drift digital archive hosts readings for Reed design studio.' directly identifies n5 as Reed design studio, making it the strongest lead.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Reed design studio.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Reed design studio.",
+          "reasoning": "n5 is Reed design studio. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_008",
+      "query": "Within this network, how is the entity that Pine author group commissions artwork from described?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, how is the entity that Pine author group commissions artwork from described?",
+          "reasoning": "The query refers to Pine author group. The outgoing relationship 'Orchid editorial desk edits manuscripts from Pine author group.' directly identifies n2, making it the strongest lead.",
+          "scores": {
+            "n2": 0.86,
+            "n3": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
+          "reasoning": "The outgoing relationship 'Pine author group commissions artwork from Cedar review journal.' directly identifies n6 as Cedar review journal, making it the strongest lead.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [
+            "n2"
+          ],
+          "next_still_needed": "The role or activity of Cedar review journal.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The role or activity of Cedar review journal.",
+          "reasoning": "n6 is Cedar review journal. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [
+            "n6"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_009",
+      "query": "Within this network, what is the function of the entity that Willow print shop negotiates agreements with?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, what is the function of the entity that Willow print shop negotiates agreements with?",
+          "reasoning": "The query refers to Willow print shop. The outgoing relationship 'Orchid editorial desk sends print files to Willow print shop.' directly identifies n3, making it the strongest lead.",
+          "scores": {
+            "n2": 0.14,
+            "n3": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
+          "reasoning": "The outgoing relationship 'Willow print shop negotiates agreements with Drift digital archive.' directly identifies n10 as Drift digital archive, making it the strongest lead.",
+          "scores": {
+            "n10": 0.86,
+            "n11": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Drift digital archive.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The role or activity of Drift digital archive.",
+          "reasoning": "n10 is Drift digital archive. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [
+            "n1",
+            "n3",
+            "n10"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_010",
+      "query": "When was Harbor editorial desk founded?",
+      "start_node": "n11",
+      "steps": [
+        {
+          "current_node": "n11",
+          "still_needed": "When was Harbor editorial desk founded?",
+          "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n10": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n5": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n7": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n1": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {
+            "n3": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The founding date of Harbor editorial desk.",
+          "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The founding date of Harbor editorial desk.",
+          "stop": false
+        }
+      ]
+    }
+  ]
+}

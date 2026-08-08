@@ -1,0 +1,199 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Willow speaker council sets priorities for documenting a local language."
+    },
+    {
+      "id": "n2",
+      "summary": "Mica field linguist records speech with informed consent."
+    },
+    {
+      "id": "n3",
+      "summary": "Birch audio archive preserves annotated recordings."
+    },
+    {
+      "id": "n4",
+      "summary": "Solace school group develops materials for young learners."
+    },
+    {
+      "id": "n5",
+      "summary": "Quartz dictionary team compiles words and example sentences."
+    },
+    {
+      "id": "n6",
+      "summary": "Juniper radio program broadcasts conversations in the language."
+    },
+    {
+      "id": "n7",
+      "summary": "Aster story circle shares narratives and oral histories."
+    },
+    {
+      "id": "n8",
+      "summary": "Elm software lab builds tools for typing uncommon characters."
+    },
+    {
+      "id": "n9",
+      "summary": "Lumen ethics board reviews access and consent practices."
+    },
+    {
+      "id": "n10",
+      "summary": "North translation desk translates public information."
+    },
+    {
+      "id": "n11",
+      "summary": "Indigo speaker council sets priorities for documenting a local language."
+    },
+    {
+      "id": "n12",
+      "summary": "Reed field linguist records speech with informed consent."
+    },
+    {
+      "id": "n13",
+      "summary": "Cobalt audio archive preserves annotated recordings."
+    },
+    {
+      "id": "n14",
+      "summary": "Pine school group develops materials for young learners."
+    },
+    {
+      "id": "n15",
+      "summary": "Drift dictionary team compiles words and example sentences."
+    },
+    {
+      "id": "n16",
+      "summary": "Amber radio program broadcasts conversations in the language."
+    },
+    {
+      "id": "n17",
+      "summary": "Dune story circle shares narratives and oral histories."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n17",
+      "summary": "Willow speaker council approves recording work by Dune story circle."
+    },
+    {
+      "source": "n2",
+      "target": "n5",
+      "summary": "Mica field linguist deposits recordings in Quartz dictionary team."
+    },
+    {
+      "source": "n2",
+      "target": "n10",
+      "summary": "Mica field linguist develops lessons with North translation desk."
+    },
+    {
+      "source": "n3",
+      "target": "n11",
+      "summary": "Birch audio archive requests translations from Indigo speaker council."
+    },
+    {
+      "source": "n4",
+      "target": "n12",
+      "summary": "Solace school group broadcasts stories from Reed field linguist."
+    },
+    {
+      "source": "n4",
+      "target": "n14",
+      "summary": "Solace school group provides software to Pine school group."
+    },
+    {
+      "source": "n5",
+      "target": "n2",
+      "summary": "Quartz dictionary team reviews access rules for Mica field linguist."
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "summary": "Juniper radio program contributes entries to Willow speaker council."
+    },
+    {
+      "source": "n6",
+      "target": "n16",
+      "summary": "Juniper radio program approves recording work by Amber radio program."
+    },
+    {
+      "source": "n7",
+      "target": "n6",
+      "summary": "Aster story circle deposits recordings in Juniper radio program."
+    },
+    {
+      "source": "n8",
+      "target": "n13",
+      "summary": "Elm software lab develops lessons with Cobalt audio archive."
+    },
+    {
+      "source": "n9",
+      "target": "n3",
+      "summary": "Lumen ethics board requests translations from Birch audio archive."
+    },
+    {
+      "source": "n10",
+      "target": "n3",
+      "summary": "North translation desk broadcasts stories from Birch audio archive."
+    },
+    {
+      "source": "n10",
+      "target": "n16",
+      "summary": "North translation desk provides software to Amber radio program."
+    },
+    {
+      "source": "n11",
+      "target": "n7",
+      "summary": "Indigo speaker council reviews access rules for Aster story circle."
+    },
+    {
+      "source": "n12",
+      "target": "n2",
+      "summary": "Reed field linguist contributes entries to Mica field linguist."
+    },
+    {
+      "source": "n12",
+      "target": "n5",
+      "summary": "Reed field linguist approves recording work by Quartz dictionary team."
+    },
+    {
+      "source": "n13",
+      "target": "n14",
+      "summary": "Cobalt audio archive deposits recordings in Pine school group."
+    },
+    {
+      "source": "n14",
+      "target": "n4",
+      "summary": "Pine school group develops lessons with Solace school group."
+    },
+    {
+      "source": "n14",
+      "target": "n13",
+      "summary": "Pine school group requests translations from Cobalt audio archive."
+    },
+    {
+      "source": "n14",
+      "target": "n17",
+      "summary": "Pine school group broadcasts stories from Dune story circle."
+    },
+    {
+      "source": "n15",
+      "target": "n8",
+      "summary": "Drift dictionary team provides software to Elm software lab."
+    },
+    {
+      "source": "n16",
+      "target": "n7",
+      "summary": "Amber radio program reviews access rules for Aster story circle."
+    },
+    {
+      "source": "n16",
+      "target": "n9",
+      "summary": "Amber radio program contributes entries to Lumen ethics board."
+    },
+    {
+      "source": "n17",
+      "target": "n15",
+      "summary": "Dune story circle approves recording work by Drift dictionary team."
+    }
+  ]
+}

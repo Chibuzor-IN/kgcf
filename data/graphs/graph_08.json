@@ -1,0 +1,236 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Juniper river council coordinates restoration across the watershed."
+    },
+    {
+      "id": "n2",
+      "summary": "Vale wetland site filters runoff near a tributary."
+    },
+    {
+      "id": "n3",
+      "summary": "Cedar tree nursery raises native streamside plants."
+    },
+    {
+      "id": "n4",
+      "summary": "Indigo water laboratory tests water for nutrients and sediment."
+    },
+    {
+      "id": "n5",
+      "summary": "Drift farm group adopts soil conservation practices."
+    },
+    {
+      "id": "n6",
+      "summary": "Grove fish passage helps migrating fish cross a barrier."
+    },
+    {
+      "id": "n7",
+      "summary": "Aster volunteer crew removes litter and invasive plants."
+    },
+    {
+      "id": "n8",
+      "summary": "Amber rain gauge records rainfall at short intervals."
+    },
+    {
+      "id": "n9",
+      "summary": "Mica planning office reviews land-use proposals."
+    },
+    {
+      "id": "n10",
+      "summary": "Reed education center teaches residents about river ecology."
+    },
+    {
+      "id": "n11",
+      "summary": "North river council coordinates restoration across the watershed."
+    },
+    {
+      "id": "n12",
+      "summary": "Pine wetland site filters runoff near a tributary."
+    },
+    {
+      "id": "n13",
+      "summary": "Kestrel tree nursery raises native streamside plants."
+    },
+    {
+      "id": "n14",
+      "summary": "Xenia water laboratory tests water for nutrients and sediment."
+    },
+    {
+      "id": "n15",
+      "summary": "Solace farm group adopts soil conservation practices."
+    },
+    {
+      "id": "n16",
+      "summary": "Orchid fish passage helps migrating fish cross a barrier."
+    },
+    {
+      "id": "n17",
+      "summary": "Zephyr volunteer crew removes litter and invasive plants."
+    },
+    {
+      "id": "n18",
+      "summary": "Umber rain gauge records rainfall at short intervals."
+    },
+    {
+      "id": "n19",
+      "summary": "Yarrow planning office reviews land-use proposals."
+    },
+    {
+      "id": "n20",
+      "summary": "Birch education center teaches residents about river ecology."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n16",
+      "summary": "Juniper river council provides monitoring data to Orchid fish passage."
+    },
+    {
+      "source": "n2",
+      "target": "n1",
+      "summary": "Vale wetland site supplies native plants to Juniper river council."
+    },
+    {
+      "source": "n2",
+      "target": "n4",
+      "summary": "Vale wetland site organizes workdays with Indigo water laboratory."
+    },
+    {
+      "source": "n2",
+      "target": "n12",
+      "summary": "Vale wetland site requests water tests from Pine wetland site."
+    },
+    {
+      "source": "n3",
+      "target": "n17",
+      "summary": "Cedar tree nursery reports habitat changes to Zephyr volunteer crew."
+    },
+    {
+      "source": "n3",
+      "target": "n19",
+      "summary": "Cedar tree nursery consults on designs for Yarrow planning office."
+    },
+    {
+      "source": "n4",
+      "target": "n3",
+      "summary": "Indigo water laboratory shares rainfall records with Cedar tree nursery."
+    },
+    {
+      "source": "n4",
+      "target": "n18",
+      "summary": "Indigo water laboratory hosts training for Umber rain gauge."
+    },
+    {
+      "source": "n5",
+      "target": "n15",
+      "summary": "Drift farm group provides monitoring data to Solace farm group."
+    },
+    {
+      "source": "n6",
+      "target": "n20",
+      "summary": "Grove fish passage supplies native plants to Birch education center."
+    },
+    {
+      "source": "n7",
+      "target": "n6",
+      "summary": "Aster volunteer crew organizes workdays with Grove fish passage."
+    },
+    {
+      "source": "n7",
+      "target": "n12",
+      "summary": "Aster volunteer crew requests water tests from Pine wetland site."
+    },
+    {
+      "source": "n7",
+      "target": "n20",
+      "summary": "Aster volunteer crew reports habitat changes to Birch education center."
+    },
+    {
+      "source": "n8",
+      "target": "n3",
+      "summary": "Amber rain gauge consults on designs for Cedar tree nursery."
+    },
+    {
+      "source": "n9",
+      "target": "n1",
+      "summary": "Mica planning office shares rainfall records with Juniper river council."
+    },
+    {
+      "source": "n9",
+      "target": "n4",
+      "summary": "Mica planning office hosts training for Indigo water laboratory."
+    },
+    {
+      "source": "n10",
+      "target": "n14",
+      "summary": "Reed education center provides monitoring data to Xenia water laboratory."
+    },
+    {
+      "source": "n11",
+      "target": "n13",
+      "summary": "North river council supplies native plants to Kestrel tree nursery."
+    },
+    {
+      "source": "n12",
+      "target": "n6",
+      "summary": "Pine wetland site organizes workdays with Grove fish passage."
+    },
+    {
+      "source": "n12",
+      "target": "n9",
+      "summary": "Pine wetland site requests water tests from Mica planning office."
+    },
+    {
+      "source": "n13",
+      "target": "n8",
+      "summary": "Kestrel tree nursery reports habitat changes to Amber rain gauge."
+    },
+    {
+      "source": "n14",
+      "target": "n5",
+      "summary": "Xenia water laboratory consults on designs for Drift farm group."
+    },
+    {
+      "source": "n14",
+      "target": "n8",
+      "summary": "Xenia water laboratory shares rainfall records with Amber rain gauge."
+    },
+    {
+      "source": "n15",
+      "target": "n2",
+      "summary": "Solace farm group hosts training for Vale wetland site."
+    },
+    {
+      "source": "n16",
+      "target": "n7",
+      "summary": "Orchid fish passage provides monitoring data to Aster volunteer crew."
+    },
+    {
+      "source": "n17",
+      "target": "n9",
+      "summary": "Zephyr volunteer crew supplies native plants to Mica planning office."
+    },
+    {
+      "source": "n18",
+      "target": "n11",
+      "summary": "Umber rain gauge organizes workdays with North river council."
+    },
+    {
+      "source": "n19",
+      "target": "n4",
+      "summary": "Yarrow planning office requests water tests from Indigo water laboratory."
+    },
+    {
+      "source": "n19",
+      "target": "n17",
+      "summary": "Yarrow planning office reports habitat changes to Zephyr volunteer crew."
+    },
+    {
+      "source": "n20",
+      "target": "n10",
+      "summary": "Birch education center consults on designs for Reed education center."
+    }
+  ]
+}

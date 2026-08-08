@@ -1,0 +1,305 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Quartz mobile clinic offers basic care in remote districts."
+    },
+    {
+      "id": "n2",
+      "summary": "Elm pharmacy desk dispenses prescribed medicine."
+    },
+    {
+      "id": "n3",
+      "summary": "Orchid nutrition group teaches practical meal planning."
+    },
+    {
+      "id": "n4",
+      "summary": "Zephyr diagnostic lab processes routine medical tests."
+    },
+    {
+      "id": "n5",
+      "summary": "Lumen care hotline routes callers to appropriate services."
+    },
+    {
+      "id": "n6",
+      "summary": "Kestrel midwife network supports prenatal and postnatal care."
+    },
+    {
+      "id": "n7",
+      "summary": "Willow school clinic provides first aid to students."
+    },
+    {
+      "id": "n8",
+      "summary": "North records office maintains consent-based patient files."
+    },
+    {
+      "id": "n9",
+      "summary": "Cobalt vaccination team runs scheduled immunization sessions."
+    },
+    {
+      "id": "n10",
+      "summary": "Vale transport service takes patients to referral appointments."
+    },
+    {
+      "id": "n11",
+      "summary": "Juniper mobile clinic offers basic care in remote districts."
+    },
+    {
+      "id": "n12",
+      "summary": "Dune pharmacy desk dispenses prescribed medicine."
+    },
+    {
+      "id": "n13",
+      "summary": "Tern nutrition group teaches practical meal planning."
+    },
+    {
+      "id": "n14",
+      "summary": "Flint diagnostic lab processes routine medical tests."
+    },
+    {
+      "id": "n15",
+      "summary": "Mica care hotline routes callers to appropriate services."
+    },
+    {
+      "id": "n16",
+      "summary": "Bracken midwife network supports prenatal and postnatal care."
+    },
+    {
+      "id": "n17",
+      "summary": "Grove school clinic provides first aid to students."
+    },
+    {
+      "id": "n18",
+      "summary": "Drift records office maintains consent-based patient files."
+    },
+    {
+      "id": "n19",
+      "summary": "Solace vaccination team runs scheduled immunization sessions."
+    },
+    {
+      "id": "n20",
+      "summary": "Cedar transport service takes patients to referral appointments."
+    },
+    {
+      "id": "n21",
+      "summary": "Umber mobile clinic offers basic care in remote districts."
+    },
+    {
+      "id": "n22",
+      "summary": "Amber pharmacy desk dispenses prescribed medicine."
+    },
+    {
+      "id": "n23",
+      "summary": "Birch nutrition group teaches practical meal planning."
+    },
+    {
+      "id": "n24",
+      "summary": "Yarrow diagnostic lab processes routine medical tests."
+    },
+    {
+      "id": "n25",
+      "summary": "Aster care hotline routes callers to appropriate services."
+    },
+    {
+      "id": "n26",
+      "summary": "Harbor midwife network supports prenatal and postnatal care."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n4",
+      "summary": "Quartz mobile clinic refers patients to Zephyr diagnostic lab."
+    },
+    {
+      "source": "n1",
+      "target": "n19",
+      "summary": "Quartz mobile clinic sends test samples to Solace vaccination team."
+    },
+    {
+      "source": "n2",
+      "target": "n13",
+      "summary": "Elm pharmacy desk receives supplies from Tern nutrition group."
+    },
+    {
+      "source": "n3",
+      "target": "n15",
+      "summary": "Orchid nutrition group shares approved records with Mica care hotline."
+    },
+    {
+      "source": "n4",
+      "target": "n24",
+      "summary": "Zephyr diagnostic lab organizes outreach with Yarrow diagnostic lab."
+    },
+    {
+      "source": "n5",
+      "target": "n7",
+      "summary": "Lumen care hotline books transport through Willow school clinic."
+    },
+    {
+      "source": "n6",
+      "target": "n11",
+      "summary": "Kestrel midwife network provides training to Juniper mobile clinic."
+    },
+    {
+      "source": "n6",
+      "target": "n20",
+      "summary": "Kestrel midwife network reports service totals to Cedar transport service."
+    },
+    {
+      "source": "n7",
+      "target": "n14",
+      "summary": "Willow school clinic refers patients to Flint diagnostic lab."
+    },
+    {
+      "source": "n8",
+      "target": "n21",
+      "summary": "North records office sends test samples to Umber mobile clinic."
+    },
+    {
+      "source": "n8",
+      "target": "n26",
+      "summary": "North records office receives supplies from Harbor midwife network."
+    },
+    {
+      "source": "n9",
+      "target": "n14",
+      "summary": "Cobalt vaccination team shares approved records with Flint diagnostic lab."
+    },
+    {
+      "source": "n9",
+      "target": "n18",
+      "summary": "Cobalt vaccination team organizes outreach with Drift records office."
+    },
+    {
+      "source": "n10",
+      "target": "n22",
+      "summary": "Vale transport service books transport through Amber pharmacy desk."
+    },
+    {
+      "source": "n10",
+      "target": "n25",
+      "summary": "Vale transport service provides training to Aster care hotline."
+    },
+    {
+      "source": "n11",
+      "target": "n9",
+      "summary": "Juniper mobile clinic reports service totals to Cobalt vaccination team."
+    },
+    {
+      "source": "n12",
+      "target": "n2",
+      "summary": "Dune pharmacy desk refers patients to Elm pharmacy desk."
+    },
+    {
+      "source": "n12",
+      "target": "n17",
+      "summary": "Dune pharmacy desk sends test samples to Grove school clinic."
+    },
+    {
+      "source": "n12",
+      "target": "n23",
+      "summary": "Dune pharmacy desk receives supplies from Birch nutrition group."
+    },
+    {
+      "source": "n13",
+      "target": "n4",
+      "summary": "Tern nutrition group shares approved records with Zephyr diagnostic lab."
+    },
+    {
+      "source": "n14",
+      "target": "n2",
+      "summary": "Flint diagnostic lab organizes outreach with Elm pharmacy desk."
+    },
+    {
+      "source": "n14",
+      "target": "n3",
+      "summary": "Flint diagnostic lab books transport through Orchid nutrition group."
+    },
+    {
+      "source": "n14",
+      "target": "n9",
+      "summary": "Flint diagnostic lab provides training to Cobalt vaccination team."
+    },
+    {
+      "source": "n14",
+      "target": "n25",
+      "summary": "Flint diagnostic lab reports service totals to Aster care hotline."
+    },
+    {
+      "source": "n15",
+      "target": "n2",
+      "summary": "Mica care hotline refers patients to Elm pharmacy desk."
+    },
+    {
+      "source": "n16",
+      "target": "n5",
+      "summary": "Bracken midwife network sends test samples to Lumen care hotline."
+    },
+    {
+      "source": "n17",
+      "target": "n6",
+      "summary": "Grove school clinic receives supplies from Kestrel midwife network."
+    },
+    {
+      "source": "n17",
+      "target": "n8",
+      "summary": "Grove school clinic shares approved records with North records office."
+    },
+    {
+      "source": "n18",
+      "target": "n1",
+      "summary": "Drift records office organizes outreach with Quartz mobile clinic."
+    },
+    {
+      "source": "n19",
+      "target": "n26",
+      "summary": "Solace vaccination team books transport through Harbor midwife network."
+    },
+    {
+      "source": "n20",
+      "target": "n3",
+      "summary": "Cedar transport service provides training to Orchid nutrition group."
+    },
+    {
+      "source": "n21",
+      "target": "n12",
+      "summary": "Umber mobile clinic reports service totals to Dune pharmacy desk."
+    },
+    {
+      "source": "n22",
+      "target": "n17",
+      "summary": "Amber pharmacy desk refers patients to Grove school clinic."
+    },
+    {
+      "source": "n23",
+      "target": "n16",
+      "summary": "Birch nutrition group sends test samples to Bracken midwife network."
+    },
+    {
+      "source": "n23",
+      "target": "n24",
+      "summary": "Birch nutrition group receives supplies from Yarrow diagnostic lab."
+    },
+    {
+      "source": "n24",
+      "target": "n11",
+      "summary": "Yarrow diagnostic lab shares approved records with Juniper mobile clinic."
+    },
+    {
+      "source": "n25",
+      "target": "n6",
+      "summary": "Aster care hotline organizes outreach with Kestrel midwife network."
+    },
+    {
+      "source": "n26",
+      "target": "n10",
+      "summary": "Harbor midwife network books transport through Vale transport service."
+    },
+    {
+      "source": "n26",
+      "target": "n21",
+      "summary": "Harbor midwife network provides training to Umber mobile clinic."
+    }
+  ]
+}

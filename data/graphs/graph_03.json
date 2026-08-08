@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Cedar main stage hosts the evening headline performances."
+    },
+    {
+      "id": "n2",
+      "summary": "Birch folk ensemble performs acoustic arrangements."
+    },
+    {
+      "id": "n3",
+      "summary": "Zephyr ticket booth issues entry wristbands."
+    },
+    {
+      "id": "n4",
+      "summary": "North sound crew mixes live performances."
+    },
+    {
+      "id": "n5",
+      "summary": "Grove food court serves meals from local vendors."
+    },
+    {
+      "id": "n6",
+      "summary": "Indigo artist lounge provides performers with a quiet waiting area."
+    },
+    {
+      "id": "n7",
+      "summary": "Elm shuttle service moves visitors between remote parking areas."
+    },
+    {
+      "id": "n8",
+      "summary": "Drift lighting team programs low-energy stage lighting."
+    },
+    {
+      "id": "n9",
+      "summary": "Reed workshop tent runs public music lessons."
+    },
+    {
+      "id": "n10",
+      "summary": "Amber local choir opens the festival with community songs."
+    },
+    {
+      "id": "n11",
+      "summary": "Orchid main stage hosts the evening headline performances."
+    },
+    {
+      "id": "n12",
+      "summary": "Bracken folk ensemble performs acoustic arrangements."
+    },
+    {
+      "id": "n13",
+      "summary": "Solace ticket booth issues entry wristbands."
+    },
+    {
+      "id": "n14",
+      "summary": "Lumen sound crew mixes live performances."
+    },
+    {
+      "id": "n15",
+      "summary": "Cobalt food court serves meals from local vendors."
+    },
+    {
+      "id": "n16",
+      "summary": "Aster artist lounge provides performers with a quiet waiting area."
+    },
+    {
+      "id": "n17",
+      "summary": "Mica shuttle service moves visitors between remote parking areas."
+    },
+    {
+      "id": "n18",
+      "summary": "Flint lighting team programs low-energy stage lighting."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n4",
+      "summary": "Cedar main stage schedules performances with North sound crew."
+    },
+    {
+      "source": "n2",
+      "target": "n11",
+      "summary": "Birch folk ensemble provides equipment to Orchid main stage."
+    },
+    {
+      "source": "n3",
+      "target": "n10",
+      "summary": "Zephyr ticket booth directs visitors toward Amber local choir."
+    },
+    {
+      "source": "n4",
+      "target": "n3",
+      "summary": "North sound crew coordinates changeovers with Zephyr ticket booth."
+    },
+    {
+      "source": "n4",
+      "target": "n5",
+      "summary": "North sound crew serves refreshments to Grove food court."
+    },
+    {
+      "source": "n4",
+      "target": "n14",
+      "summary": "North sound crew transports members of Lumen sound crew."
+    },
+    {
+      "source": "n5",
+      "target": "n1",
+      "summary": "Grove food court runs rehearsals with Cedar main stage."
+    },
+    {
+      "source": "n5",
+      "target": "n16",
+      "summary": "Grove food court shares power access with Aster artist lounge."
+    },
+    {
+      "source": "n6",
+      "target": "n1",
+      "summary": "Indigo artist lounge schedules performances with Cedar main stage."
+    },
+    {
+      "source": "n7",
+      "target": "n12",
+      "summary": "Elm shuttle service provides equipment to Bracken folk ensemble."
+    },
+    {
+      "source": "n8",
+      "target": "n14",
+      "summary": "Drift lighting team directs visitors toward Lumen sound crew."
+    },
+    {
+      "source": "n9",
+      "target": "n13",
+      "summary": "Reed workshop tent coordinates changeovers with Solace ticket booth."
+    },
+    {
+      "source": "n10",
+      "target": "n7",
+      "summary": "Amber local choir serves refreshments to Elm shuttle service."
+    },
+    {
+      "source": "n11",
+      "target": "n13",
+      "summary": "Orchid main stage transports members of Solace ticket booth."
+    },
+    {
+      "source": "n11",
+      "target": "n15",
+      "summary": "Orchid main stage runs rehearsals with Cobalt food court."
+    },
+    {
+      "source": "n12",
+      "target": "n9",
+      "summary": "Bracken folk ensemble shares power access with Reed workshop tent."
+    },
+    {
+      "source": "n12",
+      "target": "n13",
+      "summary": "Bracken folk ensemble schedules performances with Solace ticket booth."
+    },
+    {
+      "source": "n13",
+      "target": "n6",
+      "summary": "Solace ticket booth provides equipment to Indigo artist lounge."
+    },
+    {
+      "source": "n14",
+      "target": "n17",
+      "summary": "Lumen sound crew directs visitors toward Mica shuttle service."
+    },
+    {
+      "source": "n15",
+      "target": "n6",
+      "summary": "Cobalt food court coordinates changeovers with Indigo artist lounge."
+    },
+    {
+      "source": "n15",
+      "target": "n8",
+      "summary": "Cobalt food court serves refreshments to Drift lighting team."
+    },
+    {
+      "source": "n16",
+      "target": "n1",
+      "summary": "Aster artist lounge transports members of Cedar main stage."
+    },
+    {
+      "source": "n16",
+      "target": "n2",
+      "summary": "Aster artist lounge runs rehearsals with Birch folk ensemble."
+    },
+    {
+      "source": "n16",
+      "target": "n7",
+      "summary": "Aster artist lounge shares power access with Elm shuttle service."
+    },
+    {
+      "source": "n16",
+      "target": "n8",
+      "summary": "Aster artist lounge schedules performances with Drift lighting team."
+    },
+    {
+      "source": "n17",
+      "target": "n18",
+      "summary": "Mica shuttle service provides equipment to Flint lighting team."
+    },
+    {
+      "source": "n18",
+      "target": "n3",
+      "summary": "Flint lighting team directs visitors toward Zephyr ticket booth."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "summary": "Juniper ranger post patrols a protected landscape."
+    },
+    {
+      "id": "n2",
+      "summary": "Lumen camera trap records animals moving through a trail."
+    },
+    {
+      "id": "n3",
+      "summary": "Vale land trust negotiates voluntary habitat agreements."
+    },
+    {
+      "id": "n4",
+      "summary": "Birch veterinary unit treats injured wild animals."
+    },
+    {
+      "id": "n5",
+      "summary": "Pine forest patch provides shelter between larger reserves."
+    },
+    {
+      "id": "n6",
+      "summary": "Tern migration bridge allows animals to cross a highway."
+    },
+    {
+      "id": "n7",
+      "summary": "Yarrow tracking team follows tagged animals."
+    },
+    {
+      "id": "n8",
+      "summary": "Willow village council represents residents near the corridor."
+    },
+    {
+      "id": "n9",
+      "summary": "Reed native nursery raises plants used in habitat restoration."
+    },
+    {
+      "id": "n10",
+      "summary": "Drift research cabin houses visiting field researchers."
+    },
+    {
+      "id": "n11",
+      "summary": "Mica ranger post patrols a protected landscape."
+    },
+    {
+      "id": "n12",
+      "summary": "Orchid camera trap records animals moving through a trail."
+    },
+    {
+      "id": "n13",
+      "summary": "Harbor land trust negotiates voluntary habitat agreements."
+    },
+    {
+      "id": "n14",
+      "summary": "Zephyr veterinary unit treats injured wild animals."
+    },
+    {
+      "id": "n15",
+      "summary": "Amber forest patch provides shelter between larger reserves."
+    },
+    {
+      "id": "n16",
+      "summary": "Umber migration bridge allows animals to cross a highway."
+    },
+    {
+      "id": "n17",
+      "summary": "Flint tracking team follows tagged animals."
+    },
+    {
+      "id": "n18",
+      "summary": "Indigo village council represents residents near the corridor."
+    },
+    {
+      "id": "n19",
+      "summary": "Cedar native nursery raises plants used in habitat restoration."
+    },
+    {
+      "id": "n20",
+      "summary": "Quartz research cabin houses visiting field researchers."
+    },
+    {
+      "id": "n21",
+      "summary": "Grove ranger post patrols a protected landscape."
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n4",
+      "summary": "Juniper ranger post sends sightings to Birch veterinary unit."
+    },
+    {
+      "source": "n1",
+      "target": "n9",
+      "summary": "Juniper ranger post requests habitat advice from Reed native nursery."
+    },
+    {
+      "source": "n1",
+      "target": "n17",
+      "summary": "Juniper ranger post supplies plants to Flint tracking team."
+    },
+    {
+      "source": "n2",
+      "target": "n1",
+      "summary": "Lumen camera trap coordinates patrols with Juniper ranger post."
+    },
+    {
+      "source": "n3",
+      "target": "n14",
+      "summary": "Vale land trust refers injured animals to Zephyr veterinary unit."
+    },
+    {
+      "source": "n4",
+      "target": "n11",
+      "summary": "Birch veterinary unit shares movement data with Mica ranger post."
+    },
+    {
+      "source": "n5",
+      "target": "n20",
+      "summary": "Pine forest patch consults residents through Quartz research cabin."
+    },
+    {
+      "source": "n6",
+      "target": "n2",
+      "summary": "Tern migration bridge monitors access near Lumen camera trap."
+    },
+    {
+      "source": "n6",
+      "target": "n18",
+      "summary": "Tern migration bridge sends sightings to Indigo village council."
+    },
+    {
+      "source": "n7",
+      "target": "n15",
+      "summary": "Yarrow tracking team requests habitat advice from Amber forest patch."
+    },
+    {
+      "source": "n7",
+      "target": "n18",
+      "summary": "Yarrow tracking team supplies plants to Indigo village council."
+    },
+    {
+      "source": "n8",
+      "target": "n5",
+      "summary": "Willow village council coordinates patrols with Pine forest patch."
+    },
+    {
+      "source": "n8",
+      "target": "n6",
+      "summary": "Willow village council refers injured animals to Tern migration bridge."
+    },
+    {
+      "source": "n9",
+      "target": "n7",
+      "summary": "Reed native nursery shares movement data with Yarrow tracking team."
+    },
+    {
+      "source": "n10",
+      "target": "n5",
+      "summary": "Drift research cabin consults residents through Pine forest patch."
+    },
+    {
+      "source": "n10",
+      "target": "n21",
+      "summary": "Drift research cabin monitors access near Grove ranger post."
+    },
+    {
+      "source": "n11",
+      "target": "n16",
+      "summary": "Mica ranger post sends sightings to Umber migration bridge."
+    },
+    {
+      "source": "n11",
+      "target": "n21",
+      "summary": "Mica ranger post requests habitat advice from Grove ranger post."
+    },
+    {
+      "source": "n12",
+      "target": "n13",
+      "summary": "Orchid camera trap supplies plants to Harbor land trust."
+    },
+    {
+      "source": "n13",
+      "target": "n10",
+      "summary": "Harbor land trust coordinates patrols with Drift research cabin."
+    },
+    {
+      "source": "n13",
+      "target": "n18",
+      "summary": "Harbor land trust refers injured animals to Indigo village council."
+    },
+    {
+      "source": "n14",
+      "target": "n19",
+      "summary": "Zephyr veterinary unit shares movement data with Cedar native nursery."
+    },
+    {
+      "source": "n15",
+      "target": "n10",
+      "summary": "Amber forest patch consults residents through Drift research cabin."
+    },
+    {
+      "source": "n16",
+      "target": "n17",
+      "summary": "Umber migration bridge monitors access near Flint tracking team."
+    },
+    {
+      "source": "n17",
+      "target": "n8",
+      "summary": "Flint tracking team sends sightings to Willow village council."
+    },
+    {
+      "source": "n18",
+      "target": "n5",
+      "summary": "Indigo village council requests habitat advice from Pine forest patch."
+    },
+    {
+      "source": "n19",
+      "target": "n12",
+      "summary": "Cedar native nursery supplies plants to Orchid camera trap."
+    },
+    {
+      "source": "n19",
+      "target": "n17",
+      "summary": "Cedar native nursery coordinates patrols with Flint tracking team."
+    },
+    {
+      "source": "n20",
+      "target": "n4",
+      "summary": "Quartz research cabin refers injured animals to Birch veterinary unit."
+    },
+    {
+      "source": "n21",
+      "target": "n3",
+      "summary": "Grove ranger post shares movement data with Vale land trust."
+    },
+    {
+      "source": "n21",
+      "target": "n20",
+      "summary": "Grove ranger post consults residents through Quartz research cabin."
+    }
+  ]
+}

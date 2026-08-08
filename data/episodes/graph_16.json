@@ -1,0 +1,518 @@
+{
+  "graph_id": "graph_16",
+  "episodes": [
+    {
+      "id": "episode_001",
+      "query": "What does the entity that Pine school group develops lessons with do?",
+      "start_node": "n14",
+      "steps": [
+        {
+          "current_node": "n14",
+          "still_needed": "What does the entity that Pine school group develops lessons with do?",
+          "reasoning": "The outgoing relationship 'Pine school group develops lessons with Solace school group.' directly identifies n4 as Solace school group, making it the strongest lead.",
+          "scores": {
+            "n4": 0.86,
+            "n13": 0.093333,
+            "n17": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Solace school group.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The role or activity of Solace school group.",
+          "reasoning": "n4 is Solace school group. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [
+            "n4"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_002",
+      "query": "What role does the entity that Mica field linguist deposits recordings in play?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "What role does the entity that Mica field linguist deposits recordings in play?",
+          "reasoning": "The outgoing relationship 'Mica field linguist deposits recordings in Quartz dictionary team.' directly identifies n5 as Quartz dictionary team, making it the strongest lead.",
+          "scores": {
+            "n5": 0.86,
+            "n10": 0.14
+          },
+          "emit": [
+            "n2"
+          ],
+          "next_still_needed": "The role or activity of Quartz dictionary team.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Quartz dictionary team.",
+          "reasoning": "n5 is Quartz dictionary team. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {},
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_003",
+      "query": "How is the entity that Solace school group broadcasts stories from described?",
+      "start_node": "n4",
+      "steps": [
+        {
+          "current_node": "n4",
+          "still_needed": "How is the entity that Solace school group broadcasts stories from described?",
+          "reasoning": "The outgoing relationship 'Solace school group broadcasts stories from Reed field linguist.' directly identifies n12 as Reed field linguist, making it the strongest lead.",
+          "scores": {
+            "n12": 0.86,
+            "n14": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Reed field linguist.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The role or activity of Reed field linguist.",
+          "reasoning": "n12 is Reed field linguist. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n2": 0.8,
+            "n5": 0.2
+          },
+          "emit": [
+            "n4",
+            "n12"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_004",
+      "query": "How is Willow speaker council described?",
+      "start_node": "n6",
+      "steps": [
+        {
+          "current_node": "n6",
+          "still_needed": "How is Willow speaker council described?",
+          "reasoning": "The outgoing relationship 'Juniper radio program contributes entries to Willow speaker council.' directly identifies n1 as Willow speaker council, making it the strongest lead.",
+          "scores": {
+            "n1": 0.86,
+            "n16": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Willow speaker council.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The role or activity of Willow speaker council.",
+          "reasoning": "n1 is Willow speaker council. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n17": 1.0
+          },
+          "emit": [
+            "n1"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_005",
+      "query": "What is the function of Birch audio archive?",
+      "start_node": "n10",
+      "steps": [
+        {
+          "current_node": "n10",
+          "still_needed": "What is the function of Birch audio archive?",
+          "reasoning": "The outgoing relationship 'North translation desk broadcasts stories from Birch audio archive.' directly identifies n3 as Birch audio archive, making it the strongest lead.",
+          "scores": {
+            "n3": 0.86,
+            "n16": 0.14
+          },
+          "emit": [
+            "n10"
+          ],
+          "next_still_needed": "The role or activity of Birch audio archive.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The role or activity of Birch audio archive.",
+          "reasoning": "n3 is Birch audio archive. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [
+            "n3"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_006",
+      "query": "What does the graph say about Mica field linguist?",
+      "start_node": "n12",
+      "steps": [
+        {
+          "current_node": "n12",
+          "still_needed": "What does the graph say about Mica field linguist?",
+          "reasoning": "The outgoing relationship 'Reed field linguist contributes entries to Mica field linguist.' directly identifies n2 as Mica field linguist, making it the strongest lead.",
+          "scores": {
+            "n2": 0.86,
+            "n5": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Mica field linguist.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The role or activity of Mica field linguist.",
+          "reasoning": "n2 is Mica field linguist. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n5": 0.8,
+            "n10": 0.2
+          },
+          "emit": [
+            "n12",
+            "n2"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_007",
+      "query": "What is Aster story circle's role?",
+      "start_node": "n16",
+      "steps": [
+        {
+          "current_node": "n16",
+          "still_needed": "What is Aster story circle's role?",
+          "reasoning": "The outgoing relationship 'Amber radio program reviews access rules for Aster story circle.' directly identifies n7 as Aster story circle, making it the strongest lead.",
+          "scores": {
+            "n7": 0.86,
+            "n9": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Aster story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The role or activity of Aster story circle.",
+          "reasoning": "n7 is Aster story circle. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [
+            "n7"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_008",
+      "query": "Within this network, how is the entity that Dune story circle approves recording work by described?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, how is the entity that Dune story circle approves recording work by described?",
+          "reasoning": "The query refers to Dune story circle. The outgoing relationship 'Willow speaker council approves recording work by Dune story circle.' directly identifies n17, making it the strongest lead.",
+          "scores": {
+            "n17": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Dune story circle approves recording work by.",
+          "stop": false
+        },
+        {
+          "current_node": "n17",
+          "still_needed": "The identity and role of the entity that Dune story circle approves recording work by.",
+          "reasoning": "The outgoing relationship 'Dune story circle approves recording work by Drift dictionary team.' directly identifies n15 as Drift dictionary team, making it the strongest lead.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [
+            "n17"
+          ],
+          "next_still_needed": "The role or activity of Drift dictionary team.",
+          "stop": false
+        },
+        {
+          "current_node": "n15",
+          "still_needed": "The role or activity of Drift dictionary team.",
+          "reasoning": "n15 is Drift dictionary team. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [
+            "n15"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_009",
+      "query": "Within this network, what is the function of the entity that North translation desk broadcasts stories from?",
+      "start_node": "n2",
+      "steps": [
+        {
+          "current_node": "n2",
+          "still_needed": "Within this network, what is the function of the entity that North translation desk broadcasts stories from?",
+          "reasoning": "The query refers to North translation desk. The outgoing relationship 'Mica field linguist develops lessons with North translation desk.' directly identifies n10, making it the strongest lead.",
+          "scores": {
+            "n5": 0.14,
+            "n10": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that North translation desk broadcasts stories from.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The identity and role of the entity that North translation desk broadcasts stories from.",
+          "reasoning": "The outgoing relationship 'North translation desk broadcasts stories from Birch audio archive.' directly identifies n3 as Birch audio archive, making it the strongest lead.",
+          "scores": {
+            "n3": 0.86,
+            "n16": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Birch audio archive.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The role or activity of Birch audio archive.",
+          "reasoning": "n3 is Birch audio archive. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [
+            "n2",
+            "n10",
+            "n3"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_010",
+      "query": "What was Dune story circle's exact operating budget in 2025?",
+      "start_node": "n17",
+      "steps": [
+        {
+          "current_node": "n17",
+          "still_needed": "What was Dune story circle's exact operating budget in 2025?",
+          "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n15",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n13": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n14": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n14",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n2": 0.8,
+            "n5": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n5": 0.8,
+            "n10": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n3": 0.8,
+            "n16": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n7": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n1": 0.8,
+            "n16": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n16",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {
+            "n9": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
+          "stop": false
+        }
+      ]
+    }
+  ]
+}

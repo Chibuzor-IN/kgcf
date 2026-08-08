@@ -1,0 +1,579 @@
+{
+  "graph_id": "graph_15",
+  "episodes": [
+    {
+      "id": "episode_001",
+      "query": "What does the entity that Quartz textile sorter supplies recovered yarn to do?",
+      "start_node": "n3",
+      "steps": [
+        {
+          "current_node": "n3",
+          "still_needed": "What does the entity that Quartz textile sorter supplies recovered yarn to do?",
+          "reasoning": "The outgoing relationship 'Quartz textile sorter supplies recovered yarn to Cedar collection point.' directly identifies n7 as Cedar collection point, making it the strongest lead.",
+          "scores": {
+            "n7": 0.86,
+            "n10": 0.093333,
+            "n11": 0.046667
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Cedar collection point.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The role or activity of Cedar collection point.",
+          "reasoning": "n7 is Cedar collection point. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n5": 0.8,
+            "n17": 0.2
+          },
+          "emit": [
+            "n7"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_002",
+      "query": "What role does the entity that Cobalt resale market supplies recovered yarn to play?",
+      "start_node": "n19",
+      "steps": [
+        {
+          "current_node": "n19",
+          "still_needed": "What role does the entity that Cobalt resale market supplies recovered yarn to play?",
+          "reasoning": "The outgoing relationship 'Cobalt resale market supplies recovered yarn to Birch rental shop.' directly identifies n5 as Birch rental shop, making it the strongest lead.",
+          "scores": {
+            "n5": 0.86,
+            "n11": 0.093333,
+            "n21": 0.046667
+          },
+          "emit": [
+            "n19"
+          ],
+          "next_still_needed": "The role or activity of Birch rental shop.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The role or activity of Birch rental shop.",
+          "reasoning": "n5 is Birch rental shop. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n14": 1.0
+          },
+          "emit": [
+            "n5"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_003",
+      "query": "How is the entity that Amber dye workshop collects returns from described?",
+      "start_node": "n4",
+      "steps": [
+        {
+          "current_node": "n4",
+          "still_needed": "How is the entity that Amber dye workshop collects returns from described?",
+          "reasoning": "The outgoing relationship 'Amber dye workshop collects returns from Lumen traceability desk.' directly identifies n10 as Lumen traceability desk, making it the strongest lead.",
+          "scores": {
+            "n10": 0.86,
+            "n19": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Lumen traceability desk.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The role or activity of Lumen traceability desk.",
+          "reasoning": "n10 is Lumen traceability desk. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [
+            "n4",
+            "n10"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_004",
+      "query": "How is Dune collection point described?",
+      "start_node": "n7",
+      "steps": [
+        {
+          "current_node": "n7",
+          "still_needed": "How is Dune collection point described?",
+          "reasoning": "The outgoing relationship 'Cedar collection point supplies recovered yarn to Dune collection point.' directly identifies n17 as Dune collection point, making it the strongest lead.",
+          "scores": {
+            "n5": 0.14,
+            "n17": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Dune collection point.",
+          "stop": false
+        },
+        {
+          "current_node": "n17",
+          "still_needed": "The role or activity of Dune collection point.",
+          "reasoning": "n17 is Dune collection point. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n5": 0.8,
+            "n21": 0.2
+          },
+          "emit": [
+            "n17"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_005",
+      "query": "What is the function of Umber textile sorter?",
+      "start_node": "n8",
+      "steps": [
+        {
+          "current_node": "n8",
+          "still_needed": "What is the function of Umber textile sorter?",
+          "reasoning": "The outgoing relationship 'Solace tailoring class records processing data from Umber textile sorter.' directly identifies n13 as Umber textile sorter, making it the strongest lead.",
+          "scores": {
+            "n13": 0.86,
+            "n16": 0.14
+          },
+          "emit": [
+            "n8"
+          ],
+          "next_still_needed": "The role or activity of Umber textile sorter.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The role or activity of Umber textile sorter.",
+          "reasoning": "n13 is Umber textile sorter. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n9": 0.8,
+            "n21": 0.2
+          },
+          "emit": [
+            "n13"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_006",
+      "query": "What does the graph say about Reed resale market?",
+      "start_node": "n13",
+      "steps": [
+        {
+          "current_node": "n13",
+          "still_needed": "What does the graph say about Reed resale market?",
+          "reasoning": "The outgoing relationship 'Umber textile sorter supplies recovered yarn to Reed resale market.' directly identifies n9 as Reed resale market, making it the strongest lead.",
+          "scores": {
+            "n9": 0.86,
+            "n21": 0.14
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Reed resale market.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The role or activity of Reed resale market.",
+          "reasoning": "n9 is Reed resale market. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n1": 1.0
+          },
+          "emit": [
+            "n13",
+            "n9"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_007",
+      "query": "What is Pine design studio's role?",
+      "start_node": "n17",
+      "steps": [
+        {
+          "current_node": "n17",
+          "still_needed": "What is Pine design studio's role?",
+          "reasoning": "The outgoing relationship 'Dune collection point sends used material to Pine design studio.' directly identifies n21 as Pine design studio, making it the strongest lead.",
+          "scores": {
+            "n5": 0.14,
+            "n21": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Pine design studio.",
+          "stop": false
+        },
+        {
+          "current_node": "n21",
+          "still_needed": "The role or activity of Pine design studio.",
+          "reasoning": "n21 is Pine design studio. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n3": 0.8,
+            "n8": 0.2
+          },
+          "emit": [
+            "n21"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_008",
+      "query": "Within this network, how is the entity that Solace tailoring class records processing data from described?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, how is the entity that Solace tailoring class records processing data from described?",
+          "reasoning": "The query refers to Solace tailoring class. The outgoing relationship 'Grove design studio sends used material to Solace tailoring class.' directly identifies n8, making it the strongest lead.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Solace tailoring class records processing data from.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The identity and role of the entity that Solace tailoring class records processing data from.",
+          "reasoning": "The outgoing relationship 'Solace tailoring class records processing data from Umber textile sorter.' directly identifies n13 as Umber textile sorter, making it the strongest lead.",
+          "scores": {
+            "n13": 0.86,
+            "n16": 0.14
+          },
+          "emit": [
+            "n8"
+          ],
+          "next_still_needed": "The role or activity of Umber textile sorter.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The role or activity of Umber textile sorter.",
+          "reasoning": "n13 is Umber textile sorter. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n9": 0.8,
+            "n21": 0.2
+          },
+          "emit": [
+            "n13"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_009",
+      "query": "Within this network, what is the function of the entity that Solace tailoring class hosts classes with?",
+      "start_node": "n1",
+      "steps": [
+        {
+          "current_node": "n1",
+          "still_needed": "Within this network, what is the function of the entity that Solace tailoring class hosts classes with?",
+          "reasoning": "The query refers to Solace tailoring class. The outgoing relationship 'Grove design studio sends used material to Solace tailoring class.' directly identifies n8, making it the strongest lead.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The identity and role of the entity that Solace tailoring class hosts classes with.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The identity and role of the entity that Solace tailoring class hosts classes with.",
+          "reasoning": "The outgoing relationship 'Solace tailoring class hosts classes with Kestrel fiber mill.' directly identifies n16 as Kestrel fiber mill, making it the strongest lead.",
+          "scores": {
+            "n13": 0.14,
+            "n16": 0.86
+          },
+          "emit": [],
+          "next_still_needed": "The role or activity of Kestrel fiber mill.",
+          "stop": false
+        },
+        {
+          "current_node": "n16",
+          "still_needed": "The role or activity of Kestrel fiber mill.",
+          "reasoning": "n16 is Kestrel fiber mill. Its node description directly states its role, which is enough to answer the query.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [
+            "n1",
+            "n8",
+            "n16"
+          ],
+          "next_still_needed": "",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "episode_010",
+      "query": "What is the street address of Zephyr repair cafe?",
+      "start_node": "n22",
+      "steps": [
+        {
+          "current_node": "n22",
+          "still_needed": "What is the street address of Zephyr repair cafe?",
+          "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n10": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n10",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n12": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n12",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n5": 0.8,
+            "n13": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n5",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n14": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n14",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n2": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n2",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n13",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n9": 0.8,
+            "n21": 0.2
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n9",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n1": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n1",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n8": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n8",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n16": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n16",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n15": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n15",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n11": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n11",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n18": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n18",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n6": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n6",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n20": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n20",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n4": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n4",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n19": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n19",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n21": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n21",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n3": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n3",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n7": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n7",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {
+            "n17": 1.0
+          },
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        },
+        {
+          "current_node": "n17",
+          "still_needed": "The street address of Zephyr repair cafe.",
+          "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
+          "scores": {},
+          "emit": [],
+          "next_still_needed": "The street address of Zephyr repair cafe.",
+          "stop": false
+        }
+      ]
+    }
+  ]
+}
