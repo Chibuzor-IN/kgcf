@@ -11,7 +11,7 @@ TEST_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(18, 21))
 SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
     "neighbors, emit any nodes needed to answer the query, update what is still "
-    "needed, and decide whether to stop."
+    "needed, and decide whether to stop. Respond only with valid JSON"
 )
 
 
@@ -53,34 +53,25 @@ def load_examples_by_graph(
             for edge_id in current_node["edges"]:
                 edge = edges[edge_id]
                 target = nodes[edge["target"]]
-                neighbors.append(
-                    f'{target["id"]}: {target["summary"]}; '
-                    f'relation: {edge["summary"]}'
-                )
+                neighbors.append({
+                    "id": target["id"],
+                    "summary": target["summary"],
+                    "relation": edge["summary"],
+                })
 
-            scores = [
-                f"{node_id}: {score}" for node_id, score in step["scores"].items()
-            ]
-            user_content = "\n\n".join(
-                [
-                    f'<query>\n{episode["query"]}\n</query>',
-                    f'<still_needed>\n{step["still_needed"]}\n</still_needed>',
-                    f'<current>\n{current_node["summary"]}\n</current>',
-                    f'<neighbors>\n{"\n".join(neighbors)}\n</neighbors>',
-                ]
-            )
-            assistant_content = "\n\n".join(
-                [
-                    f'<reasoning>\n{step["reasoning"]}\n</reasoning>',
-                    f'<scores>\n{"\n".join(scores)}\n</scores>',
-                    f'<emit>\n{json.dumps(step["emit"])}\n</emit>',
-                    (
-                        f'<still_needed>\n{step["next_still_needed"]}'
-                        "\n</still_needed>"
-                    ),
-                    f'<stop>{str(step["stop"]).lower()}</stop>',
-                ]
-            )
+            user_content = json.dumps({
+                "query": episode["query"],
+                "still_needed": step["still_needed"],
+                "current": current_node["summary"],
+                "neighbors": neighbors,
+            })
+            assistant_content = json.dumps({
+                "reasoning": step["reasoning"],
+                "scores": step["scores"],
+                "emit": step["emit"],
+                "still_needed": step["next_still_needed"],
+                "stop": step["stop"],
+            })
             examples.append(
                 {
                     "messages": [
