@@ -1,4 +1,11 @@
+import heapq
+import json
+
 from dataclasses import dataclass
+from typing import Dict, List, Optional, Set
+
+from base import generate
+from data import SYSTEM_PROMPT
 
 @dataclass
 class Node:
@@ -30,11 +37,93 @@ class Graph:
         ]
     
 class SemanticGraphCrawler:
-    _visited_nodes = set()
-    _emitted_nodes = set()
-    _priority_queue = []
-    _current_node = None
+    _visited_nodes: Set[str] = set()
+    _emitted_nodes: Set[str] = set()
+    _priority_queue: List[tuple[float, str]] = []
+    _seen_nodes: Set[str] = set()
+    _model = None
 
-    def __init__(self, graph: Graph, start_node: Node):
+    def __init__(self, model, graph: Graph):
+        self._model = model
         self.graph = graph
-        self._current_node = start_node
+
+    def reset(self):
+        self._visited_nodes = set()
+        self._emitted_nodes = set()
+        self._seen_nodes = set()
+        self._priority_queue = []
+
+    def dequeue_next_node(self) -> Optional[tuple[float, Node]]:
+        if not self._priority_queue:
+            return None
+
+        priority, next_node_id = heapq.heappop(self._priority_queue)
+        score = -priority
+        return score, self.graph.get_node(next_node_id)
+
+    def enqueue_nodes(self, node_id_score_pairs: list[tuple[str, float]], parent_node_score: float):
+        for node_id, score in node_id_score_pairs:
+            if node_id in self._visited_nodes or node_id in self._seen_nodes:
+                continue
+            cum_score = score * parent_node_score
+            priority = -cum_score
+            heapq.heappush(self._priority_queue, (priority, node_id))
+            self._seen_nodes.add(node_id)
+
+    def format_neighbor(self, neighbor: Node, edge: Edge) -> Dict[str, str]:
+        return {
+            "id": neighbor.id,
+            "summary": neighbor.summary,
+            "relation": edge.summary,
+        }
+    
+    def crawl(self, query: str, start_node_id: str):
+        self.reset()
+        still_needed = query
+        start_node = self.graph.get_node(start_node_id)
+        current = start_node
+        current_node_score = 1
+        neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(start_node.id)]
+        stop = False
+        has_explored_all_nodes = False
+        self._visited_nodes.add(start_node.id)
+
+        while not (stop or has_explored_all_nodes):
+            response_data = self.turn(query, still_needed, current, neighbors)
+            scores = response_data['scores']
+            still_needed = response_data['still_needed']
+            emit = response_data['emit']
+            stop = response_data['stop']
+
+            if emit:
+                self._emitted_nodes.update(emit)
+
+            if scores:
+                self.enqueue_nodes([(node_id, score) for node_id, score in scores.items()], current_node_score)
+
+            next_node_data = self.dequeue_next_node()
+            has_explored_all_nodes = next_node_data is None
+
+            if not has_explored_all_nodes:
+                current_node_score, current = next_node_data
+                neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current.id)]
+
+        return {
+            "emitted_nodes": self._emitted_nodes,
+            "visited_nodes": self._visited_nodes,
+            "still_needed": still_needed,
+        }
+
+    def turn(self, query: str, still_needed: str, current_node: Node, neighbors: list[Dict[str, str]]):
+        model_input = {
+            "query": query,
+            "still_needed": still_needed,
+            "current": current_node.summary,
+            "neighbors": neighbors,
+        }
+        response_str = generate(self._model, prompt=json.dumps(model_input), system_prompt=SYSTEM_PROMPT)
+        response_data = json.loads(response_str)
+
+        self._visited_nodes.add(current_node.id)
+
+        return response_data
