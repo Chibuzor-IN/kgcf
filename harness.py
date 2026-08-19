@@ -90,6 +90,12 @@ class SemanticGraphCrawler:
 
         while not (stop or has_explored_all_nodes):
             response_data = self.turn(query, still_needed, current, neighbors)
+            print(f"Crawling: {current.id}: {current.summary},\n"
+                  f"Still Needed: {response_data['still_needed']},\n"
+                  f"Reasoning: {response_data['reasoning']},\n"
+                  f"Scores: {response_data['scores']},\n"
+                  f"Emit: {response_data['emit']},\n"
+                  f"Stop: {response_data['stop']}\n")
             scores = response_data['scores']
             still_needed = response_data['still_needed']
             emit = response_data['emit']
