@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n28": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Flint weather mast.",
           "stop": false
         },
@@ -26,9 +26,7 @@
           "scores": {
             "n27": 1.0
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -48,9 +46,7 @@
             "n11": 0.093333,
             "n23": 0.046667
           },
-          "emit": [
-            "n15"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Lumen turtle clinic.",
           "stop": false
         },
@@ -63,9 +59,7 @@
             "n10": 0.285714,
             "n28": 0.071429
           },
-          "emit": [
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -84,7 +78,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Willow research vessel.",
           "stop": false
         },
@@ -96,10 +90,7 @@
             "n10": 0.8,
             "n12": 0.2
           },
-          "emit": [
-            "n1",
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -118,7 +109,7 @@
             "n10": 0.86,
             "n25": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of North coastal observatory.",
           "stop": false
         },
@@ -129,9 +120,7 @@
           "scores": {
             "n22": 1.0
           },
-          "emit": [
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -150,9 +139,7 @@
             "n10": 0.14,
             "n12": 0.86
           },
-          "emit": [
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Pine reef station.",
           "stop": false
         },
@@ -164,9 +151,7 @@
             "n5": 0.8,
             "n8": 0.2
           },
-          "emit": [
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -185,7 +170,7 @@
             "n5": 0.86,
             "n8": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Quartz sample archive.",
           "stop": false
         },
@@ -196,10 +181,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [
-            "n12",
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -218,7 +200,7 @@
             "n14": 0.86,
             "n19": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Grove dive team.",
           "stop": false
         },
@@ -229,9 +211,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [
-            "n14"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -250,7 +230,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Willow research vessel compares findings with.",
           "stop": false
         },
@@ -262,9 +242,7 @@
             "n10": 0.86,
             "n12": 0.14
           },
-          "emit": [
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of North coastal observatory.",
           "stop": false
         },
@@ -275,9 +253,7 @@
           "scores": {
             "n22": 1.0
           },
-          "emit": [
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -296,7 +272,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Willow research vessel coordinates fieldwork with.",
           "stop": false
         },
@@ -308,7 +284,7 @@
             "n10": 0.14,
             "n12": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Pine reef station.",
           "stop": false
         },
@@ -320,11 +296,7 @@
             "n5": 0.8,
             "n8": 0.2
           },
-          "emit": [
-            "n1",
-            "n11",
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -343,7 +315,7 @@
             "n4": 0.8,
             "n21": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -354,7 +326,7 @@
           "scores": {
             "n26": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -365,7 +337,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -376,7 +348,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -387,7 +359,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -398,7 +370,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -409,7 +381,7 @@
           "scores": {
             "n22": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -420,7 +392,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -431,7 +403,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -442,7 +414,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -453,7 +425,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -464,7 +436,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -475,7 +447,7 @@
           "scores": {
             "n27": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -486,7 +458,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -495,7 +467,7 @@
           "still_needed": "The 2025 staff count for Zephyr weather mast.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -506,7 +478,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -517,7 +489,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -528,7 +500,7 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -539,7 +511,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -550,7 +522,7 @@
           "scores": {
             "n20": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -561,7 +533,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -572,7 +544,7 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -583,7 +555,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -594,7 +566,7 @@
           "scores": {
             "n23": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -605,7 +577,7 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -616,7 +588,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -627,7 +599,7 @@
           "scores": {
             "n25": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         },
@@ -636,7 +608,7 @@
           "still_needed": "The 2025 staff count for Zephyr weather mast.",
           "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
           "stop": false
         }

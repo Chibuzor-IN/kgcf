@@ -102,7 +102,7 @@ class SemanticGraphCrawler:
             stop = response_data['stop']
 
             if emit:
-                self._emitted_nodes.update(emit)
+                self._emitted_nodes.add(current.id)
 
             if scores:
                 self.enqueue_nodes([(node_id, score) for node_id, score in scores.items()], current_node_score)

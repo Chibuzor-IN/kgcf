@@ -15,7 +15,7 @@
             "n5": 0.093333,
             "n16": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Pine spice farm.",
           "stop": false
         },
@@ -26,9 +26,7 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -48,9 +46,7 @@
             "n14": 0.093333,
             "n18": 0.046667
           },
-          "emit": [
-            "n27"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr cooking school.",
           "stop": false
         },
@@ -61,9 +57,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [
-            "n13"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -82,7 +76,7 @@
             "n11": 0.86,
             "n12": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Willow spice farm.",
           "stop": false
         },
@@ -94,10 +88,7 @@
             "n7": 0.8,
             "n15": 0.2
           },
-          "emit": [
-            "n3",
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -116,7 +107,7 @@
             "n16": 0.86,
             "n22": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Juniper restaurant.",
           "stop": false
         },
@@ -128,9 +119,7 @@
             "n19": 0.8,
             "n27": 0.2
           },
-          "emit": [
-            "n16"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -149,9 +138,7 @@
             "n5": 0.86,
             "n25": 0.14
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Reed fermentation room.",
           "stop": false
         },
@@ -162,9 +149,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -183,7 +168,7 @@
             "n7": 0.86,
             "n15": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Solace grain mill.",
           "stop": false
         },
@@ -194,10 +179,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n11",
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -216,7 +198,7 @@
             "n23": 0.86,
             "n26": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Umber cooking school.",
           "stop": false
         },
@@ -227,9 +209,7 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": [
-            "n23"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -247,7 +227,7 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Dune recipe archive documents techniques used by.",
           "stop": false
         },
@@ -258,9 +238,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [
-            "n18"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Mica bakery.",
           "stop": false
         },
@@ -271,9 +249,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -291,7 +267,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Harbor recipe archive documents techniques used by.",
           "stop": false
         },
@@ -303,7 +279,7 @@
             "n5": 0.86,
             "n25": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Reed fermentation room.",
           "stop": false
         },
@@ -312,11 +288,7 @@
           "still_needed": "The role or activity of Reed fermentation room.",
           "reasoning": "n5 is Reed fermentation room. Its node description directly states its role, which is enough to answer the query.",
           "scores": {},
-          "emit": [
-            "n2",
-            "n8",
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -336,7 +308,7 @@
             "n14": 0.285714,
             "n18": 0.071429
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -347,7 +319,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -359,7 +331,7 @@
             "n10": 0.8,
             "n20": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -371,7 +343,7 @@
             "n5": 0.8,
             "n16": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -382,7 +354,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -393,7 +365,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -404,7 +376,7 @@
           "scores": {
             "n25": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -415,7 +387,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -426,7 +398,7 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -437,7 +409,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -449,7 +421,7 @@
             "n23": 0.8,
             "n26": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -460,7 +432,7 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -472,7 +444,7 @@
             "n1": 0.8,
             "n16": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -483,7 +455,7 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -494,7 +466,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -505,7 +477,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -516,7 +488,7 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -527,7 +499,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -539,7 +511,7 @@
             "n16": 0.8,
             "n22": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -548,7 +520,7 @@
           "still_needed": "The street address of Vale grain mill.",
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -557,7 +529,7 @@
           "still_needed": "The street address of Vale grain mill.",
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -566,7 +538,7 @@
           "still_needed": "The street address of Vale grain mill.",
           "reasoning": "Neither n26's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -577,7 +549,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -588,7 +560,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -599,7 +571,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -610,7 +582,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         },
@@ -619,7 +591,7 @@
           "still_needed": "The street address of Vale grain mill.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Vale grain mill.",
           "stop": false
         }

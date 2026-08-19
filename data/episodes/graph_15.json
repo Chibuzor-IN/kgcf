@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n11": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Cedar collection point.",
           "stop": false
         },
@@ -27,9 +27,7 @@
             "n5": 0.8,
             "n17": 0.2
           },
-          "emit": [
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -49,9 +47,7 @@
             "n11": 0.093333,
             "n21": 0.046667
           },
-          "emit": [
-            "n19"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Birch rental shop.",
           "stop": false
         },
@@ -62,9 +58,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -83,7 +77,7 @@
             "n10": 0.86,
             "n19": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Lumen traceability desk.",
           "stop": false
         },
@@ -94,10 +88,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [
-            "n4",
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -116,7 +107,7 @@
             "n5": 0.14,
             "n17": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Dune collection point.",
           "stop": false
         },
@@ -128,9 +119,7 @@
             "n5": 0.8,
             "n21": 0.2
           },
-          "emit": [
-            "n17"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -149,9 +138,7 @@
             "n13": 0.86,
             "n16": 0.14
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Umber textile sorter.",
           "stop": false
         },
@@ -163,9 +150,7 @@
             "n9": 0.8,
             "n21": 0.2
           },
-          "emit": [
-            "n13"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -184,7 +169,7 @@
             "n9": 0.86,
             "n21": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Reed resale market.",
           "stop": false
         },
@@ -195,10 +180,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [
-            "n13",
-            "n9"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -217,7 +199,7 @@
             "n5": 0.14,
             "n21": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Pine design studio.",
           "stop": false
         },
@@ -229,9 +211,7 @@
             "n3": 0.8,
             "n8": 0.2
           },
-          "emit": [
-            "n21"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -249,7 +229,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Solace tailoring class records processing data from.",
           "stop": false
         },
@@ -261,9 +241,7 @@
             "n13": 0.86,
             "n16": 0.14
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Umber textile sorter.",
           "stop": false
         },
@@ -275,9 +253,7 @@
             "n9": 0.8,
             "n21": 0.2
           },
-          "emit": [
-            "n13"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -295,7 +271,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Solace tailoring class hosts classes with.",
           "stop": false
         },
@@ -307,7 +283,7 @@
             "n13": 0.14,
             "n16": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Kestrel fiber mill.",
           "stop": false
         },
@@ -318,11 +294,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [
-            "n1",
-            "n8",
-            "n16"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -340,7 +312,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -351,7 +323,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -363,7 +335,7 @@
             "n5": 0.8,
             "n13": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -374,7 +346,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -385,7 +357,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -394,7 +366,7 @@
           "still_needed": "The street address of Zephyr repair cafe.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -406,7 +378,7 @@
             "n9": 0.8,
             "n21": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -417,7 +389,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -428,7 +400,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -439,7 +411,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -450,7 +422,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -461,7 +433,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -472,7 +444,7 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -483,7 +455,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -494,7 +466,7 @@
           "scores": {
             "n20": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -505,7 +477,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -516,7 +488,7 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -527,7 +499,7 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -538,7 +510,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -549,7 +521,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -560,7 +532,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         },
@@ -569,7 +541,7 @@
           "still_needed": "The street address of Zephyr repair cafe.",
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The street address of Zephyr repair cafe.",
           "stop": false
         }

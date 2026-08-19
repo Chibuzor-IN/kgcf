@@ -15,7 +15,7 @@
             "n9": 0.093333,
             "n13": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Dune orbiter.",
           "stop": false
         },
@@ -26,9 +26,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -47,9 +45,7 @@
             "n8": 0.86,
             "n10": 0.14
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of North power unit.",
           "stop": false
         },
@@ -61,9 +57,7 @@
             "n2": 0.8,
             "n13": 0.2
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -82,7 +76,7 @@
             "n2": 0.86,
             "n13": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Cedar landing module.",
           "stop": false
         },
@@ -93,10 +87,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [
-            "n8",
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -115,7 +106,7 @@
             "n8": 0.14,
             "n11": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Xenia orbiter.",
           "stop": false
         },
@@ -126,9 +117,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -147,9 +136,7 @@
             "n6": 0.86,
             "n7": 0.14
           },
-          "emit": [
-            "n13"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Aster thermal lab.",
           "stop": false
         },
@@ -160,9 +147,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -180,7 +165,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Amber navigation team.",
           "stop": false
         },
@@ -192,10 +177,7 @@
             "n8": 0.8,
             "n10": 0.2
           },
-          "emit": [
-            "n1",
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -213,7 +195,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Solace mission control.",
           "stop": false
         },
@@ -226,9 +208,7 @@
             "n9": 0.285714,
             "n13": 0.071429
           },
-          "emit": [
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -246,7 +226,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Amber navigation team supplies power to.",
           "stop": false
         },
@@ -258,9 +238,7 @@
             "n8": 0.86,
             "n10": 0.14
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of North power unit.",
           "stop": false
         },
@@ -272,9 +250,7 @@
             "n2": 0.8,
             "n13": 0.2
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -292,7 +268,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Amber navigation team provides images for.",
           "stop": false
         },
@@ -304,7 +280,7 @@
             "n8": 0.14,
             "n10": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Drift simulation group.",
           "stop": false
         },
@@ -315,11 +291,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [
-            "n1",
-            "n3",
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -338,7 +310,7 @@
             "n6": 0.8,
             "n7": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -349,7 +321,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -360,7 +332,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -372,7 +344,7 @@
             "n1": 0.8,
             "n9": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -383,7 +355,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -395,7 +367,7 @@
             "n8": 0.8,
             "n10": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -404,7 +376,7 @@
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -415,7 +387,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -424,7 +396,7 @@
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -435,7 +407,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -446,7 +418,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -457,7 +429,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         },
@@ -466,7 +438,7 @@
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false
         }

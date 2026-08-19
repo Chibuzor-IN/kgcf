@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n11": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Orchid editorial desk.",
           "stop": false
         },
@@ -26,9 +26,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -47,9 +45,7 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Pine author group.",
           "stop": false
         },
@@ -60,9 +56,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -81,7 +75,7 @@
             "n1": 0.14,
             "n6": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Cedar review journal.",
           "stop": false
         },
@@ -92,10 +86,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n2",
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -114,7 +105,7 @@
             "n4": 0.86,
             "n8": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Solace bookstore.",
           "stop": false
         },
@@ -125,9 +116,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -145,9 +134,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Dune reading series.",
           "stop": false
         },
@@ -159,9 +146,7 @@
             "n4": 0.8,
             "n8": 0.2
           },
-          "emit": [
-            "n9"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -179,7 +164,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Bracken rights office.",
           "stop": false
         },
@@ -190,10 +175,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [
-            "n8",
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -211,7 +193,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Reed design studio.",
           "stop": false
         },
@@ -222,9 +204,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -243,7 +223,7 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
           "stop": false
         },
@@ -254,9 +234,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar review journal.",
           "stop": false
         },
@@ -267,9 +245,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -288,7 +264,7 @@
             "n2": 0.14,
             "n3": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
           "stop": false
         },
@@ -300,7 +276,7 @@
             "n10": 0.86,
             "n11": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Drift digital archive.",
           "stop": false
         },
@@ -311,11 +287,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [
-            "n1",
-            "n3",
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -333,7 +305,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -344,7 +316,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -355,7 +327,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -366,7 +338,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -377,7 +349,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -388,7 +360,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -399,7 +371,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -410,7 +382,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -421,7 +393,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -432,7 +404,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         },
@@ -441,7 +413,7 @@
           "still_needed": "The founding date of Harbor editorial desk.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false
         }

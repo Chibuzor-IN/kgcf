@@ -16,7 +16,7 @@
             "n9": 0.046667,
             "n25": 0.023333
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Elm pharmacy desk.",
           "stop": false
         },
@@ -27,9 +27,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -49,9 +47,7 @@
             "n17": 0.86,
             "n23": 0.046667
           },
-          "emit": [
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Grove school clinic.",
           "stop": false
         },
@@ -63,9 +59,7 @@
             "n6": 0.8,
             "n8": 0.2
           },
-          "emit": [
-            "n17"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -84,7 +78,7 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Zephyr diagnostic lab.",
           "stop": false
         },
@@ -95,10 +89,7 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": [
-            "n1",
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -117,7 +108,7 @@
             "n11": 0.86,
             "n20": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Juniper mobile clinic.",
           "stop": false
         },
@@ -128,9 +119,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n11"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -149,9 +138,7 @@
             "n21": 0.86,
             "n26": 0.14
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Umber mobile clinic.",
           "stop": false
         },
@@ -162,9 +149,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [
-            "n21"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -183,7 +168,7 @@
             "n14": 0.86,
             "n18": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Flint diagnostic lab.",
           "stop": false
         },
@@ -196,10 +181,7 @@
             "n3": 0.285714,
             "n25": 0.071429
           },
-          "emit": [
-            "n9",
-            "n14"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -218,7 +200,7 @@
             "n22": 0.86,
             "n25": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Amber pharmacy desk.",
           "stop": false
         },
@@ -229,9 +211,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [
-            "n22"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -250,7 +230,7 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Zephyr diagnostic lab organizes outreach with.",
           "stop": false
         },
@@ -261,9 +241,7 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Yarrow diagnostic lab.",
           "stop": false
         },
@@ -274,9 +252,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [
-            "n24"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -295,7 +271,7 @@
             "n4": 0.14,
             "n19": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Solace vaccination team books transport through.",
           "stop": false
         },
@@ -306,7 +282,7 @@
           "scores": {
             "n26": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Harbor midwife network.",
           "stop": false
         },
@@ -318,11 +294,7 @@
             "n10": 0.8,
             "n21": 0.2
           },
-          "emit": [
-            "n1",
-            "n19",
-            "n26"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -341,7 +313,7 @@
             "n10": 0.8,
             "n21": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -353,7 +325,7 @@
             "n22": 0.8,
             "n25": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -364,7 +336,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -376,7 +348,7 @@
             "n6": 0.8,
             "n8": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -388,7 +360,7 @@
             "n11": 0.8,
             "n20": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -399,7 +371,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -411,7 +383,7 @@
             "n14": 0.8,
             "n18": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -424,7 +396,7 @@
             "n3": 0.285714,
             "n25": 0.071429
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -435,7 +407,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -446,7 +418,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -457,7 +429,7 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -466,7 +438,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -477,7 +449,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -488,7 +460,7 @@
           "scores": {
             "n23": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -499,7 +471,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -510,7 +482,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -521,7 +493,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -530,7 +502,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -539,7 +511,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -548,7 +520,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -559,7 +531,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -570,7 +542,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -579,7 +551,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -590,7 +562,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -601,7 +573,7 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         },
@@ -610,7 +582,7 @@
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false
         }

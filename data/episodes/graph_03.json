@@ -16,7 +16,7 @@
             "n7": 0.046667,
             "n8": 0.023333
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Cedar main stage.",
           "stop": false
         },
@@ -27,9 +27,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -49,9 +47,7 @@
             "n5": 0.093333,
             "n14": 0.046667
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr ticket booth.",
           "stop": false
         },
@@ -62,9 +58,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -83,7 +77,7 @@
             "n1": 0.14,
             "n16": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Aster artist lounge.",
           "stop": false
         },
@@ -97,10 +91,7 @@
             "n7": 0.133333,
             "n8": 0.033334
           },
-          "emit": [
-            "n5",
-            "n16"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -119,7 +110,7 @@
             "n13": 0.86,
             "n15": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Solace ticket booth.",
           "stop": false
         },
@@ -130,9 +121,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n13"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -151,9 +140,7 @@
             "n9": 0.86,
             "n13": 0.14
           },
-          "emit": [
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Reed workshop tent.",
           "stop": false
         },
@@ -164,9 +151,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [
-            "n9"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -185,7 +170,7 @@
             "n6": 0.86,
             "n8": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Indigo artist lounge.",
           "stop": false
         },
@@ -196,10 +181,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [
-            "n15",
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -217,7 +199,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of North sound crew.",
           "stop": false
         },
@@ -230,9 +212,7 @@
             "n5": 0.285714,
             "n14": 0.071429
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -250,7 +230,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that North sound crew coordinates changeovers with.",
           "stop": false
         },
@@ -263,9 +243,7 @@
             "n5": 0.093333,
             "n14": 0.046667
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr ticket booth.",
           "stop": false
         },
@@ -276,9 +254,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -296,7 +272,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that North sound crew serves refreshments to.",
           "stop": false
         },
@@ -309,7 +285,7 @@
             "n5": 0.86,
             "n14": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Grove food court.",
           "stop": false
         },
@@ -320,11 +296,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": [
-            "n1",
-            "n4",
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -342,7 +314,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -353,7 +325,7 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -364,7 +336,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -375,7 +347,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -387,7 +359,7 @@
             "n9": 0.8,
             "n13": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -398,7 +370,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -409,7 +381,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -420,7 +392,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -431,7 +403,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -443,7 +415,7 @@
             "n5": 0.8,
             "n14": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -454,7 +426,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -466,7 +438,7 @@
             "n2": 0.8,
             "n8": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -477,7 +449,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -488,7 +460,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -499,7 +471,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -510,7 +482,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -521,7 +493,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         },
@@ -530,7 +502,7 @@
           "still_needed": "The founding date of Flint lighting team.",
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The founding date of Flint lighting team.",
           "stop": false
         }

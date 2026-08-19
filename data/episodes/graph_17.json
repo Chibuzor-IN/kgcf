@@ -14,7 +14,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Umber maintenance garage.",
           "stop": false
         },
@@ -26,9 +26,7 @@
             "n3": 0.8,
             "n4": 0.2
           },
-          "emit": [
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -47,9 +45,7 @@
             "n1": 0.86,
             "n7": 0.14
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Willow route office.",
           "stop": false
         },
@@ -61,9 +57,7 @@
             "n6": 0.8,
             "n10": 0.2
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -82,7 +76,7 @@
             "n5": 0.86,
             "n6": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Mica ticket system.",
           "stop": false
         },
@@ -93,10 +87,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [
-            "n4",
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -115,7 +106,7 @@
             "n3": 0.86,
             "n4": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Xenia passenger panel.",
           "stop": false
         },
@@ -127,9 +118,7 @@
             "n1": 0.8,
             "n7": 0.2
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -148,9 +137,7 @@
             "n1": 0.14,
             "n8": 0.86
           },
-          "emit": [
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar accessibility group.",
           "stop": false
         },
@@ -161,9 +148,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [
-            "n8"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -181,7 +166,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Tern data unit.",
           "stop": false
         },
@@ -192,10 +177,7 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": [
-            "n5",
-            "n9"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -213,7 +195,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Harbor bus depot.",
           "stop": false
         },
@@ -224,9 +206,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -245,7 +225,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage sends service data to.",
           "stop": false
         },
@@ -257,9 +237,7 @@
             "n3": 0.86,
             "n4": 0.14
           },
-          "emit": [
-            "n6"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Xenia passenger panel.",
           "stop": false
         },
@@ -270,9 +248,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -291,7 +267,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage requests schedule changes from.",
           "stop": false
         },
@@ -303,7 +279,7 @@
             "n3": 0.14,
             "n4": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Kestrel traffic desk.",
           "stop": false
         },
@@ -314,11 +290,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [
-            "n1",
-            "n6",
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -337,7 +309,7 @@
             "n1": 0.8,
             "n8": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -348,7 +320,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -360,7 +332,7 @@
             "n3": 0.8,
             "n4": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -371,7 +343,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -382,7 +354,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -393,7 +365,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -404,7 +376,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -413,7 +385,7 @@
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -424,7 +396,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         },
@@ -433,7 +405,7 @@
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false
         }

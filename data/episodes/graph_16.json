@@ -15,7 +15,7 @@
             "n13": 0.093333,
             "n17": 0.046667
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Solace school group.",
           "stop": false
         },
@@ -26,9 +26,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [
-            "n4"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -47,9 +45,7 @@
             "n5": 0.86,
             "n10": 0.14
           },
-          "emit": [
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Quartz dictionary team.",
           "stop": false
         },
@@ -58,9 +54,7 @@
           "still_needed": "The role or activity of Quartz dictionary team.",
           "reasoning": "n5 is Quartz dictionary team. Its node description directly states its role, which is enough to answer the query.",
           "scores": {},
-          "emit": [
-            "n5"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -79,7 +73,7 @@
             "n12": 0.86,
             "n14": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Reed field linguist.",
           "stop": false
         },
@@ -91,10 +85,7 @@
             "n2": 0.8,
             "n5": 0.2
           },
-          "emit": [
-            "n4",
-            "n12"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -113,7 +104,7 @@
             "n1": 0.86,
             "n16": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Willow speaker council.",
           "stop": false
         },
@@ -124,9 +115,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [
-            "n1"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -145,9 +134,7 @@
             "n3": 0.86,
             "n16": 0.14
           },
-          "emit": [
-            "n10"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Birch audio archive.",
           "stop": false
         },
@@ -158,9 +145,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -179,7 +164,7 @@
             "n2": 0.86,
             "n5": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Mica field linguist.",
           "stop": false
         },
@@ -191,10 +176,7 @@
             "n5": 0.8,
             "n10": 0.2
           },
-          "emit": [
-            "n12",
-            "n2"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -213,7 +195,7 @@
             "n7": 0.86,
             "n9": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Aster story circle.",
           "stop": false
         },
@@ -224,9 +206,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [
-            "n7"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -244,7 +224,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that Dune story circle approves recording work by.",
           "stop": false
         },
@@ -255,9 +235,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [
-            "n17"
-          ],
+          "emit": true,
           "next_still_needed": "The role or activity of Drift dictionary team.",
           "stop": false
         },
@@ -268,9 +246,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [
-            "n15"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -289,7 +265,7 @@
             "n5": 0.14,
             "n10": 0.86
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The identity and role of the entity that North translation desk broadcasts stories from.",
           "stop": false
         },
@@ -301,7 +277,7 @@
             "n3": 0.86,
             "n16": 0.14
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The role or activity of Birch audio archive.",
           "stop": false
         },
@@ -312,11 +288,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [
-            "n2",
-            "n10",
-            "n3"
-          ],
+          "emit": true,
           "next_still_needed": "",
           "stop": true
         }
@@ -334,7 +306,7 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -345,7 +317,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -356,7 +328,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -367,7 +339,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -378,7 +350,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -389,7 +361,7 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -401,7 +373,7 @@
             "n2": 0.8,
             "n5": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -413,7 +385,7 @@
             "n5": 0.8,
             "n10": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -422,7 +394,7 @@
           "still_needed": "The exact 2025 operating budget of Dune story circle.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -434,7 +406,7 @@
             "n3": 0.8,
             "n16": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -445,7 +417,7 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -456,7 +428,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -467,7 +439,7 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -479,7 +451,7 @@
             "n1": 0.8,
             "n16": 0.2
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -488,7 +460,7 @@
           "still_needed": "The exact 2025 operating budget of Dune story circle.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -499,7 +471,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         },
@@ -508,7 +480,7 @@
           "still_needed": "The exact 2025 operating budget of Dune story circle.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": [],
+          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
           "stop": false
         }
