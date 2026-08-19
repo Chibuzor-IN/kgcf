@@ -99,6 +99,7 @@ class SemanticGraphCrawler:
                   f"Reasoning: {response_data['reasoning']},\n"
                   f"Scores: {response_data['scores']},\n"
                   f"Emit: {response_data['emit']},\n"
+                  f"Emitted Edges: {response_data['emitted_edges']},\n"
                   f"Stop: {response_data['stop']}\n")
             scores = response_data['scores']
             still_needed = response_data['still_needed']
