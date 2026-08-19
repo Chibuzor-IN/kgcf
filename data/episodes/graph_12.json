@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of North mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n5",
@@ -29,7 +32,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -49,7 +53,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Orchid identity service.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e13"
+          ]
         },
         {
           "current_node": "n12",
@@ -60,7 +67,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -80,7 +88,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Indigo response team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e33"
+          ]
         },
         {
           "current_node": "n4",
@@ -92,7 +103,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -111,7 +123,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Flint backup vault.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -122,7 +135,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -141,7 +155,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Bracken legal desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -154,7 +169,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -173,7 +189,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Grove identity service.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -184,7 +201,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -203,7 +221,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Harbor response team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n24",
@@ -214,7 +233,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -234,7 +254,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that North mail gateway shares indicators with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -246,7 +267,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Flint backup vault.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e8"
+          ]
         },
         {
           "current_node": "n3",
@@ -257,7 +281,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -277,7 +302,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that North mail gateway forwards alerts to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -289,7 +315,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Bracken legal desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e9"
+          ]
         },
         {
           "current_node": "n8",
@@ -302,7 +331,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -320,7 +350,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n23",
@@ -333,7 +364,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -345,7 +377,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -356,7 +389,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -367,7 +401,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n24",
@@ -378,7 +413,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -389,7 +425,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n21",
@@ -400,7 +437,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -411,7 +449,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -422,7 +461,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -434,7 +474,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -445,7 +486,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -456,7 +498,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -467,7 +510,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -479,7 +523,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -490,7 +535,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -501,7 +547,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n22",
@@ -512,7 +559,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -523,7 +571,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n20",
@@ -534,7 +583,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -545,7 +595,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -556,7 +607,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n19",
@@ -565,7 +617,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -576,7 +629,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -585,7 +639,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

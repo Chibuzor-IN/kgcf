@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Birch training field.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e7"
+          ]
         },
         {
           "current_node": "n1",
@@ -29,7 +32,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -48,7 +52,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Juniper mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n9",
@@ -59,7 +66,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -78,7 +86,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Indigo match office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e3"
+          ]
         },
         {
           "current_node": "n8",
@@ -90,7 +101,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -109,7 +121,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Elm transport van.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -120,7 +133,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -139,7 +153,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Drift medical room.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -151,7 +166,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -170,7 +186,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Tern nutrition desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -181,7 +198,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -199,7 +217,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -211,7 +230,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -230,7 +250,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper mentor group recruits mentors from.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -241,7 +262,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Indigo match office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e15"
+          ]
         },
         {
           "current_node": "n8",
@@ -253,7 +277,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -272,7 +297,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber training field schedules practice with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -283,7 +309,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Orchid medical room.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e17"
+          ]
         },
         {
           "current_node": "n13",
@@ -294,7 +323,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -313,7 +343,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -325,7 +356,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -336,7 +368,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -348,7 +381,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -360,7 +394,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -371,7 +406,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -382,7 +418,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -391,7 +428,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -400,7 +438,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -411,7 +450,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -422,7 +462,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -431,7 +472,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -442,7 +484,8 @@
           },
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -451,7 +494,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The street address of Solace equipment store.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

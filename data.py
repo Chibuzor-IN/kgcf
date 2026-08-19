@@ -10,8 +10,8 @@ VAL_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(16, 18))
 TEST_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(18, 21))
 SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
-    "neighbors, emit any nodes needed to answer the query, including intermediate "
-    "dependencies, update what is still "
+    "neighbors, emit any nodes and edges needed to answer the query, including "
+    "intermediate dependencies, update what is still "
     "needed, and decide whether to stop. Respond only with valid JSON"
 )
 
@@ -56,6 +56,7 @@ def load_examples_by_graph(
                 target = nodes[edge["target"]]
                 neighbors.append({
                     "id": target["id"],
+                    "edge_id": edge_id,
                     "summary": target["summary"],
                     "relation": edge["summary"],
                 })
@@ -70,6 +71,7 @@ def load_examples_by_graph(
                 "reasoning": step["reasoning"],
                 "scores": step["scores"],
                 "emit": step["emit"],
+                "emitted_edges": step["emitted_edges"],
                 "still_needed": step["next_still_needed"],
                 "stop": step["stop"],
             })

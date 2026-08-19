@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Harbor supply depot.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e14"
+          ]
         },
         {
           "current_node": "n4",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -47,7 +51,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Willow recovery office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n10",
@@ -60,7 +67,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -79,7 +87,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Grove warning center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e3"
+          ]
         },
         {
           "current_node": "n11",
@@ -90,7 +101,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -109,7 +121,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Pine rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -121,7 +134,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -140,7 +154,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Xenia road unit.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -151,7 +166,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -169,7 +185,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cedar volunteer network.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -180,7 +197,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -198,7 +216,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Vale radio station.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -210,7 +229,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -229,7 +249,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow recovery office broadcasts instructions from.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -242,7 +263,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Harbor supply depot.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e14"
+          ]
         },
         {
           "current_node": "n4",
@@ -253,7 +277,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -272,7 +297,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow recovery office refers patients to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -285,7 +311,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Zephyr medical post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e15"
+          ]
         },
         {
           "current_node": "n6",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -314,7 +344,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -325,7 +356,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -338,7 +370,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -349,7 +382,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -360,7 +394,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -371,7 +406,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -382,7 +418,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -393,7 +430,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -402,7 +440,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -413,7 +452,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -424,7 +464,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -433,7 +474,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of North rescue boat.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

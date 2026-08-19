@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Juniper river council.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e2"
+          ]
         },
         {
           "current_node": "n1",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -48,7 +52,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Grove fish passage.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e11"
+          ]
         },
         {
           "current_node": "n6",
@@ -59,7 +66,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -78,7 +86,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Zephyr volunteer crew.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e5"
+          ]
         },
         {
           "current_node": "n17",
@@ -89,7 +100,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -108,7 +120,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cedar tree nursery.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -120,7 +133,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -139,7 +153,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Indigo water laboratory.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -151,7 +166,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -170,7 +186,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Mica planning office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -182,7 +199,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -201,7 +219,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Drift farm group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -212,7 +231,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -230,7 +250,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Orchid fish passage provides monitoring data to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -241,7 +262,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Aster volunteer crew.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e25"
+          ]
         },
         {
           "current_node": "n7",
@@ -254,7 +278,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -274,7 +299,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper river council provides monitoring data to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -285,7 +311,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Orchid fish passage.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n16",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -314,7 +344,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -325,7 +356,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -337,7 +369,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -348,7 +381,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -359,7 +393,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -372,7 +407,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -383,7 +419,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -394,7 +431,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -406,7 +444,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -415,7 +454,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -427,7 +467,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -438,7 +479,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -450,7 +492,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -461,7 +504,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -470,7 +514,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -479,7 +524,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -490,7 +536,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -501,7 +548,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -510,7 +558,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n19",
@@ -519,7 +568,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Birch education center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

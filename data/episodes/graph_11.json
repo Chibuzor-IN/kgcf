@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Birch veterinary unit.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n4",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -47,7 +51,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Lumen camera trap.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e8"
+          ]
         },
         {
           "current_node": "n2",
@@ -58,7 +65,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -77,7 +85,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Amber forest patch.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e10"
+          ]
         },
         {
           "current_node": "n15",
@@ -88,7 +99,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -107,7 +119,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Pine forest patch.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -118,7 +131,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -137,7 +151,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n21",
@@ -149,7 +164,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -168,7 +184,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Umber migration bridge.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -179,7 +196,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -198,7 +216,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Drift research cabin.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -210,7 +229,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -230,7 +250,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Birch veterinary unit shares movement data with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -241,7 +262,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Mica ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e6"
+          ]
         },
         {
           "current_node": "n11",
@@ -253,7 +277,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -273,7 +298,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Reed native nursery shares movement data with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -284,7 +310,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Yarrow tracking team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e14"
+          ]
         },
         {
           "current_node": "n7",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -315,7 +345,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -326,7 +357,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -337,7 +369,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n19",
@@ -349,7 +382,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -360,7 +394,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -372,7 +407,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -383,7 +419,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -394,7 +431,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n20",
@@ -405,7 +443,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -416,7 +455,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -427,7 +467,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -438,7 +479,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -449,7 +491,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -460,7 +503,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -472,7 +516,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -483,7 +528,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -494,7 +540,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -505,7 +552,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -517,7 +565,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -526,7 +575,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -535,7 +585,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

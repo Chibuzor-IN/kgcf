@@ -14,6 +14,7 @@ class Node:
 
 @dataclass
 class Edge:
+    id: str
     source: str
     target: str
     summary: str
@@ -39,6 +40,7 @@ class Graph:
 class SemanticGraphCrawler:
     _visited_nodes: Set[str] = set()
     _emitted_nodes: Set[str] = set()
+    _emitted_edges: Set[str] = set()
     _priority_queue: List[tuple[float, str]] = []
     _seen_nodes: Set[str] = set()
     _model = None
@@ -50,6 +52,7 @@ class SemanticGraphCrawler:
     def reset(self):
         self._visited_nodes = set()
         self._emitted_nodes = set()
+        self._emitted_edges = set()
         self._seen_nodes = set()
         self._priority_queue = []
 
@@ -73,6 +76,7 @@ class SemanticGraphCrawler:
     def format_neighbor(self, neighbor: Node, edge: Edge) -> Dict[str, str]:
         return {
             "id": neighbor.id,
+            "edge_id": edge.id,
             "summary": neighbor.summary,
             "relation": edge.summary,
         }
@@ -99,10 +103,13 @@ class SemanticGraphCrawler:
             scores = response_data['scores']
             still_needed = response_data['still_needed']
             emit = response_data['emit']
+            emitted_edges = response_data['emitted_edges']
             stop = response_data['stop']
 
             if emit:
                 self._emitted_nodes.add(current.id)
+            if emitted_edges:
+                self._emitted_edges.update(emitted_edges)
 
             if scores:
                 self.enqueue_nodes([(node_id, score) for node_id, score in scores.items()], current_node_score)
@@ -116,6 +123,7 @@ class SemanticGraphCrawler:
 
         return {
             "emitted_nodes": self._emitted_nodes,
+            "emitted_edges": self._emitted_edges,
             "visited_nodes": self._visited_nodes,
             "still_needed": still_needed,
         }

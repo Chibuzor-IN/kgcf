@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace packing depot.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e6"
+          ]
         },
         {
           "current_node": "n11",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -48,7 +52,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Mica route office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e28"
+          ]
         },
         {
           "current_node": "n8",
@@ -59,7 +66,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -78,7 +86,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Juniper temperature sensor.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e1"
+          ]
         },
         {
           "current_node": "n5",
@@ -90,7 +101,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -109,7 +121,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Harbor retail warehouse.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -120,7 +133,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -139,7 +153,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Kestrel distribution center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -150,7 +165,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -169,7 +185,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cedar quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -180,7 +197,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -199,7 +217,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cobalt distribution center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -212,7 +231,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -231,7 +251,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor dispatches shipments to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -243,7 +264,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace packing depot.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e9"
+          ]
         },
         {
           "current_node": "n11",
@@ -254,7 +278,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -273,7 +298,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor receives temperature reports from.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -285,7 +311,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Kestrel distribution center.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e10"
+          ]
         },
         {
           "current_node": "n14",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -314,7 +344,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -326,7 +357,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -337,7 +369,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n22",
@@ -349,7 +382,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -362,7 +396,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -373,7 +408,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -382,7 +418,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -393,7 +430,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -405,7 +443,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -416,7 +455,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -427,7 +467,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -438,7 +479,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n21",
@@ -449,7 +491,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -461,7 +504,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -472,7 +516,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -483,7 +528,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -492,7 +538,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -503,7 +550,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -512,7 +560,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -523,7 +572,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n20",
@@ -534,7 +584,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -545,7 +596,8 @@
           },
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n19",
@@ -554,7 +606,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The legal owner of Yarrow quality desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

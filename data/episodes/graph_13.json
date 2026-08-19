@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Lumen computer lab.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e2"
+          ]
         },
         {
           "current_node": "n5",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -48,7 +52,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace skills workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e20"
+          ]
         },
         {
           "current_node": "n7",
@@ -59,7 +66,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -79,7 +87,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Vale career desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e24"
+          ]
         },
         {
           "current_node": "n4",
@@ -91,7 +102,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -110,7 +122,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Xenia computer lab.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -123,7 +136,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -142,7 +156,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Bracken library branch.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -153,7 +168,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -172,7 +188,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Indigo exam office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -183,7 +200,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -202,7 +220,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Flint library branch.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -213,7 +232,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -231,7 +251,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Pine career desk arranges support through.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n24",
@@ -242,7 +263,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Juniper career desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e36"
+          ]
         },
         {
           "current_node": "n14",
@@ -253,7 +277,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -273,7 +298,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Lumen computer lab hosts workshops with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -284,7 +310,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cedar childcare room.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e8"
+          ]
         },
         {
           "current_node": "n23",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -314,7 +344,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -325,7 +356,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -336,7 +368,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n22",
@@ -348,7 +381,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -360,7 +394,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -371,7 +406,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n23",
@@ -383,7 +419,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n19",
@@ -394,7 +431,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -405,7 +443,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -416,7 +455,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -427,7 +467,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -438,7 +479,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -450,7 +492,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -462,7 +505,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -473,7 +517,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -484,7 +529,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n18",
@@ -495,7 +541,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n27",
@@ -506,7 +553,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n25",
@@ -517,7 +565,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n26",
@@ -528,7 +577,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -539,7 +589,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -550,7 +601,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n20",
@@ -561,7 +613,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n28",
@@ -570,7 +623,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n21",
@@ -581,7 +635,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -592,7 +647,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -603,7 +659,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n24",
@@ -614,7 +671,8 @@
           },
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -623,7 +681,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The founding date of Umber mentor group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

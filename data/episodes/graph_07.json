@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Mica production office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e7"
+          ]
         },
         {
           "current_node": "n1",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -48,7 +52,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Aster casting group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e12"
+          ]
         },
         {
           "current_node": "n4",
@@ -59,7 +66,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -78,7 +86,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace festival team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e2"
+          ]
         },
         {
           "current_node": "n8",
@@ -91,7 +102,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -110,7 +122,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Cobalt camera unit.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -122,7 +135,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -141,7 +155,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Orchid editing suite.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -152,7 +167,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -171,7 +187,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Drift sound studio.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -183,7 +200,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -201,7 +219,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Umber location desk.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -212,7 +231,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -230,7 +250,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber location desk organizes screenings with.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -241,7 +262,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Vale production office.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e6"
+          ]
         },
         {
           "current_node": "n11",
@@ -253,7 +277,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -272,7 +297,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace festival team provides design references to.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -285,7 +311,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Aster casting group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e12"
+          ]
         },
         {
           "current_node": "n4",
@@ -296,7 +325,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -314,7 +344,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -325,7 +356,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -336,7 +368,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -347,7 +380,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -358,7 +392,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -370,7 +405,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -381,7 +417,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -392,7 +429,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -404,7 +442,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -415,7 +454,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -427,7 +467,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -438,7 +479,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -449,7 +491,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -460,7 +503,8 @@
           },
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -469,7 +513,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -478,7 +523,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The 2025 staff count for Xenia costume workshop.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }

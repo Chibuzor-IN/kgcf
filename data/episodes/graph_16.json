@@ -17,7 +17,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Solace school group.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e19"
+          ]
         },
         {
           "current_node": "n4",
@@ -28,7 +31,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -47,7 +51,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Quartz dictionary team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e2"
+          ]
         },
         {
           "current_node": "n5",
@@ -56,7 +63,8 @@
           "scores": {},
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -75,7 +83,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Reed field linguist.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e5"
+          ]
         },
         {
           "current_node": "n12",
@@ -87,7 +98,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -106,7 +118,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Willow speaker council.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -117,7 +130,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -136,7 +150,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Birch audio archive.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -147,7 +162,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -166,7 +182,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Mica field linguist.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -178,7 +195,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -197,7 +215,8 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Aster story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -208,7 +227,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -226,7 +246,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that Dune story circle approves recording work by.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n17",
@@ -237,7 +258,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Drift dictionary team.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e25"
+          ]
         },
         {
           "current_node": "n15",
@@ -248,7 +272,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -267,7 +292,8 @@
           },
           "emit": true,
           "next_still_needed": "The identity and role of the entity that North translation desk broadcasts stories from.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -279,7 +305,10 @@
           },
           "emit": true,
           "next_still_needed": "The role or activity of Birch audio archive.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": [
+            "e13"
+          ]
         },
         {
           "current_node": "n3",
@@ -290,7 +319,8 @@
           },
           "emit": true,
           "next_still_needed": "",
-          "stop": true
+          "stop": true,
+          "emitted_edges": []
         }
       ]
     },
@@ -308,7 +338,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n15",
@@ -319,7 +350,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n8",
@@ -330,7 +362,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n13",
@@ -341,7 +374,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n14",
@@ -352,7 +386,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n4",
@@ -363,7 +398,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n12",
@@ -375,7 +411,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n2",
@@ -387,7 +424,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n5",
@@ -396,7 +434,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n10",
@@ -408,7 +447,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n3",
@@ -419,7 +459,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n11",
@@ -430,7 +471,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n7",
@@ -441,7 +483,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n6",
@@ -453,7 +496,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n1",
@@ -462,7 +506,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n16",
@@ -473,7 +518,8 @@
           },
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         },
         {
           "current_node": "n9",
@@ -482,7 +528,8 @@
           "scores": {},
           "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Dune story circle.",
-          "stop": false
+          "stop": false,
+          "emitted_edges": []
         }
       ]
     }
