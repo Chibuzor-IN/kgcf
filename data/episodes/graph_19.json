@@ -15,7 +15,7 @@
             "n6": 0.093333,
             "n8": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Harbor supply depot.",
           "stop": false
         },
@@ -77,7 +77,7 @@
             "n11": 0.86,
             "n12": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Grove warning center.",
           "stop": false
         },
@@ -107,7 +107,7 @@
             "n2": 0.86,
             "n4": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Pine rescue boat.",
           "stop": false
         },
@@ -167,7 +167,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar volunteer network.",
           "stop": false
         },
@@ -196,7 +196,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Vale radio station.",
           "stop": false
         },
@@ -227,7 +227,7 @@
             "n10": 0.86,
             "n12": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow recovery office broadcasts instructions from.",
           "stop": false
         },
@@ -270,7 +270,7 @@
             "n10": 0.86,
             "n12": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow recovery office refers patients to.",
           "stop": false
         },
@@ -283,7 +283,7 @@
             "n6": 0.86,
             "n8": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr medical post.",
           "stop": false
         },

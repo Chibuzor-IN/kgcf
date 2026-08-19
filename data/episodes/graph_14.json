@@ -15,7 +15,7 @@
             "n14": 0.093333,
             "n23": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar control room.",
           "stop": false
         },
@@ -78,7 +78,7 @@
             "n19": 0.093333,
             "n24": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Xenia health center.",
           "stop": false
         },
@@ -108,7 +108,7 @@
             "n6": 0.14,
             "n16": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Quartz health center.",
           "stop": false
         },
@@ -168,7 +168,7 @@
             "n14": 0.86,
             "n24": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Yarrow control room.",
           "stop": false
         },
@@ -200,7 +200,7 @@
             "n18": 0.86,
             "n23": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cobalt repair crew.",
           "stop": false
         },
@@ -229,7 +229,7 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica solar field provides technical training to.",
           "stop": false
         },
@@ -270,7 +270,7 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica solar field reduces peak demand for.",
           "stop": false
         },
@@ -282,7 +282,7 @@
             "n18": 0.14,
             "n23": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Amber battery house.",
           "stop": false
         },

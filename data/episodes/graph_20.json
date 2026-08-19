@@ -15,7 +15,7 @@
             "n2": 0.093333,
             "n14": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Birch training field.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n8": 0.86,
             "n9": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Indigo match office.",
           "stop": false
         },
@@ -107,7 +107,7 @@
             "n7": 0.86,
             "n12": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Elm transport van.",
           "stop": false
         },
@@ -168,7 +168,7 @@
             "n1": 0.14,
             "n6": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Tern nutrition desk.",
           "stop": false
         },
@@ -197,7 +197,7 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace equipment store.",
           "stop": false
         },
@@ -228,7 +228,7 @@
             "n9": 0.86,
             "n11": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper mentor group recruits mentors from.",
           "stop": false
         },
@@ -270,7 +270,7 @@
             "n9": 0.14,
             "n11": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber training field schedules practice with.",
           "stop": false
         },
@@ -281,7 +281,7 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Orchid medical room.",
           "stop": false
         },

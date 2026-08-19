@@ -15,7 +15,7 @@
             "n17": 0.093333,
             "n19": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of North mail gateway.",
           "stop": false
         },
@@ -78,7 +78,7 @@
             "n8": 0.093333,
             "n21": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Indigo response team.",
           "stop": false
         },
@@ -109,7 +109,7 @@
             "n3": 0.86,
             "n11": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Flint backup vault.",
           "stop": false
         },
@@ -171,7 +171,7 @@
             "n2": 0.86,
             "n22": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Grove identity service.",
           "stop": false
         },
@@ -201,7 +201,7 @@
             "n24": 0.86,
             "n25": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Harbor response team.",
           "stop": false
         },
@@ -232,7 +232,7 @@
             "n17": 0.093333,
             "n19": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that North mail gateway shares indicators with.",
           "stop": false
         },
@@ -275,7 +275,7 @@
             "n17": 0.093333,
             "n19": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that North mail gateway forwards alerts to.",
           "stop": false
         },
@@ -287,7 +287,7 @@
             "n3": 0.14,
             "n8": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Bracken legal desk.",
           "stop": false
         },

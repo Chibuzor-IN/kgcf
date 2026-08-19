@@ -15,7 +15,7 @@
             "n9": 0.093333,
             "n17": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Birch veterinary unit.",
           "stop": false
         },
@@ -75,7 +75,7 @@
             "n15": 0.86,
             "n18": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Amber forest patch.",
           "stop": false
         },
@@ -105,7 +105,7 @@
             "n5": 0.86,
             "n6": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Pine forest patch.",
           "stop": false
         },
@@ -166,7 +166,7 @@
             "n16": 0.86,
             "n21": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Umber migration bridge.",
           "stop": false
         },
@@ -196,7 +196,7 @@
             "n10": 0.86,
             "n18": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Drift research cabin.",
           "stop": false
         },
@@ -228,7 +228,7 @@
             "n9": 0.093333,
             "n17": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Birch veterinary unit shares movement data with.",
           "stop": false
         },
@@ -271,7 +271,7 @@
             "n9": 0.86,
             "n17": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Reed native nursery shares movement data with.",
           "stop": false
         },
@@ -282,7 +282,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Yarrow tracking team.",
           "stop": false
         },

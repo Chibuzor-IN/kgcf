@@ -15,7 +15,7 @@
             "n16": 0.093333,
             "n17": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace packing depot.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n5": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Juniper temperature sensor.",
           "stop": false
         },
@@ -107,7 +107,7 @@
             "n7": 0.86,
             "n13": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Harbor retail warehouse.",
           "stop": false
         },
@@ -167,7 +167,7 @@
             "n3": 0.86,
             "n14": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar quality desk.",
           "stop": false
         },
@@ -197,7 +197,7 @@
             "n4": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cobalt distribution center.",
           "stop": false
         },
@@ -229,7 +229,7 @@
             "n5": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor dispatches shipments to.",
           "stop": false
         },
@@ -271,7 +271,7 @@
             "n5": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor receives temperature reports from.",
           "stop": false
         },
@@ -283,7 +283,7 @@
             "n11": 0.14,
             "n14": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Kestrel distribution center.",
           "stop": false
         },

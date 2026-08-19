@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n11": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Orchid editorial desk.",
           "stop": false
         },
@@ -75,7 +75,7 @@
             "n1": 0.14,
             "n6": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar review journal.",
           "stop": false
         },
@@ -105,7 +105,7 @@
             "n4": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace bookstore.",
           "stop": false
         },
@@ -164,7 +164,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Bracken rights office.",
           "stop": false
         },
@@ -193,7 +193,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Reed design studio.",
           "stop": false
         },
@@ -223,7 +223,7 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
           "stop": false
         },
@@ -264,7 +264,7 @@
             "n2": 0.14,
             "n3": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
           "stop": false
         },
@@ -276,7 +276,7 @@
             "n10": 0.86,
             "n11": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Drift digital archive.",
           "stop": false
         },

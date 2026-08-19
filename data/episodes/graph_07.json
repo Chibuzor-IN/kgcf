@@ -15,7 +15,7 @@
             "n8": 0.093333,
             "n16": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Mica production office.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n8": 0.86,
             "n9": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace festival team.",
           "stop": false
         },
@@ -108,7 +108,7 @@
             "n2": 0.86,
             "n4": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cobalt camera unit.",
           "stop": false
         },
@@ -169,7 +169,7 @@
             "n7": 0.86,
             "n14": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Drift sound studio.",
           "stop": false
         },
@@ -199,7 +199,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Umber location desk.",
           "stop": false
         },
@@ -228,7 +228,7 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber location desk organizes screenings with.",
           "stop": false
         },
@@ -270,7 +270,7 @@
             "n8": 0.86,
             "n9": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace festival team provides design references to.",
           "stop": false
         },
@@ -283,7 +283,7 @@
             "n12": 0.093333,
             "n15": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Aster casting group.",
           "stop": false
         },

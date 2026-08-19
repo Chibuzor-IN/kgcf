@@ -16,7 +16,7 @@
             "n9": 0.046667,
             "n25": 0.023333
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Elm pharmacy desk.",
           "stop": false
         },
@@ -78,7 +78,7 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr diagnostic lab.",
           "stop": false
         },
@@ -108,7 +108,7 @@
             "n11": 0.86,
             "n20": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Juniper mobile clinic.",
           "stop": false
         },
@@ -168,7 +168,7 @@
             "n14": 0.86,
             "n18": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Flint diagnostic lab.",
           "stop": false
         },
@@ -200,7 +200,7 @@
             "n22": 0.86,
             "n25": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Amber pharmacy desk.",
           "stop": false
         },
@@ -230,7 +230,7 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Zephyr diagnostic lab organizes outreach with.",
           "stop": false
         },
@@ -271,7 +271,7 @@
             "n4": 0.14,
             "n19": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace vaccination team books transport through.",
           "stop": false
         },
@@ -282,7 +282,7 @@
           "scores": {
             "n26": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Harbor midwife network.",
           "stop": false
         },

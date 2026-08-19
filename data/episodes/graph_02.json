@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n28": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Flint weather mast.",
           "stop": false
         },
@@ -78,7 +78,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Willow research vessel.",
           "stop": false
         },
@@ -109,7 +109,7 @@
             "n10": 0.86,
             "n25": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of North coastal observatory.",
           "stop": false
         },
@@ -170,7 +170,7 @@
             "n5": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Quartz sample archive.",
           "stop": false
         },
@@ -200,7 +200,7 @@
             "n14": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Grove dive team.",
           "stop": false
         },
@@ -230,7 +230,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow research vessel compares findings with.",
           "stop": false
         },
@@ -272,7 +272,7 @@
             "n11": 0.86,
             "n16": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow research vessel coordinates fieldwork with.",
           "stop": false
         },
@@ -284,7 +284,7 @@
             "n10": 0.14,
             "n12": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Pine reef station.",
           "stop": false
         },

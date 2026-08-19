@@ -15,7 +15,7 @@
             "n9": 0.093333,
             "n13": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Dune orbiter.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n2": 0.86,
             "n13": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar landing module.",
           "stop": false
         },
@@ -106,7 +106,7 @@
             "n8": 0.14,
             "n11": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Xenia orbiter.",
           "stop": false
         },
@@ -165,7 +165,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Amber navigation team.",
           "stop": false
         },
@@ -195,7 +195,7 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace mission control.",
           "stop": false
         },
@@ -226,7 +226,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Amber navigation team supplies power to.",
           "stop": false
         },
@@ -268,7 +268,7 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Amber navigation team provides images for.",
           "stop": false
         },
@@ -280,7 +280,7 @@
             "n8": 0.14,
             "n10": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Drift simulation group.",
           "stop": false
         },

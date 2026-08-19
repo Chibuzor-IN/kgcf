@@ -15,7 +15,7 @@
             "n13": 0.093333,
             "n17": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace school group.",
           "stop": false
         },
@@ -73,7 +73,7 @@
             "n12": 0.86,
             "n14": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Reed field linguist.",
           "stop": false
         },
@@ -104,7 +104,7 @@
             "n1": 0.86,
             "n16": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Willow speaker council.",
           "stop": false
         },
@@ -164,7 +164,7 @@
             "n2": 0.86,
             "n5": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Mica field linguist.",
           "stop": false
         },
@@ -195,7 +195,7 @@
             "n7": 0.86,
             "n9": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Aster story circle.",
           "stop": false
         },
@@ -224,7 +224,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Dune story circle approves recording work by.",
           "stop": false
         },
@@ -265,7 +265,7 @@
             "n5": 0.14,
             "n10": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that North translation desk broadcasts stories from.",
           "stop": false
         },
@@ -277,7 +277,7 @@
             "n3": 0.86,
             "n16": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Birch audio archive.",
           "stop": false
         },

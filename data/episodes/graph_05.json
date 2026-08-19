@@ -14,7 +14,7 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Mica ceramics team.",
           "stop": false
         },
@@ -74,7 +74,7 @@
             "n7": 0.86,
             "n12": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Reed drone crew.",
           "stop": false
         },
@@ -104,7 +104,7 @@
             "n2": 0.14,
             "n10": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Tern heritage council.",
           "stop": false
         },
@@ -164,7 +164,7 @@
             "n1": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Quartz field camp.",
           "stop": false
         },
@@ -194,7 +194,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false
         },
@@ -224,7 +224,7 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica ceramics team requests analysis from.",
           "stop": false
         },
@@ -266,7 +266,7 @@
             "n2": 0.14,
             "n3": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Grove survey grid provides images to.",
           "stop": false
         },
@@ -277,7 +277,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false
         },

@@ -15,7 +15,7 @@
             "n13": 0.093333,
             "n16": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Xenia food cooperative.",
           "stop": false
         },
@@ -75,7 +75,7 @@
             "n3": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Pine market.",
           "stop": false
         },
@@ -105,7 +105,7 @@
             "n10": 0.14,
             "n18": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Bracken nursery.",
           "stop": false
         },
@@ -165,7 +165,7 @@
             "n3": 0.14,
             "n9": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Kestrel water tank.",
           "stop": false
         },
@@ -196,7 +196,7 @@
             "n4": 0.86,
             "n7": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Amber compost hub.",
           "stop": false
         },
@@ -226,7 +226,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Indigo orchard delivers fresh produce to.",
           "stop": false
         },
@@ -268,7 +268,7 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Indigo orchard supplies seedlings to.",
           "stop": false
         },
@@ -280,7 +280,7 @@
             "n4": 0.14,
             "n7": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Yarrow orchard.",
           "stop": false
         },

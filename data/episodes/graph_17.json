@@ -14,7 +14,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Umber maintenance garage.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n5": 0.86,
             "n6": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Mica ticket system.",
           "stop": false
         },
@@ -106,7 +106,7 @@
             "n3": 0.86,
             "n4": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Xenia passenger panel.",
           "stop": false
         },
@@ -166,7 +166,7 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Tern data unit.",
           "stop": false
         },
@@ -195,7 +195,7 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Harbor bus depot.",
           "stop": false
         },
@@ -225,7 +225,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage sends service data to.",
           "stop": false
         },
@@ -267,7 +267,7 @@
             "n6": 0.86,
             "n10": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage requests schedule changes from.",
           "stop": false
         },
@@ -279,7 +279,7 @@
             "n3": 0.14,
             "n4": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Kestrel traffic desk.",
           "stop": false
         },

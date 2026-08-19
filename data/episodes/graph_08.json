@@ -15,7 +15,7 @@
             "n4": 0.093333,
             "n12": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Juniper river council.",
           "stop": false
         },
@@ -76,7 +76,7 @@
             "n17": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Zephyr volunteer crew.",
           "stop": false
         },
@@ -106,7 +106,7 @@
             "n3": 0.86,
             "n18": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar tree nursery.",
           "stop": false
         },
@@ -168,7 +168,7 @@
             "n6": 0.14,
             "n9": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Mica planning office.",
           "stop": false
         },
@@ -199,7 +199,7 @@
             "n5": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Drift farm group.",
           "stop": false
         },
@@ -228,7 +228,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Orchid fish passage provides monitoring data to.",
           "stop": false
         },
@@ -272,7 +272,7 @@
             "n4": 0.093333,
             "n12": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Juniper river council provides monitoring data to.",
           "stop": false
         },
@@ -283,7 +283,7 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Orchid fish passage.",
           "stop": false
         },

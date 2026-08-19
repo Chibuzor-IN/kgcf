@@ -15,7 +15,7 @@
             "n10": 0.093333,
             "n11": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar collection point.",
           "stop": false
         },
@@ -77,7 +77,7 @@
             "n10": 0.86,
             "n19": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Lumen traceability desk.",
           "stop": false
         },
@@ -107,7 +107,7 @@
             "n5": 0.14,
             "n17": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Dune collection point.",
           "stop": false
         },
@@ -169,7 +169,7 @@
             "n9": 0.86,
             "n21": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Reed resale market.",
           "stop": false
         },
@@ -199,7 +199,7 @@
             "n5": 0.14,
             "n21": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Pine design studio.",
           "stop": false
         },
@@ -229,7 +229,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace tailoring class records processing data from.",
           "stop": false
         },
@@ -271,7 +271,7 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace tailoring class hosts classes with.",
           "stop": false
         },
@@ -283,7 +283,7 @@
             "n13": 0.14,
             "n16": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Kestrel fiber mill.",
           "stop": false
         },

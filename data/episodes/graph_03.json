@@ -16,7 +16,7 @@
             "n7": 0.046667,
             "n8": 0.023333
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Cedar main stage.",
           "stop": false
         },
@@ -77,7 +77,7 @@
             "n1": 0.14,
             "n16": 0.86
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Aster artist lounge.",
           "stop": false
         },
@@ -110,7 +110,7 @@
             "n13": 0.86,
             "n15": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Solace ticket booth.",
           "stop": false
         },
@@ -170,7 +170,7 @@
             "n6": 0.86,
             "n8": 0.14
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Indigo artist lounge.",
           "stop": false
         },
@@ -199,7 +199,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of North sound crew.",
           "stop": false
         },
@@ -230,7 +230,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that North sound crew coordinates changeovers with.",
           "stop": false
         },
@@ -272,7 +272,7 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The identity and role of the entity that North sound crew serves refreshments to.",
           "stop": false
         },
@@ -285,7 +285,7 @@
             "n5": 0.86,
             "n14": 0.046667
           },
-          "emit": false,
+          "emit": true,
           "next_still_needed": "The role or activity of Grove food court.",
           "stop": false
         },
