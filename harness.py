@@ -98,16 +98,16 @@ class SemanticGraphCrawler:
                   f"Still Needed: {response_data['still_needed']},\n"
                   f"Reasoning: {response_data['reasoning']},\n"
                   f"Scores: {response_data['scores']},\n"
-                  f"Emit: {response_data['emit']},\n"
+                  f"Emit Node: {response_data['emit_node']},\n"
                   f"Emitted Edges: {response_data['emitted_edges']},\n"
                   f"Stop: {response_data['stop']}\n")
             scores = response_data['scores']
             still_needed = response_data['still_needed']
-            emit = response_data['emit']
+            emit_node = response_data['emit_node']
             emitted_edges = response_data['emitted_edges']
             stop = response_data['stop']
 
-            if emit:
+            if emit_node:
                 self._emitted_nodes.add(current.id)
             if emitted_edges:
                 self._emitted_edges.update(emitted_edges)

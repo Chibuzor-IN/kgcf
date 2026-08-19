@@ -15,12 +15,12 @@
             "n13": 0.093333,
             "n16": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Xenia food cooperative.",
           "stop": false,
           "emitted_edges": [
             "e6"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -29,10 +29,10 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -49,12 +49,12 @@
             "n11": 0.86,
             "n18": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Mica greenhouse.",
           "stop": false,
           "emitted_edges": [
             "e4"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -63,10 +63,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -83,12 +83,12 @@
             "n3": 0.86,
             "n8": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Pine market.",
           "stop": false,
           "emitted_edges": [
             "e9"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -97,10 +97,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -117,10 +117,10 @@
             "n10": 0.14,
             "n18": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Bracken nursery.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -129,10 +129,10 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -149,10 +149,10 @@
             "n3": 0.14,
             "n16": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Vale kitchen.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n16",
@@ -161,10 +161,10 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -181,10 +181,10 @@
             "n3": 0.14,
             "n9": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Kestrel water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -194,10 +194,10 @@
             "n3": 0.8,
             "n16": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -214,10 +214,10 @@
             "n4": 0.86,
             "n7": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Amber compost hub.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -227,10 +227,10 @@
             "n11": 0.8,
             "n18": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -246,10 +246,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Indigo orchard delivers fresh produce to.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -259,12 +259,12 @@
             "n4": 0.86,
             "n7": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Amber compost hub.",
           "stop": false,
           "emitted_edges": [
             "e25"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -274,10 +274,10 @@
             "n11": 0.8,
             "n18": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -293,10 +293,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Indigo orchard supplies seedlings to.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -306,12 +306,12 @@
             "n4": 0.14,
             "n7": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Yarrow orchard.",
           "stop": false,
           "emitted_edges": [
             "e26"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -321,10 +321,10 @@
             "n10": 0.8,
             "n18": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -340,10 +340,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -353,10 +353,10 @@
             "n3": 0.8,
             "n8": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -365,10 +365,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -377,10 +377,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -390,10 +390,10 @@
             "n4": 0.8,
             "n7": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -403,10 +403,10 @@
             "n11": 0.8,
             "n18": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -415,10 +415,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -429,20 +429,20 @@
             "n13": 0.285714,
             "n16": 0.071429
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
           "still_needed": "The exact 2025 operating budget of Solace water tank.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -451,10 +451,10 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n16",
@@ -463,10 +463,10 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
@@ -475,20 +475,20 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
           "still_needed": "The exact 2025 operating budget of Solace water tank.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -497,10 +497,10 @@
           "scores": {
             "n18": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -509,20 +509,20 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n12",
           "still_needed": "The exact 2025 operating budget of Solace water tank.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n13",
@@ -531,10 +531,10 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -543,20 +543,20 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n15",
           "still_needed": "The exact 2025 operating budget of Solace water tank.",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         }
       ]
     }

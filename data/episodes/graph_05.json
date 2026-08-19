@@ -14,12 +14,12 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Mica ceramics team.",
           "stop": false,
           "emitted_edges": [
             "e1"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -28,10 +28,10 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -48,12 +48,12 @@
             "n5": 0.86,
             "n13": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cedar local museum.",
           "stop": false,
           "emitted_edges": [
             "e10"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -62,10 +62,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -82,12 +82,12 @@
             "n7": 0.86,
             "n12": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Reed drone crew.",
           "stop": false,
           "emitted_edges": [
             "e12"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -96,10 +96,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -116,10 +116,10 @@
             "n2": 0.14,
             "n10": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Tern heritage council.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -128,10 +128,10 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -148,10 +148,10 @@
             "n4": 0.86,
             "n9": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Birch conservation lab.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -160,10 +160,10 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -180,10 +180,10 @@
             "n1": 0.86,
             "n8": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Quartz field camp.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -193,10 +193,10 @@
             "n2": 0.8,
             "n3": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -212,10 +212,10 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -224,10 +224,10 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -244,10 +244,10 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica ceramics team requests analysis from.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -256,12 +256,12 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Tern heritage council.",
           "stop": false,
           "emitted_edges": [
             "e3"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -271,10 +271,10 @@
             "n7": 0.8,
             "n12": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -291,10 +291,10 @@
             "n2": 0.14,
             "n3": 0.86
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Grove survey grid provides images to.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -303,12 +303,12 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false,
           "emitted_edges": [
             "e4"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -317,10 +317,10 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -337,10 +337,10 @@
             "n1": 0.8,
             "n8": 0.2
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -350,10 +350,10 @@
             "n2": 0.8,
             "n3": 0.2
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -362,10 +362,10 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -375,10 +375,10 @@
             "n7": 0.8,
             "n12": 0.2
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -387,10 +387,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -400,10 +400,10 @@
             "n5": 0.8,
             "n13": 0.2
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -412,10 +412,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -424,10 +424,10 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -436,20 +436,20 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n12",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -458,10 +458,10 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
@@ -470,40 +470,40 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n13",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         }
       ]
     }

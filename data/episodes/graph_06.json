@@ -16,12 +16,12 @@
             "n9": 0.046667,
             "n25": 0.023333
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Elm pharmacy desk.",
           "stop": false,
           "emitted_edges": [
             "e21"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -30,10 +30,10 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -51,12 +51,12 @@
             "n17": 0.86,
             "n23": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Grove school clinic.",
           "stop": false,
           "emitted_edges": [
             "e18"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -66,10 +66,10 @@
             "n6": 0.8,
             "n8": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -86,12 +86,12 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Zephyr diagnostic lab.",
           "stop": false,
           "emitted_edges": [
             "e1"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -100,10 +100,10 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -120,10 +120,10 @@
             "n11": 0.86,
             "n20": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Juniper mobile clinic.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -132,10 +132,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -152,10 +152,10 @@
             "n21": 0.86,
             "n26": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Umber mobile clinic.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n21",
@@ -164,10 +164,10 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -184,10 +184,10 @@
             "n14": 0.86,
             "n18": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Flint diagnostic lab.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
@@ -198,10 +198,10 @@
             "n3": 0.285714,
             "n25": 0.071429
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -218,10 +218,10 @@
             "n22": 0.86,
             "n25": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Amber pharmacy desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n22",
@@ -230,10 +230,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -250,10 +250,10 @@
             "n4": 0.86,
             "n19": 0.14
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Zephyr diagnostic lab organizes outreach with.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -262,12 +262,12 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Yarrow diagnostic lab.",
           "stop": false,
           "emitted_edges": [
             "e5"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n24",
@@ -276,10 +276,10 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -296,10 +296,10 @@
             "n4": 0.14,
             "n19": 0.86
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Solace vaccination team books transport through.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n19",
@@ -308,12 +308,12 @@
           "scores": {
             "n26": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Harbor midwife network.",
           "stop": false,
           "emitted_edges": [
             "e30"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n26",
@@ -323,10 +323,10 @@
             "n10": 0.8,
             "n21": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -343,10 +343,10 @@
             "n10": 0.8,
             "n21": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -356,10 +356,10 @@
             "n22": 0.8,
             "n25": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n22",
@@ -368,10 +368,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -381,10 +381,10 @@
             "n6": 0.8,
             "n8": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -394,10 +394,10 @@
             "n11": 0.8,
             "n20": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -406,10 +406,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -419,10 +419,10 @@
             "n14": 0.8,
             "n18": 0.2
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
@@ -433,10 +433,10 @@
             "n3": 0.285714,
             "n25": 0.071429
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -445,10 +445,10 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n13",
@@ -457,10 +457,10 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -469,20 +469,20 @@
           "scores": {
             "n24": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n24",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n21",
@@ -491,10 +491,10 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n12",
@@ -503,10 +503,10 @@
           "scores": {
             "n23": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n23",
@@ -515,10 +515,10 @@
           "scores": {
             "n16": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n16",
@@ -527,10 +527,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -539,40 +539,40 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n25",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n20",
@@ -581,10 +581,10 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -593,20 +593,20 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n15",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -615,10 +615,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -627,20 +627,20 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n19",
           "still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The exact 2025 operating budget of Harbor midwife network.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         }
       ]
     }

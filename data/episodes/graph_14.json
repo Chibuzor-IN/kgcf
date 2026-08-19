@@ -15,12 +15,12 @@
             "n14": 0.093333,
             "n23": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cedar control room.",
           "stop": false,
           "emitted_edges": [
             "e9"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -30,10 +30,10 @@
             "n10": 0.8,
             "n19": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -51,12 +51,12 @@
             "n22": 0.093333,
             "n23": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Drift battery house.",
           "stop": false,
           "emitted_edges": [
             "e12"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -65,10 +65,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -86,12 +86,12 @@
             "n19": 0.093333,
             "n24": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Xenia health center.",
           "stop": false,
           "emitted_edges": [
             "e21"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -100,10 +100,10 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -120,10 +120,10 @@
             "n6": 0.14,
             "n16": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Quartz health center.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n16",
@@ -132,10 +132,10 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -152,10 +152,10 @@
             "n10": 0.86,
             "n19": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Birch desalination plant.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -164,10 +164,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -184,10 +184,10 @@
             "n14": 0.86,
             "n24": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Yarrow control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
@@ -198,10 +198,10 @@
             "n19": 0.285714,
             "n24": 0.071429
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -218,10 +218,10 @@
             "n18": 0.86,
             "n23": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cobalt repair crew.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -230,10 +230,10 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -249,10 +249,10 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica solar field provides technical training to.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n21",
@@ -262,12 +262,12 @@
             "n18": 0.86,
             "n23": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cobalt repair crew.",
           "stop": false,
           "emitted_edges": [
             "e30"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -276,10 +276,10 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -295,10 +295,10 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Mica solar field reduces peak demand for.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n21",
@@ -308,12 +308,12 @@
             "n18": 0.14,
             "n23": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Amber battery house.",
           "stop": false,
           "emitted_edges": [
             "e31"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n23",
@@ -323,10 +323,10 @@
             "n5": 0.8,
             "n6": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -342,10 +342,10 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -356,10 +356,10 @@
             "n22": 0.285714,
             "n23": 0.071429
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -368,10 +368,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -380,10 +380,10 @@
           "scores": {
             "n22": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n22",
@@ -393,10 +393,10 @@
             "n2": 0.8,
             "n16": 0.2
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -406,10 +406,10 @@
             "n6": 0.8,
             "n16": 0.2
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -418,10 +418,10 @@
           "scores": {
             "n12": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n12",
@@ -430,10 +430,10 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -442,10 +442,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -454,10 +454,10 @@
           "scores": {
             "n21": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n21",
@@ -467,10 +467,10 @@
             "n18": 0.8,
             "n23": 0.2
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n18",
@@ -479,10 +479,10 @@
           "scores": {
             "n15": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n15",
@@ -491,10 +491,10 @@
           "scores": {
             "n17": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n17",
@@ -503,10 +503,10 @@
           "scores": {
             "n13": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n13",
@@ -515,10 +515,10 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -527,10 +527,10 @@
           "scores": {
             "n19": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n19",
@@ -539,10 +539,10 @@
           "scores": {
             "n20": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n20",
@@ -551,10 +551,10 @@
           "scores": {
             "n11": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n11",
@@ -563,20 +563,20 @@
           "scores": {
             "n14": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n14",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n16",
@@ -585,10 +585,10 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -597,10 +597,10 @@
           "scores": {
             "n23": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n23",
@@ -609,20 +609,20 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         }
       ]
     }

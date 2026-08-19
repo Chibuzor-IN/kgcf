@@ -15,12 +15,12 @@
             "n10": 0.093333,
             "n11": 0.046667
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Orchid editorial desk.",
           "stop": false,
           "emitted_edges": [
             "e5"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -29,10 +29,10 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -49,12 +49,12 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Pine author group.",
           "stop": false,
           "emitted_edges": [
             "e1"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -63,10 +63,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -83,12 +83,12 @@
             "n1": 0.14,
             "n6": 0.86
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cedar review journal.",
           "stop": false,
           "emitted_edges": [
             "e4"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -97,10 +97,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -117,10 +117,10 @@
             "n4": 0.86,
             "n8": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Solace bookstore.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -129,10 +129,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -148,10 +148,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Dune reading series.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -161,10 +161,10 @@
             "n4": 0.8,
             "n8": 0.2
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -180,10 +180,10 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Bracken rights office.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -192,10 +192,10 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -211,10 +211,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Reed design studio.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -223,10 +223,10 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -243,10 +243,10 @@
             "n2": 0.86,
             "n3": 0.14
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -255,12 +255,12 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Cedar review journal.",
           "stop": false,
           "emitted_edges": [
             "e4"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -269,10 +269,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -289,10 +289,10 @@
             "n2": 0.14,
             "n3": 0.86
           },
-          "emit": true,
           "next_still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
@@ -302,12 +302,12 @@
             "n10": 0.86,
             "n11": 0.14
           },
-          "emit": true,
           "next_still_needed": "The role or activity of Drift digital archive.",
           "stop": false,
           "emitted_edges": [
             "e6"
-          ]
+          ],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -316,10 +316,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": true,
           "next_still_needed": "",
           "stop": true,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": true
         }
       ]
     },
@@ -335,10 +335,10 @@
           "scores": {
             "n10": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n10",
@@ -347,10 +347,10 @@
           "scores": {
             "n5": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n5",
@@ -359,10 +359,10 @@
           "scores": {
             "n4": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n4",
@@ -371,10 +371,10 @@
           "scores": {
             "n6": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n6",
@@ -383,10 +383,10 @@
           "scores": {
             "n9": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n9",
@@ -395,10 +395,10 @@
           "scores": {
             "n8": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n8",
@@ -407,10 +407,10 @@
           "scores": {
             "n7": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n7",
@@ -419,10 +419,10 @@
           "scores": {
             "n2": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n2",
@@ -431,10 +431,10 @@
           "scores": {
             "n1": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n1",
@@ -443,20 +443,20 @@
           "scores": {
             "n3": 1.0
           },
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         },
         {
           "current_node": "n3",
           "still_needed": "The founding date of Harbor editorial desk.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": {},
-          "emit": false,
           "next_still_needed": "The founding date of Harbor editorial desk.",
           "stop": false,
-          "emitted_edges": []
+          "emitted_edges": [],
+          "emit_node": false
         }
       ]
     }
