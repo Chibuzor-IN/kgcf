@@ -16,25 +16,6 @@ SYSTEM_PROMPT = (
     "only with valid JSON"
 )
 
-
-def _load_json_files(directory: Path) -> list[dict]:
-    """Load every JSON file in a directory in filename order."""
-    return [
-        json.loads(path.read_text(encoding="utf-8"))
-        for path in sorted(directory.glob("*.json"))
-    ]
-
-
-def load_graphs() -> list[dict]:
-    """Return the JSON objects stored in ``data/graphs``."""
-    return _load_json_files(DATA_DIR / "graphs")
-
-
-def load_episodes() -> list[dict]:
-    """Return the JSON objects stored in ``data/episodes``."""
-    return _load_json_files(DATA_DIR / "episodes")
-
-
 def load_examples_by_graph(
     graph: dict,
     episodes: list[dict],
