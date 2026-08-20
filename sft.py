@@ -1,5 +1,5 @@
 from base import model, tokenizer
-from data import dataset
+from data import build_sft_dataset
 
 from peft import PeftModel, LoraConfig, TaskType, get_peft_model
 from trl import SFTConfig, SFTTrainer
@@ -28,6 +28,7 @@ training_args = SFTConfig(
     assistant_only_loss=True
 )
 
+dataset = build_sft_dataset()
 trainer = SFTTrainer(
     model=peft_model,
     args=training_args,

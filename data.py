@@ -16,7 +16,7 @@ SYSTEM_PROMPT = (
     "only with valid JSON"
 )
 
-def load_examples_by_graph(
+def load_sft_examples_by_graph(
     graph: dict,
     episodes: list[dict],
 ) -> list[dict]:
@@ -70,7 +70,7 @@ def load_examples_by_graph(
     return examples
 
 
-def load_examples_by_graph_id(graph_id: str) -> list[dict]:
+def load_sft_examples_by_graph_id(graph_id: str) -> list[dict]:
     """Return the training examples for a graph with a given ID."""
     if not graph_id or Path(graph_id).name != graph_id:
         raise ValueError(f"Invalid graph ID: {graph_id!r}")
@@ -88,26 +88,30 @@ def load_examples_by_graph_id(graph_id: str) -> list[dict]:
             f"{episode_file.get('graph_id')!r}"
         )
 
-    return load_examples_by_graph(graph, episode_file["episodes"])
+    return load_sft_examples_by_graph(graph, episode_file["episodes"])
 
 
-def load_examples_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
+def load_sft_examples_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
     """Return the combined examples for a sequence of graph IDs."""
     return [
         example
         for graph_id in graph_ids
-        for example in load_examples_by_graph_id(graph_id)
+        for example in load_sft_examples_by_graph_id(graph_id)
     ]
 
 
-train_examples = load_examples_by_graph_ids(TRAIN_GRAPH_IDS)
-val_examples = load_examples_by_graph_ids(VAL_GRAPH_IDS)
-test_examples = load_examples_by_graph_ids(TEST_GRAPH_IDS)
+train_sft_examples = load_sft_examples_by_graph_ids(TRAIN_GRAPH_IDS)
+val_sft_examples = load_sft_examples_by_graph_ids(VAL_GRAPH_IDS)
+test_sft_examples = load_sft_examples_by_graph_ids(TEST_GRAPH_IDS)
 
-dataset = DatasetDict(
-    {
-        "train": Dataset.from_list(train_examples),
-        "validation": Dataset.from_list(val_examples),
-        "test": Dataset.from_list(test_examples),
-    }
-)
+
+def build_sft_dataset() -> DatasetDict:
+    """Build the SFT dataset from the preloaded split examples."""
+    return DatasetDict(
+        {
+            "train": Dataset.from_list(train_sft_examples),
+            "validation": Dataset.from_list(val_sft_examples),
+            "test": Dataset.from_list(test_sft_examples),
+        }
+    )
+
