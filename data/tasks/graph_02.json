@@ -1,0 +1,54 @@
+[
+  {
+    "id": "task_001",
+    "graph_id": "graph_02",
+    "query": "What role does Amber coastal observatory play?",
+    "start_node": "n3",
+    "emitted_nodes": [
+      "n20"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_002",
+    "graph_id": "graph_02",
+    "query": "What does the entity that Dune turtle clinic collects samples for do?",
+    "start_node": "n20",
+    "emitted_nodes": [
+      "n24"
+    ],
+    "emitted_edges": [
+      "e26"
+    ]
+  },
+  {
+    "id": "task_003",
+    "graph_id": "graph_02",
+    "query": "What role does the entity that Tern sensor buoy calibrates instruments at play?",
+    "start_node": "n15",
+    "emitted_nodes": [
+      "n18"
+    ],
+    "emitted_edges": [
+      "e35"
+    ]
+  },
+  {
+    "id": "task_004",
+    "graph_id": "graph_02",
+    "query": "How is Cedar sample archive described?",
+    "start_node": "n9",
+    "emitted_nodes": [
+      "n25"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_005",
+    "graph_id": "graph_02",
+    "query": "What was Elm mapping lab's exact insurance premium in 2026?",
+    "start_node": "n4",
+    "emitted_nodes": [],
+    "emitted_edges": []
+  }
+]

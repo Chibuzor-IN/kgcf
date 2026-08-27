@@ -1,0 +1,54 @@
+[
+  {
+    "id": "task_001",
+    "graph_id": "graph_03",
+    "query": "What role does Birch folk ensemble play?",
+    "start_node": "n16",
+    "emitted_nodes": [
+      "n2"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_002",
+    "graph_id": "graph_03",
+    "query": "What does the entity that Elm shuttle service provides equipment to do?",
+    "start_node": "n10",
+    "emitted_nodes": [
+      "n12"
+    ],
+    "emitted_edges": [
+      "e10"
+    ]
+  },
+  {
+    "id": "task_003",
+    "graph_id": "graph_03",
+    "query": "What role does the entity that Mica shuttle service provides equipment to play?",
+    "start_node": "n14",
+    "emitted_nodes": [
+      "n18"
+    ],
+    "emitted_edges": [
+      "e26"
+    ]
+  },
+  {
+    "id": "task_004",
+    "graph_id": "graph_03",
+    "query": "How is Cobalt food court described?",
+    "start_node": "n11",
+    "emitted_nodes": [
+      "n15"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_005",
+    "graph_id": "graph_03",
+    "query": "What was Drift lighting team's exact insurance premium in 2026?",
+    "start_node": "n8",
+    "emitted_nodes": [],
+    "emitted_edges": []
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "task_001",
+    "graph_id": "graph_01",
+    "query": "What role does North greenhouse play?",
+    "start_node": "n3",
+    "emitted_nodes": [
+      "n1"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_002",
+    "graph_id": "graph_01",
+    "query": "What does the entity that Reed seed library supplies seedlings to do?",
+    "start_node": "n13",
+    "emitted_nodes": [
+      "n15"
+    ],
+    "emitted_edges": [
+      "e2"
+    ]
+  },
+  {
+    "id": "task_003",
+    "graph_id": "graph_01",
+    "query": "What was Reed seed library's exact insurance premium in 2026?",
+    "start_node": "n13",
+    "emitted_nodes": [],
+    "emitted_edges": []
+  },
+  {
+    "id": "task_004",
+    "graph_id": "graph_01",
+    "query": "What does the entity that Solace water tank shares irrigation data with do?",
+    "start_node": "n10",
+    "emitted_nodes": [
+      "n6"
+    ],
+    "emitted_edges": [
+      "e28"
+    ]
+  },
+  {
+    "id": "task_005",
+    "graph_id": "graph_01",
+    "query": "What does the graph say about Cobalt seed library?",
+    "start_node": "n18",
+    "emitted_nodes": [
+      "n12"
+    ],
+    "emitted_edges": []
+  }
+]
