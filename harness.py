@@ -99,7 +99,7 @@ class SemanticGraphCrawler:
             "relation": edge.summary,
         }
     
-    def crawl(self, query: str, start_node_id: str):
+    def crawl(self, query: str, start_node_id: str, generation_kwargs: Optional[dict] = None):
         self.reset()
         still_needed = query
         start_node = self.graph.get_node(start_node_id)
@@ -111,7 +111,13 @@ class SemanticGraphCrawler:
         self._visited_nodes.add(start_node.id)
 
         while not (stop or has_explored_all_nodes):
-            response_data = self.turn(query, still_needed, current, neighbors)
+            response_data = self.turn(
+                query,
+                still_needed,
+                current,
+                neighbors,
+                generation_kwargs=generation_kwargs,
+            )
             print(f"Crawling: {current.id}: {current.summary},\n"
                   f"Still Needed: {response_data['still_needed']},\n"
                   f"Reasoning: {response_data['reasoning']},\n"
@@ -147,14 +153,26 @@ class SemanticGraphCrawler:
             "still_needed": still_needed,
         }
 
-    def turn(self, query: str, still_needed: str, current_node: Node, neighbors: list[Dict[str, str]]):
+    def turn(
+        self,
+        query: str,
+        still_needed: str,
+        current_node: Node,
+        neighbors: list[Dict[str, str]],
+        generation_kwargs: Optional[dict] = dict(),
+    ):
         model_input = {
             "query": query,
             "still_needed": still_needed,
             "current": current_node.summary,
             "neighbors": neighbors,
         }
-        response_str = generate(self._model, prompt=json.dumps(model_input), system_prompt=SYSTEM_PROMPT)
+        response_str = generate(
+            self._model,
+            prompt=json.dumps(model_input),
+            system_prompt=SYSTEM_PROMPT,
+            **(generation_kwargs or {}),
+        )
         response_data = json.loads(response_str)
 
         self._visited_nodes.add(current_node.id)
