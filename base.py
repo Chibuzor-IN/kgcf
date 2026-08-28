@@ -7,7 +7,7 @@ MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507"
 tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
 model = AutoModelForCausalLM.from_pretrained(MODEL_ID, dtype=torch.bfloat16, device_map="auto")
 
-def generate(model, prompt: str, system_prompt: str = None, max_new_tokens: int = 2048) -> str:
+def generate(model, prompt: str, system_prompt: str = None, **generation_kwargs) -> str:
     messages = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
@@ -21,11 +21,16 @@ def generate(model, prompt: str, system_prompt: str = None, max_new_tokens: int 
     ).to(model.device)
 
     with torch.inference_mode():
+        kwargs = {
+            "max_new_tokens": 2048,
+            "num_beams": 1,
+            "do_sample": False,
+        }
+        if generation_kwargs:
+            kwargs.update(generation_kwargs)
         outputs = model.generate(
             **inputs,
-            max_new_tokens=max_new_tokens,
-            num_beams=1,
-            do_sample=False
+            **kwargs
         )
 
     new_tokens = outputs[0, inputs["input_ids"].shape[-1]:]
