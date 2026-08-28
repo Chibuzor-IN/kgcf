@@ -16,6 +16,12 @@ SYSTEM_PROMPT = (
     "only with valid JSON"
 )
 
+def load_graph_data_by_id(graph_id: str) -> dict:
+    """Load the JSON data for one graph."""
+    graph_path = DATA_DIR / "graphs" / f"{graph_id}.json"
+    return json.loads(graph_path.read_text(encoding="utf-8"))
+
+
 def load_sft_examples_by_graph(
     graph: dict,
     episodes: list[dict],
@@ -72,22 +78,9 @@ def load_sft_examples_by_graph(
 
 def load_sft_examples_by_graph_id(graph_id: str) -> list[dict]:
     """Return the training examples for a graph with a given ID."""
-    if not graph_id or Path(graph_id).name != graph_id:
-        raise ValueError(f"Invalid graph ID: {graph_id!r}")
-
-    graph_path = DATA_DIR / "graphs" / f"{graph_id}.json"
+    graph = load_graph_data_by_id(graph_id)
     episodes_path = DATA_DIR / "episodes" / f"{graph_id}.json"
-    if not graph_path.is_file() or not episodes_path.is_file():
-        raise ValueError(f"Unknown graph ID: {graph_id!r}")
-
-    graph = json.loads(graph_path.read_text(encoding="utf-8"))
     episode_file = json.loads(episodes_path.read_text(encoding="utf-8"))
-    if episode_file.get("graph_id") != graph_id:
-        raise ValueError(
-            f"Episode file for {graph_id!r} belongs to "
-            f"{episode_file.get('graph_id')!r}"
-        )
-
     return load_sft_examples_by_graph(graph, episode_file["episodes"])
 
 
@@ -100,7 +93,42 @@ def load_sft_examples_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
     ]
 
 def load_rl_tasks_by_graph_id(graph_id: str) -> list[dict]:
-    pass
+    """Load the reinforcement-learning tasks for one graph."""
+    task_path = DATA_DIR / "tasks" / f"{graph_id}.json"
+    return json.loads(task_path.read_text(encoding="utf-8"))
+
+def load_rl_tasks_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
+    """Return the combined RL tasks for a sequence of graph IDs."""
+    return [
+        task
+        for graph_id in graph_ids
+        for task in load_rl_tasks_by_graph_id(graph_id)
+    ]
+
+def _build_rl_examples(graph_ids: tuple[str, ...]) -> list[dict]:
+    examples = []
+    available_graph_ids = tuple(
+        graph_id
+        for graph_id in graph_ids
+        if (DATA_DIR / "tasks" / f"{graph_id}.json").is_file()
+    )
+    for task in load_rl_tasks_by_graph_ids(available_graph_ids):
+        rollout_prompt = {
+            "task_id": task["id"],
+            "graph_id": task["graph_id"],
+            "query": task["query"],
+            "start_node": task["start_node"],
+        }
+        examples.append(
+            {
+                "prompt": json.dumps(rollout_prompt),
+                "task_id": task["id"],
+                "graph_id": task["graph_id"],
+                "target_nodes": task["emitted_nodes"],
+                "target_edges": task["emitted_edges"],
+            }
+        )
+    return examples
 
 train_sft_examples = load_sft_examples_by_graph_ids(TRAIN_GRAPH_IDS)
 val_sft_examples = load_sft_examples_by_graph_ids(VAL_GRAPH_IDS)
@@ -117,3 +145,13 @@ def build_sft_dataset() -> DatasetDict:
         }
     )
 
+
+def build_rl_dataset() -> DatasetDict:
+    """Build train, validation, and test datasets from the RL task files."""
+    return DatasetDict(
+        {
+            "train": Dataset.from_list(_build_rl_examples(TRAIN_GRAPH_IDS)),
+            "validation": Dataset.from_list(_build_rl_examples(VAL_GRAPH_IDS)),
+            "test": Dataset.from_list(_build_rl_examples(TEST_GRAPH_IDS)),
+        }
+    )

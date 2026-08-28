@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional, Set
 
 from base import generate
-from data import SYSTEM_PROMPT
+from data import SYSTEM_PROMPT, load_graph_data_by_id
 
 @dataclass
 class Node:
@@ -36,7 +36,25 @@ class Graph:
             (self.nodes[edge.target], edge)
             for edge in self.outgoing[node_id]
         ]
-    
+
+
+def load_graph_by_id(graph_id: str) -> Graph:
+    """Construct a crawler graph from its validated graph JSON file."""
+    graph = load_graph_data_by_id(graph_id)
+    nodes = [Node(id=node["id"], summary=node["summary"]) for node in graph["nodes"]]
+    edges = [
+        Edge(
+            id=edge_id,
+            source=edge["source"],
+            target=edge["target"],
+            summary=edge["summary"],
+        )
+        for edge_entry in graph["edges"]
+        for edge_id, edge in edge_entry.items()
+    ]
+    return Graph(nodes=nodes, edges=edges)
+
+
 class SemanticGraphCrawler:
     _visited_nodes: Set[str] = set()
     _emitted_nodes: Set[str] = set()
