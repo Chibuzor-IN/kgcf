@@ -19,6 +19,15 @@ class Edge:
     target: str
     summary: str
 
+
+@dataclass
+class Step:
+    prompt_ids: list[int]
+    completion_ids: list[int]
+    logprobs: list[float]
+    response: dict
+
+
 class Graph:
     def __init__(self, nodes: list[Node], edges: list[Edge]):
         self.nodes = {node.id: node for node in nodes}
@@ -101,6 +110,7 @@ class SemanticGraphCrawler:
     
     def crawl(self, query: str, start_node_id: str, generation_kwargs: Optional[dict] = None):
         self.reset()
+        steps = []
         still_needed = query
         start_node = self.graph.get_node(start_node_id)
         current = start_node
@@ -111,13 +121,15 @@ class SemanticGraphCrawler:
         self._visited_nodes.add(start_node.id)
 
         while not (stop or has_explored_all_nodes):
-            response_data = self.turn(
+            step = self.turn(
                 query,
                 still_needed,
                 current,
                 neighbors,
                 generation_kwargs=generation_kwargs,
             )
+            steps.append(step)
+            response_data = step.response
             print(f"Crawling: {current.id}: {current.summary},\n"
                   f"Still Needed: {response_data['still_needed']},\n"
                   f"Reasoning: {response_data['reasoning']},\n"
@@ -147,6 +159,7 @@ class SemanticGraphCrawler:
                 neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current.id)]
 
         return {
+            "steps": steps,
             "emitted_nodes": self._emitted_nodes,
             "emitted_edges": self._emitted_edges,
             "visited_nodes": self._visited_nodes,
@@ -159,22 +172,27 @@ class SemanticGraphCrawler:
         still_needed: str,
         current_node: Node,
         neighbors: list[Dict[str, str]],
-        generation_kwargs: Optional[dict] = dict(),
-    ):
+        generation_kwargs: Optional[dict] = None,
+    ) -> Step:
         model_input = {
             "query": query,
             "still_needed": still_needed,
             "current": current_node.summary,
             "neighbors": neighbors,
         }
-        response_str = generate(
+        generation = generate(
             self._model,
             prompt=json.dumps(model_input),
             system_prompt=SYSTEM_PROMPT,
             **(generation_kwargs or {}),
         )
-        response_data = json.loads(response_str)
+        response_data = json.loads(generation["text"])
 
         self._visited_nodes.add(current_node.id)
 
-        return response_data
+        return Step(
+            prompt_ids=generation["prompt_ids"],
+            completion_ids=generation["completion_ids"],
+            logprobs=generation["logprobs"],
+            response=response_data,
+        )
