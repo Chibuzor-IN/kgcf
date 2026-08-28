@@ -99,6 +99,8 @@ def load_sft_examples_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
         for example in load_sft_examples_by_graph_id(graph_id)
     ]
 
+def load_rl_tasks_by_graph_id(graph_id: str) -> list[dict]:
+    pass
 
 train_sft_examples = load_sft_examples_by_graph_ids(TRAIN_GRAPH_IDS)
 val_sft_examples = load_sft_examples_by_graph_ids(VAL_GRAPH_IDS)
