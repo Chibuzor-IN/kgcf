@@ -13,9 +13,7 @@ from harness import SemanticGraphCrawler, load_graph_by_id
 
 
 def reward_func(trajectories, target_nodes, target_edges, **kwargs) -> list[float]:
-    print(f"Calculating rewards for trajectories... {kwargs}")
     return [random.random() for _ in trajectories]
-
 
 def rollout_func(prompts: list[str], trainer: GRPOTrainer):
     prompt_ids = []
@@ -34,7 +32,7 @@ def rollout_func(prompts: list[str], trainer: GRPOTrainer):
             graph = load_graph_by_id(graph_id)
             crawler = SemanticGraphCrawler(rollout_model, graph)
             generation_kwargs = {
-                "max_new_tokens": 4096,
+                "max_new_tokens": 1024,
                 "num_beams": 1,
                 "do_sample": True,
                 "temperature": 1.0,
@@ -65,7 +63,67 @@ def rollout_func(prompts: list[str], trainer: GRPOTrainer):
         "trajectories": trajectories,
     }
 
+class CrawlerGRPOTrainer(GRPOTrainer):
+    def _generate_and_score_completions(self, inputs):
+        output = super()._generate_and_score_completions(inputs)
+        output["trajectories"] = [item["trajectories"] for item in inputs]
+        return output
 
+    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+        print("Computing loss on device:", self.accelerator.device)
+        if return_outputs:
+            raise ValueError("return_outputs=True is not supported in CrawlerGRPOTrainer.compute_loss")
+
+        trajectories = inputs['trajectories']
+        advantages = inputs['advantages']
+
+        per_trajectory_losses = []
+
+        for trajectory, advantage in zip(trajectories, advantages):
+            trajectory_step_losses = []
+            for step in trajectory['steps']:
+                # Shape: (1, prompt_length P)
+                prompt_ids = torch.tensor(step.prompt_ids, device=self.accelerator.device).unsqueeze(0)
+                # Shape: (1, completion_length C)
+                completion_ids = torch.tensor(step.completion_ids, device=self.accelerator.device).unsqueeze(0)
+
+                # We want to get logprobs for the completion tokens conditioned
+                # on the prompt tokens
+                input_ids = torch.cat([prompt_ids, completion_ids], dim=1)
+                attention_mask = torch.ones_like(input_ids, device=self.accelerator.device)
+
+                # This now gives us only the logprobs for the completion tokens
+                # by specifying logits_to_keep
+                new_logprobs, _, _ = self._get_per_token_logps_and_entropies(
+                    model=model,
+                    input_ids=input_ids,
+                    attention_mask=attention_mask,
+                    logits_to_keep=completion_ids.size(1),
+                    batch_size=1,
+                ) # (1, C)
+                new_logprobs = new_logprobs.squeeze(0) # (C,)
+
+                old_logprobs = torch.tensor(step.logprobs, device=self.accelerator.device) # (C,)
+
+                ratio = torch.exp(new_logprobs - old_logprobs)
+                clipped_ratio = torch.clamp(ratio, 1 - self.epsilon_low, 1 + self.epsilon_high)
+
+                unclipped_objective = ratio * advantage
+                clipped_objective = clipped_ratio * advantage
+
+                token_losses = -torch.min(unclipped_objective, clipped_objective)
+                step_loss = token_losses.mean()
+                trajectory_step_losses.append(step_loss)
+
+            avg_trajectory_loss = torch.stack(trajectory_step_losses).mean()
+            per_trajectory_losses.append(avg_trajectory_loss)
+
+        loss = torch.stack(per_trajectory_losses).mean()
+        if model.training:
+            loss /= self.current_gradient_accumulation_steps
+
+        return loss
+    
 def build_trainer() -> GRPOTrainer:
     dataset = build_rl_dataset()
     policy = PeftModel.from_pretrained(
@@ -90,7 +148,7 @@ def build_trainer() -> GRPOTrainer:
         report_to="none",
         remove_unused_columns=False,
     )
-    return GRPOTrainer(
+    return CrawlerGRPOTrainer(
         model=policy,
         reward_funcs=reward_func,
         args=args,
