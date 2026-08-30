@@ -126,6 +126,7 @@ def _build_rl_examples(graph_ids: tuple[str, ...]) -> list[dict]:
                 "graph_id": task["graph_id"],
                 "target_nodes": task["emitted_nodes"],
                 "target_edges": task["emitted_edges"],
+                "optimal_visits": task["optimal_visits"],
             }
         )
     return examples

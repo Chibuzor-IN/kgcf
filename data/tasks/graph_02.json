@@ -4,6 +4,7 @@
     "graph_id": "graph_02",
     "query": "What role does Amber coastal observatory play?",
     "start_node": "n3",
+    "optimal_visits": 2,
     "emitted_nodes": [
       "n20"
     ],
@@ -14,6 +15,7 @@
     "graph_id": "graph_02",
     "query": "What does the entity that Dune turtle clinic collects samples for do?",
     "start_node": "n20",
+    "optimal_visits": 3,
     "emitted_nodes": [
       "n24"
     ],
@@ -26,6 +28,7 @@
     "graph_id": "graph_02",
     "query": "What role does the entity that Tern sensor buoy calibrates instruments at play?",
     "start_node": "n15",
+    "optimal_visits": 3,
     "emitted_nodes": [
       "n18"
     ],
@@ -38,6 +41,7 @@
     "graph_id": "graph_02",
     "query": "How is Cedar sample archive described?",
     "start_node": "n9",
+    "optimal_visits": 2,
     "emitted_nodes": [
       "n25"
     ],
@@ -48,6 +52,7 @@
     "graph_id": "graph_02",
     "query": "What was Elm mapping lab's exact insurance premium in 2026?",
     "start_node": "n4",
+    "optimal_visits": 28,
     "emitted_nodes": [],
     "emitted_edges": []
   }

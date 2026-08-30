@@ -4,6 +4,7 @@
     "graph_id": "graph_03",
     "query": "What role does Birch folk ensemble play?",
     "start_node": "n16",
+    "optimal_visits": 2,
     "emitted_nodes": [
       "n2"
     ],
@@ -14,6 +15,7 @@
     "graph_id": "graph_03",
     "query": "What does the entity that Elm shuttle service provides equipment to do?",
     "start_node": "n10",
+    "optimal_visits": 3,
     "emitted_nodes": [
       "n12"
     ],
@@ -26,6 +28,7 @@
     "graph_id": "graph_03",
     "query": "What role does the entity that Mica shuttle service provides equipment to play?",
     "start_node": "n14",
+    "optimal_visits": 3,
     "emitted_nodes": [
       "n18"
     ],
@@ -38,6 +41,7 @@
     "graph_id": "graph_03",
     "query": "How is Cobalt food court described?",
     "start_node": "n11",
+    "optimal_visits": 2,
     "emitted_nodes": [
       "n15"
     ],
@@ -48,6 +52,7 @@
     "graph_id": "graph_03",
     "query": "What was Drift lighting team's exact insurance premium in 2026?",
     "start_node": "n8",
+    "optimal_visits": 18,
     "emitted_nodes": [],
     "emitted_edges": []
   }
