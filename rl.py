@@ -1,5 +1,4 @@
 import json
-import random
 
 import torch
 
@@ -12,8 +11,51 @@ from data import build_rl_dataset
 from harness import SemanticGraphCrawler, load_graph_by_id
 
 
-def reward_func(trajectories, target_nodes, target_edges, **kwargs) -> list[float]:
-    return [random.random() for _ in trajectories]
+RECALL_WEIGHT = 0.60
+PRECISION_WEIGHT = 0.25
+EFFICIENCY_WEIGHT = 0.15
+
+
+def reward_func(
+    trajectories,
+    target_nodes,
+    target_edges,
+    optimal_visits,
+    **kwargs,
+) -> list[float]:
+    rewards = []
+    for trajectory, nodes, edges, optimal in zip(
+        trajectories,
+        target_nodes,
+        target_edges,
+        optimal_visits,
+        strict=True,
+    ):
+        seen = {
+            *(("node", node_id) for node_id in trajectory["emitted_nodes"]),
+            *(("edge", edge_id) for edge_id in trajectory["emitted_edges"]),
+        }
+        standard = {
+            *(("node", node_id) for node_id in nodes),
+            *(("edge", edge_id) for edge_id in edges),
+        }
+
+        actual_visits = len(trajectory["visited_nodes"])
+        if standard:
+            recall = len(seen & standard) / len(standard)
+        else:
+            recall = min(1.0, actual_visits / optimal)
+        precision = 1 / (1 + len(seen - standard))
+        traversal_ratio = min(optimal, actual_visits) / max(optimal, actual_visits)
+        efficiency = recall * traversal_ratio
+
+        rewards.append(
+            RECALL_WEIGHT * recall
+            + PRECISION_WEIGHT * precision
+            + EFFICIENCY_WEIGHT * efficiency
+        )
+
+    return rewards
 
 def rollout_func(prompts: list[str], trainer: GRPOTrainer):
     prompt_ids = []
