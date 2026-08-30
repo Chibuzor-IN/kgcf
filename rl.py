@@ -70,7 +70,6 @@ class CrawlerGRPOTrainer(GRPOTrainer):
         return output
 
     def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
-        print("Computing loss on device:", self.accelerator.device)
         if return_outputs:
             raise ValueError("return_outputs=True is not supported in CrawlerGRPOTrainer.compute_loss")
 
