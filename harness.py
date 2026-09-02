@@ -26,6 +26,16 @@ class Step:
     completion_ids: list[int]
     logprobs: list[float]
     response: dict
+    valid: bool = True
+    error: Optional[str] = None
+
+
+class InvalidTurnError(Exception):
+    """Carry a malformed generation back to the crawl loop."""
+
+    def __init__(self, generation: dict, error: Exception):
+        super().__init__(str(error))
+        self.generation = generation
 
 
 class Graph:
@@ -108,7 +118,13 @@ class SemanticGraphCrawler:
             "relation": edge.summary,
         }
     
-    def crawl(self, query: str, start_node_id: str, generation_kwargs: Optional[dict] = None):
+    def crawl(
+        self,
+        query: str,
+        start_node_id: str,
+        generation_kwargs: Optional[dict] = None,
+        max_steps: int = 32,
+    ):
         self.reset()
         steps = []
         still_needed = query
@@ -120,14 +136,46 @@ class SemanticGraphCrawler:
         has_explored_all_nodes = False
         self._visited_nodes.add(start_node.id)
 
-        while not (stop or has_explored_all_nodes):
-            step = self.turn(
-                query,
-                still_needed,
-                current,
-                neighbors,
-                generation_kwargs=generation_kwargs,
-            )
+        while not (stop or has_explored_all_nodes) and len(steps) < max_steps:
+            try:
+                step = self.turn(
+                    query,
+                    still_needed,
+                    current,
+                    neighbors,
+                    generation_kwargs=generation_kwargs,
+                )
+            except InvalidTurnError as error:
+                generation = error.generation
+                steps.append(
+                    Step(
+                        prompt_ids=generation["prompt_ids"],
+                        completion_ids=generation["completion_ids"],
+                        logprobs=generation["logprobs"],
+                        response={
+                            "reasoning": "Invalid model response.",
+                            "scores": {},
+                            "emit_node": False,
+                            "emitted_edges": [],
+                            "still_needed": still_needed,
+                            "stop": True,
+                        },
+                        valid=False,
+                        error=str(error),
+                    )
+                )
+                self._visited_nodes.add(current.id)
+                return {
+                    "steps": steps,
+                    "valid": False,
+                    "error": str(error),
+                    "truncated": False,
+                    "emitted_nodes": self._emitted_nodes,
+                    "emitted_edges": self._emitted_edges,
+                    "visited_nodes": self._visited_nodes,
+                    "still_needed": still_needed,
+                }
+
             steps.append(step)
             response_data = step.response
             print(f"Crawling: {current.id}: {current.summary},\n"
@@ -160,6 +208,9 @@ class SemanticGraphCrawler:
 
         return {
             "steps": steps,
+            "valid": True,
+            "error": None,
+            "truncated": len(steps) >= max_steps and not stop,
             "emitted_nodes": self._emitted_nodes,
             "emitted_edges": self._emitted_edges,
             "visited_nodes": self._visited_nodes,
@@ -186,7 +237,10 @@ class SemanticGraphCrawler:
             system_prompt=SYSTEM_PROMPT,
             **(generation_kwargs or {}),
         )
-        response_data = json.loads(generation["text"])
+        try:
+            response_data = json.loads(generation["text"])
+        except json.JSONDecodeError as error:
+            raise InvalidTurnError(generation, error) from error
 
         self._visited_nodes.add(current_node.id)
 
