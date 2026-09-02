@@ -175,7 +175,7 @@ class CrawlerGRPOTrainer(GRPOTrainer):
         output["trajectories"] = [item["trajectories"] for item in inputs]
         return output
 
-    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+    def _inner_compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
         if return_outputs:
             raise ValueError("return_outputs=True is not supported in CrawlerGRPOTrainer.compute_loss")
 
@@ -228,6 +228,16 @@ class CrawlerGRPOTrainer(GRPOTrainer):
             loss /= self.current_gradient_accumulation_steps
 
         return loss
+
+    def compute_loss(self, *args, **kwargs) -> torch.Tensor:
+        try:
+            with torch.profiler.profile(profile_memory=True, record_shapes=True) as prof:
+                loss = self._inner_compute_loss(*args, **kwargs)
+            return loss
+        except Exception as e:
+            print(f"Error during loss computation: {e}")
+            print(prof.key_averages().table(sort_by="self_cuda_memory_usage"))
+            raise
     
 def build_trainer() -> GRPOTrainer:
     dataset = build_rl_dataset()
