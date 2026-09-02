@@ -9,6 +9,7 @@ dependencies = [
     "datasets>=5.0.1",
     "dependency-graph",
     "peft>=0.20.0",
+    "pydantic>=2.13.5",
     "pyvis>=0.3.2",
     "setuptools<81",
     "torch>=2.13.0",
