@@ -7,6 +7,9 @@ from typing import Dict, List, Optional, Set
 from base import generate
 from data import SYSTEM_PROMPT, load_graph_data_by_id
 
+INVALID_JSON_REASON = "invalid_json"
+HALLUCINATED_NODE_REASON = "hallucinated_node_id"
+
 @dataclass
 class Node:
     id: str
@@ -36,6 +39,10 @@ class InvalidTurnError(Exception):
     def __init__(self, generation: dict, error: Exception):
         super().__init__(str(error))
         self.generation = generation
+
+
+class InvalidNeighborError(ValueError):
+    """Raised when a turn scores a node that was not an available neighbor."""
 
 
 class Graph:
@@ -101,7 +108,22 @@ class SemanticGraphCrawler:
         score = -priority
         return score, self.graph.get_node(next_node_id)
 
-    def enqueue_nodes(self, node_id_score_pairs: list[tuple[str, float]], parent_node_score: float):
+    def enqueue_nodes(
+        self,
+        node_id_score_pairs: list[tuple[str, float]],
+        parent_node_score: float,
+        valid_node_ids: set[str],
+    ):
+        invalid_node_ids = {
+            node_id
+            for node_id, _ in node_id_score_pairs
+            if node_id not in valid_node_ids
+        }
+        if invalid_node_ids:
+            raise InvalidNeighborError(
+                f"Turn scored unavailable neighbor IDs: {sorted(invalid_node_ids)}"
+            )
+
         for node_id, score in node_id_score_pairs:
             if node_id in self._visited_nodes or node_id in self._seen_nodes:
                 continue
@@ -123,7 +145,6 @@ class SemanticGraphCrawler:
         query: str,
         start_node_id: str,
         generation_kwargs: Optional[dict] = None,
-        max_steps: int = 32,
     ):
         self.reset()
         steps = []
@@ -136,7 +157,7 @@ class SemanticGraphCrawler:
         has_explored_all_nodes = False
         self._visited_nodes.add(start_node.id)
 
-        while not (stop or has_explored_all_nodes) and len(steps) < max_steps:
+        while not (stop or has_explored_all_nodes):
             try:
                 step = self.turn(
                     query,
@@ -168,8 +189,8 @@ class SemanticGraphCrawler:
                 return {
                     "steps": steps,
                     "valid": False,
+                    "invalid_reason": INVALID_JSON_REASON,
                     "error": str(error),
-                    "truncated": False,
                     "emitted_nodes": self._emitted_nodes,
                     "emitted_edges": self._emitted_edges,
                     "visited_nodes": self._visited_nodes,
@@ -191,13 +212,31 @@ class SemanticGraphCrawler:
             emitted_edges = response_data['emitted_edges']
             stop = response_data['stop']
 
+            if scores:
+                try:
+                    self.enqueue_nodes(
+                        [(node_id, score) for node_id, score in scores.items()],
+                        current_node_score,
+                        {neighbor["id"] for neighbor in neighbors},
+                    )
+                except InvalidNeighborError as error:
+                    step.valid = False
+                    step.error = str(error)
+                    return {
+                        "steps": steps,
+                        "valid": False,
+                        "invalid_reason": HALLUCINATED_NODE_REASON,
+                        "error": str(error),
+                        "emitted_nodes": self._emitted_nodes,
+                        "emitted_edges": self._emitted_edges,
+                        "visited_nodes": self._visited_nodes,
+                        "still_needed": still_needed,
+                    }
+
             if emit_node:
                 self._emitted_nodes.add(current.id)
             if emitted_edges:
                 self._emitted_edges.update(emitted_edges)
-
-            if scores:
-                self.enqueue_nodes([(node_id, score) for node_id, score in scores.items()], current_node_score)
 
             next_node_data = self.dequeue_next_node()
             has_explored_all_nodes = next_node_data is None
@@ -209,8 +248,8 @@ class SemanticGraphCrawler:
         return {
             "steps": steps,
             "valid": True,
+            "invalid_reason": None,
             "error": None,
-            "truncated": len(steps) >= max_steps and not stop,
             "emitted_nodes": self._emitted_nodes,
             "emitted_edges": self._emitted_edges,
             "visited_nodes": self._visited_nodes,
