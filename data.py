@@ -68,10 +68,7 @@ def load_sft_examples_by_graph(
             })
             assistant_content = json.dumps({
                 "reasoning": step["reasoning"],
-                "scores": [
-                    {"id": node_id, "score": score}
-                    for node_id, score in step["scores"].items()
-                ],
+                "scores": step["scores"],
                 "emit_node": step["emit_node"],
                 "emitted_edges": step["emitted_edges"],
                 "still_needed": step["next_still_needed"],
