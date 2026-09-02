@@ -31,6 +31,10 @@ def reward_func(
         optimal_visits,
         strict=True,
     ):
+        if not trajectory.get("valid", True):
+            rewards.append(0.0)
+            continue
+
         seen = {
             *(("node", node_id) for node_id in trajectory["emitted_nodes"]),
             *(("edge", edge_id) for edge_id in trajectory["emitted_edges"]),
@@ -74,7 +78,7 @@ def rollout_func(prompts: list[str], trainer: GRPOTrainer):
             graph = load_graph_by_id(graph_id)
             crawler = SemanticGraphCrawler(rollout_model, graph)
             generation_kwargs = {
-                "max_new_tokens": 1024,
+                "max_new_tokens": 256,
                 "num_beams": 1,
                 "do_sample": True,
                 "temperature": 1.0,
@@ -173,19 +177,24 @@ def build_trainer() -> GRPOTrainer:
         is_trainable=True,
     )
     args = GRPOConfig(
-        output_dir="outputs/grpo-smoke-test",
-        max_steps=1,
-        per_device_train_batch_size=2,
+        output_dir="outputs/grpo",
+        num_train_epochs=3,
+        per_device_train_batch_size=4,
+        per_device_eval_batch_size=2,
         gradient_accumulation_steps=1,
-        num_generations=2,
+        num_generations=4,
+        num_generations_eval=1,
         steps_per_generation=1,
         num_iterations=1,
-        learning_rate=1e-6,
-        max_completion_length=4096,
+        learning_rate=2e-6,
+        warmup_steps=2,
+        max_grad_norm=0.5,
+        max_completion_length=2048,
         beta=0.0,
         bf16=torch.cuda.is_available(),
         logging_steps=1,
-        save_strategy="no",
+        eval_strategy="epoch",
+        save_strategy="epoch",
         report_to="none",
         remove_unused_columns=False,
     )
@@ -194,6 +203,7 @@ def build_trainer() -> GRPOTrainer:
         reward_funcs=reward_func,
         args=args,
         train_dataset=dataset["train"],
+        eval_dataset=dataset["validation"],
         processing_class=tokenizer,
         rollout_func=rollout_func,
     )
