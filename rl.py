@@ -12,6 +12,7 @@ from data import build_rl_dataset
 from harness import (
     HALLUCINATED_NODE_REASON,
     INVALID_JSON_REASON,
+    INVALID_SCHEMA_REASON,
     SemanticGraphCrawler,
     load_graph_by_id,
 )
@@ -52,6 +53,10 @@ def reward_func(
         trajectory.get("invalid_reason") == INVALID_JSON_REASON
         for trajectory in trajectories
     )
+    invalid_schema_count = sum(
+        trajectory.get("invalid_reason") == INVALID_SCHEMA_REASON
+        for trajectory in trajectories
+    )
     hallucinated_node_count = sum(
         trajectory.get("invalid_reason") == HALLUCINATED_NODE_REASON
         for trajectory in trajectories
@@ -65,6 +70,8 @@ def reward_func(
             "trajectories/invalid_rate": invalid_count / trajectory_count,
             "trajectories/invalid_json_count": invalid_json_count,
             "trajectories/invalid_json_rate": invalid_json_count / trajectory_count,
+            "trajectories/invalid_schema_count": invalid_schema_count,
+            "trajectories/invalid_schema_rate": invalid_schema_count / trajectory_count,
             "trajectories/hallucinated_node_count": hallucinated_node_count,
             "trajectories/hallucinated_node_rate": (
                 hallucinated_node_count / trajectory_count

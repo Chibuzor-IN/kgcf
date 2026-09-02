@@ -19,12 +19,12 @@ SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
     "neighbors, set emit_node to true only when the current node's own summary "
     "is needed to answer the query, emit edge IDs only when their relation is "
-    "needed, update what is still needed, and decide whether to stop."
-    "Every score key must be copied verbatim from a "
-    "neighbor id, and every emitted edge ID must be copied verbatim from a "
-    "neighbor edge_id; never invent, modify, or combine IDs"
-    "still_needed is strictly for tracking what information is still required to answer the query."
-    "Respond only with valid JSON."
+    "needed, update what is still needed, and decide whether to stop. Return "
+    "scores as a JSON array of objects with id and score fields. Every score "
+    "id must be copied verbatim from a neighbor id, and every emitted edge ID "
+    "must be copied verbatim from a neighbor edge_id; never invent, modify, or "
+    "combine IDs. still_needed is strictly for tracking what information is "
+    "still required to answer the query. Respond only with valid JSON."
 )
 
 def load_graph_data_by_id(graph_id: str) -> dict:
@@ -68,7 +68,10 @@ def load_sft_examples_by_graph(
             })
             assistant_content = json.dumps({
                 "reasoning": step["reasoning"],
-                "scores": step["scores"],
+                "scores": [
+                    {"id": node_id, "score": score}
+                    for node_id, score in step["scores"].items()
+                ],
                 "emit_node": step["emit_node"],
                 "emitted_edges": step["emitted_edges"],
                 "still_needed": step["next_still_needed"],

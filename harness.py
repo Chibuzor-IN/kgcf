@@ -2,13 +2,44 @@ import heapq
 import json
 
 from dataclasses import dataclass
-from typing import Dict, List, Optional, Set
+from typing import Annotated, Dict, List, Optional, Set
+
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    StrictBool,
+    StrictFloat,
+    StrictInt,
+    StrictStr,
+    ValidationError,
+)
 
 from base import generate
 from data import SYSTEM_PROMPT, load_graph_data_by_id
 
 INVALID_JSON_REASON = "invalid_json"
+INVALID_SCHEMA_REASON = "invalid_response_schema"
 HALLUCINATED_NODE_REASON = "hallucinated_node_id"
+
+
+class NeighborScore(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: StrictStr
+    score: Annotated[StrictInt | StrictFloat, Field(ge=0, le=1)]
+
+
+class TurnResponse(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    reasoning: StrictStr
+    scores: list[NeighborScore]
+    emit_node: StrictBool
+    emitted_edges: list[StrictStr]
+    still_needed: StrictStr
+    stop: StrictBool
+
 
 @dataclass
 class Node:
@@ -36,9 +67,10 @@ class Step:
 class InvalidTurnError(Exception):
     """Carry a malformed generation back to the crawl loop."""
 
-    def __init__(self, generation: dict, error: Exception):
+    def __init__(self, generation: dict, error: Exception, reason: str):
         super().__init__(str(error))
         self.generation = generation
+        self.reason = reason
 
 
 class InvalidNeighborError(ValueError):
@@ -175,7 +207,7 @@ class SemanticGraphCrawler:
                         logprobs=generation["logprobs"],
                         response={
                             "reasoning": "Invalid model response.",
-                            "scores": {},
+                            "scores": [],
                             "emit_node": False,
                             "emitted_edges": [],
                             "still_needed": still_needed,
@@ -189,7 +221,7 @@ class SemanticGraphCrawler:
                 return {
                     "steps": steps,
                     "valid": False,
-                    "invalid_reason": INVALID_JSON_REASON,
+                    "invalid_reason": error.reason,
                     "error": str(error),
                     "emitted_nodes": self._emitted_nodes,
                     "emitted_edges": self._emitted_edges,
@@ -215,7 +247,10 @@ class SemanticGraphCrawler:
             if scores:
                 try:
                     self.enqueue_nodes(
-                        [(node_id, score) for node_id, score in scores.items()],
+                        [
+                            (score_entry["id"], score_entry["score"])
+                            for score_entry in scores
+                        ],
                         current_node_score,
                         {neighbor["id"] for neighbor in neighbors},
                     )
@@ -279,7 +314,12 @@ class SemanticGraphCrawler:
         try:
             response_data = json.loads(generation["text"])
         except json.JSONDecodeError as error:
-            raise InvalidTurnError(generation, error) from error
+            raise InvalidTurnError(generation, error, INVALID_JSON_REASON) from error
+
+        try:
+            response_data = TurnResponse.model_validate(response_data).model_dump()
+        except ValidationError as error:
+            raise InvalidTurnError(generation, error, INVALID_SCHEMA_REASON) from error
 
         self._visited_nodes.add(current_node.id)
 
