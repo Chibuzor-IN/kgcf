@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 import torch
 
@@ -8,12 +9,35 @@ from trl.models import unwrap_model_for_generation
 
 from base import model, tokenizer
 from data import build_rl_dataset
-from harness import SemanticGraphCrawler, load_graph_by_id
+from harness import (
+    HALLUCINATED_NODE_REASON,
+    INVALID_JSON_REASON,
+    SemanticGraphCrawler,
+    load_graph_by_id,
+)
 
 
 RECALL_WEIGHT = 0.60
 PRECISION_WEIGHT = 0.25
 EFFICIENCY_WEIGHT = 0.15
+METRICS_LOG_PATH = Path(__file__).resolve().parent / "outputs" / "grpo" / "metrics.json"
+
+
+def log_metric(metrics: dict) -> None:
+    """Append one reward-batch metric record to the JSON metrics log."""
+    METRICS_LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if METRICS_LOG_PATH.exists():
+        logs = json.loads(METRICS_LOG_PATH.read_text(encoding="utf-8"))
+    else:
+        logs = []
+
+    logs.append(metrics)
+    temporary_path = METRICS_LOG_PATH.with_suffix(".tmp")
+    temporary_path.write_text(
+        json.dumps(logs, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    temporary_path.replace(METRICS_LOG_PATH)
 
 
 def reward_func(
@@ -21,8 +45,32 @@ def reward_func(
     target_nodes,
     target_edges,
     optimal_visits,
-    **kwargs,
+    **_,
 ) -> list[float]:
+    trajectory_count = len(trajectories)
+    invalid_json_count = sum(
+        trajectory.get("invalid_reason") == INVALID_JSON_REASON
+        for trajectory in trajectories
+    )
+    hallucinated_node_count = sum(
+        trajectory.get("invalid_reason") == HALLUCINATED_NODE_REASON
+        for trajectory in trajectories
+    )
+    invalid_count = sum(not trajectory.get("valid", True) for trajectory in trajectories)
+
+    if trajectory_count:
+        log_metric({
+            "trajectories/count": trajectory_count,
+            "trajectories/invalid_count": invalid_count,
+            "trajectories/invalid_rate": invalid_count / trajectory_count,
+            "trajectories/invalid_json_count": invalid_json_count,
+            "trajectories/invalid_json_rate": invalid_json_count / trajectory_count,
+            "trajectories/hallucinated_node_count": hallucinated_node_count,
+            "trajectories/hallucinated_node_rate": (
+                hallucinated_node_count / trajectory_count
+            ),
+        })
+
     rewards = []
     for trajectory, nodes, edges, optimal in zip(
         trajectories,
@@ -45,11 +93,16 @@ def reward_func(
         }
 
         actual_visits = len(trajectory["visited_nodes"])
+        true_positives = len(seen & standard)
         if standard:
-            recall = len(seen & standard) / len(standard)
+            recall = true_positives / len(standard)
         else:
             recall = min(1.0, actual_visits / optimal)
-        precision = 1 / (1 + len(seen - standard))
+
+        if seen:
+            precision = true_positives / len(seen)
+        else:
+            precision = 1.0 if not standard else 0.0
         traversal_ratio = min(optimal, actual_visits) / max(optimal, actual_visits)
         efficiency = recall * traversal_ratio
 
@@ -78,7 +131,7 @@ def rollout_func(prompts: list[str], trainer: GRPOTrainer):
             graph = load_graph_by_id(graph_id)
             crawler = SemanticGraphCrawler(rollout_model, graph)
             generation_kwargs = {
-                "max_new_tokens": 256,
+                "max_new_tokens": 2048,
                 "num_beams": 1,
                 "do_sample": True,
                 "temperature": 1.0,
