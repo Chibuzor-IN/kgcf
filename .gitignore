@@ -14,3 +14,9 @@ vizualizations/*
 
 # Checkpoints
 outputs/*
+
+# Benchmark repositories
+data/repos
+
+# Downloaded benchmark data
+data/crosscodeeval/*.tar.xz

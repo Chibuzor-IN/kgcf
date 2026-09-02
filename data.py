@@ -5,9 +5,16 @@ from datasets import Dataset, DatasetDict
 
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
+CROSSCODEEVAL_DIR = DATA_DIR / "crosscodeeval"
+SUPPORTED_REPO_IDS = tuple(
+    json.loads((CROSSCODEEVAL_DIR / "supported_repos.json").read_text(encoding="utf-8"))
+)
 TRAIN_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(1, 16))
 VAL_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(16, 18))
 TEST_GRAPH_IDS = tuple(f"graph_{number:02d}" for number in range(18, 21))
+DUMMY_RL_GRAPH_IDS = tuple(
+    path.stem for path in sorted((DATA_DIR / "tasks").glob("graph_*.json"))
+)
 SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
     "neighbors, set emit_node to true only when the current node's own summary "
@@ -105,16 +112,22 @@ def load_rl_tasks_by_graph_ids(graph_ids: tuple[str, ...]) -> list[dict]:
         for task in load_rl_tasks_by_graph_id(graph_id)
     ]
 
+
+def supported_crosscodeeval_graph_ids() -> tuple[str, ...]:
+    """Return every indexed graph for the supported CrossCodeEval repositories."""
+    graph_ids = []
+    for repo_id in SUPPORTED_REPO_IDS:
+        for graph_path in sorted((DATA_DIR / "graphs" / repo_id).glob("*.json")):
+            graph_ids.append(f"{repo_id}/{graph_path.stem}")
+    return tuple(graph_ids)
+
 def _build_rl_examples(graph_ids: tuple[str, ...]) -> list[dict]:
     examples = []
-    available_graph_ids = tuple(
-        graph_id
-        for graph_id in graph_ids
-        if (DATA_DIR / "tasks" / f"{graph_id}.json").is_file()
-    )
-    for task in load_rl_tasks_by_graph_ids(available_graph_ids):
+    for task in load_rl_tasks_by_graph_ids(graph_ids):
+        repo_id = task["graph_id"].split("/", maxsplit=1)[0]
         rollout_prompt = {
             "task_id": task["id"],
+            "repo_id": repo_id,
             "graph_id": task["graph_id"],
             "query": task["query"],
             "start_node": task["start_node"],
@@ -123,6 +136,7 @@ def _build_rl_examples(graph_ids: tuple[str, ...]) -> list[dict]:
             {
                 "prompt": json.dumps(rollout_prompt),
                 "task_id": task["id"],
+                "repo_id": repo_id,
                 "graph_id": task["graph_id"],
                 "target_nodes": task["emitted_nodes"],
                 "target_edges": task["emitted_edges"],
@@ -148,11 +162,13 @@ def build_sft_dataset() -> DatasetDict:
 
 
 def build_rl_dataset() -> DatasetDict:
-    """Build train, validation, and test datasets from the RL task files."""
+    """Train on CrossCodeEval and evaluate on the default dummy graphs."""
     return DatasetDict(
         {
-            "train": Dataset.from_list(_build_rl_examples(TRAIN_GRAPH_IDS)),
-            "validation": Dataset.from_list(_build_rl_examples(VAL_GRAPH_IDS)),
-            "test": Dataset.from_list(_build_rl_examples(TEST_GRAPH_IDS)),
+            "train": Dataset.from_list(
+                _build_rl_examples(supported_crosscodeeval_graph_ids())
+            ),
+            "validation": Dataset.from_list(_build_rl_examples(DUMMY_RL_GRAPH_IDS)),
+            "test": Dataset.from_list(_build_rl_examples(DUMMY_RL_GRAPH_IDS)),
         }
     )

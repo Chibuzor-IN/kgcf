@@ -1,0 +1,61 @@
+[
+  {
+    "id": "project_cc_python_3313",
+    "graph_id": "metalbobinou-python-ListComparator-00b6794/repofuse",
+    "query": "How is the CSV 1 frame instantiated and added to the window?",
+    "start_node": "folder::.",
+    "optimal_visits": 5,
+    "emitted_nodes": [
+      "symbol::src/GuiClasses/WindowStart.py::statement::FrameCSV1::41:9"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "project_cc_python_3317",
+    "graph_id": "metalbobinou-python-ListComparator-00b6794/repofuse",
+    "query": "What method is used to sort the items in the dictionary while maintaining the original order and in ascending order?",
+    "start_node": "folder::.",
+    "optimal_visits": 5,
+    "emitted_nodes": [
+      "symbol::src/GuiClasses/WindowList.py::statement::sorted_items::239:17"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "project_cc_python_3316",
+    "graph_id": "metalbobinou-python-ListComparator-00b6794/repofuse",
+    "query": "What is the full command invoked when the FormatTermButton is clicked, including the parameter passed to the InsertListInListBox method?",
+    "start_node": "folder::.",
+    "optimal_visits": 5,
+    "emitted_nodes": [
+      "symbol::src/GuiClasses/WindowList.py::function::WindowList.__init__::70:5"
+    ],
+    "emitted_edges": []
+  },
+  {
+    "id": "project_cc_python_3311",
+    "graph_id": "metalbobinou-python-ListComparator-00b6794/repofuse",
+    "query": "What does the code do when it processes a CSV file's column information and assigns it to a GUI list?",
+    "start_node": "folder::.",
+    "optimal_visits": 5,
+    "emitted_nodes": [
+      "symbol::src/GuiClasses/FrameCSVLoader.py::function::Reload_WindowList::184:1"
+    ],
+    "emitted_edges": [
+      "edge::5a28aa5087134a88"
+    ]
+  },
+  {
+    "id": "project_cc_python_3314",
+    "graph_id": "metalbobinou-python-ListComparator-00b6794/repofuse",
+    "query": "What action is taken when loading the first CSV file in the GUI list based on the provided column index?",
+    "start_node": "folder::.",
+    "optimal_visits": 5,
+    "emitted_nodes": [
+      "symbol::src/GuiClasses/WindowStart.py::function::Launch_WindowListActions::101:1"
+    ],
+    "emitted_edges": [
+      "edge::4d575cf82fc4818b"
+    ]
+  }
+]
