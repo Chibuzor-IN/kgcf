@@ -10,10 +10,16 @@
           "current_node": "n1",
           "still_needed": "What does the entity that Willow route office sends service data to do?",
           "reasoning": "The outgoing relationship 'Willow route office sends service data to Umber maintenance garage.' directly identifies n6 as Umber maintenance garage, making it the strongest lead.",
-          "scores": {
-            "n6": 0.86,
-            "n10": 0.14
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n10",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Umber maintenance garage.",
           "stop": false,
           "emitted_edges": [
@@ -25,10 +31,16 @@
           "current_node": "n6",
           "still_needed": "The role or activity of Umber maintenance garage.",
           "reasoning": "n6 is Umber maintenance garage. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n3": 0.8,
-            "n4": 0.2
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.8
+            },
+            {
+              "id": "n4",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -45,10 +57,16 @@
           "current_node": "n3",
           "still_needed": "What role does the entity that Xenia passenger panel reports barriers to play?",
           "reasoning": "The outgoing relationship 'Xenia passenger panel reports barriers to Willow route office.' directly identifies n1 as Willow route office, making it the strongest lead.",
-          "scores": {
-            "n1": 0.86,
-            "n7": 0.14
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.86
+            },
+            {
+              "id": "n7",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Willow route office.",
           "stop": false,
           "emitted_edges": [
@@ -60,10 +78,16 @@
           "current_node": "n1",
           "still_needed": "The role or activity of Willow route office.",
           "reasoning": "n1 is Willow route office. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n6": 0.8,
-            "n10": 0.2
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.8
+            },
+            {
+              "id": "n10",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -80,10 +104,16 @@
           "current_node": "n4",
           "still_needed": "How is the entity that Kestrel traffic desk issues maintenance requests to described?",
           "reasoning": "The outgoing relationship 'Kestrel traffic desk issues maintenance requests to Mica ticket system.' directly identifies n5 as Mica ticket system, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n6": 0.14
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n6",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Mica ticket system.",
           "stop": false,
           "emitted_edges": [
@@ -95,9 +125,12 @@
           "current_node": "n5",
           "still_needed": "The role or activity of Mica ticket system.",
           "reasoning": "n5 is Mica ticket system. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -114,10 +147,16 @@
           "current_node": "n6",
           "still_needed": "How is Xenia passenger panel described?",
           "reasoning": "The outgoing relationship 'Umber maintenance garage sends service data to Xenia passenger panel.' directly identifies n3 as Xenia passenger panel, making it the strongest lead.",
-          "scores": {
-            "n3": 0.86,
-            "n4": 0.14
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.86
+            },
+            {
+              "id": "n4",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Xenia passenger panel.",
           "stop": false,
           "emitted_edges": [],
@@ -127,10 +166,16 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Xenia passenger panel.",
           "reasoning": "n3 is Xenia passenger panel. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n1": 0.8,
-            "n7": 0.2
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.8
+            },
+            {
+              "id": "n7",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -147,10 +192,16 @@
           "current_node": "n10",
           "still_needed": "What is the function of Cedar accessibility group?",
           "reasoning": "The outgoing relationship 'Lumen transfer station shares congestion alerts with Cedar accessibility group.' directly identifies n8 as Cedar accessibility group, making it the strongest lead.",
-          "scores": {
-            "n1": 0.14,
-            "n8": 0.86
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.14
+            },
+            {
+              "id": "n8",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Cedar accessibility group.",
           "stop": false,
           "emitted_edges": [],
@@ -160,9 +211,12 @@
           "current_node": "n8",
           "still_needed": "The role or activity of Cedar accessibility group.",
           "reasoning": "n8 is Cedar accessibility group. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -179,9 +233,12 @@
           "current_node": "n5",
           "still_needed": "What does the graph say about Tern data unit?",
           "reasoning": "The outgoing relationship 'Mica ticket system evaluates proposals from Tern data unit.' directly identifies n9 as Tern data unit, making it the strongest lead.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Tern data unit.",
           "stop": false,
           "emitted_edges": [],
@@ -191,9 +248,12 @@
           "current_node": "n9",
           "still_needed": "The role or activity of Tern data unit.",
           "reasoning": "n9 is Tern data unit. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n1": 1.0
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -210,9 +270,12 @@
           "current_node": "n7",
           "still_needed": "What is Harbor bus depot's role?",
           "reasoning": "The outgoing relationship 'Zephyr driver school dispatches buses through Harbor bus depot.' directly identifies n2 as Harbor bus depot, making it the strongest lead.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Harbor bus depot.",
           "stop": false,
           "emitted_edges": [],
@@ -222,9 +285,12 @@
           "current_node": "n2",
           "still_needed": "The role or activity of Harbor bus depot.",
           "reasoning": "n2 is Harbor bus depot. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -241,10 +307,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that Umber maintenance garage sends service data to described?",
           "reasoning": "The query refers to Umber maintenance garage. The outgoing relationship 'Willow route office sends service data to Umber maintenance garage.' directly identifies n6, making it the strongest lead.",
-          "scores": {
-            "n6": 0.86,
-            "n10": 0.14
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n10",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage sends service data to.",
           "stop": false,
           "emitted_edges": [],
@@ -254,10 +326,16 @@
           "current_node": "n6",
           "still_needed": "The identity and role of the entity that Umber maintenance garage sends service data to.",
           "reasoning": "The outgoing relationship 'Umber maintenance garage sends service data to Xenia passenger panel.' directly identifies n3 as Xenia passenger panel, making it the strongest lead.",
-          "scores": {
-            "n3": 0.86,
-            "n4": 0.14
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.86
+            },
+            {
+              "id": "n4",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Xenia passenger panel.",
           "stop": false,
           "emitted_edges": [
@@ -269,9 +347,12 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Xenia passenger panel.",
           "reasoning": "n3 is Xenia passenger panel. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -288,10 +369,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that Umber maintenance garage requests schedule changes from?",
           "reasoning": "The query refers to Umber maintenance garage. The outgoing relationship 'Willow route office sends service data to Umber maintenance garage.' directly identifies n6, making it the strongest lead.",
-          "scores": {
-            "n6": 0.86,
-            "n10": 0.14
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n10",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Umber maintenance garage requests schedule changes from.",
           "stop": false,
           "emitted_edges": [],
@@ -301,10 +388,16 @@
           "current_node": "n6",
           "still_needed": "The identity and role of the entity that Umber maintenance garage requests schedule changes from.",
           "reasoning": "The outgoing relationship 'Umber maintenance garage requests schedule changes from Kestrel traffic desk.' directly identifies n4 as Kestrel traffic desk, making it the strongest lead.",
-          "scores": {
-            "n3": 0.14,
-            "n4": 0.86
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.14
+            },
+            {
+              "id": "n4",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Kestrel traffic desk.",
           "stop": false,
           "emitted_edges": [
@@ -316,9 +409,12 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Kestrel traffic desk.",
           "reasoning": "n4 is Kestrel traffic desk. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -335,10 +431,16 @@
           "current_node": "n10",
           "still_needed": "How many people worked at Lumen transfer station in 2025?",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n1": 0.8,
-            "n8": 0.2
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.8
+            },
+            {
+              "id": "n8",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -348,9 +450,12 @@
           "current_node": "n1",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n6": 1.0
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -360,10 +465,16 @@
           "current_node": "n6",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n3": 0.8,
-            "n4": 0.2
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.8
+            },
+            {
+              "id": "n4",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -373,9 +484,12 @@
           "current_node": "n3",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -385,9 +499,12 @@
           "current_node": "n7",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -397,9 +514,12 @@
           "current_node": "n2",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -409,9 +529,12 @@
           "current_node": "n5",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -421,7 +544,7 @@
           "current_node": "n9",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -431,9 +554,12 @@
           "current_node": "n8",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],
@@ -443,7 +569,7 @@
           "current_node": "n4",
           "still_needed": "The 2025 staff count for Lumen transfer station.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The 2025 staff count for Lumen transfer station.",
           "stop": false,
           "emitted_edges": [],

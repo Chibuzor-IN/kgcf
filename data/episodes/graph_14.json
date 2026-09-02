@@ -10,11 +10,20 @@
           "current_node": "n7",
           "still_needed": "What does the entity that Pine weather station supplies electricity to do?",
           "reasoning": "The outgoing relationship 'Pine weather station supplies electricity to Cedar control room.' directly identifies n4 as Cedar control room, making it the strongest lead.",
-          "scores": {
-            "n4": 0.86,
-            "n14": 0.093333,
-            "n23": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.86
+            },
+            {
+              "id": "n14",
+              "score": 0.093333
+            },
+            {
+              "id": "n23",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Cedar control room.",
           "stop": false,
           "emitted_edges": [
@@ -26,10 +35,16 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Cedar control room.",
           "reasoning": "n4 is Cedar control room. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n10": 0.8,
-            "n19": 0.2
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 0.8
+            },
+            {
+              "id": "n19",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -46,11 +61,20 @@
           "current_node": "n8",
           "still_needed": "What role does the entity that Solace repair crew schedules maintenance with play?",
           "reasoning": "The outgoing relationship 'Solace repair crew schedules maintenance with Drift battery house.' directly identifies n3 as Drift battery house, making it the strongest lead.",
-          "scores": {
-            "n3": 0.86,
-            "n22": 0.093333,
-            "n23": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.86
+            },
+            {
+              "id": "n22",
+              "score": 0.093333
+            },
+            {
+              "id": "n23",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Drift battery house.",
           "stop": false,
           "emitted_edges": [
@@ -62,9 +86,12 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Drift battery house.",
           "reasoning": "n3 is Drift battery house. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -81,11 +108,20 @@
           "current_node": "n14",
           "still_needed": "How is the entity that Yarrow control room stores surplus power from described?",
           "reasoning": "The outgoing relationship 'Yarrow control room stores surplus power from Xenia health center.' directly identifies n6 as Xenia health center, making it the strongest lead.",
-          "scores": {
-            "n6": 0.86,
-            "n19": 0.093333,
-            "n24": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n19",
+              "score": 0.093333
+            },
+            {
+              "id": "n24",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Xenia health center.",
           "stop": false,
           "emitted_edges": [
@@ -97,9 +133,12 @@
           "current_node": "n6",
           "still_needed": "The role or activity of Xenia health center.",
           "reasoning": "n6 is Xenia health center. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -116,10 +155,16 @@
           "current_node": "n2",
           "still_needed": "How is Quartz health center described?",
           "reasoning": "The outgoing relationship 'Indigo wind turbine receives forecasts from Quartz health center.' directly identifies n16 as Quartz health center, making it the strongest lead.",
-          "scores": {
-            "n6": 0.14,
-            "n16": 0.86
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.14
+            },
+            {
+              "id": "n16",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Quartz health center.",
           "stop": false,
           "emitted_edges": [],
@@ -129,9 +174,12 @@
           "current_node": "n16",
           "still_needed": "The role or activity of Quartz health center.",
           "reasoning": "n16 is Quartz health center. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -148,10 +196,16 @@
           "current_node": "n4",
           "still_needed": "What is the function of Birch desalination plant?",
           "reasoning": "The outgoing relationship 'Cedar control room stores surplus power from Birch desalination plant.' directly identifies n10 as Birch desalination plant, making it the strongest lead.",
-          "scores": {
-            "n10": 0.86,
-            "n19": 0.14
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 0.86
+            },
+            {
+              "id": "n19",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Birch desalination plant.",
           "stop": false,
           "emitted_edges": [],
@@ -161,9 +215,12 @@
           "current_node": "n10",
           "still_needed": "The role or activity of Birch desalination plant.",
           "reasoning": "n10 is Birch desalination plant. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n1": 1.0
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -180,10 +237,16 @@
           "current_node": "n11",
           "still_needed": "What does the graph say about Yarrow control room?",
           "reasoning": "The outgoing relationship 'Orchid solar field supplies electricity to Yarrow control room.' directly identifies n14 as Yarrow control room, making it the strongest lead.",
-          "scores": {
-            "n14": 0.86,
-            "n24": 0.14
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 0.86
+            },
+            {
+              "id": "n24",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Yarrow control room.",
           "stop": false,
           "emitted_edges": [],
@@ -193,11 +256,20 @@
           "current_node": "n14",
           "still_needed": "The role or activity of Yarrow control room.",
           "reasoning": "n14 is Yarrow control room. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n6": 0.642857,
-            "n19": 0.285714,
-            "n24": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.642857
+            },
+            {
+              "id": "n19",
+              "score": 0.285714
+            },
+            {
+              "id": "n24",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -214,10 +286,16 @@
           "current_node": "n21",
           "still_needed": "What is Cobalt repair crew's role?",
           "reasoning": "The outgoing relationship 'Mica solar field provides technical training to Cobalt repair crew.' directly identifies n18 as Cobalt repair crew, making it the strongest lead.",
-          "scores": {
-            "n18": 0.86,
-            "n23": 0.14
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 0.86
+            },
+            {
+              "id": "n23",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Cobalt repair crew.",
           "stop": false,
           "emitted_edges": [],
@@ -227,9 +305,12 @@
           "current_node": "n18",
           "still_needed": "The role or activity of Cobalt repair crew.",
           "reasoning": "n18 is Cobalt repair crew. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n15": 1.0
-          },
+          "scores": [
+            {
+              "id": "n15",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -246,9 +327,12 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that Mica solar field provides technical training to described?",
           "reasoning": "The query refers to Mica solar field. The outgoing relationship 'North solar field supplies electricity to Mica solar field.' directly identifies n21, making it the strongest lead.",
-          "scores": {
-            "n21": 1.0
-          },
+          "scores": [
+            {
+              "id": "n21",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Mica solar field provides technical training to.",
           "stop": false,
           "emitted_edges": [],
@@ -258,10 +342,16 @@
           "current_node": "n21",
           "still_needed": "The identity and role of the entity that Mica solar field provides technical training to.",
           "reasoning": "The outgoing relationship 'Mica solar field provides technical training to Cobalt repair crew.' directly identifies n18 as Cobalt repair crew, making it the strongest lead.",
-          "scores": {
-            "n18": 0.86,
-            "n23": 0.14
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 0.86
+            },
+            {
+              "id": "n23",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Cobalt repair crew.",
           "stop": false,
           "emitted_edges": [
@@ -273,9 +363,12 @@
           "current_node": "n18",
           "still_needed": "The role or activity of Cobalt repair crew.",
           "reasoning": "n18 is Cobalt repair crew. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n15": 1.0
-          },
+          "scores": [
+            {
+              "id": "n15",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -292,9 +385,12 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that Mica solar field reduces peak demand for?",
           "reasoning": "The query refers to Mica solar field. The outgoing relationship 'North solar field supplies electricity to Mica solar field.' directly identifies n21, making it the strongest lead.",
-          "scores": {
-            "n21": 1.0
-          },
+          "scores": [
+            {
+              "id": "n21",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Mica solar field reduces peak demand for.",
           "stop": false,
           "emitted_edges": [],
@@ -304,10 +400,16 @@
           "current_node": "n21",
           "still_needed": "The identity and role of the entity that Mica solar field reduces peak demand for.",
           "reasoning": "The outgoing relationship 'Mica solar field reduces peak demand for Amber battery house.' directly identifies n23 as Amber battery house, making it the strongest lead.",
-          "scores": {
-            "n18": 0.14,
-            "n23": 0.86
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 0.14
+            },
+            {
+              "id": "n23",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Amber battery house.",
           "stop": false,
           "emitted_edges": [
@@ -319,10 +421,16 @@
           "current_node": "n23",
           "still_needed": "The role or activity of Amber battery house.",
           "reasoning": "n23 is Amber battery house. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n5": 0.8,
-            "n6": 0.2
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.8
+            },
+            {
+              "id": "n6",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -339,9 +447,12 @@
           "current_node": "n24",
           "still_needed": "Who legally owns Umber control room?",
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n8": 1.0
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -351,11 +462,20 @@
           "current_node": "n8",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n3": 0.642857,
-            "n22": 0.285714,
-            "n23": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.642857
+            },
+            {
+              "id": "n22",
+              "score": 0.285714
+            },
+            {
+              "id": "n23",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -365,9 +485,12 @@
           "current_node": "n3",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -377,9 +500,12 @@
           "current_node": "n9",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n22": 1.0
-          },
+          "scores": [
+            {
+              "id": "n22",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -389,10 +515,16 @@
           "current_node": "n22",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n2": 0.8,
-            "n16": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n16",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -402,10 +534,16 @@
           "current_node": "n2",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n6": 0.8,
-            "n16": 0.2
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.8
+            },
+            {
+              "id": "n16",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -415,9 +553,12 @@
           "current_node": "n6",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -427,9 +568,12 @@
           "current_node": "n12",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -439,9 +583,12 @@
           "current_node": "n10",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n1": 1.0
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -451,9 +598,12 @@
           "current_node": "n1",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n21": 1.0
-          },
+          "scores": [
+            {
+              "id": "n21",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -463,10 +613,16 @@
           "current_node": "n21",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n18": 0.8,
-            "n23": 0.2
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 0.8
+            },
+            {
+              "id": "n23",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -476,9 +632,12 @@
           "current_node": "n18",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n15": 1.0
-          },
+          "scores": [
+            {
+              "id": "n15",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -488,9 +647,12 @@
           "current_node": "n15",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n17": 1.0
-          },
+          "scores": [
+            {
+              "id": "n17",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -500,9 +662,12 @@
           "current_node": "n17",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n13": 1.0
-          },
+          "scores": [
+            {
+              "id": "n13",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -512,9 +677,12 @@
           "current_node": "n13",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -524,9 +692,12 @@
           "current_node": "n4",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n19": 1.0
-          },
+          "scores": [
+            {
+              "id": "n19",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -536,9 +707,12 @@
           "current_node": "n19",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n20": 1.0
-          },
+          "scores": [
+            {
+              "id": "n20",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -548,9 +722,12 @@
           "current_node": "n20",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n11": 1.0
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -560,9 +737,12 @@
           "current_node": "n11",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -572,7 +752,7 @@
           "current_node": "n14",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -582,9 +762,12 @@
           "current_node": "n16",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -594,9 +777,12 @@
           "current_node": "n7",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n23": 1.0
-          },
+          "scores": [
+            {
+              "id": "n23",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -606,9 +792,12 @@
           "current_node": "n23",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],
@@ -618,7 +807,7 @@
           "current_node": "n5",
           "still_needed": "The legal owner of Umber control room.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of Umber control room.",
           "stop": false,
           "emitted_edges": [],

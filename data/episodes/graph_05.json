@@ -10,10 +10,16 @@
           "current_node": "n1",
           "still_needed": "What does the entity that Quartz field camp submits finds to do?",
           "reasoning": "The outgoing relationship 'Quartz field camp submits finds to Mica ceramics team.' directly identifies n2 as Mica ceramics team, making it the strongest lead.",
-          "scores": {
-            "n2": 0.86,
-            "n3": 0.14
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.86
+            },
+            {
+              "id": "n3",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Mica ceramics team.",
           "stop": false,
           "emitted_edges": [
@@ -25,9 +31,12 @@
           "current_node": "n2",
           "still_needed": "The role or activity of Mica ceramics team.",
           "reasoning": "n2 is Mica ceramics team. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -44,10 +53,16 @@
           "current_node": "n9",
           "still_needed": "What role does the entity that Zephyr soil team shares location records with play?",
           "reasoning": "The outgoing relationship 'Zephyr soil team shares location records with Cedar local museum.' directly identifies n5 as Cedar local museum, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n13": 0.14
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n13",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Cedar local museum.",
           "stop": false,
           "emitted_edges": [
@@ -59,9 +74,12 @@
           "current_node": "n5",
           "still_needed": "The role or activity of Cedar local museum.",
           "reasoning": "n5 is Cedar local museum. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n6": 1.0
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -78,10 +96,16 @@
           "current_node": "n10",
           "still_needed": "How is the entity that Tern heritage council provides images to described?",
           "reasoning": "The outgoing relationship 'Tern heritage council provides images to Reed drone crew.' directly identifies n7 as Reed drone crew, making it the strongest lead.",
-          "scores": {
-            "n7": 0.86,
-            "n12": 0.14
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 0.86
+            },
+            {
+              "id": "n12",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Reed drone crew.",
           "stop": false,
           "emitted_edges": [
@@ -93,9 +117,12 @@
           "current_node": "n7",
           "still_needed": "The role or activity of Reed drone crew.",
           "reasoning": "n7 is Reed drone crew. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -112,10 +139,16 @@
           "current_node": "n12",
           "still_needed": "How is Tern heritage council described?",
           "reasoning": "The outgoing relationship 'Amber ceramics team reports field results to Tern heritage council.' directly identifies n10 as Tern heritage council, making it the strongest lead.",
-          "scores": {
-            "n2": 0.14,
-            "n10": 0.86
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.14
+            },
+            {
+              "id": "n10",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Tern heritage council.",
           "stop": false,
           "emitted_edges": [],
@@ -125,9 +158,12 @@
           "current_node": "n10",
           "still_needed": "The role or activity of Tern heritage council.",
           "reasoning": "n10 is Tern heritage council. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -144,10 +180,16 @@
           "current_node": "n13",
           "still_needed": "What is the function of Birch conservation lab?",
           "reasoning": "The outgoing relationship 'Xenia survey grid submits finds to Birch conservation lab.' directly identifies n4 as Birch conservation lab, making it the strongest lead.",
-          "scores": {
-            "n4": 0.86,
-            "n9": 0.14
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.86
+            },
+            {
+              "id": "n9",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Birch conservation lab.",
           "stop": false,
           "emitted_edges": [],
@@ -157,9 +199,12 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Birch conservation lab.",
           "reasoning": "n4 is Birch conservation lab. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n15": 1.0
-          },
+          "scores": [
+            {
+              "id": "n15",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -176,10 +221,16 @@
           "current_node": "n15",
           "still_needed": "What does the graph say about Quartz field camp?",
           "reasoning": "The outgoing relationship 'Umber local museum consults with Quartz field camp.' directly identifies n1 as Quartz field camp, making it the strongest lead.",
-          "scores": {
-            "n1": 0.86,
-            "n8": 0.14
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.86
+            },
+            {
+              "id": "n8",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Quartz field camp.",
           "stop": false,
           "emitted_edges": [],
@@ -189,10 +240,16 @@
           "current_node": "n1",
           "still_needed": "The role or activity of Quartz field camp.",
           "reasoning": "n1 is Quartz field camp. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 0.8,
-            "n3": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n3",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -209,9 +266,12 @@
           "current_node": "n3",
           "still_needed": "What is Flint archive room's role?",
           "reasoning": "The outgoing relationship 'Grove survey grid provides images to Flint archive room.' directly identifies n8 as Flint archive room, making it the strongest lead.",
-          "scores": {
-            "n8": 1.0
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false,
           "emitted_edges": [],
@@ -221,9 +281,12 @@
           "current_node": "n8",
           "still_needed": "The role or activity of Flint archive room.",
           "reasoning": "n8 is Flint archive room. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -240,10 +303,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that Mica ceramics team requests analysis from described?",
           "reasoning": "The query refers to Mica ceramics team. The outgoing relationship 'Quartz field camp submits finds to Mica ceramics team.' directly identifies n2, making it the strongest lead.",
-          "scores": {
-            "n2": 0.86,
-            "n3": 0.14
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.86
+            },
+            {
+              "id": "n3",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Mica ceramics team requests analysis from.",
           "stop": false,
           "emitted_edges": [],
@@ -253,9 +322,12 @@
           "current_node": "n2",
           "still_needed": "The identity and role of the entity that Mica ceramics team requests analysis from.",
           "reasoning": "The outgoing relationship 'Mica ceramics team requests analysis from Tern heritage council.' directly identifies n10 as Tern heritage council, making it the strongest lead.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Tern heritage council.",
           "stop": false,
           "emitted_edges": [
@@ -267,10 +339,16 @@
           "current_node": "n10",
           "still_needed": "The role or activity of Tern heritage council.",
           "reasoning": "n10 is Tern heritage council. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 0.8,
-            "n12": 0.2
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 0.8
+            },
+            {
+              "id": "n12",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -287,10 +365,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that Grove survey grid provides images to?",
           "reasoning": "The query refers to Grove survey grid. The outgoing relationship 'Quartz field camp shares location records with Grove survey grid.' directly identifies n3, making it the strongest lead.",
-          "scores": {
-            "n2": 0.14,
-            "n3": 0.86
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.14
+            },
+            {
+              "id": "n3",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Grove survey grid provides images to.",
           "stop": false,
           "emitted_edges": [],
@@ -300,9 +384,12 @@
           "current_node": "n3",
           "still_needed": "The identity and role of the entity that Grove survey grid provides images to.",
           "reasoning": "The outgoing relationship 'Grove survey grid provides images to Flint archive room.' directly identifies n8 as Flint archive room, making it the strongest lead.",
-          "scores": {
-            "n8": 1.0
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Flint archive room.",
           "stop": false,
           "emitted_edges": [
@@ -314,9 +401,12 @@
           "current_node": "n8",
           "still_needed": "The role or activity of Flint archive room.",
           "reasoning": "n8 is Flint archive room. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -333,10 +423,16 @@
           "current_node": "n15",
           "still_needed": "What is the street address of Umber local museum?",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n1": 0.8,
-            "n8": 0.2
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.8
+            },
+            {
+              "id": "n8",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -346,10 +442,16 @@
           "current_node": "n1",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n2": 0.8,
-            "n3": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n3",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -359,9 +461,12 @@
           "current_node": "n2",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -371,10 +476,16 @@
           "current_node": "n10",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n7": 0.8,
-            "n12": 0.2
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 0.8
+            },
+            {
+              "id": "n12",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -384,9 +495,12 @@
           "current_node": "n7",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -396,10 +510,16 @@
           "current_node": "n9",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n5": 0.8,
-            "n13": 0.2
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.8
+            },
+            {
+              "id": "n13",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -409,9 +529,12 @@
           "current_node": "n5",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n6": 1.0
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -421,9 +544,12 @@
           "current_node": "n6",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n11": 1.0
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -433,9 +559,12 @@
           "current_node": "n11",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -445,7 +574,7 @@
           "current_node": "n12",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -455,9 +584,12 @@
           "current_node": "n8",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -467,9 +599,12 @@
           "current_node": "n14",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -479,7 +614,7 @@
           "current_node": "n4",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -489,7 +624,7 @@
           "current_node": "n3",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],
@@ -499,7 +634,7 @@
           "current_node": "n13",
           "still_needed": "The street address of Umber local museum.",
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The street address of Umber local museum.",
           "stop": false,
           "emitted_edges": [],

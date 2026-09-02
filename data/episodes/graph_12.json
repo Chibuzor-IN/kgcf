@@ -10,11 +10,20 @@
           "current_node": "n1",
           "still_needed": "What does the entity that Quartz monitoring desk forwards alerts to do?",
           "reasoning": "The outgoing relationship 'Quartz monitoring desk forwards alerts to North mail gateway.' directly identifies n5 as North mail gateway, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n17": 0.093333,
-            "n19": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n17",
+              "score": 0.093333
+            },
+            {
+              "id": "n19",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of North mail gateway.",
           "stop": false,
           "emitted_edges": [
@@ -26,10 +35,16 @@
           "current_node": "n5",
           "still_needed": "The role or activity of North mail gateway.",
           "reasoning": "n5 is North mail gateway. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n3": 0.8,
-            "n8": 0.2
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.8
+            },
+            {
+              "id": "n8",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -46,11 +61,20 @@
           "current_node": "n8",
           "still_needed": "What role does the entity that Bracken legal desk restores data from play?",
           "reasoning": "The outgoing relationship 'Bracken legal desk restores data from Orchid identity service.' directly identifies n12 as Orchid identity service, making it the strongest lead.",
-          "scores": {
-            "n12": 0.86,
-            "n18": 0.093333,
-            "n22": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 0.86
+            },
+            {
+              "id": "n18",
+              "score": 0.093333
+            },
+            {
+              "id": "n22",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Orchid identity service.",
           "stop": false,
           "emitted_edges": [
@@ -62,9 +86,12 @@
           "current_node": "n12",
           "still_needed": "The role or activity of Orchid identity service.",
           "reasoning": "n12 is Orchid identity service. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -81,11 +108,20 @@
           "current_node": "n23",
           "still_needed": "How is the entity that Amber backup vault forwards alerts to described?",
           "reasoning": "The outgoing relationship 'Amber backup vault forwards alerts to Indigo response team.' directly identifies n4 as Indigo response team, making it the strongest lead.",
-          "scores": {
-            "n4": 0.86,
-            "n8": 0.093333,
-            "n21": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.86
+            },
+            {
+              "id": "n8",
+              "score": 0.093333
+            },
+            {
+              "id": "n21",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Indigo response team.",
           "stop": false,
           "emitted_edges": [
@@ -97,10 +133,16 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Indigo response team.",
           "reasoning": "n4 is Indigo response team. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n3": 0.8,
-            "n11": 0.2
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.8
+            },
+            {
+              "id": "n11",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -117,10 +159,16 @@
           "current_node": "n4",
           "still_needed": "How is Flint backup vault described?",
           "reasoning": "The outgoing relationship 'Indigo response team reports findings to Flint backup vault.' directly identifies n3 as Flint backup vault, making it the strongest lead.",
-          "scores": {
-            "n3": 0.86,
-            "n11": 0.14
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.86
+            },
+            {
+              "id": "n11",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Flint backup vault.",
           "stop": false,
           "emitted_edges": [],
@@ -130,9 +178,12 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Flint backup vault.",
           "reasoning": "n3 is Flint backup vault. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n13": 1.0
-          },
+          "scores": [
+            {
+              "id": "n13",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -149,10 +200,16 @@
           "current_node": "n5",
           "still_needed": "What is the function of Bracken legal desk?",
           "reasoning": "The outgoing relationship 'North mail gateway forwards alerts to Bracken legal desk.' directly identifies n8 as Bracken legal desk, making it the strongest lead.",
-          "scores": {
-            "n3": 0.14,
-            "n8": 0.86
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.14
+            },
+            {
+              "id": "n8",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Bracken legal desk.",
           "stop": false,
           "emitted_edges": [],
@@ -162,11 +219,20 @@
           "current_node": "n8",
           "still_needed": "The role or activity of Bracken legal desk.",
           "reasoning": "n8 is Bracken legal desk. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n12": 0.642857,
-            "n18": 0.285714,
-            "n22": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 0.642857
+            },
+            {
+              "id": "n18",
+              "score": 0.285714
+            },
+            {
+              "id": "n22",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -183,10 +249,16 @@
           "current_node": "n7",
           "still_needed": "What does the graph say about Grove identity service?",
           "reasoning": "The outgoing relationship 'Zephyr training group requests records from Grove identity service.' directly identifies n2 as Grove identity service, making it the strongest lead.",
-          "scores": {
-            "n2": 0.86,
-            "n22": 0.14
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.86
+            },
+            {
+              "id": "n22",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Grove identity service.",
           "stop": false,
           "emitted_edges": [],
@@ -196,9 +268,12 @@
           "current_node": "n2",
           "still_needed": "The role or activity of Grove identity service.",
           "reasoning": "n2 is Grove identity service. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n6": 1.0
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -215,10 +290,16 @@
           "current_node": "n13",
           "still_needed": "What is Harbor response team's role?",
           "reasoning": "The outgoing relationship 'Reed backup vault isolates devices listed by Harbor response team.' directly identifies n24 as Harbor response team, making it the strongest lead.",
-          "scores": {
-            "n24": 0.86,
-            "n25": 0.14
-          },
+          "scores": [
+            {
+              "id": "n24",
+              "score": 0.86
+            },
+            {
+              "id": "n25",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Harbor response team.",
           "stop": false,
           "emitted_edges": [],
@@ -228,9 +309,12 @@
           "current_node": "n24",
           "still_needed": "The role or activity of Harbor response team.",
           "reasoning": "n24 is Harbor response team. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n18": 1.0
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -247,11 +331,20 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that North mail gateway shares indicators with described?",
           "reasoning": "The query refers to North mail gateway. The outgoing relationship 'Quartz monitoring desk forwards alerts to North mail gateway.' directly identifies n5, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n17": 0.093333,
-            "n19": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n17",
+              "score": 0.093333
+            },
+            {
+              "id": "n19",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that North mail gateway shares indicators with.",
           "stop": false,
           "emitted_edges": [],
@@ -261,10 +354,16 @@
           "current_node": "n5",
           "still_needed": "The identity and role of the entity that North mail gateway shares indicators with.",
           "reasoning": "The outgoing relationship 'North mail gateway shares indicators with Flint backup vault.' directly identifies n3 as Flint backup vault, making it the strongest lead.",
-          "scores": {
-            "n3": 0.86,
-            "n8": 0.14
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.86
+            },
+            {
+              "id": "n8",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Flint backup vault.",
           "stop": false,
           "emitted_edges": [
@@ -276,9 +375,12 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Flint backup vault.",
           "reasoning": "n3 is Flint backup vault. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n13": 1.0
-          },
+          "scores": [
+            {
+              "id": "n13",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -295,11 +397,20 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that North mail gateway forwards alerts to?",
           "reasoning": "The query refers to North mail gateway. The outgoing relationship 'Quartz monitoring desk forwards alerts to North mail gateway.' directly identifies n5, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n17": 0.093333,
-            "n19": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n17",
+              "score": 0.093333
+            },
+            {
+              "id": "n19",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that North mail gateway forwards alerts to.",
           "stop": false,
           "emitted_edges": [],
@@ -309,10 +420,16 @@
           "current_node": "n5",
           "still_needed": "The identity and role of the entity that North mail gateway forwards alerts to.",
           "reasoning": "The outgoing relationship 'North mail gateway forwards alerts to Bracken legal desk.' directly identifies n8 as Bracken legal desk, making it the strongest lead.",
-          "scores": {
-            "n3": 0.14,
-            "n8": 0.86
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.14
+            },
+            {
+              "id": "n8",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Bracken legal desk.",
           "stop": false,
           "emitted_edges": [
@@ -324,11 +441,20 @@
           "current_node": "n8",
           "still_needed": "The role or activity of Bracken legal desk.",
           "reasoning": "n8 is Bracken legal desk. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n12": 0.642857,
-            "n18": 0.285714,
-            "n22": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 0.642857
+            },
+            {
+              "id": "n18",
+              "score": 0.285714
+            },
+            {
+              "id": "n22",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -345,9 +471,12 @@
           "current_node": "n25",
           "still_needed": "How many people worked at Pine mail gateway in 2025?",
           "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n23": 1.0
-          },
+          "scores": [
+            {
+              "id": "n23",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -357,11 +486,20 @@
           "current_node": "n23",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n4": 0.642857,
-            "n8": 0.285714,
-            "n21": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.642857
+            },
+            {
+              "id": "n8",
+              "score": 0.285714
+            },
+            {
+              "id": "n21",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -371,10 +509,16 @@
           "current_node": "n4",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n3": 0.8,
-            "n11": 0.2
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 0.8
+            },
+            {
+              "id": "n11",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -384,9 +528,12 @@
           "current_node": "n3",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n13": 1.0
-          },
+          "scores": [
+            {
+              "id": "n13",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -396,9 +543,12 @@
           "current_node": "n13",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n24": 1.0
-          },
+          "scores": [
+            {
+              "id": "n24",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -408,9 +558,12 @@
           "current_node": "n24",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n18": 1.0
-          },
+          "scores": [
+            {
+              "id": "n18",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -420,9 +573,12 @@
           "current_node": "n18",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n21": 1.0
-          },
+          "scores": [
+            {
+              "id": "n21",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -432,9 +588,12 @@
           "current_node": "n21",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -444,9 +603,12 @@
           "current_node": "n12",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n14": 1.0
-          },
+          "scores": [
+            {
+              "id": "n14",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -456,9 +618,12 @@
           "current_node": "n14",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -468,10 +633,16 @@
           "current_node": "n7",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n2": 0.8,
-            "n22": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n22",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -481,9 +652,12 @@
           "current_node": "n2",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n6": 1.0
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -493,9 +667,12 @@
           "current_node": "n6",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n16": 1.0
-          },
+          "scores": [
+            {
+              "id": "n16",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -505,9 +682,12 @@
           "current_node": "n16",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n17": 1.0
-          },
+          "scores": [
+            {
+              "id": "n17",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -517,10 +697,16 @@
           "current_node": "n17",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n5": 0.8,
-            "n19": 0.2
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.8
+            },
+            {
+              "id": "n19",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -530,9 +716,12 @@
           "current_node": "n5",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n8": 1.0
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -542,9 +731,12 @@
           "current_node": "n8",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n22": 1.0
-          },
+          "scores": [
+            {
+              "id": "n22",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -554,9 +746,12 @@
           "current_node": "n22",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -566,9 +761,12 @@
           "current_node": "n10",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n20": 1.0
-          },
+          "scores": [
+            {
+              "id": "n20",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -578,9 +776,12 @@
           "current_node": "n20",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -590,9 +791,12 @@
           "current_node": "n9",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n1": 1.0
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -602,9 +806,12 @@
           "current_node": "n1",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n19": 1.0
-          },
+          "scores": [
+            {
+              "id": "n19",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -614,7 +821,7 @@
           "current_node": "n19",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -624,9 +831,12 @@
           "current_node": "n11",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {
-            "n15": 1.0
-          },
+          "scores": [
+            {
+              "id": "n15",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],
@@ -636,7 +846,7 @@
           "current_node": "n15",
           "still_needed": "The 2025 staff count for Pine mail gateway.",
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The 2025 staff count for Pine mail gateway.",
           "stop": false,
           "emitted_edges": [],

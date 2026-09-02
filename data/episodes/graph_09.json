@@ -10,11 +10,20 @@
           "current_node": "n7",
           "still_needed": "What does the entity that Solace mission control reports operating status to do?",
           "reasoning": "The outgoing relationship 'Solace mission control reports operating status to Dune orbiter.' directly identifies n1 as Dune orbiter, making it the strongest lead.",
-          "scores": {
-            "n1": 0.86,
-            "n9": 0.093333,
-            "n13": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.86
+            },
+            {
+              "id": "n9",
+              "score": 0.093333
+            },
+            {
+              "id": "n13",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Dune orbiter.",
           "stop": false,
           "emitted_edges": [
@@ -26,9 +35,12 @@
           "current_node": "n1",
           "still_needed": "The role or activity of Dune orbiter.",
           "reasoning": "n1 is Dune orbiter. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -45,10 +57,16 @@
           "current_node": "n3",
           "still_needed": "What role does the entity that Amber navigation team supplies power to play?",
           "reasoning": "The outgoing relationship 'Amber navigation team supplies power to North power unit.' directly identifies n8 as North power unit, making it the strongest lead.",
-          "scores": {
-            "n8": 0.86,
-            "n10": 0.14
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.86
+            },
+            {
+              "id": "n10",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of North power unit.",
           "stop": false,
           "emitted_edges": [
@@ -60,10 +78,16 @@
           "current_node": "n8",
           "still_needed": "The role or activity of North power unit.",
           "reasoning": "n8 is North power unit. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 0.8,
-            "n13": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n13",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -80,10 +104,16 @@
           "current_node": "n8",
           "still_needed": "How is the entity that North power unit supplies power to described?",
           "reasoning": "The outgoing relationship 'North power unit supplies power to Cedar landing module.' directly identifies n2 as Cedar landing module, making it the strongest lead.",
-          "scores": {
-            "n2": 0.86,
-            "n13": 0.14
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.86
+            },
+            {
+              "id": "n13",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Cedar landing module.",
           "stop": false,
           "emitted_edges": [
@@ -95,9 +125,12 @@
           "current_node": "n2",
           "still_needed": "The role or activity of Cedar landing module.",
           "reasoning": "n2 is Cedar landing module. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -114,10 +147,16 @@
           "current_node": "n12",
           "still_needed": "How is Xenia orbiter described?",
           "reasoning": "The outgoing relationship 'Zephyr landing module relays telemetry to Xenia orbiter.' directly identifies n11 as Xenia orbiter, making it the strongest lead.",
-          "scores": {
-            "n8": 0.14,
-            "n11": 0.86
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.14
+            },
+            {
+              "id": "n11",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Xenia orbiter.",
           "stop": false,
           "emitted_edges": [],
@@ -127,9 +166,12 @@
           "current_node": "n11",
           "still_needed": "The role or activity of Xenia orbiter.",
           "reasoning": "n11 is Xenia orbiter. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -146,10 +188,16 @@
           "current_node": "n13",
           "still_needed": "What is the function of Aster thermal lab?",
           "reasoning": "The outgoing relationship 'Umber navigation team receives navigation updates from Aster thermal lab.' directly identifies n6 as Aster thermal lab, making it the strongest lead.",
-          "scores": {
-            "n6": 0.86,
-            "n7": 0.14
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n7",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Aster thermal lab.",
           "stop": false,
           "emitted_edges": [],
@@ -159,9 +207,12 @@
           "current_node": "n6",
           "still_needed": "The role or activity of Aster thermal lab.",
           "reasoning": "n6 is Aster thermal lab. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -178,9 +229,12 @@
           "current_node": "n1",
           "still_needed": "What does the graph say about Amber navigation team?",
           "reasoning": "The outgoing relationship 'Dune orbiter relays telemetry to Amber navigation team.' directly identifies n3 as Amber navigation team, making it the strongest lead.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Amber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -190,10 +244,16 @@
           "current_node": "n3",
           "still_needed": "The role or activity of Amber navigation team.",
           "reasoning": "n3 is Amber navigation team. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n8": 0.8,
-            "n10": 0.2
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.8
+            },
+            {
+              "id": "n10",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -210,9 +270,12 @@
           "current_node": "n2",
           "still_needed": "What is Solace mission control's role?",
           "reasoning": "The outgoing relationship 'Cedar landing module receives navigation updates from Solace mission control.' directly identifies n7 as Solace mission control, making it the strongest lead.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Solace mission control.",
           "stop": false,
           "emitted_edges": [],
@@ -222,11 +285,20 @@
           "current_node": "n7",
           "still_needed": "The role or activity of Solace mission control.",
           "reasoning": "n7 is Solace mission control. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n1": 0.642857,
-            "n9": 0.285714,
-            "n13": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.642857
+            },
+            {
+              "id": "n9",
+              "score": 0.285714
+            },
+            {
+              "id": "n13",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -243,9 +315,12 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that Amber navigation team supplies power to described?",
           "reasoning": "The query refers to Amber navigation team. The outgoing relationship 'Dune orbiter relays telemetry to Amber navigation team.' directly identifies n3, making it the strongest lead.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Amber navigation team supplies power to.",
           "stop": false,
           "emitted_edges": [],
@@ -255,10 +330,16 @@
           "current_node": "n3",
           "still_needed": "The identity and role of the entity that Amber navigation team supplies power to.",
           "reasoning": "The outgoing relationship 'Amber navigation team supplies power to North power unit.' directly identifies n8 as North power unit, making it the strongest lead.",
-          "scores": {
-            "n8": 0.86,
-            "n10": 0.14
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.86
+            },
+            {
+              "id": "n10",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of North power unit.",
           "stop": false,
           "emitted_edges": [
@@ -270,10 +351,16 @@
           "current_node": "n8",
           "still_needed": "The role or activity of North power unit.",
           "reasoning": "n8 is North power unit. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 0.8,
-            "n13": 0.2
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.8
+            },
+            {
+              "id": "n13",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -290,9 +377,12 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that Amber navigation team provides images for?",
           "reasoning": "The query refers to Amber navigation team. The outgoing relationship 'Dune orbiter relays telemetry to Amber navigation team.' directly identifies n3, making it the strongest lead.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Amber navigation team provides images for.",
           "stop": false,
           "emitted_edges": [],
@@ -302,10 +392,16 @@
           "current_node": "n3",
           "still_needed": "The identity and role of the entity that Amber navigation team provides images for.",
           "reasoning": "The outgoing relationship 'Amber navigation team provides images for Drift simulation group.' directly identifies n10 as Drift simulation group, making it the strongest lead.",
-          "scores": {
-            "n8": 0.14,
-            "n10": 0.86
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.14
+            },
+            {
+              "id": "n10",
+              "score": 0.86
+            }
+          ],
           "next_still_needed": "The role or activity of Drift simulation group.",
           "stop": false,
           "emitted_edges": [
@@ -317,9 +413,12 @@
           "current_node": "n10",
           "still_needed": "The role or activity of Drift simulation group.",
           "reasoning": "n10 is Drift simulation group. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n11": 1.0
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -336,10 +435,16 @@
           "current_node": "n13",
           "still_needed": "Who legally owns Umber navigation team?",
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n6": 0.8,
-            "n7": 0.2
-          },
+          "scores": [
+            {
+              "id": "n6",
+              "score": 0.8
+            },
+            {
+              "id": "n7",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -349,9 +454,12 @@
           "current_node": "n6",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -361,9 +469,12 @@
           "current_node": "n2",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -373,10 +484,16 @@
           "current_node": "n7",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n1": 0.8,
-            "n9": 0.2
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 0.8
+            },
+            {
+              "id": "n9",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -386,9 +503,12 @@
           "current_node": "n1",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -398,10 +518,16 @@
           "current_node": "n3",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n8": 0.8,
-            "n10": 0.2
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 0.8
+            },
+            {
+              "id": "n10",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -411,7 +537,7 @@
           "current_node": "n8",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -421,9 +547,12 @@
           "current_node": "n9",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -433,7 +562,7 @@
           "current_node": "n5",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -443,9 +572,12 @@
           "current_node": "n10",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n11": 1.0
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -455,9 +587,12 @@
           "current_node": "n11",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n4": 1.0
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -467,9 +602,12 @@
           "current_node": "n4",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],
@@ -479,7 +617,7 @@
           "current_node": "n12",
           "still_needed": "The legal owner of Umber navigation team.",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of Umber navigation team.",
           "stop": false,
           "emitted_edges": [],

@@ -10,11 +10,20 @@
           "current_node": "n10",
           "still_needed": "What does the entity that Willow recovery office broadcasts instructions from do?",
           "reasoning": "The outgoing relationship 'Willow recovery office broadcasts instructions from Harbor supply depot.' directly identifies n4 as Harbor supply depot, making it the strongest lead.",
-          "scores": {
-            "n4": 0.86,
-            "n6": 0.093333,
-            "n8": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.86
+            },
+            {
+              "id": "n6",
+              "score": 0.093333
+            },
+            {
+              "id": "n8",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Harbor supply depot.",
           "stop": false,
           "emitted_edges": [
@@ -26,9 +35,12 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Harbor supply depot.",
           "reasoning": "n4 is Harbor supply depot. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -45,10 +57,16 @@
           "current_node": "n1",
           "still_needed": "What role does the entity that Orchid warning center sends alerts to play?",
           "reasoning": "The outgoing relationship 'Orchid warning center sends alerts to Willow recovery office.' directly identifies n10 as Willow recovery office, making it the strongest lead.",
-          "scores": {
-            "n10": 0.86,
-            "n12": 0.14
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 0.86
+            },
+            {
+              "id": "n12",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Willow recovery office.",
           "stop": false,
           "emitted_edges": [
@@ -60,11 +78,20 @@
           "current_node": "n10",
           "still_needed": "The role or activity of Willow recovery office.",
           "reasoning": "n10 is Willow recovery office. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n4": 0.642857,
-            "n6": 0.285714,
-            "n8": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.642857
+            },
+            {
+              "id": "n6",
+              "score": 0.285714
+            },
+            {
+              "id": "n8",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -81,10 +108,16 @@
           "current_node": "n2",
           "still_needed": "How is the entity that Pine rescue boat transports residents to described?",
           "reasoning": "The outgoing relationship 'Pine rescue boat transports residents to Grove warning center.' directly identifies n11 as Grove warning center, making it the strongest lead.",
-          "scores": {
-            "n11": 0.86,
-            "n12": 0.14
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 0.86
+            },
+            {
+              "id": "n12",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Grove warning center.",
           "stop": false,
           "emitted_edges": [
@@ -96,9 +129,12 @@
           "current_node": "n11",
           "still_needed": "The role or activity of Grove warning center.",
           "reasoning": "n11 is Grove warning center. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -115,10 +151,16 @@
           "current_node": "n8",
           "still_needed": "How is Pine rescue boat described?",
           "reasoning": "The outgoing relationship 'Mica river gauge requests supplies from Pine rescue boat.' directly identifies n2 as Pine rescue boat, making it the strongest lead.",
-          "scores": {
-            "n2": 0.86,
-            "n4": 0.14
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 0.86
+            },
+            {
+              "id": "n4",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Pine rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -128,10 +170,16 @@
           "current_node": "n2",
           "still_needed": "The role or activity of Pine rescue boat.",
           "reasoning": "n2 is Pine rescue boat. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n11": 0.8,
-            "n12": 0.2
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 0.8
+            },
+            {
+              "id": "n12",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -148,10 +196,16 @@
           "current_node": "n9",
           "still_needed": "What is the function of Xenia road unit?",
           "reasoning": "The outgoing relationship 'Vale radio station reports road closures to Xenia road unit.' directly identifies n5 as Xenia road unit, making it the strongest lead.",
-          "scores": {
-            "n5": 0.86,
-            "n8": 0.14
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.86
+            },
+            {
+              "id": "n8",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The role or activity of Xenia road unit.",
           "stop": false,
           "emitted_edges": [],
@@ -161,9 +215,12 @@
           "current_node": "n5",
           "still_needed": "The role or activity of Xenia road unit.",
           "reasoning": "n5 is Xenia road unit. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -180,9 +237,12 @@
           "current_node": "n5",
           "still_needed": "What does the graph say about Cedar volunteer network?",
           "reasoning": "The outgoing relationship 'Xenia road unit refers patients to Cedar volunteer network.' directly identifies n7 as Cedar volunteer network, making it the strongest lead.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Cedar volunteer network.",
           "stop": false,
           "emitted_edges": [],
@@ -192,9 +252,12 @@
           "current_node": "n7",
           "still_needed": "The role or activity of Cedar volunteer network.",
           "reasoning": "n7 is Cedar volunteer network. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n12": 1.0
-          },
+          "scores": [
+            {
+              "id": "n12",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -211,9 +274,12 @@
           "current_node": "n6",
           "still_needed": "What is Vale radio station's role?",
           "reasoning": "The outgoing relationship 'Zephyr medical post registers volunteers through Vale radio station.' directly identifies n9 as Vale radio station, making it the strongest lead.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The role or activity of Vale radio station.",
           "stop": false,
           "emitted_edges": [],
@@ -223,10 +289,16 @@
           "current_node": "n9",
           "still_needed": "The role or activity of Vale radio station.",
           "reasoning": "n9 is Vale radio station. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n5": 0.8,
-            "n8": 0.2
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 0.8
+            },
+            {
+              "id": "n8",
+              "score": 0.2
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -243,10 +315,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, how is the entity that Willow recovery office broadcasts instructions from described?",
           "reasoning": "The query refers to Willow recovery office. The outgoing relationship 'Orchid warning center sends alerts to Willow recovery office.' directly identifies n10, making it the strongest lead.",
-          "scores": {
-            "n10": 0.86,
-            "n12": 0.14
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 0.86
+            },
+            {
+              "id": "n12",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Willow recovery office broadcasts instructions from.",
           "stop": false,
           "emitted_edges": [],
@@ -256,11 +334,20 @@
           "current_node": "n10",
           "still_needed": "The identity and role of the entity that Willow recovery office broadcasts instructions from.",
           "reasoning": "The outgoing relationship 'Willow recovery office broadcasts instructions from Harbor supply depot.' directly identifies n4 as Harbor supply depot, making it the strongest lead.",
-          "scores": {
-            "n4": 0.86,
-            "n6": 0.093333,
-            "n8": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.86
+            },
+            {
+              "id": "n6",
+              "score": 0.093333
+            },
+            {
+              "id": "n8",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Harbor supply depot.",
           "stop": false,
           "emitted_edges": [
@@ -272,9 +359,12 @@
           "current_node": "n4",
           "still_needed": "The role or activity of Harbor supply depot.",
           "reasoning": "n4 is Harbor supply depot. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -291,10 +381,16 @@
           "current_node": "n1",
           "still_needed": "Within this network, what is the function of the entity that Willow recovery office refers patients to?",
           "reasoning": "The query refers to Willow recovery office. The outgoing relationship 'Orchid warning center sends alerts to Willow recovery office.' directly identifies n10, making it the strongest lead.",
-          "scores": {
-            "n10": 0.86,
-            "n12": 0.14
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 0.86
+            },
+            {
+              "id": "n12",
+              "score": 0.14
+            }
+          ],
           "next_still_needed": "The identity and role of the entity that Willow recovery office refers patients to.",
           "stop": false,
           "emitted_edges": [],
@@ -304,11 +400,20 @@
           "current_node": "n10",
           "still_needed": "The identity and role of the entity that Willow recovery office refers patients to.",
           "reasoning": "The outgoing relationship 'Willow recovery office refers patients to Zephyr medical post.' directly identifies n6 as Zephyr medical post, making it the strongest lead.",
-          "scores": {
-            "n4": 0.093333,
-            "n6": 0.86,
-            "n8": 0.046667
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.093333
+            },
+            {
+              "id": "n6",
+              "score": 0.86
+            },
+            {
+              "id": "n8",
+              "score": 0.046667
+            }
+          ],
           "next_still_needed": "The role or activity of Zephyr medical post.",
           "stop": false,
           "emitted_edges": [
@@ -320,9 +425,12 @@
           "current_node": "n6",
           "still_needed": "The role or activity of Zephyr medical post.",
           "reasoning": "n6 is Zephyr medical post. Its node description directly states its role, which is enough to answer the query.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "",
           "stop": true,
           "emitted_edges": [],
@@ -339,9 +447,12 @@
           "current_node": "n12",
           "still_needed": "Who legally owns North rescue boat?",
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n1": 1.0
-          },
+          "scores": [
+            {
+              "id": "n1",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -351,9 +462,12 @@
           "current_node": "n1",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n10": 1.0
-          },
+          "scores": [
+            {
+              "id": "n10",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -363,11 +477,20 @@
           "current_node": "n10",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n4": 0.642857,
-            "n6": 0.285714,
-            "n8": 0.071429
-          },
+          "scores": [
+            {
+              "id": "n4",
+              "score": 0.642857
+            },
+            {
+              "id": "n6",
+              "score": 0.285714
+            },
+            {
+              "id": "n8",
+              "score": 0.071429
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -377,9 +500,12 @@
           "current_node": "n4",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n2": 1.0
-          },
+          "scores": [
+            {
+              "id": "n2",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -389,9 +515,12 @@
           "current_node": "n2",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n11": 1.0
-          },
+          "scores": [
+            {
+              "id": "n11",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -401,9 +530,12 @@
           "current_node": "n11",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n3": 1.0
-          },
+          "scores": [
+            {
+              "id": "n3",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -413,9 +545,12 @@
           "current_node": "n3",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n5": 1.0
-          },
+          "scores": [
+            {
+              "id": "n5",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -425,9 +560,12 @@
           "current_node": "n5",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n7": 1.0
-          },
+          "scores": [
+            {
+              "id": "n7",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -437,7 +575,7 @@
           "current_node": "n7",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -447,9 +585,12 @@
           "current_node": "n6",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n9": 1.0
-          },
+          "scores": [
+            {
+              "id": "n9",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -459,9 +600,12 @@
           "current_node": "n9",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {
-            "n8": 1.0
-          },
+          "scores": [
+            {
+              "id": "n8",
+              "score": 1.0
+            }
+          ],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
@@ -471,7 +615,7 @@
           "current_node": "n8",
           "still_needed": "The legal owner of North rescue boat.",
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
-          "scores": {},
+          "scores": [],
           "next_still_needed": "The legal owner of North rescue boat.",
           "stop": false,
           "emitted_edges": [],
