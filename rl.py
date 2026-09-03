@@ -22,6 +22,7 @@ RECALL_WEIGHT = 0.60
 PRECISION_WEIGHT = 0.25
 EFFICIENCY_WEIGHT = 0.15
 METRICS_LOG_PATH = Path(__file__).resolve().parent / "outputs" / "grpo" / "metrics.json"
+ENABLE_PERF_METRICS = False
 
 
 def log_metric(metrics: dict) -> None:
@@ -206,6 +207,13 @@ class CrawlerGRPOTrainer(GRPOTrainer):
                     logits_to_keep=completion_ids.size(1),
                     batch_size=1,
                 ) # (1, C)
+                if ENABLE_PERF_METRICS:
+                    print(
+                        "MEMORY USED : "
+                        f"{torch.cuda.memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB\n"
+                        "PEAK MEMORY: "
+                        f"{torch.cuda.max_memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB"
+                    )
                 new_logprobs = new_logprobs.squeeze(0) # (C,)
 
                 old_logprobs = torch.tensor(step.logprobs, device=self.accelerator.device) # (C,)
@@ -230,6 +238,9 @@ class CrawlerGRPOTrainer(GRPOTrainer):
         return loss
 
     def compute_loss(self, *args, **kwargs) -> torch.Tensor:
+        if not ENABLE_PERF_METRICS:
+            return self._inner_compute_loss(*args, **kwargs)
+
         try:
             with torch.profiler.profile(profile_memory=True, record_shapes=True) as prof:
                 loss = self._inner_compute_loss(*args, **kwargs)
@@ -238,7 +249,38 @@ class CrawlerGRPOTrainer(GRPOTrainer):
             print(f"Error during loss computation: {e}")
             print(prof.key_averages().table(sort_by="self_cuda_memory_usage"))
             raise
-    
+
+    def _chunk_inputs(self, inputs, chunk_size):
+        chunks = []
+
+        trajectories_count = len(inputs['trajectories'])
+        for i in range(0, trajectories_count, chunk_size):
+            input_chunk = {
+                'trajectories': inputs['trajectories'][i:i + chunk_size],
+                'advantages': inputs['advantages'][i:i + chunk_size]
+            }
+            chunks.append(input_chunk)
+        return chunks
+
+
+    def training_step(self, model, inputs, num_items_in_batch=None):
+        model.train()
+        inputs = self._prepare_inputs(inputs)
+
+        total_loss = 0
+        trajectory_count = len(inputs['trajectories'])
+
+        with self.compute_loss_context_manager():
+            for chunk in self._chunk_inputs(inputs, 1):
+                chunk_loss = self.compute_loss(model, chunk, num_items_in_batch=num_items_in_batch)
+                scaled_chunk_loss = chunk_loss / trajectory_count
+                self.accelerator.backward(scaled_chunk_loss)
+
+                total_loss += chunk_loss.detach()
+
+        return total_loss
+
+
 def build_trainer() -> GRPOTrainer:
     dataset = build_rl_dataset()
     policy = PeftModel.from_pretrained(
