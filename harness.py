@@ -21,6 +21,7 @@ from data import SYSTEM_PROMPT, load_graph_data_by_id
 INVALID_JSON_REASON = "invalid_json"
 INVALID_SCHEMA_REASON = "invalid_response_schema"
 HALLUCINATED_NODE_REASON = "hallucinated_node_id"
+LOG_DATA = True
 
 
 class NeighborScore(BaseModel):
@@ -200,6 +201,11 @@ class SemanticGraphCrawler:
                 )
             except InvalidTurnError as error:
                 generation = error.generation
+                if LOG_DATA:
+                    print(
+                        f"Crawl error at node {current.id} ({error.reason}): {error}\n"
+                        f"Model response: {generation['text']}"
+                    )
                 steps.append(
                     Step(
                         prompt_ids=generation["prompt_ids"],
@@ -231,13 +237,14 @@ class SemanticGraphCrawler:
 
             steps.append(step)
             response_data = step.response
-            print(f"Crawling: {current.id}: {current.summary},\n"
-                  f"Still Needed: {response_data['still_needed']},\n"
-                  f"Reasoning: {response_data['reasoning']},\n"
-                  f"Scores: {response_data['scores']},\n"
-                  f"Emit Node: {response_data['emit_node']},\n"
-                  f"Emitted Edges: {response_data['emitted_edges']},\n"
-                  f"Stop: {response_data['stop']}\n")
+            if LOG_DATA:
+                print(f"Crawling: {current.id}: {current.summary},\n"
+                      f"Still Needed: {response_data['still_needed']},\n"
+                      f"Reasoning: {response_data['reasoning']},\n"
+                      f"Scores: {response_data['scores']},\n"
+                      f"Emit Node: {response_data['emit_node']},\n"
+                      f"Emitted Edges: {response_data['emitted_edges']},\n"
+                      f"Stop: {response_data['stop']}\n")
             scores = response_data['scores']
             still_needed = response_data['still_needed']
             emit_node = response_data['emit_node']
@@ -255,6 +262,12 @@ class SemanticGraphCrawler:
                         {neighbor["id"] for neighbor in neighbors},
                     )
                 except InvalidNeighborError as error:
+                    if LOG_DATA:
+                        print(
+                            f"Crawl error at node {current.id} "
+                            f"({HALLUCINATED_NODE_REASON}): {error}\n"
+                            f"Model response: {json.dumps(response_data)}"
+                        )
                     step.valid = False
                     step.error = str(error)
                     return {
