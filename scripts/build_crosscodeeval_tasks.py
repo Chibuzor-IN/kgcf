@@ -78,7 +78,7 @@ def load_dataset_tasks(repo_id: str, language: str) -> list[dict]:
     return tasks
 
 
-def shortest_path_edges(graph: dict, start: str, target: str) -> list[str]:
+def shortest_path_nodes(graph: dict, start: str, target: str) -> list[str]:
     outgoing = {}
     for edge_entry in graph["edges"]:
         edge_id, edge = next(iter(edge_entry.items()))
@@ -86,23 +86,21 @@ def shortest_path_edges(graph: dict, start: str, target: str) -> list[str]:
 
     queue = deque([start])
     previous = {start: None}
-    previous_edge = {}
     while queue:
         node = queue.popleft()
         if node == target:
             break
-        for neighbor, edge_id in sorted(outgoing.get(node, [])):
+        for neighbor, _ in sorted(outgoing.get(node, [])):
             if neighbor in previous:
                 continue
             previous[neighbor] = node
-            previous_edge[neighbor] = edge_id
             queue.append(neighbor)
 
-    path = []
+    path = [target]
     node = target
     while previous[node] is not None:
-        path.append(previous_edge[node])
         node = previous[node]
+        path.append(node)
     return list(reversed(path))
 
 
@@ -273,11 +271,11 @@ def build_tasks(repo_id: str, use_llm: bool = True) -> list[dict]:
             else (targets, candidate_edges)
         )
 
-        traversal_edges = []
+        optimal_path = []
         for target in gold_nodes:
-            for edge_id in shortest_path_edges(graph, "folder::.", target):
-                if edge_id not in traversal_edges:
-                    traversal_edges.append(edge_id)
+            for node_id in shortest_path_nodes(graph, "folder::.", target):
+                if node_id not in optimal_path:
+                    optimal_path.append(node_id)
 
         tasks.append(
             {
@@ -285,7 +283,7 @@ def build_tasks(repo_id: str, use_llm: bool = True) -> list[dict]:
                 "graph_id": graph["id"],
                 "query": query,
                 "start_node": "folder::.",
-                "optimal_visits": len(traversal_edges) + 1,
+                "optimal_path": optimal_path,
                 "emitted_nodes": gold_nodes,
                 "emitted_edges": gold_edges,
             }

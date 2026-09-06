@@ -4,10 +4,16 @@
     "graph_id": "0xDebabrata-citrus-3621143/repofuse",
     "query": "How is the index initialized in the code to support efficient similarity search with a specific dimension and distance metric?",
     "start_node": "folder::.",
-    "optimal_visits": 5,
     "emitted_nodes": [
       "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
     ],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "folder::.",
+      "folder::citrusdb",
+      "folder::citrusdb/test",
+      "file::citrusdb/test/recall.py",
+      "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
+    ]
   }
 ]

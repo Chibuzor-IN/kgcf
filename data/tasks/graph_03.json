@@ -4,23 +4,30 @@
     "graph_id": "graph_03",
     "query": "What role does Birch folk ensemble play?",
     "start_node": "n16",
-    "optimal_visits": 2,
     "emitted_nodes": [
       "n2"
     ],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n16",
+      "n2"
+    ]
   },
   {
     "id": "task_002",
     "graph_id": "graph_03",
     "query": "What does the entity that Elm shuttle service provides equipment to do?",
     "start_node": "n10",
-    "optimal_visits": 3,
     "emitted_nodes": [
       "n12"
     ],
     "emitted_edges": [
       "e10"
+    ],
+    "optimal_path": [
+      "n10",
+      "n7",
+      "n12"
     ]
   },
   {
@@ -28,12 +35,16 @@
     "graph_id": "graph_03",
     "query": "What role does the entity that Mica shuttle service provides equipment to play?",
     "start_node": "n14",
-    "optimal_visits": 3,
     "emitted_nodes": [
       "n18"
     ],
     "emitted_edges": [
       "e26"
+    ],
+    "optimal_path": [
+      "n14",
+      "n17",
+      "n18"
     ]
   },
   {
@@ -41,19 +52,41 @@
     "graph_id": "graph_03",
     "query": "How is Cobalt food court described?",
     "start_node": "n11",
-    "optimal_visits": 2,
     "emitted_nodes": [
       "n15"
     ],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n11",
+      "n15"
+    ]
   },
   {
     "id": "task_005",
     "graph_id": "graph_03",
     "query": "What was Drift lighting team's exact insurance premium in 2026?",
     "start_node": "n8",
-    "optimal_visits": 18,
     "emitted_nodes": [],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n8",
+      "n1",
+      "n10",
+      "n11",
+      "n12",
+      "n13",
+      "n14",
+      "n15",
+      "n16",
+      "n17",
+      "n18",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n9"
+    ]
   }
 ]

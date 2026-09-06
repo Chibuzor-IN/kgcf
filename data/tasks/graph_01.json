@@ -4,23 +4,30 @@
     "graph_id": "graph_01",
     "query": "What role does North greenhouse play?",
     "start_node": "n3",
-    "optimal_visits": 2,
     "emitted_nodes": [
       "n1"
     ],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n3",
+      "n1"
+    ]
   },
   {
     "id": "task_002",
     "graph_id": "graph_01",
     "query": "What does the entity that Reed seed library supplies seedlings to do?",
     "start_node": "n13",
-    "optimal_visits": 3,
     "emitted_nodes": [
       "n15"
     ],
     "emitted_edges": [
       "e2"
+    ],
+    "optimal_path": [
+      "n13",
+      "n2",
+      "n15"
     ]
   },
   {
@@ -28,21 +35,45 @@
     "graph_id": "graph_01",
     "query": "What was Reed seed library's exact insurance premium in 2026?",
     "start_node": "n13",
-    "optimal_visits": 19,
     "emitted_nodes": [],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n13",
+      "n1",
+      "n10",
+      "n11",
+      "n12",
+      "n14",
+      "n15",
+      "n16",
+      "n17",
+      "n18",
+      "n19",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8",
+      "n9"
+    ]
   },
   {
     "id": "task_004",
     "graph_id": "graph_01",
     "query": "What does the entity that Solace water tank shares irrigation data with do?",
     "start_node": "n10",
-    "optimal_visits": 3,
     "emitted_nodes": [
       "n6"
     ],
     "emitted_edges": [
       "e28"
+    ],
+    "optimal_path": [
+      "n10",
+      "n19",
+      "n6"
     ]
   },
   {
@@ -50,10 +81,13 @@
     "graph_id": "graph_01",
     "query": "What does the graph say about Cobalt seed library?",
     "start_node": "n18",
-    "optimal_visits": 2,
     "emitted_nodes": [
       "n12"
     ],
-    "emitted_edges": []
+    "emitted_edges": [],
+    "optimal_path": [
+      "n18",
+      "n12"
+    ]
   }
 ]

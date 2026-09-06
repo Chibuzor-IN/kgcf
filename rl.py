@@ -20,7 +20,7 @@ from harness import (
 
 RECALL_WEIGHT = 0.60
 PRECISION_WEIGHT = 0.25
-EFFICIENCY_WEIGHT = 0.15
+PATH_COVERAGE_WEIGHT = 0.15
 METRICS_LOG_PATH = Path(__file__).resolve().parent / "outputs" / "grpo" / "metrics.json"
 ENABLE_PERF_METRICS = False
 
@@ -46,7 +46,7 @@ def reward_func(
     trajectories,
     target_nodes,
     target_edges,
-    optimal_visits,
+    optimal_path,
     **_,
 ) -> list[float]:
     trajectory_count = len(trajectories)
@@ -80,11 +80,11 @@ def reward_func(
         })
 
     rewards = []
-    for trajectory, nodes, edges, optimal in zip(
+    for trajectory, nodes, edges, path in zip(
         trajectories,
         target_nodes,
         target_edges,
-        optimal_visits,
+        optimal_path,
         strict=True,
     ):
         if not trajectory.get("valid", True):
@@ -100,24 +100,26 @@ def reward_func(
             *(("edge", edge_id) for edge_id in edges),
         }
 
-        actual_visits = len(trajectory["visited_nodes"])
+        path_nodes = set(path[1:])
+        path_coverage = (
+            len(trajectory["visited_nodes"] & path_nodes) / len(path_nodes)
+            if path_nodes
+            else 1.0
+        )
         true_positives = len(seen & standard)
         if standard:
             recall = true_positives / len(standard)
         else:
-            recall = min(1.0, actual_visits / optimal)
+            recall = path_coverage
 
         if seen:
             precision = true_positives / len(seen)
         else:
             precision = 1.0 if not standard else 0.0
-        traversal_ratio = min(optimal, actual_visits) / max(optimal, actual_visits)
-        efficiency = recall * traversal_ratio
-
         rewards.append(
             RECALL_WEIGHT * recall
             + PRECISION_WEIGHT * precision
-            + EFFICIENCY_WEIGHT * efficiency
+            + PATH_COVERAGE_WEIGHT * path_coverage
         )
 
     return rewards
