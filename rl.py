@@ -182,58 +182,52 @@ class CrawlerGRPOTrainer(GRPOTrainer):
         if return_outputs:
             raise ValueError("return_outputs=True is not supported in CrawlerGRPOTrainer.compute_loss")
 
-        trajectories = inputs['trajectories']
+        steps = inputs['steps']
         advantages = inputs['advantages']
 
-        per_trajectory_losses = []
+        step_losses = []
 
-        for trajectory, advantage in zip(trajectories, advantages):
-            trajectory_step_losses = []
-            for step in trajectory['steps']:
-                # Shape: (1, prompt_length P)
-                prompt_ids = torch.tensor(step.prompt_ids, device=self.accelerator.device).unsqueeze(0)
-                # Shape: (1, completion_length C)
-                completion_ids = torch.tensor(step.completion_ids, device=self.accelerator.device).unsqueeze(0)
+        for step, advantage in zip(steps, advantages, strict=True):
+            # Shape: (1, prompt_length P)
+            prompt_ids = torch.tensor(step.prompt_ids, device=self.accelerator.device).unsqueeze(0)
+            # Shape: (1, completion_length C)
+            completion_ids = torch.tensor(step.completion_ids, device=self.accelerator.device).unsqueeze(0)
 
-                # We want to get logprobs for the completion tokens conditioned
-                # on the prompt tokens
-                input_ids = torch.cat([prompt_ids, completion_ids], dim=1)
-                attention_mask = torch.ones_like(input_ids, device=self.accelerator.device)
+            # We want to get logprobs for the completion tokens conditioned
+            # on the prompt tokens
+            input_ids = torch.cat([prompt_ids, completion_ids], dim=1)
+            attention_mask = torch.ones_like(input_ids, device=self.accelerator.device)
 
-                # This now gives us only the logprobs for the completion tokens
-                # by specifying logits_to_keep
-                new_logprobs, _, _ = self._get_per_token_logps_and_entropies(
-                    model=model,
-                    input_ids=input_ids,
-                    attention_mask=attention_mask,
-                    logits_to_keep=completion_ids.size(1),
-                    batch_size=1,
-                ) # (1, C)
-                if ENABLE_PERF_METRICS:
-                    print(
-                        "MEMORY USED : "
-                        f"{torch.cuda.memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB\n"
-                        "PEAK MEMORY: "
-                        f"{torch.cuda.max_memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB"
-                    )
-                new_logprobs = new_logprobs.squeeze(0) # (C,)
+            # This now gives us only the logprobs for the completion tokens
+            # by specifying logits_to_keep
+            new_logprobs, _, _ = self._get_per_token_logps_and_entropies(
+                model=model,
+                input_ids=input_ids,
+                attention_mask=attention_mask,
+                logits_to_keep=completion_ids.size(1),
+                batch_size=1,
+            ) # (1, C)
+            if ENABLE_PERF_METRICS:
+                print(
+                    "MEMORY USED : "
+                    f"{torch.cuda.memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB\n"
+                    "PEAK MEMORY: "
+                    f"{torch.cuda.max_memory_allocated(device=self.accelerator.device) / 1e9:.2f} GB"
+                )
+            new_logprobs = new_logprobs.squeeze(0) # (C,)
 
-                old_logprobs = torch.tensor(step.logprobs, device=self.accelerator.device) # (C,)
+            old_logprobs = torch.tensor(step.logprobs, device=self.accelerator.device) # (C,)
 
-                ratio = torch.exp(new_logprobs - old_logprobs)
-                clipped_ratio = torch.clamp(ratio, 1 - self.epsilon_low, 1 + self.epsilon_high)
+            ratio = torch.exp(new_logprobs - old_logprobs)
+            clipped_ratio = torch.clamp(ratio, 1 - self.epsilon_low, 1 + self.epsilon_high)
 
-                unclipped_objective = ratio * advantage
-                clipped_objective = clipped_ratio * advantage
+            unclipped_objective = ratio * advantage
+            clipped_objective = clipped_ratio * advantage
 
-                token_losses = -torch.min(unclipped_objective, clipped_objective)
-                step_loss = token_losses.mean()
-                trajectory_step_losses.append(step_loss)
+            token_losses = -torch.min(unclipped_objective, clipped_objective)
+            step_losses.append(token_losses.mean())
 
-            avg_trajectory_loss = torch.stack(trajectory_step_losses).mean()
-            per_trajectory_losses.append(avg_trajectory_loss)
-
-        loss = torch.stack(per_trajectory_losses).mean()
+        loss = torch.stack(step_losses).mean()
         if model.training:
             loss /= self.current_gradient_accumulation_steps
 
@@ -255,32 +249,53 @@ class CrawlerGRPOTrainer(GRPOTrainer):
     def _chunk_inputs(self, inputs, chunk_size):
         chunks = []
 
-        trajectories_count = len(inputs['trajectories'])
-        for i in range(0, trajectories_count, chunk_size):
+        step_advantages = [
+            (step, advantage)
+            for trajectory, advantage in zip(
+                inputs['trajectories'], inputs['advantages'], strict=True
+            )
+            for step in trajectory['steps']
+        ]
+        for i in range(0, len(step_advantages), chunk_size):
+            chunk = step_advantages[i:i + chunk_size]
             input_chunk = {
-                'trajectories': inputs['trajectories'][i:i + chunk_size],
-                'advantages': inputs['advantages'][i:i + chunk_size]
+                'steps': [step for step, _ in chunk],
+                'advantages': [advantage for _, advantage in chunk],
             }
             chunks.append(input_chunk)
         return chunks
-
 
     def training_step(self, model, inputs, num_items_in_batch=None):
         model.train()
         inputs = self._prepare_inputs(inputs)
 
         total_loss = 0
-        trajectory_count = len(inputs['trajectories'])
+        step_count = sum(len(trajectory['steps']) for trajectory in inputs['trajectories'])
 
         with self.compute_loss_context_manager():
-            for chunk in self._chunk_inputs(inputs, 1):
+            for chunk in self._chunk_inputs(inputs, 10):
                 chunk_loss = self.compute_loss(model, chunk, num_items_in_batch=num_items_in_batch)
-                scaled_chunk_loss = chunk_loss / trajectory_count
+                scaled_chunk_loss = chunk_loss / step_count
                 self.accelerator.backward(scaled_chunk_loss)
 
                 total_loss += chunk_loss.detach()
 
         return total_loss
+
+    def prediction_step(self, model, inputs, prediction_loss_only, ignore_keys=None):
+        model.eval()
+        inputs = self._prepare_inputs(inputs)
+
+        total_loss = 0
+        step_count = sum(len(trajectory['steps']) for trajectory in inputs['trajectories'])
+
+        with torch.no_grad(), self.compute_loss_context_manager():
+            for chunk in self._chunk_inputs(inputs, 10):
+                chunk_loss = self.compute_loss(model, chunk)
+                total_loss += chunk_loss.detach() * len(chunk['steps'])
+
+        loss = (total_loss / step_count) if step_count else total_loss
+        return loss, None, None
 
 
 def build_trainer() -> GRPOTrainer:
