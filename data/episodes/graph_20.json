@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Grove equipment store recruits mentors from Birch training field.' directly identifies n1 as Birch training field, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n1"
             },
             {
-              "id": "n2",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n2"
             },
             {
-              "id": "n14",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Birch training field.",
@@ -37,12 +37,12 @@
           "reasoning": "n1 is Birch training field. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n9",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n9"
             },
             {
-              "id": "n11",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "",
@@ -63,12 +63,12 @@
           "reasoning": "The outgoing relationship 'Birch training field schedules practice with Juniper mentor group.' directly identifies n9 as Juniper mentor group, making it the strongest lead.",
           "scores": [
             {
-              "id": "n9",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n9"
             },
             {
-              "id": "n11",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The role or activity of Juniper mentor group.",
@@ -84,8 +84,8 @@
           "reasoning": "n9 is Juniper mentor group. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "",
@@ -106,12 +106,12 @@
           "reasoning": "The outgoing relationship 'Willow coaching team borrows equipment from Indigo match office.' directly identifies n8 as Indigo match office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n8",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n8"
             },
             {
-              "id": "n9",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The role or activity of Indigo match office.",
@@ -127,12 +127,12 @@
           "reasoning": "n8 is Indigo match office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n10",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "",
@@ -153,12 +153,12 @@
           "reasoning": "The outgoing relationship 'Drift medical room books transport through Elm transport van.' directly identifies n7 as Elm transport van, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n7"
             },
             {
-              "id": "n12",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The role or activity of Elm transport van.",
@@ -172,8 +172,8 @@
           "reasoning": "n7 is Elm transport van. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "",
@@ -194,12 +194,12 @@
           "reasoning": "The outgoing relationship 'Indigo match office books transport through Drift medical room.' directly identifies n3 as Drift medical room, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n3"
             },
             {
-              "id": "n10",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The role or activity of Drift medical room.",
@@ -213,12 +213,12 @@
           "reasoning": "n3 is Drift medical room. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n7"
             },
             {
-              "id": "n12",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "",
@@ -239,12 +239,12 @@
           "reasoning": "The outgoing relationship 'Solace equipment store books transport through Tern nutrition desk.' directly identifies n6 as Tern nutrition desk, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n1"
             },
             {
-              "id": "n6",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The role or activity of Tern nutrition desk.",
@@ -258,8 +258,8 @@
           "reasoning": "n6 is Tern nutrition desk. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "",
@@ -280,8 +280,8 @@
           "reasoning": "The outgoing relationship 'Cobalt school liaison refers injured players to Solace equipment store.' directly identifies n14 as Solace equipment store, making it the strongest lead.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Solace equipment store.",
@@ -295,12 +295,12 @@
           "reasoning": "n14 is Solace equipment store. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n1"
             },
             {
-              "id": "n6",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "",
@@ -321,12 +321,12 @@
           "reasoning": "The query refers to Juniper mentor group. The outgoing relationship 'Birch training field schedules practice with Juniper mentor group.' directly identifies n9, making it the strongest lead.",
           "scores": [
             {
-              "id": "n9",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n9"
             },
             {
-              "id": "n11",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Juniper mentor group recruits mentors from.",
@@ -340,8 +340,8 @@
           "reasoning": "The outgoing relationship 'Juniper mentor group recruits mentors from Indigo match office.' directly identifies n8 as Indigo match office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Indigo match office.",
@@ -357,12 +357,12 @@
           "reasoning": "n8 is Indigo match office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n10",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "",
@@ -383,12 +383,12 @@
           "reasoning": "The query refers to Umber training field. The outgoing relationship 'Birch training field refers injured players to Umber training field.' directly identifies n11, making it the strongest lead.",
           "scores": [
             {
-              "id": "n9",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n9"
             },
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Umber training field schedules practice with.",
@@ -402,8 +402,8 @@
           "reasoning": "The outgoing relationship 'Umber training field schedules practice with Orchid medical room.' directly identifies n13 as Orchid medical room, making it the strongest lead.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The role or activity of Orchid medical room.",
@@ -419,8 +419,8 @@
           "reasoning": "n13 is Orchid medical room. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "",
@@ -441,12 +441,12 @@
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n1"
             },
             {
-              "id": "n6",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -460,12 +460,12 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n9"
             },
             {
-              "id": "n11",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -479,8 +479,8 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -494,12 +494,12 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n10",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -513,12 +513,12 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n7"
             },
             {
-              "id": "n12",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -532,8 +532,8 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -547,8 +547,8 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -582,8 +582,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -597,8 +597,8 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",
@@ -622,8 +622,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested street address, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The street address of Solace equipment store.",

@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Quartz language class shares teaching materials with Lumen computer lab.' directly identifies n5 as Lumen computer lab, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n10",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n10"
             },
             {
-              "id": "n19",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The role or activity of Lumen computer lab.",
@@ -37,8 +37,8 @@
           "reasoning": "n5 is Lumen computer lab. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n23",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "",
@@ -59,16 +59,16 @@
           "reasoning": "The outgoing relationship 'Xenia computer lab arranges support through Solace skills workshop.' directly identifies n7 as Solace skills workshop, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n7"
             },
             {
-              "id": "n9",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n9"
             },
             {
-              "id": "n27",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "The role or activity of Solace skills workshop.",
@@ -84,8 +84,8 @@
           "reasoning": "n7 is Solace skills workshop. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "",
@@ -106,16 +106,16 @@
           "reasoning": "The outgoing relationship 'Mica skills workshop hosts workshops with Vale career desk.' directly identifies n4 as Vale career desk, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n9",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n9"
             },
             {
-              "id": "n29",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n29"
             }
           ],
           "next_still_needed": "The role or activity of Vale career desk.",
@@ -131,12 +131,12 @@
           "reasoning": "n4 is Vale career desk. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n15"
             },
             {
-              "id": "n25",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "",
@@ -157,12 +157,12 @@
           "reasoning": "The outgoing relationship 'Vale career desk recruits mentors from Xenia computer lab.' directly identifies n15 as Xenia computer lab, making it the strongest lead.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n15"
             },
             {
-              "id": "n25",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "The role or activity of Xenia computer lab.",
@@ -176,16 +176,16 @@
           "reasoning": "n15 is Xenia computer lab. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n7"
             },
             {
-              "id": "n9",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n9"
             },
             {
-              "id": "n27",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "",
@@ -206,12 +206,12 @@
           "reasoning": "The outgoing relationship 'Grove language class provides passes to Bracken library branch.' directly identifies n6 as Bracken library branch, making it the strongest lead.",
           "scores": [
             {
-              "id": "n6",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n6"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The role or activity of Bracken library branch.",
@@ -225,8 +225,8 @@
           "reasoning": "n6 is Bracken library branch. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "",
@@ -247,12 +247,12 @@
           "reasoning": "The outgoing relationship 'Yarrow childcare room shares teaching materials with Indigo exam office.' directly identifies n18 as Indigo exam office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n15"
             },
             {
-              "id": "n18",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Indigo exam office.",
@@ -266,8 +266,8 @@
           "reasoning": "n18 is Indigo exam office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n27",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "",
@@ -288,12 +288,12 @@
           "reasoning": "The outgoing relationship 'Willow learning center recruits mentors from Flint library branch.' directly identifies n16 as Flint library branch, making it the strongest lead.",
           "scores": [
             {
-              "id": "n16",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n16"
             },
             {
-              "id": "n23",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "The role or activity of Flint library branch.",
@@ -307,8 +307,8 @@
           "reasoning": "n16 is Flint library branch. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "",
@@ -329,8 +329,8 @@
           "reasoning": "The query refers to Pine career desk. The outgoing relationship 'Harbor learning center refers learners to Pine career desk.' directly identifies n24, making it the strongest lead.",
           "scores": [
             {
-              "id": "n24",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n24"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Pine career desk arranges support through.",
@@ -344,8 +344,8 @@
           "reasoning": "The outgoing relationship 'Pine career desk arranges support through Juniper career desk.' directly identifies n14 as Juniper career desk, making it the strongest lead.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Juniper career desk.",
@@ -361,8 +361,8 @@
           "reasoning": "n14 is Juniper career desk. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n29",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n29"
             }
           ],
           "next_still_needed": "",
@@ -383,16 +383,16 @@
           "reasoning": "The query refers to Lumen computer lab. The outgoing relationship 'Quartz language class shares teaching materials with Lumen computer lab.' directly identifies n5, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n10",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n10"
             },
             {
-              "id": "n19",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Lumen computer lab hosts workshops with.",
@@ -406,8 +406,8 @@
           "reasoning": "The outgoing relationship 'Lumen computer lab hosts workshops with Cedar childcare room.' directly identifies n23 as Cedar childcare room, making it the strongest lead.",
           "scores": [
             {
-              "id": "n23",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "The role or activity of Cedar childcare room.",
@@ -423,12 +423,12 @@
           "reasoning": "n23 is Cedar childcare room. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n19",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n19"
             },
             {
-              "id": "n21",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "",
@@ -449,8 +449,8 @@
           "reasoning": "Neither n29's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -464,8 +464,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -479,8 +479,8 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -494,12 +494,12 @@
           "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n2"
             },
             {
-              "id": "n4",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -513,12 +513,12 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n19",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -532,8 +532,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n23",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -547,12 +547,12 @@
           "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n19",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n19"
             },
             {
-              "id": "n21",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -566,8 +566,8 @@
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -581,8 +581,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -596,8 +596,8 @@
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -611,8 +611,8 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -626,8 +626,8 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -641,12 +641,12 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n15"
             },
             {
-              "id": "n25",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -660,12 +660,12 @@
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n7"
             },
             {
-              "id": "n27",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -679,8 +679,8 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -694,8 +694,8 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n18",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -709,8 +709,8 @@
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n27",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -724,8 +724,8 @@
           "reasoning": "Neither n27's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n25",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -739,8 +739,8 @@
           "reasoning": "Neither n25's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n26",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n26"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -754,8 +754,8 @@
           "reasoning": "Neither n26's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -769,8 +769,8 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -784,8 +784,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -799,8 +799,8 @@
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n28",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n28"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -824,8 +824,8 @@
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -839,8 +839,8 @@
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -854,8 +854,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n24",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n24"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",
@@ -869,8 +869,8 @@
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The founding date of Umber mentor group.",

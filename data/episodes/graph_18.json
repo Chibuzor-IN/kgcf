@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Willow print shop submits review copies to Orchid editorial desk.' directly identifies n1 as Orchid editorial desk, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n1"
             },
             {
-              "id": "n10",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n10"
             },
             {
-              "id": "n11",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The role or activity of Orchid editorial desk.",
@@ -37,8 +37,8 @@
           "reasoning": "n1 is Orchid editorial desk. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "",
@@ -59,12 +59,12 @@
           "reasoning": "The outgoing relationship 'Orchid editorial desk edits manuscripts from Pine author group.' directly identifies n2 as Pine author group, making it the strongest lead.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n2"
             },
             {
-              "id": "n3",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The role or activity of Pine author group.",
@@ -80,8 +80,8 @@
           "reasoning": "n2 is Pine author group. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "",
@@ -102,12 +102,12 @@
           "reasoning": "The outgoing relationship 'Pine author group commissions artwork from Cedar review journal.' directly identifies n6 as Cedar review journal, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n1"
             },
             {
-              "id": "n6",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The role or activity of Cedar review journal.",
@@ -123,8 +123,8 @@
           "reasoning": "n6 is Cedar review journal. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "",
@@ -145,12 +145,12 @@
           "reasoning": "The outgoing relationship 'Dune reading series submits review copies to Solace bookstore.' directly identifies n4 as Solace bookstore, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n8",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Solace bookstore.",
@@ -164,8 +164,8 @@
           "reasoning": "n4 is Solace bookstore. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "",
@@ -186,8 +186,8 @@
           "reasoning": "The outgoing relationship 'Cedar review journal sends print files to Dune reading series.' directly identifies n9 as Dune reading series, making it the strongest lead.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The role or activity of Dune reading series.",
@@ -201,12 +201,12 @@
           "reasoning": "n9 is Dune reading series. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n4"
             },
             {
-              "id": "n8",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "",
@@ -227,8 +227,8 @@
           "reasoning": "The outgoing relationship 'Umber distribution van commissions artwork from Bracken rights office.' directly identifies n7 as Bracken rights office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Bracken rights office.",
@@ -242,8 +242,8 @@
           "reasoning": "n7 is Bracken rights office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "",
@@ -264,8 +264,8 @@
           "reasoning": "The outgoing relationship 'Drift digital archive hosts readings for Reed design studio.' directly identifies n5 as Reed design studio, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The role or activity of Reed design studio.",
@@ -279,8 +279,8 @@
           "reasoning": "n5 is Reed design studio. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "",
@@ -301,12 +301,12 @@
           "reasoning": "The query refers to Pine author group. The outgoing relationship 'Orchid editorial desk edits manuscripts from Pine author group.' directly identifies n2, making it the strongest lead.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n2"
             },
             {
-              "id": "n3",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Pine author group commissions artwork from.",
@@ -320,8 +320,8 @@
           "reasoning": "The outgoing relationship 'Pine author group commissions artwork from Cedar review journal.' directly identifies n6 as Cedar review journal, making it the strongest lead.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The role or activity of Cedar review journal.",
@@ -337,8 +337,8 @@
           "reasoning": "n6 is Cedar review journal. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "",
@@ -359,12 +359,12 @@
           "reasoning": "The query refers to Willow print shop. The outgoing relationship 'Orchid editorial desk sends print files to Willow print shop.' directly identifies n3, making it the strongest lead.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n2"
             },
             {
-              "id": "n3",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Willow print shop negotiates agreements with.",
@@ -378,12 +378,12 @@
           "reasoning": "The outgoing relationship 'Willow print shop negotiates agreements with Drift digital archive.' directly identifies n10 as Drift digital archive, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n10"
             },
             {
-              "id": "n11",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The role or activity of Drift digital archive.",
@@ -399,8 +399,8 @@
           "reasoning": "n10 is Drift digital archive. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "",
@@ -421,8 +421,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -436,8 +436,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -451,8 +451,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -466,8 +466,8 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -481,8 +481,8 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -496,8 +496,8 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -511,8 +511,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -526,8 +526,8 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -541,8 +541,8 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",
@@ -556,8 +556,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The founding date of Harbor editorial desk.",

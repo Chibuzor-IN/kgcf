@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Cobalt distribution center requests repairs from Solace packing depot.' directly identifies n11 as Solace packing depot, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n16"
             },
             {
-              "id": "n17",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The role or activity of Solace packing depot.",
@@ -37,8 +37,8 @@
           "reasoning": "n11 is Solace packing depot. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "",
@@ -59,16 +59,16 @@
           "reasoning": "The outgoing relationship 'Flint inspection unit flags handling issues for Mica route office.' directly identifies n8 as Mica route office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n8",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n8"
             },
             {
-              "id": "n10",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n10"
             },
             {
-              "id": "n17",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The role or activity of Mica route office.",
@@ -84,8 +84,8 @@
           "reasoning": "n8 is Mica route office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "",
@@ -106,12 +106,12 @@
           "reasoning": "The outgoing relationship 'Orchid packing depot dispatches shipments to Juniper temperature sensor.' directly identifies n5 as Juniper temperature sensor, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The role or activity of Juniper temperature sensor.",
@@ -127,12 +127,12 @@
           "reasoning": "n5 is Juniper temperature sensor. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n11"
             },
             {
-              "id": "n14",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "",
@@ -153,12 +153,12 @@
           "reasoning": "The outgoing relationship 'Reed refrigerated truck schedules deliveries with Harbor retail warehouse.' directly identifies n7 as Harbor retail warehouse, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n7"
             },
             {
-              "id": "n13",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The role or activity of Harbor retail warehouse.",
@@ -172,8 +172,8 @@
           "reasoning": "n7 is Harbor retail warehouse. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "",
@@ -194,12 +194,12 @@
           "reasoning": "The outgoing relationship 'Juniper temperature sensor receives temperature reports from Kestrel distribution center.' directly identifies n14 as Kestrel distribution center, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n11"
             },
             {
-              "id": "n14",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Kestrel distribution center.",
@@ -213,8 +213,8 @@
           "reasoning": "n14 is Kestrel distribution center. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "",
@@ -235,12 +235,12 @@
           "reasoning": "The outgoing relationship 'Zephyr maintenance bay requests repairs from Cedar quality desk.' directly identifies n3 as Cedar quality desk, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n3"
             },
             {
-              "id": "n14",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Cedar quality desk.",
@@ -254,8 +254,8 @@
           "reasoning": "n3 is Cedar quality desk. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n21",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "",
@@ -276,12 +276,12 @@
           "reasoning": "The outgoing relationship 'Willow refrigerated truck receives temperature reports from Cobalt distribution center.' directly identifies n4 as Cobalt distribution center, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n8",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Cobalt distribution center.",
@@ -295,16 +295,16 @@
           "reasoning": "n4 is Cobalt distribution center. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n16"
             },
             {
-              "id": "n17",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "",
@@ -325,12 +325,12 @@
           "reasoning": "The query refers to Juniper temperature sensor. The outgoing relationship 'Orchid packing depot dispatches shipments to Juniper temperature sensor.' directly identifies n5, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor dispatches shipments to.",
@@ -344,12 +344,12 @@
           "reasoning": "The outgoing relationship 'Juniper temperature sensor dispatches shipments to Solace packing depot.' directly identifies n11 as Solace packing depot, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n14",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Solace packing depot.",
@@ -365,8 +365,8 @@
           "reasoning": "n11 is Solace packing depot. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "",
@@ -387,12 +387,12 @@
           "reasoning": "The query refers to Juniper temperature sensor. The outgoing relationship 'Orchid packing depot dispatches shipments to Juniper temperature sensor.' directly identifies n5, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Juniper temperature sensor receives temperature reports from.",
@@ -406,12 +406,12 @@
           "reasoning": "The outgoing relationship 'Juniper temperature sensor receives temperature reports from Kestrel distribution center.' directly identifies n14 as Kestrel distribution center, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n11"
             },
             {
-              "id": "n14",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The role or activity of Kestrel distribution center.",
@@ -427,8 +427,8 @@
           "reasoning": "n14 is Kestrel distribution center. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "",
@@ -449,8 +449,8 @@
           "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -464,12 +464,12 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n7"
             },
             {
-              "id": "n13",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -483,8 +483,8 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -498,12 +498,12 @@
           "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n4"
             },
             {
-              "id": "n15",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n15"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -517,16 +517,16 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n16"
             },
             {
-              "id": "n17",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -540,8 +540,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -565,8 +565,8 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -580,12 +580,12 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n14",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -599,8 +599,8 @@
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n18",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -614,8 +614,8 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n21",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -629,8 +629,8 @@
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -644,8 +644,8 @@
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -659,12 +659,12 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n19",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -678,8 +678,8 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -693,8 +693,8 @@
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -718,8 +718,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -743,8 +743,8 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -758,8 +758,8 @@
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",
@@ -773,8 +773,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested legal ownership, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n19",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The legal owner of Yarrow quality desk.",

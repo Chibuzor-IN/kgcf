@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Harbor garden buys seasonal crops from Xenia food cooperative.' directly identifies n10 as Xenia food cooperative, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n10"
             },
             {
-              "id": "n13",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n13"
             },
             {
-              "id": "n16",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The role or activity of Xenia food cooperative.",
@@ -37,8 +37,8 @@
           "reasoning": "n10 is Xenia food cooperative. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n19",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "",
@@ -59,12 +59,12 @@
           "reasoning": "The outgoing relationship 'Amber compost hub shares irrigation data with Mica greenhouse.' directly identifies n11 as Mica greenhouse, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n18",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Mica greenhouse.",
@@ -80,8 +80,8 @@
           "reasoning": "n11 is Mica greenhouse. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "",
@@ -102,12 +102,12 @@
           "reasoning": "The outgoing relationship 'Flint kitchen delivers fresh produce to Pine market.' directly identifies n3 as Pine market, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n3"
             },
             {
-              "id": "n8",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Pine market.",
@@ -123,8 +123,8 @@
           "reasoning": "n3 is Pine market. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "",
@@ -145,12 +145,12 @@
           "reasoning": "The outgoing relationship 'Yarrow orchard shares irrigation data with Bracken nursery.' directly identifies n18 as Bracken nursery, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n10"
             },
             {
-              "id": "n18",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Bracken nursery.",
@@ -164,8 +164,8 @@
           "reasoning": "n18 is Bracken nursery. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "",
@@ -186,12 +186,12 @@
           "reasoning": "The outgoing relationship 'Kestrel water tank provides compost to Vale kitchen.' directly identifies n16 as Vale kitchen, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n3"
             },
             {
-              "id": "n16",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The role or activity of Vale kitchen.",
@@ -205,8 +205,8 @@
           "reasoning": "n16 is Vale kitchen. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "",
@@ -227,12 +227,12 @@
           "reasoning": "The outgoing relationship 'Drift compost hub buys seasonal crops from Kestrel water tank.' directly identifies n9 as Kestrel water tank, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n3"
             },
             {
-              "id": "n9",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The role or activity of Kestrel water tank.",
@@ -246,12 +246,12 @@
           "reasoning": "n9 is Kestrel water tank. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n16",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "",
@@ -272,12 +272,12 @@
           "reasoning": "The outgoing relationship 'Indigo orchard delivers fresh produce to Amber compost hub.' directly identifies n4 as Amber compost hub, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n7",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Amber compost hub.",
@@ -291,12 +291,12 @@
           "reasoning": "n4 is Amber compost hub. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n11"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "",
@@ -317,8 +317,8 @@
           "reasoning": "The query refers to Indigo orchard. The outgoing relationship 'North greenhouse delivers fresh produce to Indigo orchard.' directly identifies n17, making it the strongest lead.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Indigo orchard delivers fresh produce to.",
@@ -332,12 +332,12 @@
           "reasoning": "The outgoing relationship 'Indigo orchard delivers fresh produce to Amber compost hub.' directly identifies n4 as Amber compost hub, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n7",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Amber compost hub.",
@@ -353,12 +353,12 @@
           "reasoning": "n4 is Amber compost hub. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n11"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "",
@@ -379,8 +379,8 @@
           "reasoning": "The query refers to Indigo orchard. The outgoing relationship 'North greenhouse delivers fresh produce to Indigo orchard.' directly identifies n17, making it the strongest lead.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Indigo orchard supplies seedlings to.",
@@ -394,12 +394,12 @@
           "reasoning": "The outgoing relationship 'Indigo orchard supplies seedlings to Yarrow orchard.' directly identifies n7 as Yarrow orchard, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n4"
             },
             {
-              "id": "n7",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Yarrow orchard.",
@@ -415,12 +415,12 @@
           "reasoning": "n7 is Yarrow orchard. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n10"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "",
@@ -441,8 +441,8 @@
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -456,12 +456,12 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n8",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -475,8 +475,8 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -490,8 +490,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -505,12 +505,12 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n4"
             },
             {
-              "id": "n7",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -524,12 +524,12 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n11"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -543,8 +543,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -558,16 +558,16 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n10"
             },
             {
-              "id": "n13",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n13"
             },
             {
-              "id": "n16",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -591,8 +591,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -606,8 +606,8 @@
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -621,8 +621,8 @@
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -646,8 +646,8 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n18",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -661,8 +661,8 @@
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -686,8 +686,8 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",
@@ -701,8 +701,8 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n15",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n15"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Solace water tank.",

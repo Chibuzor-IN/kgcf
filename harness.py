@@ -27,7 +27,7 @@ LOG_DATA = True
 class NeighborScore(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    id: StrictStr
+    node_id: StrictStr
     score: Annotated[StrictInt | StrictFloat, Field(ge=0, le=1)]
 
 
@@ -178,8 +178,8 @@ class SemanticGraphCrawler:
 
     def format_neighbor(self, neighbor: Node, edge: Edge) -> Dict[str, str]:
         return {
-            "id": neighbor.id,
-            "edge_id": edge.id,
+            "node_id": neighbor.id,
+            "via_edge": edge.id,
             "summary": neighbor.summary,
             "relation": edge.summary,
         }
@@ -268,11 +268,11 @@ class SemanticGraphCrawler:
                 try:
                     hallucinated = self.enqueue_nodes(
                         [
-                            (score_entry["id"], score_entry["score"])
+                            (score_entry["node_id"], score_entry["score"])
                             for score_entry in scores
                         ],
                         current_node_score,
-                        {neighbor["id"] for neighbor in neighbors},
+                        {neighbor["node_id"] for neighbor in neighbors},
                     )
                 except NoValidNeighborsError as error:
                     if LOG_DATA:

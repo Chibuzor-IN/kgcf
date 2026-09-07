@@ -20,10 +20,10 @@ SYSTEM_PROMPT = (
     "neighbors, set emit_node to true only when the current node's own summary "
     "is needed to answer the query, emit edge IDs only when their relation is "
     "needed, update what is still needed, and decide whether to stop. Return "
-    "scores as a JSON array of objects with id and score fields. Every score "
-    "id must be copied verbatim from a neighbor id, and every emitted edge ID "
-    "must be copied verbatim from a neighbor edge_id; never invent, modify, or "
-    "combine IDs. still_needed is strictly for tracking what information is "
+    "scores as a JSON array of objects with node_id and score fields. Every "
+    "score node_id must be copied verbatim from a neighbor node_id, and every "
+    "emitted edge ID must be copied verbatim from a neighbor via_edge; never "
+    "invent, modify, or combine IDs. still_needed is strictly for tracking what information is "
     "still required to answer the query. Respond only with valid JSON."
 )
 
@@ -54,8 +54,8 @@ def load_sft_examples_by_graph(
                 edge = edges[edge_id]
                 target = nodes[edge["target"]]
                 neighbors.append({
-                    "id": target["id"],
-                    "edge_id": edge_id,
+                    "node_id": target["id"],
+                    "via_edge": edge_id,
                     "summary": target["summary"],
                     "relation": edge["summary"],
                 })

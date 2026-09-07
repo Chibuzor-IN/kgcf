@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Lumen turtle clinic coordinates fieldwork with Flint weather mast.' directly identifies n8 as Flint weather mast, making it the strongest lead.",
           "scores": [
             {
-              "id": "n8",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n8"
             },
             {
-              "id": "n10",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n10"
             },
             {
-              "id": "n28",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n28"
             }
           ],
           "next_still_needed": "The role or activity of Flint weather mast.",
@@ -37,8 +37,8 @@
           "reasoning": "n8 is Flint weather mast. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n27",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "",
@@ -59,16 +59,16 @@
           "reasoning": "The outgoing relationship 'Bracken sample archive provides forecasts to Lumen turtle clinic.' directly identifies n7 as Lumen turtle clinic, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n7"
             },
             {
-              "id": "n11",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n11"
             },
             {
-              "id": "n23",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "The role or activity of Lumen turtle clinic.",
@@ -84,16 +84,16 @@
           "reasoning": "n7 is Lumen turtle clinic. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n8",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n8"
             },
             {
-              "id": "n10",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n10"
             },
             {
-              "id": "n28",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n28"
             }
           ],
           "next_still_needed": "",
@@ -114,12 +114,12 @@
           "reasoning": "The outgoing relationship 'Birch research vessel transmits observations to Willow research vessel.' directly identifies n11 as Willow research vessel, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The role or activity of Willow research vessel.",
@@ -135,12 +135,12 @@
           "reasoning": "n11 is Willow research vessel. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n10"
             },
             {
-              "id": "n12",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "",
@@ -161,12 +161,12 @@
           "reasoning": "The outgoing relationship 'Indigo acoustics unit shares survey routes with North coastal observatory.' directly identifies n10 as North coastal observatory, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n10"
             },
             {
-              "id": "n25",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "The role or activity of North coastal observatory.",
@@ -180,8 +180,8 @@
           "reasoning": "n10 is North coastal observatory. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "",
@@ -202,12 +202,12 @@
           "reasoning": "The outgoing relationship 'Willow research vessel coordinates fieldwork with Pine reef station.' directly identifies n12 as Pine reef station, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n10"
             },
             {
-              "id": "n12",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The role or activity of Pine reef station.",
@@ -221,12 +221,12 @@
           "reasoning": "n12 is Pine reef station. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n8",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "",
@@ -247,12 +247,12 @@
           "reasoning": "The outgoing relationship 'Pine reef station transmits observations to Quartz sample archive.' directly identifies n5 as Quartz sample archive, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n8",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Quartz sample archive.",
@@ -266,8 +266,8 @@
           "reasoning": "n5 is Quartz sample archive. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "",
@@ -288,12 +288,12 @@
           "reasoning": "The outgoing relationship 'Harbor sensor buoy calibrates instruments at Grove dive team.' directly identifies n14 as Grove dive team, making it the strongest lead.",
           "scores": [
             {
-              "id": "n14",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n14"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The role or activity of Grove dive team.",
@@ -307,8 +307,8 @@
           "reasoning": "n14 is Grove dive team. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "",
@@ -329,12 +329,12 @@
           "reasoning": "The query refers to Willow research vessel. The outgoing relationship 'Birch research vessel transmits observations to Willow research vessel.' directly identifies n11, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Willow research vessel compares findings with.",
@@ -348,12 +348,12 @@
           "reasoning": "The outgoing relationship 'Willow research vessel compares findings with North coastal observatory.' directly identifies n10 as North coastal observatory, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n10"
             },
             {
-              "id": "n12",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The role or activity of North coastal observatory.",
@@ -369,8 +369,8 @@
           "reasoning": "n10 is North coastal observatory. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "",
@@ -391,12 +391,12 @@
           "reasoning": "The query refers to Willow research vessel. The outgoing relationship 'Birch research vessel transmits observations to Willow research vessel.' directly identifies n11, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n11"
             },
             {
-              "id": "n16",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Willow research vessel coordinates fieldwork with.",
@@ -410,12 +410,12 @@
           "reasoning": "The outgoing relationship 'Willow research vessel coordinates fieldwork with Pine reef station.' directly identifies n12 as Pine reef station, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n10"
             },
             {
-              "id": "n12",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The role or activity of Pine reef station.",
@@ -431,12 +431,12 @@
           "reasoning": "n12 is Pine reef station. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n8",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "",
@@ -457,12 +457,12 @@
           "reasoning": "Neither n28's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n4"
             },
             {
-              "id": "n21",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -476,8 +476,8 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n26",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n26"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -491,8 +491,8 @@
           "reasoning": "Neither n26's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -506,8 +506,8 @@
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -521,8 +521,8 @@
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -536,8 +536,8 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -551,8 +551,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n22",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n22"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -566,8 +566,8 @@
           "reasoning": "Neither n22's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -581,8 +581,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -596,8 +596,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -611,8 +611,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -626,8 +626,8 @@
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -641,8 +641,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n27",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n27"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -656,8 +656,8 @@
           "reasoning": "Neither n27's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -681,8 +681,8 @@
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -696,8 +696,8 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -711,8 +711,8 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n19",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -726,8 +726,8 @@
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -741,8 +741,8 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -756,8 +756,8 @@
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -771,8 +771,8 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n24",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n24"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -786,8 +786,8 @@
           "reasoning": "Neither n24's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n15",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n15"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -801,8 +801,8 @@
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n23",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n23"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -816,8 +816,8 @@
           "reasoning": "Neither n23's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n18",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -831,8 +831,8 @@
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",
@@ -846,8 +846,8 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested staff count, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n25",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n25"
             }
           ],
           "next_still_needed": "The 2025 staff count for Zephyr weather mast.",

@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Vale wetland site supplies native plants to Juniper river council.' directly identifies n1 as Juniper river council, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n1"
             },
             {
-              "id": "n4",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n4"
             },
             {
-              "id": "n12",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The role or activity of Juniper river council.",
@@ -37,8 +37,8 @@
           "reasoning": "n1 is Juniper river council. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "",
@@ -59,16 +59,16 @@
           "reasoning": "The outgoing relationship 'Aster volunteer crew organizes workdays with Grove fish passage.' directly identifies n6 as Grove fish passage, making it the strongest lead.",
           "scores": [
             {
-              "id": "n6",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n6"
             },
             {
-              "id": "n12",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n12"
             },
             {
-              "id": "n20",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The role or activity of Grove fish passage.",
@@ -84,8 +84,8 @@
           "reasoning": "n6 is Grove fish passage. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "",
@@ -106,12 +106,12 @@
           "reasoning": "The outgoing relationship 'Cedar tree nursery reports habitat changes to Zephyr volunteer crew.' directly identifies n17 as Zephyr volunteer crew, making it the strongest lead.",
           "scores": [
             {
-              "id": "n17",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n17"
             },
             {
-              "id": "n19",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The role or activity of Zephyr volunteer crew.",
@@ -127,8 +127,8 @@
           "reasoning": "n17 is Zephyr volunteer crew. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "",
@@ -149,12 +149,12 @@
           "reasoning": "The outgoing relationship 'Indigo water laboratory shares rainfall records with Cedar tree nursery.' directly identifies n3 as Cedar tree nursery, making it the strongest lead.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n3"
             },
             {
-              "id": "n18",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Cedar tree nursery.",
@@ -168,12 +168,12 @@
           "reasoning": "n3 is Cedar tree nursery. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n17",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n17"
             },
             {
-              "id": "n19",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "",
@@ -194,12 +194,12 @@
           "reasoning": "The outgoing relationship 'Mica planning office hosts training for Indigo water laboratory.' directly identifies n4 as Indigo water laboratory, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n1"
             },
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The role or activity of Indigo water laboratory.",
@@ -213,12 +213,12 @@
           "reasoning": "n4 is Indigo water laboratory. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "",
@@ -239,12 +239,12 @@
           "reasoning": "The outgoing relationship 'Pine wetland site requests water tests from Mica planning office.' directly identifies n9 as Mica planning office, making it the strongest lead.",
           "scores": [
             {
-              "id": "n6",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n6"
             },
             {
-              "id": "n9",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The role or activity of Mica planning office.",
@@ -258,12 +258,12 @@
           "reasoning": "n9 is Mica planning office. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n1"
             },
             {
-              "id": "n4",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "",
@@ -284,12 +284,12 @@
           "reasoning": "The outgoing relationship 'Xenia water laboratory consults on designs for Drift farm group.' directly identifies n5 as Drift farm group, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n8",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The role or activity of Drift farm group.",
@@ -303,8 +303,8 @@
           "reasoning": "n5 is Drift farm group. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n15",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n15"
             }
           ],
           "next_still_needed": "",
@@ -325,8 +325,8 @@
           "reasoning": "The query refers to Orchid fish passage. The outgoing relationship 'Juniper river council provides monitoring data to Orchid fish passage.' directly identifies n16, making it the strongest lead.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Orchid fish passage provides monitoring data to.",
@@ -340,8 +340,8 @@
           "reasoning": "The outgoing relationship 'Orchid fish passage provides monitoring data to Aster volunteer crew.' directly identifies n7 as Aster volunteer crew, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Aster volunteer crew.",
@@ -357,16 +357,16 @@
           "reasoning": "n7 is Aster volunteer crew. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n6",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n6"
             },
             {
-              "id": "n12",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n12"
             },
             {
-              "id": "n20",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "",
@@ -387,16 +387,16 @@
           "reasoning": "The query refers to Juniper river council. The outgoing relationship 'Vale wetland site supplies native plants to Juniper river council.' directly identifies n1, making it the strongest lead.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n1"
             },
             {
-              "id": "n4",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n4"
             },
             {
-              "id": "n12",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Juniper river council provides monitoring data to.",
@@ -410,8 +410,8 @@
           "reasoning": "The outgoing relationship 'Juniper river council provides monitoring data to Orchid fish passage.' directly identifies n16 as Orchid fish passage, making it the strongest lead.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The role or activity of Orchid fish passage.",
@@ -427,8 +427,8 @@
           "reasoning": "n16 is Orchid fish passage. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "",
@@ -449,8 +449,8 @@
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -464,8 +464,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -479,12 +479,12 @@
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n8",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -498,8 +498,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n15",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n15"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -513,8 +513,8 @@
           "reasoning": "Neither n15's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n2"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -528,16 +528,16 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 0.642857
+              "score": 0.642857,
+              "node_id": "n1"
             },
             {
-              "id": "n4",
-              "score": 0.285714
+              "score": 0.285714,
+              "node_id": "n4"
             },
             {
-              "id": "n12",
-              "score": 0.071429
+              "score": 0.071429,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -551,8 +551,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -566,8 +566,8 @@
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -581,12 +581,12 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n6"
             },
             {
-              "id": "n12",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n12"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -610,12 +610,12 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -629,8 +629,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n3"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -644,12 +644,12 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n17",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n17"
             },
             {
-              "id": "n19",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -663,8 +663,8 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -698,8 +698,8 @@
           "reasoning": "Neither n18's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",
@@ -713,8 +713,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested founding date, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The founding date of Birch education center.",

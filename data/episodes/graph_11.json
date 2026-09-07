@@ -12,16 +12,16 @@
           "reasoning": "The outgoing relationship 'Juniper ranger post sends sightings to Birch veterinary unit.' directly identifies n4 as Birch veterinary unit, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n9",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n9"
             },
             {
-              "id": "n17",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The role or activity of Birch veterinary unit.",
@@ -37,8 +37,8 @@
           "reasoning": "n4 is Birch veterinary unit. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "",
@@ -59,12 +59,12 @@
           "reasoning": "The outgoing relationship 'Tern migration bridge monitors access near Lumen camera trap.' directly identifies n2 as Lumen camera trap, making it the strongest lead.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n2"
             },
             {
-              "id": "n18",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Lumen camera trap.",
@@ -80,8 +80,8 @@
           "reasoning": "n2 is Lumen camera trap. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "",
@@ -102,12 +102,12 @@
           "reasoning": "The outgoing relationship 'Yarrow tracking team requests habitat advice from Amber forest patch.' directly identifies n15 as Amber forest patch, making it the strongest lead.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n15"
             },
             {
-              "id": "n18",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Amber forest patch.",
@@ -123,8 +123,8 @@
           "reasoning": "n15 is Amber forest patch. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n10",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n10"
             }
           ],
           "next_still_needed": "",
@@ -145,12 +145,12 @@
           "reasoning": "The outgoing relationship 'Willow village council coordinates patrols with Pine forest patch.' directly identifies n5 as Pine forest patch, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n5"
             },
             {
-              "id": "n6",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The role or activity of Pine forest patch.",
@@ -164,8 +164,8 @@
           "reasoning": "n5 is Pine forest patch. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "",
@@ -186,12 +186,12 @@
           "reasoning": "The outgoing relationship 'Drift research cabin monitors access near Grove ranger post.' directly identifies n21 as Grove ranger post, making it the strongest lead.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n5"
             },
             {
-              "id": "n21",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "The role or activity of Grove ranger post.",
@@ -205,12 +205,12 @@
           "reasoning": "n21 is Grove ranger post. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n20",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "",
@@ -231,12 +231,12 @@
           "reasoning": "The outgoing relationship 'Mica ranger post sends sightings to Umber migration bridge.' directly identifies n16 as Umber migration bridge, making it the strongest lead.",
           "scores": [
             {
-              "id": "n16",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n16"
             },
             {
-              "id": "n21",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "The role or activity of Umber migration bridge.",
@@ -250,8 +250,8 @@
           "reasoning": "n16 is Umber migration bridge. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "",
@@ -272,12 +272,12 @@
           "reasoning": "The outgoing relationship 'Harbor land trust coordinates patrols with Drift research cabin.' directly identifies n10 as Drift research cabin, making it the strongest lead.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n10"
             },
             {
-              "id": "n18",
-              "score": 0.14
+              "score": 0.14,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The role or activity of Drift research cabin.",
@@ -291,12 +291,12 @@
           "reasoning": "n10 is Drift research cabin. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n5",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n5"
             },
             {
-              "id": "n21",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "",
@@ -317,16 +317,16 @@
           "reasoning": "The query refers to Birch veterinary unit. The outgoing relationship 'Juniper ranger post sends sightings to Birch veterinary unit.' directly identifies n4, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n4"
             },
             {
-              "id": "n9",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n9"
             },
             {
-              "id": "n17",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Birch veterinary unit shares movement data with.",
@@ -340,8 +340,8 @@
           "reasoning": "The outgoing relationship 'Birch veterinary unit shares movement data with Mica ranger post.' directly identifies n11 as Mica ranger post, making it the strongest lead.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The role or activity of Mica ranger post.",
@@ -357,12 +357,12 @@
           "reasoning": "n11 is Mica ranger post. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n16",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n16"
             },
             {
-              "id": "n21",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n21"
             }
           ],
           "next_still_needed": "",
@@ -383,16 +383,16 @@
           "reasoning": "The query refers to Reed native nursery. The outgoing relationship 'Juniper ranger post requests habitat advice from Reed native nursery.' directly identifies n9, making it the strongest lead.",
           "scores": [
             {
-              "id": "n4",
-              "score": 0.093333
+              "score": 0.093333,
+              "node_id": "n4"
             },
             {
-              "id": "n9",
-              "score": 0.86
+              "score": 0.86,
+              "node_id": "n9"
             },
             {
-              "id": "n17",
-              "score": 0.046667
+              "score": 0.046667,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The identity and role of the entity that Reed native nursery shares movement data with.",
@@ -406,8 +406,8 @@
           "reasoning": "The outgoing relationship 'Reed native nursery shares movement data with Yarrow tracking team.' directly identifies n7 as Yarrow tracking team, making it the strongest lead.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The role or activity of Yarrow tracking team.",
@@ -423,12 +423,12 @@
           "reasoning": "n7 is Yarrow tracking team. Its node description directly states its role, which is enough to answer the query.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n15"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "",
@@ -449,12 +449,12 @@
           "reasoning": "Neither n21's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n3",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n3"
             },
             {
-              "id": "n20",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -468,8 +468,8 @@
           "reasoning": "Neither n3's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n14",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n14"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -483,8 +483,8 @@
           "reasoning": "Neither n14's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n19",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n19"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -498,12 +498,12 @@
           "reasoning": "Neither n19's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n12",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n12"
             },
             {
-              "id": "n17",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -517,8 +517,8 @@
           "reasoning": "Neither n12's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n13",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n13"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -532,12 +532,12 @@
           "reasoning": "Neither n13's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n10",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n10"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -551,8 +551,8 @@
           "reasoning": "Neither n10's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n5",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n5"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -566,8 +566,8 @@
           "reasoning": "Neither n5's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n20",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n20"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -581,8 +581,8 @@
           "reasoning": "Neither n20's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n4",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n4"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -596,8 +596,8 @@
           "reasoning": "Neither n4's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n11",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n11"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -611,8 +611,8 @@
           "reasoning": "Neither n11's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n16",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n16"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -626,8 +626,8 @@
           "reasoning": "Neither n16's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n17",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n17"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -641,8 +641,8 @@
           "reasoning": "Neither n17's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n8",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n8"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -656,8 +656,8 @@
           "reasoning": "Neither n8's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n6",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n6"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -671,12 +671,12 @@
           "reasoning": "Neither n6's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n2",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n2"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -690,8 +690,8 @@
           "reasoning": "Neither n2's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n1",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n1"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -705,8 +705,8 @@
           "reasoning": "Neither n1's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n9",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n9"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -720,8 +720,8 @@
           "reasoning": "Neither n9's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n7",
-              "score": 1.0
+              "score": 1.0,
+              "node_id": "n7"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
@@ -735,12 +735,12 @@
           "reasoning": "Neither n7's node description nor its outgoing relationships provide the requested operating budget, so that information remains unresolved.",
           "scores": [
             {
-              "id": "n15",
-              "score": 0.8
+              "score": 0.8,
+              "node_id": "n15"
             },
             {
-              "id": "n18",
-              "score": 0.2
+              "score": 0.2,
+              "node_id": "n18"
             }
           ],
           "next_still_needed": "The exact 2025 operating budget of Grove ranger post.",
