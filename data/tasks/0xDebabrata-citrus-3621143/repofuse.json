@@ -15,5 +15,34 @@
       "file::citrusdb/test/recall.py",
       "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
     ]
+  },
+  {
+    "id": "project_cc_python_3985__hop1",
+    "graph_id": "0xDebabrata-citrus-3621143/repofuse",
+    "query": "How is the index initialized in the code to support efficient similarity search with a specific dimension and distance metric?",
+    "start_node": "file::citrusdb/test/recall.py",
+    "emitted_nodes": [
+      "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
+    ],
+    "emitted_edges": [],
+    "optimal_path": [
+      "file::citrusdb/test/recall.py",
+      "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
+    ]
+  },
+  {
+    "id": "project_cc_python_3985__hop2",
+    "graph_id": "0xDebabrata-citrus-3621143/repofuse",
+    "query": "How is the index initialized in the code to support efficient similarity search with a specific dimension and distance metric?",
+    "start_node": "folder::citrusdb/test",
+    "emitted_nodes": [
+      "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
+    ],
+    "emitted_edges": [],
+    "optimal_path": [
+      "folder::citrusdb/test",
+      "file::citrusdb/test/recall.py",
+      "symbol::citrusdb/test/recall.py::statement::bf_index::20:1"
+    ]
   }
 ]

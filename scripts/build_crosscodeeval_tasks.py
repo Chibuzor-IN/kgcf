@@ -8,6 +8,8 @@ from pathlib import Path
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from curriculum import add_curriculum_variants
+
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 ARCHIVE_PATH = ROOT_DIR / "data" / "crosscodeeval" / "crosscodeeval_data.tar.xz"
@@ -289,7 +291,9 @@ def build_tasks(repo_id: str, use_llm: bool = True) -> list[dict]:
             }
         )
 
-    return tasks
+    # Curriculum: keep every long-path task and add 1-hop and 2-hop variants
+    # that start partway along the optimal path.
+    return add_curriculum_variants(tasks)
 
 
 def main():
