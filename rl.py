@@ -21,6 +21,15 @@ from harness import (
 RECALL_WEIGHT = 0.60
 PRECISION_WEIGHT = 0.25
 PATH_COVERAGE_WEIGHT = 0.15
+# Each hallucinated (unavailable) neighbor ID scored in a trajectory scales the
+# reward down by this fraction, applied to valid and invalid trajectories alike.
+HALLUCINATION_PENALTY = 0.10
+MAX_PENALISED_HALLUCINATIONS = 5
+# Invalid trajectories (bad JSON/schema, or a turn with no valid neighbors)
+# keep credit for the progress made before failing, but are scaled down and
+# clipped so they can never outscore a clean trajectory with the same progress.
+INVALID_TRAJECTORY_SCALE = 0.5
+INVALID_TRAJECTORY_REWARD_CAP = 0.5
 METRICS_LOG_PATH = Path(__file__).resolve().parent / "outputs" / "grpo" / "metrics.json"
 ENABLE_PERF_METRICS = False
 
@@ -100,10 +109,6 @@ def reward_func(
         optimal_path,
         strict=True,
     ):
-        if not trajectory.get("valid", True):
-            rewards.append(0.0)
-            continue
-
         seen = {
             *(("node", node_id) for node_id in trajectory["emitted_nodes"]),
             *(("edge", edge_id) for edge_id in trajectory["emitted_edges"]),
@@ -129,11 +134,23 @@ def reward_func(
             precision = true_positives / len(seen)
         else:
             precision = 1.0 if not standard else 0.0
-        rewards.append(
+
+        reward = (
             RECALL_WEIGHT * recall
             + PRECISION_WEIGHT * precision
             + PATH_COVERAGE_WEIGHT * path_coverage
         )
+
+        hallucinations = min(
+            trajectory.get("hallucinated_node_count", 0),
+            MAX_PENALISED_HALLUCINATIONS,
+        )
+        reward *= max(0.0, 1.0 - HALLUCINATION_PENALTY * hallucinations)
+
+        if not trajectory.get("valid", True):
+            reward = min(reward * INVALID_TRAJECTORY_SCALE, INVALID_TRAJECTORY_REWARD_CAP)
+
+        rewards.append(reward)
 
     return rewards
 
