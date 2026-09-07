@@ -1,7 +1,7 @@
 import heapq
 import json
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Annotated, Dict, List, Optional, Set
 
 from pydantic import (
@@ -20,7 +20,7 @@ from data import SYSTEM_PROMPT, load_graph_data_by_id
 
 INVALID_JSON_REASON = "invalid_json"
 INVALID_SCHEMA_REASON = "invalid_response_schema"
-HALLUCINATED_NODE_REASON = "hallucinated_node_id"
+NO_VALID_NEIGHBORS_REASON = "no_valid_neighbors"
 LOG_DATA = True
 
 
@@ -63,6 +63,7 @@ class Step:
     response: dict
     valid: bool = True
     error: Optional[str] = None
+    hallucinated_node_ids: list[str] = field(default_factory=list)
 
 
 class InvalidTurnError(Exception):
@@ -74,8 +75,14 @@ class InvalidTurnError(Exception):
         self.reason = reason
 
 
-class InvalidNeighborError(ValueError):
-    """Raised when a turn scores a node that was not an available neighbor."""
+class NoValidNeighborsError(ValueError):
+    """Raised when every node a turn scored was not an available neighbor."""
+
+    def __init__(self, invalid_node_ids: set[str]):
+        self.invalid_node_ids = invalid_node_ids
+        super().__init__(
+            f"Turn scored only unavailable neighbor IDs: {sorted(invalid_node_ids)}"
+        )
 
 
 class Graph:
@@ -120,6 +127,7 @@ class SemanticGraphCrawler:
     _emitted_edges: Set[str] = set()
     _priority_queue: List[tuple[float, str]] = []
     _seen_nodes: Set[str] = set()
+    _hallucinated_node_ids: List[str] = []
     _model = None
 
     def __init__(self, model, graph: Graph):
@@ -131,6 +139,7 @@ class SemanticGraphCrawler:
         self._emitted_nodes = set()
         self._emitted_edges = set()
         self._seen_nodes = set()
+        self._hallucinated_node_ids = []
         self._priority_queue = []
 
     def dequeue_next_node(self) -> Optional[tuple[float, Node]]:
@@ -146,24 +155,26 @@ class SemanticGraphCrawler:
         node_id_score_pairs: list[tuple[str, float]],
         parent_node_score: float,
         valid_node_ids: set[str],
-    ):
-        invalid_node_ids = {
+    ) -> list[str]:
+        invalid_node_ids = [
             node_id
             for node_id, _ in node_id_score_pairs
             if node_id not in valid_node_ids
-        }
-        if invalid_node_ids:
-            raise InvalidNeighborError(
-                f"Turn scored unavailable neighbor IDs: {sorted(invalid_node_ids)}"
-            )
+        ]
+        if node_id_score_pairs and len(invalid_node_ids) == len(node_id_score_pairs):
+            raise NoValidNeighborsError(set(invalid_node_ids))
 
         for node_id, score in node_id_score_pairs:
+            if node_id not in valid_node_ids:
+                continue
             if node_id in self._visited_nodes or node_id in self._seen_nodes:
                 continue
             cum_score = score * parent_node_score
             priority = -cum_score
             heapq.heappush(self._priority_queue, (priority, node_id))
             self._seen_nodes.add(node_id)
+
+        return invalid_node_ids
 
     def format_neighbor(self, neighbor: Node, edge: Edge) -> Dict[str, str]:
         return {
@@ -224,16 +235,13 @@ class SemanticGraphCrawler:
                     )
                 )
                 self._visited_nodes.add(current.id)
-                return {
-                    "steps": steps,
-                    "valid": False,
-                    "invalid_reason": error.reason,
-                    "error": str(error),
-                    "emitted_nodes": self._emitted_nodes,
-                    "emitted_edges": self._emitted_edges,
-                    "visited_nodes": self._visited_nodes,
-                    "still_needed": still_needed,
-                }
+                return self._result(
+                    steps,
+                    valid=False,
+                    invalid_reason=error.reason,
+                    error=str(error),
+                    still_needed=still_needed,
+                )
 
             steps.append(step)
             response_data = step.response
@@ -251,9 +259,14 @@ class SemanticGraphCrawler:
             emitted_edges = response_data['emitted_edges']
             stop = response_data['stop']
 
+            if emit_node:
+                self._emitted_nodes.add(current.id)
+            if emitted_edges:
+                self._emitted_edges.update(emitted_edges)
+
             if scores:
                 try:
-                    self.enqueue_nodes(
+                    hallucinated = self.enqueue_nodes(
                         [
                             (score_entry["id"], score_entry["score"])
                             for score_entry in scores
@@ -261,30 +274,33 @@ class SemanticGraphCrawler:
                         current_node_score,
                         {neighbor["id"] for neighbor in neighbors},
                     )
-                except InvalidNeighborError as error:
+                except NoValidNeighborsError as error:
                     if LOG_DATA:
                         print(
                             f"Crawl error at node {current.id} "
-                            f"({HALLUCINATED_NODE_REASON}): {error}\n"
+                            f"({NO_VALID_NEIGHBORS_REASON}): {error}\n"
                             f"Model response: {json.dumps(response_data)}"
                         )
                     step.valid = False
                     step.error = str(error)
-                    return {
-                        "steps": steps,
-                        "valid": False,
-                        "invalid_reason": HALLUCINATED_NODE_REASON,
-                        "error": str(error),
-                        "emitted_nodes": self._emitted_nodes,
-                        "emitted_edges": self._emitted_edges,
-                        "visited_nodes": self._visited_nodes,
-                        "still_needed": still_needed,
-                    }
+                    step.hallucinated_node_ids = sorted(error.invalid_node_ids)
+                    self._hallucinated_node_ids.extend(step.hallucinated_node_ids)
+                    return self._result(
+                        steps,
+                        valid=False,
+                        invalid_reason=NO_VALID_NEIGHBORS_REASON,
+                        error=str(error),
+                        still_needed=still_needed,
+                    )
 
-            if emit_node:
-                self._emitted_nodes.add(current.id)
-            if emitted_edges:
-                self._emitted_edges.update(emitted_edges)
+                if hallucinated:
+                    if LOG_DATA:
+                        print(
+                            f"Skipped unavailable neighbor IDs at node {current.id}: "
+                            f"{hallucinated}"
+                        )
+                    step.hallucinated_node_ids = hallucinated
+                    self._hallucinated_node_ids.extend(hallucinated)
 
             next_node_data = self.dequeue_next_node()
             has_explored_all_nodes = next_node_data is None
@@ -293,14 +309,27 @@ class SemanticGraphCrawler:
                 current_node_score, current = next_node_data
                 neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current.id)]
 
+        return self._result(steps, valid=True, still_needed=still_needed)
+
+    def _result(
+        self,
+        steps: list[Step],
+        *,
+        valid: bool,
+        still_needed: str,
+        invalid_reason: Optional[str] = None,
+        error: Optional[str] = None,
+    ) -> dict:
         return {
             "steps": steps,
-            "valid": True,
-            "invalid_reason": None,
-            "error": None,
+            "valid": valid,
+            "invalid_reason": invalid_reason,
+            "error": error,
             "emitted_nodes": self._emitted_nodes,
             "emitted_edges": self._emitted_edges,
             "visited_nodes": self._visited_nodes,
+            "hallucinated_node_ids": list(self._hallucinated_node_ids),
+            "hallucinated_node_count": len(self._hallucinated_node_ids),
             "still_needed": still_needed,
         }
 
