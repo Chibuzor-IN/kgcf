@@ -10,7 +10,6 @@ from trl.models import unwrap_model_for_generation
 from base import model, tokenizer
 from data import build_rl_dataset
 from harness import (
-    NO_VALID_NEIGHBORS_REASON,
     INVALID_JSON_REASON,
     INVALID_SCHEMA_REASON,
     SemanticGraphCrawler,
@@ -67,10 +66,6 @@ def reward_func(
         trajectory.get("invalid_reason") == INVALID_SCHEMA_REASON
         for trajectory in trajectories
     )
-    no_valid_neighbors_count = sum(
-        trajectory.get("invalid_reason") == NO_VALID_NEIGHBORS_REASON
-        for trajectory in trajectories
-    )
     hallucinated_node_count = sum(
         trajectory.get("hallucinated_node_count", 0) for trajectory in trajectories
     )
@@ -88,10 +83,6 @@ def reward_func(
             "trajectories/invalid_json_rate": invalid_json_count / trajectory_count,
             "trajectories/invalid_schema_count": invalid_schema_count,
             "trajectories/invalid_schema_rate": invalid_schema_count / trajectory_count,
-            "trajectories/no_valid_neighbors_count": no_valid_neighbors_count,
-            "trajectories/no_valid_neighbors_rate": (
-                no_valid_neighbors_count / trajectory_count
-            ),
             "trajectories/hallucinated_node_count": hallucinated_node_count,
             "trajectories/hallucinated_nodes_per_trajectory": (
                 hallucinated_node_count / trajectory_count

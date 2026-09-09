@@ -20,7 +20,6 @@ from data import SYSTEM_PROMPT, load_graph_data_by_id
 
 INVALID_JSON_REASON = "invalid_json"
 INVALID_SCHEMA_REASON = "invalid_response_schema"
-NO_VALID_NEIGHBORS_REASON = "no_valid_neighbors"
 LOG_DATA = True
 
 
@@ -73,16 +72,6 @@ class InvalidTurnError(Exception):
         super().__init__(str(error))
         self.generation = generation
         self.reason = reason
-
-
-class NoValidNeighborsError(ValueError):
-    """Raised when every node a turn scored was not an available neighbor."""
-
-    def __init__(self, invalid_node_ids: set[str]):
-        self.invalid_node_ids = invalid_node_ids
-        super().__init__(
-            f"Turn scored only unavailable neighbor IDs: {sorted(invalid_node_ids)}"
-        )
 
 
 class Graph:
@@ -161,9 +150,6 @@ class SemanticGraphCrawler:
             for node_id, _ in node_id_score_pairs
             if node_id not in valid_node_ids
         ]
-        if node_id_score_pairs and len(invalid_node_ids) == len(node_id_score_pairs):
-            raise NoValidNeighborsError(set(invalid_node_ids))
-
         for node_id, score in node_id_score_pairs:
             if node_id not in valid_node_ids:
                 continue
@@ -265,33 +251,14 @@ class SemanticGraphCrawler:
                 self._emitted_edges.update(emitted_edges)
 
             if scores:
-                try:
-                    hallucinated = self.enqueue_nodes(
-                        [
-                            (score_entry["node_id"], score_entry["score"])
-                            for score_entry in scores
-                        ],
-                        current_node_score,
-                        {neighbor["node_id"] for neighbor in neighbors},
-                    )
-                except NoValidNeighborsError as error:
-                    if LOG_DATA:
-                        print(
-                            f"Crawl error at node {current.id} "
-                            f"({NO_VALID_NEIGHBORS_REASON}): {error}\n"
-                            f"Model response: {json.dumps(response_data)}"
-                        )
-                    step.valid = False
-                    step.error = str(error)
-                    step.hallucinated_node_ids = sorted(error.invalid_node_ids)
-                    self._hallucinated_node_ids.extend(step.hallucinated_node_ids)
-                    return self._result(
-                        steps,
-                        valid=False,
-                        invalid_reason=NO_VALID_NEIGHBORS_REASON,
-                        error=str(error),
-                        still_needed=still_needed,
-                    )
+                hallucinated = self.enqueue_nodes(
+                    [
+                        (score_entry["node_id"], score_entry["score"])
+                        for score_entry in scores
+                    ],
+                    current_node_score,
+                    {neighbor["node_id"] for neighbor in neighbors},
+                )
 
                 if hallucinated:
                     if LOG_DATA:
