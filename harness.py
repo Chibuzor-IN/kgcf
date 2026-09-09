@@ -182,6 +182,7 @@ class SemanticGraphCrawler:
         query: str,
         start_node_id: str,
         generation_kwargs: Optional[dict] = None,
+        max_turns: int = 20,
     ):
         self.reset()
         steps = []
@@ -195,7 +196,7 @@ class SemanticGraphCrawler:
         has_explored_all_nodes = False
         self._visited_nodes.add(start_node.id)
 
-        while not (stop or has_explored_all_nodes):
+        while not (stop or has_explored_all_nodes) and len(steps) < max_turns:
             try:
                 step = self.turn(
                     query,
