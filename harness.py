@@ -1,5 +1,6 @@
 import heapq
 import json
+import math
 
 from dataclasses import dataclass, field
 from typing import Annotated, Dict, List, Optional, Set
@@ -142,7 +143,7 @@ class SemanticGraphCrawler:
     def enqueue_nodes(
         self,
         node_id_score_pairs: list[tuple[str, float]],
-        parent_node_score: float,
+        parent_log_score: float,
         parent_level: int,
         valid_node_ids: set[str],
     ) -> list[str]:
@@ -157,9 +158,10 @@ class SemanticGraphCrawler:
             if node_id in self._visited_nodes or node_id in self._seen_nodes:
                 continue
             node_level = parent_level + 1
-            full_parent_score = parent_node_score ** (max(parent_level, 1))
-            geometric_mean = (full_parent_score * score) ** (1 / node_level)
-            priority = -geometric_mean
+            full_parent_score = parent_log_score * (max(parent_level, 1))
+            score = max(score, 1e-10)  # Avoid log(0) by ensuring score is positive
+            log_score = (math.log(score) + full_parent_score) / node_level
+            priority = -log_score
             heapq.heappush(
                 self._priority_queue, (priority, node_id, parent_level + 1)
             )
@@ -186,7 +188,7 @@ class SemanticGraphCrawler:
         still_needed = query
         start_node = self.graph.get_node(start_node_id)
         current = start_node
-        current_node_score = 1
+        current_node_score = 0
         current_level = 0
         neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(start_node.id)]
         stop = False
