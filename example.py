@@ -30,15 +30,9 @@ def load_graph(path: str | Path) -> Graph:
 graph = load_graph("data/graphs/graph_01.json")
 crawler = SemanticGraphCrawler(checkpoint_model, graph)
 
-generation_kwargs = {
-    "return_dict_in_generate": True,
-    "output_scores": True,
-}
-
 result = crawler.crawl(
     query="What does the entity that Harbor garden buys seasonal crops from do?",
     start_node_id="n5",
-    generation_kwargs=generation_kwargs
 )
 
 # print(result)
