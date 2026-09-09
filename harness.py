@@ -114,7 +114,7 @@ class SemanticGraphCrawler:
     _visited_nodes: Set[str] = set()
     _emitted_nodes: Set[str] = set()
     _emitted_edges: Set[str] = set()
-    _priority_queue: List[tuple[float, str]] = []
+    _priority_queue: List[tuple[float, str, int]] = []
     _seen_nodes: Set[str] = set()
     _hallucinated_node_ids: List[str] = []
     _model = None
@@ -131,18 +131,19 @@ class SemanticGraphCrawler:
         self._hallucinated_node_ids = []
         self._priority_queue = []
 
-    def dequeue_next_node(self) -> Optional[tuple[float, Node]]:
+    def dequeue_next_node(self) -> Optional[tuple[float, int, Node]]:
         if not self._priority_queue:
             return None
 
-        priority, next_node_id = heapq.heappop(self._priority_queue)
+        priority, next_node_id, level = heapq.heappop(self._priority_queue)
         score = -priority
-        return score, self.graph.get_node(next_node_id)
+        return score, level, self.graph.get_node(next_node_id)
 
     def enqueue_nodes(
         self,
         node_id_score_pairs: list[tuple[str, float]],
         parent_node_score: float,
+        parent_level: int,
         valid_node_ids: set[str],
     ) -> list[str]:
         invalid_node_ids = [
@@ -157,7 +158,9 @@ class SemanticGraphCrawler:
                 continue
             cum_score = score * parent_node_score
             priority = -cum_score
-            heapq.heappush(self._priority_queue, (priority, node_id))
+            heapq.heappush(
+                self._priority_queue, (priority, node_id, parent_level + 1)
+            )
             self._seen_nodes.add(node_id)
 
         return invalid_node_ids
@@ -182,6 +185,7 @@ class SemanticGraphCrawler:
         start_node = self.graph.get_node(start_node_id)
         current = start_node
         current_node_score = 1
+        current_level = 0
         neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(start_node.id)]
         stop = False
         has_explored_all_nodes = False
@@ -257,6 +261,7 @@ class SemanticGraphCrawler:
                         for score_entry in scores
                     ],
                     current_node_score,
+                    current_level,
                     {neighbor["node_id"] for neighbor in neighbors},
                 )
 
@@ -273,7 +278,7 @@ class SemanticGraphCrawler:
             has_explored_all_nodes = next_node_data is None
 
             if not has_explored_all_nodes:
-                current_node_score, current = next_node_data
+                current_node_score, current_level, current = next_node_data
                 neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current.id)]
 
         return self._result(steps, valid=True, still_needed=still_needed)
