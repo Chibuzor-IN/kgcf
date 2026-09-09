@@ -1,0 +1,3304 @@
+[
+  {
+    "id": "metaqa_2hop_train_0000",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the genres of the films directed by [Mars Callahan]",
+    "start_node": "Mars Callahan",
+    "emitted_nodes": [
+      "Drama",
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e205351",
+      "e205362",
+      "e205364"
+    ],
+    "optimal_path": [
+      "Mars Callahan",
+      "Poolhall Junkies",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0001",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the actor of [The Trial of Billy Jack] also starred in which movies",
+    "start_node": "The Trial of Billy Jack",
+    "emitted_nodes": [
+      "Billy Jack Goes to Washington",
+      "The Born Losers",
+      "Billy Jack"
+    ],
+    "emitted_edges": [
+      "e55064",
+      "e259745",
+      "e193175",
+      "e52695"
+    ],
+    "optimal_path": [
+      "The Trial of Billy Jack",
+      "Tom Laughlin",
+      "Billy Jack Goes to Washington"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0002",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years the films starred by [Ronald Reagan]",
+    "start_node": "Ronald Reagan",
+    "emitted_nodes": [
+      "1949",
+      "1942",
+      "1940",
+      "1947",
+      "1954",
+      "1951",
+      "1953",
+      "1952"
+    ],
+    "emitted_edges": [
+      "e156847",
+      "e156848",
+      "e114923",
+      "e114924",
+      "e68783",
+      "e68784",
+      "e246165",
+      "e246168",
+      "e64239",
+      "e64240",
+      "e116237",
+      "e116240",
+      "e197871",
+      "e197872",
+      "e174925",
+      "e174926"
+    ],
+    "optimal_path": [
+      "Ronald Reagan",
+      "The Girl from Jones Beach",
+      "1949"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0003",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which films share the same director of [Attack on the Iron Coast]",
+    "start_node": "Attack on the Iron Coast",
+    "emitted_nodes": [
+      "Guns of the Magnificent Seven",
+      "Gidget",
+      "Face of a Fugitive"
+    ],
+    "emitted_edges": [
+      "e220716",
+      "e163761",
+      "e196407",
+      "e116445"
+    ],
+    "optimal_path": [
+      "Attack on the Iron Coast",
+      "Paul Wendkos",
+      "Guns of the Magnificent Seven"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0004",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the director of [Some Kind of Wonderful] is also the director of which films",
+    "start_node": "Some Kind of Wonderful",
+    "emitted_nodes": [
+      "The Replacements",
+      "Grumpier Old Men",
+      "The Great Outdoors",
+      "Article 99",
+      "Pretty in Pink",
+      "My Best Friend's Girl",
+      "The Whole Ten Yards"
+    ],
+    "emitted_edges": [
+      "e167218",
+      "e192911",
+      "e160753",
+      "e32653",
+      "e167230",
+      "e213081",
+      "e81371",
+      "e134897",
+      "e186559"
+    ],
+    "optimal_path": [
+      "Some Kind of Wonderful",
+      "Howard Deutch",
+      "The Replacements"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0005",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what languages are the films directed by [James Watkins] in",
+    "start_node": "James Watkins",
+    "emitted_nodes": [
+      "English"
+    ],
+    "emitted_edges": [
+      "e237279",
+      "e117870"
+    ],
+    "optimal_path": [
+      "James Watkins",
+      "The Woman in Black",
+      "English"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0006",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the genres of the movies directed by [Francesco Maselli]",
+    "start_node": "Francesco Maselli",
+    "emitted_nodes": [
+      "Comedy",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e204119",
+      "e204130",
+      "e204132"
+    ],
+    "optimal_path": [
+      "Francesco Maselli",
+      "A Fine Pair",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0007",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the films directed by [John Malkovich] in",
+    "start_node": "John Malkovich",
+    "emitted_nodes": [
+      "Thriller",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e72679",
+      "e72690",
+      "e261699",
+      "e261714"
+    ],
+    "optimal_path": [
+      "John Malkovich",
+      "Afterwards",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0008",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films written by [Moira Buffini] starred which actors",
+    "start_node": "Moira Buffini",
+    "emitted_nodes": [
+      "Gemma Arterton",
+      "Orson Welles",
+      "Joan Fontaine",
+      "George C. Scott",
+      "Susannah York",
+      "Mia Wasikowska"
+    ],
+    "emitted_edges": [
+      "e14311",
+      "e14314",
+      "e35373",
+      "e25406",
+      "e25408",
+      "e49730",
+      "e49732",
+      "e35376"
+    ],
+    "optimal_path": [
+      "Moira Buffini",
+      "Tamara Drewe",
+      "Gemma Arterton"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0009",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the movies written by [Peter Liapis] in",
+    "start_node": "Peter Liapis",
+    "emitted_nodes": [
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e82621",
+      "e82632"
+    ],
+    "optimal_path": [
+      "Peter Liapis",
+      "Stranger in the House",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0010",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the films acted by [Vakhtang Kikabidze] in",
+    "start_node": "Vakhtang Kikabidze",
+    "emitted_nodes": [
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e189577",
+      "e189580"
+    ],
+    "optimal_path": [
+      "Vakhtang Kikabidze",
+      "Mimino",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0011",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the genres of the films starred by [Jamie Kennedy]",
+    "start_node": "Jamie Kennedy",
+    "emitted_nodes": [
+      "Comedy",
+      "Family"
+    ],
+    "emitted_edges": [
+      "e264373",
+      "e264376",
+      "e131059",
+      "e131064"
+    ],
+    "optimal_path": [
+      "Jamie Kennedy",
+      "Bending the Rules",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0012",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who acted together with [Henry Cooper]",
+    "start_node": "Henry Cooper",
+    "emitted_nodes": [
+      "Joe Frazier",
+      "George Foreman",
+      "George Chuvalo"
+    ],
+    "emitted_edges": [
+      "e71617",
+      "e71612",
+      "e71610",
+      "e71614"
+    ],
+    "optimal_path": [
+      "Henry Cooper",
+      "Facing Ali",
+      "Joe Frazier"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0013",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who appeared in the same movie with [Timothy Busfield]",
+    "start_node": "Timothy Busfield",
+    "emitted_nodes": [
+      "Luke Edwards"
+    ],
+    "emitted_edges": [
+      "e181031",
+      "e181032"
+    ],
+    "optimal_path": [
+      "Timothy Busfield",
+      "Little Big League",
+      "Luke Edwards"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0014",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the movies starred by [Rory Kennedy] were released in which years",
+    "start_node": "Rory Kennedy",
+    "emitted_nodes": [
+      "2012"
+    ],
+    "emitted_edges": [
+      "e6769",
+      "e6774"
+    ],
+    "optimal_path": [
+      "Rory Kennedy",
+      "Ethel",
+      "2012"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0015",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who wrote the movies acted by [George MacKay]",
+    "start_node": "George MacKay",
+    "emitted_nodes": [
+      "Tony Grisoni",
+      "Meg Rosoff",
+      "Penelope Skinner",
+      "Jeremy Brock"
+    ],
+    "emitted_edges": [
+      "e12421",
+      "e12408",
+      "e12412",
+      "e12414",
+      "e12410"
+    ],
+    "optimal_path": [
+      "George MacKay",
+      "How I Live Now",
+      "Tony Grisoni"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0016",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are the actors in the films directed by [Don Mancini]",
+    "start_node": "Don Mancini",
+    "emitted_nodes": [
+      "Danielle Bisutti",
+      "Billy Boyd",
+      "Fiona Dourif",
+      "Brad Dourif",
+      "Jennifer Tilly"
+    ],
+    "emitted_edges": [
+      "e68905",
+      "e68908",
+      "e98899",
+      "e98906",
+      "e68910",
+      "e220059",
+      "e220062",
+      "e220064"
+    ],
+    "optimal_path": [
+      "Don Mancini",
+      "Curse of Chucky",
+      "Danielle Bisutti"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0017",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the movies directed by [Dominik Moll] were released in which years",
+    "start_node": "Dominik Moll",
+    "emitted_nodes": [
+      "2011",
+      "2005"
+    ],
+    "emitted_edges": [
+      "e78361",
+      "e78368",
+      "e150577",
+      "e150588"
+    ],
+    "optimal_path": [
+      "Dominik Moll",
+      "The Monk",
+      "2011"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0018",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who directed the films starred by [Nina Pens Rode]",
+    "start_node": "Nina Pens Rode",
+    "emitted_nodes": [
+      "Carl Theodor Dreyer"
+    ],
+    "emitted_edges": [
+      "e122139",
+      "e122128"
+    ],
+    "optimal_path": [
+      "Nina Pens Rode",
+      "Gertrud",
+      "Carl Theodor Dreyer"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0019",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies acted by [Frank Pesce]",
+    "start_node": "Frank Pesce",
+    "emitted_nodes": [
+      "1991"
+    ],
+    "emitted_edges": [
+      "e219393",
+      "e219396"
+    ],
+    "optimal_path": [
+      "Frank Pesce",
+      "29th Street",
+      "1991"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0020",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who wrote films together with [Geoffrey Fletcher]",
+    "start_node": "Geoffrey Fletcher",
+    "emitted_nodes": [
+      "Sapphire"
+    ],
+    "emitted_edges": [
+      "e25255",
+      "e25256"
+    ],
+    "optimal_path": [
+      "Geoffrey Fletcher",
+      "Precious",
+      "Sapphire"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0021",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years the films written by [Darrell Roodt]",
+    "start_node": "Darrell Roodt",
+    "emitted_nodes": [
+      "2004",
+      "1997"
+    ],
+    "emitted_edges": [
+      "e83731",
+      "e83736",
+      "e242437",
+      "e242444"
+    ],
+    "optimal_path": [
+      "Darrell Roodt",
+      "Yesterday",
+      "2004"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0022",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the movies that have the same actor of [Pompeii]",
+    "start_node": "Pompeii",
+    "emitted_nodes": [
+      "Sleeping Beauty",
+      "Magic Magic",
+      "Sucker Punch"
+    ],
+    "emitted_edges": [
+      "e207704",
+      "e255957",
+      "e49211",
+      "e33349"
+    ],
+    "optimal_path": [
+      "Pompeii",
+      "Emily Browning",
+      "Sleeping Beauty"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0023",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the movies directed by [Richard Eyre] in",
+    "start_node": "Richard Eyre",
+    "emitted_nodes": [
+      "Drama",
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e202003",
+      "e202012",
+      "e202014"
+    ],
+    "optimal_path": [
+      "Richard Eyre",
+      "Notes on a Scandal",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0024",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who wrote the movies acted by [Deborah Shelton]",
+    "start_node": "Deborah Shelton",
+    "emitted_nodes": [
+      "Lawrence Bassoff"
+    ],
+    "emitted_edges": [
+      "e254399",
+      "e254392"
+    ],
+    "optimal_path": [
+      "Deborah Shelton",
+      "Hunk",
+      "Lawrence Bassoff"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0025",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the films acted by [Jack Ging] released",
+    "start_node": "Jack Ging",
+    "emitted_nodes": [
+      "2003",
+      "1974"
+    ],
+    "emitted_edges": [
+      "e43923",
+      "e126202",
+      "e43924"
+    ],
+    "optimal_path": [
+      "Jack Ging",
+      "Where the Red Fern Grows",
+      "2003"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0026",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years the films written by [Jules Eckert Goodman]",
+    "start_node": "Jules Eckert Goodman",
+    "emitted_nodes": [
+      "1932"
+    ],
+    "emitted_edges": [
+      "e233213",
+      "e233218"
+    ],
+    "optimal_path": [
+      "Jules Eckert Goodman",
+      "The Man Who Played God",
+      "1932"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0027",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the movies directed by [Wayne Coyne] released",
+    "start_node": "Wayne Coyne",
+    "emitted_nodes": [
+      "2008"
+    ],
+    "emitted_edges": [
+      "e97091",
+      "e97100"
+    ],
+    "optimal_path": [
+      "Wayne Coyne",
+      "Christmas on Mars",
+      "2008"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0028",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who starred movies for the writer [Ren\u00e9 Hardy]",
+    "start_node": "Ren\u00e9 Hardy",
+    "emitted_nodes": [
+      "Curd J\u00fcrgens",
+      "Christopher Plummer",
+      "Ruth Roman",
+      "Richard Burton"
+    ],
+    "emitted_edges": [
+      "e79399",
+      "e79402",
+      "e253345",
+      "e253346",
+      "e79404",
+      "e79400"
+    ],
+    "optimal_path": [
+      "Ren\u00e9 Hardy",
+      "Bitter Victory",
+      "Curd J\u00fcrgens"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0029",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who directed the movies acted by [Slim Pickens]",
+    "start_node": "Slim Pickens",
+    "emitted_nodes": [
+      "Mel Brooks"
+    ],
+    "emitted_edges": [
+      "e130015",
+      "e129998"
+    ],
+    "optimal_path": [
+      "Slim Pickens",
+      "Blazing Saddles",
+      "Mel Brooks"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0030",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the director of [Christopher Strong] is also the director of which movies",
+    "start_node": "Christopher Strong",
+    "emitted_nodes": [
+      "The Last of Mrs. Cheyney",
+      "Honor Among Lovers",
+      "Craig's Wife",
+      "Dance, Girl, Dance",
+      "The Bride Wore Red"
+    ],
+    "emitted_edges": [
+      "e27464",
+      "e237951",
+      "e110445",
+      "e182361",
+      "e263051",
+      "e108049"
+    ],
+    "optimal_path": [
+      "Christopher Strong",
+      "Dorothy Arzner",
+      "The Last of Mrs. Cheyney"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0031",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what types are the films written by [Robert Munic]",
+    "start_node": "Robert Munic",
+    "emitted_nodes": [
+      "Drama",
+      "Action",
+      "Sport"
+    ],
+    "emitted_edges": [
+      "e218153",
+      "e218160",
+      "e218162",
+      "e218164"
+    ],
+    "optimal_path": [
+      "Robert Munic",
+      "Fighting",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0032",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the director [Paul Cox] co-directed films with who",
+    "start_node": "Paul Cox",
+    "emitted_nodes": [
+      "Hilary Brougher"
+    ],
+    "emitted_edges": [
+      "e234901",
+      "e334"
+    ],
+    "optimal_path": [
+      "Paul Cox",
+      "Innocence",
+      "Hilary Brougher"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0033",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the movies written by [Wes Anderson] in",
+    "start_node": "Wes Anderson",
+    "emitted_nodes": [
+      "Drama",
+      "Short",
+      "Comedy",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e59489",
+      "e59502",
+      "e29135",
+      "e29144",
+      "e16251",
+      "e16262",
+      "e16264"
+    ],
+    "optimal_path": [
+      "Wes Anderson",
+      "Rushmore",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0034",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who starred in the films directed by [Mario Camerini]",
+    "start_node": "Mario Camerini",
+    "emitted_nodes": [
+      "Silvana Mangano",
+      "Maurice Ro\u00ebves",
+      "Anthony Quinn",
+      "Barbara Jefford",
+      "Kirk Douglas",
+      "Milo O'Shea"
+    ],
+    "emitted_edges": [
+      "e84587",
+      "e84598",
+      "e260364",
+      "e84596",
+      "e260366",
+      "e84594",
+      "e260362"
+    ],
+    "optimal_path": [
+      "Mario Camerini",
+      "Ulysses",
+      "Silvana Mangano"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0035",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who wrote the screenplay for the movies starred by [Astrid Holm]",
+    "start_node": "Astrid Holm",
+    "emitted_nodes": [
+      "Victor Sj\u00f6str\u00f6m",
+      "Selma Lagerl\u00f6f"
+    ],
+    "emitted_edges": [
+      "e24905",
+      "e24896",
+      "e24900"
+    ],
+    "optimal_path": [
+      "Astrid Holm",
+      "The Phantom Carriage",
+      "Victor Sj\u00f6str\u00f6m"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0036",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies acted by [Matt Walton]",
+    "start_node": "Matt Walton",
+    "emitted_nodes": [
+      "2010"
+    ],
+    "emitted_edges": [
+      "e226913",
+      "e226914"
+    ],
+    "optimal_path": [
+      "Matt Walton",
+      "Armless",
+      "2010"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0037",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the genres of the movies written by [Mike Leigh]",
+    "start_node": "Mike Leigh",
+    "emitted_nodes": [
+      "Drama",
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e241435",
+      "e241440",
+      "e256525",
+      "e256534"
+    ],
+    "optimal_path": [
+      "Mike Leigh",
+      "All or Nothing",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0038",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the movies written by [Armitage Trail] in",
+    "start_node": "Armitage Trail",
+    "emitted_nodes": [
+      "Mystery",
+      "Drama",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e95657",
+      "e95664",
+      "e6189",
+      "e239776",
+      "e95662"
+    ],
+    "optimal_path": [
+      "Armitage Trail",
+      "Mystery of the 13th Guest",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0039",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films directed by [Nicol\u00e1s L\u00f3pez] were written by who",
+    "start_node": "Nicol\u00e1s L\u00f3pez",
+    "emitted_nodes": [
+      "Guillermo Amoedo",
+      "Eli Roth"
+    ],
+    "emitted_edges": [
+      "e104989",
+      "e104994",
+      "e104990"
+    ],
+    "optimal_path": [
+      "Nicol\u00e1s L\u00f3pez",
+      "Aftershock",
+      "Guillermo Amoedo"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0040",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are the directors of the films starred by [Lisa Jane Persky]",
+    "start_node": "Lisa Jane Persky",
+    "emitted_nodes": [
+      "Lewis John Carlino"
+    ],
+    "emitted_edges": [
+      "e19721",
+      "e19708"
+    ],
+    "optimal_path": [
+      "Lisa Jane Persky",
+      "The Great Santini",
+      "Lewis John Carlino"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0041",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the movies acted by [Chris Noth] in",
+    "start_node": "Chris Noth",
+    "emitted_nodes": [
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e4441",
+      "e4444"
+    ],
+    "optimal_path": [
+      "Chris Noth",
+      "The Perfect Man",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0042",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the director of [Tarantula] also directed which films",
+    "start_node": "Tarantula",
+    "emitted_nodes": [
+      "Creature from the Black Lagoon",
+      "Hello Down There",
+      "It Came from Outer Space",
+      "The Mouse That Roared",
+      "Bachelor in Paradise",
+      "No Name on the Bullet",
+      "The Glass Web",
+      "The Incredible Shrinking Man"
+    ],
+    "emitted_edges": [
+      "e135532",
+      "e124141",
+      "e223173",
+      "e197833",
+      "e64791",
+      "e95679",
+      "e131477",
+      "e194479",
+      "e264513"
+    ],
+    "optimal_path": [
+      "Tarantula",
+      "Jack Arnold",
+      "Creature from the Black Lagoon"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0043",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies written by [Hugh Gray]",
+    "start_node": "Hugh Gray",
+    "emitted_nodes": [
+      "1956"
+    ],
+    "emitted_edges": [
+      "e88815",
+      "e88824"
+    ],
+    "optimal_path": [
+      "Hugh Gray",
+      "Helen of Troy",
+      "1956"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0044",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the films directed by [Robert C. Ramirez] released",
+    "start_node": "Robert C. Ramirez",
+    "emitted_nodes": [
+      "2004"
+    ],
+    "emitted_edges": [
+      "e199849",
+      "e199856"
+    ],
+    "optimal_path": [
+      "Robert C. Ramirez",
+      "Clifford's Really Big Movie",
+      "2004"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0045",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the films directed by [Ari Folman] released",
+    "start_node": "Ari Folman",
+    "emitted_nodes": [
+      "2008",
+      "2013",
+      "1988"
+    ],
+    "emitted_edges": [
+      "e132887",
+      "e132892",
+      "e39907",
+      "e39910",
+      "e226462"
+    ],
+    "optimal_path": [
+      "Ari Folman",
+      "Waltz with Bashir",
+      "2008"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0046",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films written by [Helen Prejean] were in which genres",
+    "start_node": "Helen Prejean",
+    "emitted_nodes": [
+      "Drama",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e23559",
+      "e23566",
+      "e23568"
+    ],
+    "optimal_path": [
+      "Helen Prejean",
+      "Dead Man Walking",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0047",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what languages are the films starred by [Corinne Masiero] in",
+    "start_node": "Corinne Masiero",
+    "emitted_nodes": [
+      "French"
+    ],
+    "emitted_edges": [
+      "e22281",
+      "e22284"
+    ],
+    "optimal_path": [
+      "Corinne Masiero",
+      "11.6",
+      "French"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0048",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres do the movies acted by [Ed Helms] fall under",
+    "start_node": "Ed Helms",
+    "emitted_nodes": [
+      "Drama",
+      "Comedy",
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e215017",
+      "e215026",
+      "e215028",
+      "e68847",
+      "e68854"
+    ],
+    "optimal_path": [
+      "Ed Helms",
+      "Jeff, Who Lives at Home",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0049",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the scriptwriter of [The Truman Show] also wrote movies",
+    "start_node": "The Truman Show",
+    "emitted_nodes": [
+      "The Host",
+      "Gattaca",
+      "In Time",
+      "Lord of War"
+    ],
+    "emitted_edges": [
+      "e242976",
+      "e20189",
+      "e255781",
+      "e104781",
+      "e194901"
+    ],
+    "optimal_path": [
+      "The Truman Show",
+      "Andrew Niccol",
+      "The Host"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0050",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres are the films acted by [John D'Leo] in",
+    "start_node": "John D'Leo",
+    "emitted_nodes": [
+      "Comedy",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e33483",
+      "e33490",
+      "e33492"
+    ],
+    "optimal_path": [
+      "John D'Leo",
+      "The Family",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0051",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who starred in the movies directed by [Yves Robert]",
+    "start_node": "Yves Robert",
+    "emitted_nodes": [
+      "Jean Rochefort",
+      "Philippe Noiret",
+      "Bernard Blier",
+      "Pierre Richard",
+      "Marl\u00e8ne Jobert",
+      "Fran\u00e7oise Brion"
+    ],
+    "emitted_edges": [
+      "e98753",
+      "e98758",
+      "e72233",
+      "e72236",
+      "e98760",
+      "e98762",
+      "e72238",
+      "e72240"
+    ],
+    "optimal_path": [
+      "Yves Robert",
+      "The Tall Blond Man with One Black Shoe",
+      "Jean Rochefort"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0052",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when did the films written by [Lee Friedlander] release",
+    "start_node": "Lee Friedlander",
+    "emitted_nodes": [
+      "2004"
+    ],
+    "emitted_edges": [
+      "e127521",
+      "e127524"
+    ],
+    "optimal_path": [
+      "Lee Friedlander",
+      "Girl Play",
+      "2004"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0053",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the actor [Shirley Douglas] acted together with who",
+    "start_node": "Shirley Douglas",
+    "emitted_nodes": [
+      "Sean McCann",
+      "Sarah Polley",
+      "Brendan Fletcher"
+    ],
+    "emitted_edges": [
+      "e146781",
+      "e146778",
+      "e146774",
+      "e146776"
+    ],
+    "optimal_path": [
+      "Shirley Douglas",
+      "The Law of Enclosures",
+      "Sean McCann"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0054",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who co-wrote films with [Stevie Wermers]",
+    "start_node": "Stevie Wermers",
+    "emitted_nodes": [
+      "Kevin Deters"
+    ],
+    "emitted_edges": [
+      "e70057",
+      "e70060"
+    ],
+    "optimal_path": [
+      "Stevie Wermers",
+      "The Ballad of Nessie",
+      "Kevin Deters"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0055",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what types are the movies directed by [Armand Mastroianni]",
+    "start_node": "Armand Mastroianni",
+    "emitted_nodes": [
+      "Romance",
+      "Horror",
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e181823",
+      "e181834",
+      "e220443",
+      "e220452",
+      "e50242"
+    ],
+    "optimal_path": [
+      "Armand Mastroianni",
+      "First Daughter",
+      "Romance"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0056",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when did the films written by [Charlie Peters] release",
+    "start_node": "Charlie Peters",
+    "emitted_nodes": [
+      "1998",
+      "1984",
+      "2009",
+      "1989"
+    ],
+    "emitted_edges": [
+      "e87857",
+      "e87868",
+      "e222659",
+      "e222668",
+      "e42317",
+      "e42322",
+      "e60385",
+      "e60394"
+    ],
+    "optimal_path": [
+      "Charlie Peters",
+      "Music from Another Room",
+      "1998"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0057",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies acted by [Priya Anand]",
+    "start_node": "Priya Anand",
+    "emitted_nodes": [
+      "2012"
+    ],
+    "emitted_edges": [
+      "e157489",
+      "e157492"
+    ],
+    "optimal_path": [
+      "Priya Anand",
+      "English Vinglish",
+      "2012"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0058",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films acted by [Trevor Moore] were released in which years",
+    "start_node": "Trevor Moore",
+    "emitted_nodes": [
+      "2009"
+    ],
+    "emitted_edges": [
+      "e257565",
+      "e257574"
+    ],
+    "optimal_path": [
+      "Trevor Moore",
+      "Miss March",
+      "2009"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0059",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are film co-writers of [George Worthing Yates]",
+    "start_node": "George Worthing Yates",
+    "emitted_nodes": [
+      "Ted Sherdeman",
+      "Bernard Girard"
+    ],
+    "emitted_edges": [
+      "e191901",
+      "e191902",
+      "e116639",
+      "e116640"
+    ],
+    "optimal_path": [
+      "George Worthing Yates",
+      "Them!",
+      "Ted Sherdeman"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0060",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films written by [John Patrick Shanley] were released in which years",
+    "start_node": "John Patrick Shanley",
+    "emitted_nodes": [
+      "1987",
+      "2008",
+      "1990",
+      "1989"
+    ],
+    "emitted_edges": [
+      "e147429",
+      "e147438",
+      "e117929",
+      "e117940",
+      "e152555",
+      "e152562",
+      "e67741",
+      "e67748"
+    ],
+    "optimal_path": [
+      "John Patrick Shanley",
+      "Moonstruck",
+      "1987"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0061",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the scriptwriter of [Plastic] also wrote movies",
+    "start_node": "Plastic",
+    "emitted_nodes": [
+      "Rise of the Footsoldier",
+      "A Lonely Place to Die"
+    ],
+    "emitted_edges": [
+      "e42676",
+      "e149145",
+      "e42668",
+      "e104869"
+    ],
+    "optimal_path": [
+      "Plastic",
+      "Crime",
+      "Rise of the Footsoldier"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0062",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the films acted by [Suzanne Cl\u00e9ment] released",
+    "start_node": "Suzanne Cl\u00e9ment",
+    "emitted_nodes": [
+      "2012"
+    ],
+    "emitted_edges": [
+      "e236069",
+      "e236070"
+    ],
+    "optimal_path": [
+      "Suzanne Cl\u00e9ment",
+      "Laurence Anyways",
+      "2012"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0063",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the screenwriter [Diablo Cody] co-wrote films with who",
+    "start_node": "Diablo Cody",
+    "emitted_nodes": [
+      "Stuart Gillard",
+      "Mary Agnes Donoghue"
+    ],
+    "emitted_edges": [
+      "e245951",
+      "e77054",
+      "e30524"
+    ],
+    "optimal_path": [
+      "Diablo Cody",
+      "Paradise",
+      "Stuart Gillard"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0064",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the films directed by [J\u00f3zsef G\u00e9mes] released",
+    "start_node": "J\u00f3zsef G\u00e9mes",
+    "emitted_nodes": [
+      "1991"
+    ],
+    "emitted_edges": [
+      "e203223",
+      "e203226"
+    ],
+    "optimal_path": [
+      "J\u00f3zsef G\u00e9mes",
+      "The Princess and the Goblin",
+      "1991"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0065",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres do the movies written by [Tom Matthews] fall under",
+    "start_node": "Tom Matthews",
+    "emitted_nodes": [
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e54865",
+      "e54880"
+    ],
+    "optimal_path": [
+      "Tom Matthews",
+      "Mad City",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0066",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are the directors of the films starred by [William Hartnell]",
+    "start_node": "William Hartnell",
+    "emitted_nodes": [
+      "Lindsay Anderson",
+      "Ken Annakin",
+      "John Boulting"
+    ],
+    "emitted_edges": [
+      "e33511",
+      "e33500",
+      "e167627",
+      "e167618",
+      "e116613",
+      "e116604"
+    ],
+    "optimal_path": [
+      "William Hartnell",
+      "This Sporting Life",
+      "Lindsay Anderson"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0067",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what types are the movies starred by [Eileen Davidson]",
+    "start_node": "Eileen Davidson",
+    "emitted_nodes": [
+      "Action"
+    ],
+    "emitted_edges": [
+      "e223481",
+      "e223484"
+    ],
+    "optimal_path": [
+      "Eileen Davidson",
+      "Easy Wheels",
+      "Action"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0068",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films written by [Harry Harrison Kroll] were released in which years",
+    "start_node": "Harry Harrison Kroll",
+    "emitted_nodes": [
+      "1932"
+    ],
+    "emitted_edges": [
+      "e162637",
+      "e162640"
+    ],
+    "optimal_path": [
+      "Harry Harrison Kroll",
+      "The Cabin in the Cotton",
+      "1932"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0069",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which screenwriters co-wrote movies with [Rudolph Grey]",
+    "start_node": "Rudolph Grey",
+    "emitted_nodes": [
+      "Larry Karaszewski",
+      "Scott Alexander"
+    ],
+    "emitted_edges": [
+      "e111283",
+      "e111278",
+      "e111280"
+    ],
+    "optimal_path": [
+      "Rudolph Grey",
+      "Ed Wood",
+      "Larry Karaszewski"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0070",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the main languages in [Anka Graczyk] starred movies",
+    "start_node": "Anka Graczyk",
+    "emitted_nodes": [
+      "German"
+    ],
+    "emitted_edges": [
+      "e56855",
+      "e56858"
+    ],
+    "optimal_path": [
+      "Anka Graczyk",
+      "Rammbock",
+      "German"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0071",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the primary languages in the films directed by [Ralph Bakshi]",
+    "start_node": "Ralph Bakshi",
+    "emitted_nodes": [
+      "Russian",
+      "English"
+    ],
+    "emitted_edges": [
+      "e91887",
+      "e91892",
+      "e227487",
+      "e227500"
+    ],
+    "optimal_path": [
+      "Ralph Bakshi",
+      "American Pop",
+      "Russian"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0072",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are the actors of the screenwriter [Marcus Sakey]",
+    "start_node": "Marcus Sakey",
+    "emitted_nodes": [
+      "Sam Spruell"
+    ],
+    "emitted_edges": [
+      "e48583",
+      "e48584"
+    ],
+    "optimal_path": [
+      "Marcus Sakey",
+      "Good People",
+      "Sam Spruell"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0073",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the genres of the movies directed by [Simon Moore]",
+    "start_node": "Simon Moore",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e161071",
+      "e77776"
+    ],
+    "optimal_path": [
+      "Simon Moore",
+      "Under Suspicion",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0074",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release dates of [Edward Abbey] written films",
+    "start_node": "Edward Abbey",
+    "emitted_nodes": [
+      "1962"
+    ],
+    "emitted_edges": [
+      "e98263",
+      "e98270"
+    ],
+    "optimal_path": [
+      "Edward Abbey",
+      "Lonely Are the Brave",
+      "1962"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0075",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the films that are directed by the same director of [I Love You Again]",
+    "start_node": "I Love You Again",
+    "emitted_nodes": [
+      "Sweethearts",
+      "Personal Property",
+      "Rage in Heaven",
+      "The Thin Man",
+      "Trader Horn",
+      "White Shadows in the South Seas",
+      "Stand Up and Fight",
+      "Forsaking All Others"
+    ],
+    "emitted_edges": [
+      "e260860",
+      "e64679",
+      "e260872",
+      "e219151",
+      "e36957",
+      "e57905",
+      "e210063",
+      "e130441",
+      "e198659",
+      "e261985"
+    ],
+    "optimal_path": [
+      "I Love You Again",
+      "W.S. Van Dyke",
+      "Sweethearts"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0076",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which films share the same director of [Lonely Hearts]",
+    "start_node": "Lonely Hearts",
+    "emitted_nodes": [
+      "Phantom"
+    ],
+    "emitted_edges": [
+      "e62582",
+      "e197421"
+    ],
+    "optimal_path": [
+      "Lonely Hearts",
+      "Todd Robinson",
+      "Phantom"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0077",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when were the movies starred by [Manisha Koirala] released",
+    "start_node": "Manisha Koirala",
+    "emitted_nodes": [
+      "1998"
+    ],
+    "emitted_edges": [
+      "e134847",
+      "e134848"
+    ],
+    "optimal_path": [
+      "Manisha Koirala",
+      "Dil Se..",
+      "1998"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0078",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the primary languages in the movies written by [Christophe Honor\u00e9]",
+    "start_node": "Christophe Honor\u00e9",
+    "emitted_nodes": [
+      "French"
+    ],
+    "emitted_edges": [
+      "e91075",
+      "e91080"
+    ],
+    "optimal_path": [
+      "Christophe Honor\u00e9",
+      "Close to Leo",
+      "French"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0079",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the movies starred by [Jamie Draven] were released in which years",
+    "start_node": "Jamie Draven",
+    "emitted_nodes": [
+      "2000"
+    ],
+    "emitted_edges": [
+      "e214943",
+      "e214944"
+    ],
+    "optimal_path": [
+      "Jamie Draven",
+      "Billy Elliot",
+      "2000"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0080",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres do the films starred by [Ashanti] fall under",
+    "start_node": "Ashanti",
+    "emitted_nodes": [
+      "Romance",
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e172137",
+      "e172142",
+      "e172140"
+    ],
+    "optimal_path": [
+      "Ashanti",
+      "John Tucker Must Die",
+      "Romance"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0081",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres do the movies acted by [Kathleen Quinlan] fall under",
+    "start_node": "Kathleen Quinlan",
+    "emitted_nodes": [
+      "Comedy",
+      "Adventure",
+      "Family"
+    ],
+    "emitted_edges": [
+      "e223097",
+      "e223100",
+      "e223102",
+      "e223104"
+    ],
+    "optimal_path": [
+      "Kathleen Quinlan",
+      "Zeus and Roxanne",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0082",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies directed by [Matthew Barney]",
+    "start_node": "Matthew Barney",
+    "emitted_nodes": [
+      "2006",
+      "2005"
+    ],
+    "emitted_edges": [
+      "e16727",
+      "e16742",
+      "e208339",
+      "e208346"
+    ],
+    "optimal_path": [
+      "Matthew Barney",
+      "Destricted",
+      "2006"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0083",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which films have the same director of [Hard to Hold]",
+    "start_node": "Hard to Hold",
+    "emitted_nodes": [
+      "One Potato, Two Potato",
+      "The Other Side of the Mountain",
+      "Two-Minute Warning",
+      "Goodbye, Columbus",
+      "The Incident",
+      "Elvis and Me"
+    ],
+    "emitted_edges": [
+      "e139600",
+      "e239045",
+      "e139590",
+      "e199015",
+      "e233507",
+      "e82125",
+      "e102409",
+      "e138873"
+    ],
+    "optimal_path": [
+      "Hard to Hold",
+      "Drama",
+      "One Potato, Two Potato"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0084",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films acted by [Patrick Malahide] were released in which years",
+    "start_node": "Patrick Malahide",
+    "emitted_nodes": [
+      "1987",
+      "2008",
+      "1959",
+      "1935"
+    ],
+    "emitted_edges": [
+      "e234925",
+      "e234926",
+      "e73765",
+      "e73770",
+      "e99654",
+      "e207250"
+    ],
+    "optimal_path": [
+      "Patrick Malahide",
+      "A Month in the Country",
+      "1987"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0085",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who directed the movies written by [Chris Conroy]",
+    "start_node": "Chris Conroy",
+    "emitted_nodes": [
+      "Greg Coolidge"
+    ],
+    "emitted_edges": [
+      "e220425",
+      "e220418"
+    ],
+    "optimal_path": [
+      "Chris Conroy",
+      "Employee of the Month",
+      "Greg Coolidge"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0086",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what are the languages spoken in the movies acted by [Naomi Kawase]",
+    "start_node": "Naomi Kawase",
+    "emitted_nodes": [
+      "Japanese"
+    ],
+    "emitted_edges": [
+      "e109671",
+      "e109678"
+    ],
+    "optimal_path": [
+      "Naomi Kawase",
+      "Shara",
+      "Japanese"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0087",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what genres do the films written by [Helen Leary] fall under",
+    "start_node": "Helen Leary",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e237923",
+      "e237932"
+    ],
+    "optimal_path": [
+      "Helen Leary",
+      "Make Way for Tomorrow",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0088",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what types are the films written by [John Westermann]",
+    "start_node": "John Westermann",
+    "emitted_nodes": [
+      "Action"
+    ],
+    "emitted_edges": [
+      "e250585",
+      "e250594"
+    ],
+    "optimal_path": [
+      "John Westermann",
+      "Exit Wounds",
+      "Action"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0089",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "when did the films written by [Tom Musca] release",
+    "start_node": "Tom Musca",
+    "emitted_nodes": [
+      "1993",
+      "2001"
+    ],
+    "emitted_edges": [
+      "e84717",
+      "e84728",
+      "e207815",
+      "e207820"
+    ],
+    "optimal_path": [
+      "Tom Musca",
+      "Money for Nothing",
+      "1993"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0090",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years the films directed by [Pradeep Sarkar]",
+    "start_node": "Pradeep Sarkar",
+    "emitted_nodes": [
+      "2005"
+    ],
+    "emitted_edges": [
+      "e18699",
+      "e18710"
+    ],
+    "optimal_path": [
+      "Pradeep Sarkar",
+      "Parineeta",
+      "2005"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0091",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the movies starred by [Vanessa Williams] were written by who",
+    "start_node": "Vanessa Williams",
+    "emitted_nodes": [
+      "Horton Foote"
+    ],
+    "emitted_edges": [
+      "e10285",
+      "e10282"
+    ],
+    "optimal_path": [
+      "Vanessa Williams",
+      "The Trip to Bountiful",
+      "Horton Foote"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0092",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who co-wrote films with [Michael Holroyd]",
+    "start_node": "Michael Holroyd",
+    "emitted_nodes": [
+      "Christopher Hampton"
+    ],
+    "emitted_edges": [
+      "e43545",
+      "e43540"
+    ],
+    "optimal_path": [
+      "Michael Holroyd",
+      "Carrington",
+      "Christopher Hampton"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0093",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which movies share the same director of [Diamonds Are Forever]",
+    "start_node": "Diamonds Are Forever",
+    "emitted_nodes": [
+      "Force 10 from Navarone",
+      "The Man with the Golden Gun",
+      "The Mirror Crack'd",
+      "Live and Let Die",
+      "Battle of Britain",
+      "Goldfinger",
+      "Funeral in Berlin"
+    ],
+    "emitted_edges": [
+      "e207020",
+      "e52893",
+      "e32325",
+      "e258717",
+      "e191105",
+      "e83515",
+      "e17649",
+      "e214633"
+    ],
+    "optimal_path": [
+      "Diamonds Are Forever",
+      "Guy Hamilton",
+      "Force 10 from Navarone"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0094",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who is listed as screenwriter of [Robert Mandel] directed films",
+    "start_node": "Robert Mandel",
+    "emitted_nodes": [
+      "David S. Goyer",
+      "Ole Bornedal"
+    ],
+    "emitted_edges": [
+      "e174991",
+      "e195574",
+      "e42576"
+    ],
+    "optimal_path": [
+      "Robert Mandel",
+      "The Substitute",
+      "David S. Goyer"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0095",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "what were the release years of the movies written by [Rolf de Heer]",
+    "start_node": "Rolf de Heer",
+    "emitted_nodes": [
+      "2002",
+      "1993",
+      "2006",
+      "2013",
+      "1996"
+    ],
+    "emitted_edges": [
+      "e163575",
+      "e163582",
+      "e153045",
+      "e153050",
+      "e9217",
+      "e9224",
+      "e78423",
+      "e78430",
+      "e94519",
+      "e94522"
+    ],
+    "optimal_path": [
+      "Rolf de Heer",
+      "The Tracker",
+      "2002"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0096",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which films have the same screenwriter of [The Beaver Trilogy]",
+    "start_node": "The Beaver Trilogy",
+    "emitted_nodes": [
+      "Rubin and Ed"
+    ],
+    "emitted_edges": [
+      "e121448",
+      "e186309"
+    ],
+    "optimal_path": [
+      "The Beaver Trilogy",
+      "Crispin Glover",
+      "Rubin and Ed"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0097",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "who are co-stars of [Damien Nguyen]",
+    "start_node": "Damien Nguyen",
+    "emitted_nodes": [
+      "Bai Ling",
+      "Nick Nolte"
+    ],
+    "emitted_edges": [
+      "e53521",
+      "e53518",
+      "e53516"
+    ],
+    "optimal_path": [
+      "Damien Nguyen",
+      "The Beautiful Country",
+      "Bai Ling"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0098",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "which person directed the movies written by [Russell Hoban]",
+    "start_node": "Russell Hoban",
+    "emitted_nodes": [
+      "John Irvin"
+    ],
+    "emitted_edges": [
+      "e192593",
+      "e192588"
+    ],
+    "optimal_path": [
+      "Russell Hoban",
+      "Turtle Diary",
+      "John Irvin"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_train_0099",
+    "graph_id": "metaqa/2hop",
+    "split": "train",
+    "query": "the films acted by [Abhay Deol] were released in which years",
+    "start_node": "Abhay Deol",
+    "emitted_nodes": [
+      "2009",
+      "2010",
+      "2012"
+    ],
+    "emitted_edges": [
+      "e228089",
+      "e228094",
+      "e237621",
+      "e153626",
+      "e237624"
+    ],
+    "optimal_path": [
+      "Abhay Deol",
+      "Road, Movie",
+      "2009"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0000",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the films directed by [Mitja Okorn] were in which languages",
+    "start_node": "Mitja Okorn",
+    "emitted_nodes": [
+      "Polish"
+    ],
+    "emitted_edges": [
+      "e163545",
+      "e163548"
+    ],
+    "optimal_path": [
+      "Mitja Okorn",
+      "Letters to Santa",
+      "Polish"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0001",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who are the directors of the movies acted by [Johnny Arthur]",
+    "start_node": "Johnny Arthur",
+    "emitted_nodes": [
+      "Roland West",
+      "Roberto Benigni"
+    ],
+    "emitted_edges": [
+      "e14761",
+      "e14752",
+      "e231226"
+    ],
+    "optimal_path": [
+      "Johnny Arthur",
+      "The Monster",
+      "Roland West"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0002",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who are the actors in the films written by [Maurice Hatton]",
+    "start_node": "Maurice Hatton",
+    "emitted_nodes": [
+      "Andy Garcia",
+      "Kitty Aldridge"
+    ],
+    "emitted_edges": [
+      "e193369",
+      "e193372",
+      "e193374"
+    ],
+    "optimal_path": [
+      "Maurice Hatton",
+      "American Roulette",
+      "Andy Garcia"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0003",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the movies written by [Clarence Greene] were in which genres",
+    "start_node": "Clarence Greene",
+    "emitted_nodes": [
+      "Drama",
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e137273",
+      "e137280",
+      "e25353",
+      "e25364"
+    ],
+    "optimal_path": [
+      "Clarence Greene",
+      "D.O.A.",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0004",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who are the writers of the films starred by [John Shea]",
+    "start_node": "John Shea",
+    "emitted_nodes": [
+      "Jim Hemphill"
+    ],
+    "emitted_edges": [
+      "e126933",
+      "e126924"
+    ],
+    "optimal_path": [
+      "John Shea",
+      "The Trouble with the Truth",
+      "Jim Hemphill"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0005",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the movies starred by [Martin Freeman] were directed by who",
+    "start_node": "Martin Freeman",
+    "emitted_nodes": [
+      "Debbie Isitt",
+      "Peter Greenaway",
+      "Gavin Claxton"
+    ],
+    "emitted_edges": [
+      "e129061",
+      "e129056",
+      "e216639",
+      "e216634",
+      "e140527",
+      "e140522"
+    ],
+    "optimal_path": [
+      "Martin Freeman",
+      "Confetti",
+      "Debbie Isitt"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0006",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who wrote the movies acted by [Peter Riegert]",
+    "start_node": "Peter Riegert",
+    "emitted_nodes": [
+      "Larry Gelbart",
+      "John Helyar",
+      "Bryan Burrough",
+      "Simon Brett",
+      "Susan Sandler",
+      "Bill Forsyth",
+      "Wallace Wolodarsky"
+    ],
+    "emitted_edges": [
+      "e235169",
+      "e235160",
+      "e235162",
+      "e235158",
+      "e41191",
+      "e41186",
+      "e48129",
+      "e48126",
+      "e183495",
+      "e183488",
+      "e15179",
+      "e15172"
+    ],
+    "optimal_path": [
+      "Peter Riegert",
+      "Barbarians at the Gate",
+      "Larry Gelbart"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0007",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the screenwriter of [Something's Gotta Give] also wrote which movies",
+    "start_node": "Something's Gotta Give",
+    "emitted_nodes": [
+      "I Love Trouble",
+      "The Parent Trap",
+      "The Holiday",
+      "It's Complicated"
+    ],
+    "emitted_edges": [
+      "e263546",
+      "e80593",
+      "e167669",
+      "e61995",
+      "e157949"
+    ],
+    "optimal_path": [
+      "Something's Gotta Give",
+      "Comedy",
+      "I Love Trouble"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0008",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who are the directors of the movies acted by [Peter Baldwin]",
+    "start_node": "Peter Baldwin",
+    "emitted_nodes": [
+      "Riccardo Freda"
+    ],
+    "emitted_edges": [
+      "e247233",
+      "e247226"
+    ],
+    "optimal_path": [
+      "Peter Baldwin",
+      "The Ghost",
+      "Riccardo Freda"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0009",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "which movies have the same director of [Bang the Drum Slowly]",
+    "start_node": "Bang the Drum Slowly",
+    "emitted_nodes": [
+      "Let's Scare Jessica to Death",
+      "Prancer",
+      "Suspended Animation",
+      "Weeds"
+    ],
+    "emitted_edges": [
+      "e250786",
+      "e152895",
+      "e151859",
+      "e236407",
+      "e250796",
+      "e231803"
+    ],
+    "optimal_path": [
+      "Bang the Drum Slowly",
+      "John D. Hancock",
+      "Let's Scare Jessica to Death"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0010",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the movies written by [Stephen Coonts] starred who",
+    "start_node": "Stephen Coonts",
+    "emitted_nodes": [
+      "Danny Glover",
+      "Brad Johnson",
+      "Willem Dafoe"
+    ],
+    "emitted_edges": [
+      "e76093",
+      "e76096",
+      "e76098",
+      "e76094"
+    ],
+    "optimal_path": [
+      "Stephen Coonts",
+      "Flight of the Intruder",
+      "Danny Glover"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0011",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who directed the films written by [Howard Goldberg]",
+    "start_node": "Howard Goldberg",
+    "emitted_nodes": [
+      "Tobe Hooper"
+    ],
+    "emitted_edges": [
+      "e126879",
+      "e126874"
+    ],
+    "optimal_path": [
+      "Howard Goldberg",
+      "Spontaneous Combustion",
+      "Tobe Hooper"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0012",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the screenwriter [Theodor Fontane] co-wrote films with who",
+    "start_node": "Theodor Fontane",
+    "emitted_nodes": [
+      "Rainer Werner Fassbinder"
+    ],
+    "emitted_edges": [
+      "e219183",
+      "e219178"
+    ],
+    "optimal_path": [
+      "Theodor Fontane",
+      "Effi Briest",
+      "Rainer Werner Fassbinder"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0013",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who wrote the movies acted by [James Rebhorn]",
+    "start_node": "James Rebhorn",
+    "emitted_nodes": [
+      "Alex Metcalf",
+      "Bo Goldman",
+      "Ruggero Maccari",
+      "Dino Risi",
+      "Giovanni Arpino"
+    ],
+    "emitted_edges": [
+      "e129705",
+      "e129702",
+      "e141425",
+      "e141412",
+      "e141414",
+      "e141416",
+      "e141418"
+    ],
+    "optimal_path": [
+      "James Rebhorn",
+      "An American Affair",
+      "Alex Metcalf"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0014",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "which person wrote the movies starred by [Armie Hammer]",
+    "start_node": "Armie Hammer",
+    "emitted_nodes": [
+      "Chandler Tuttle",
+      "Jerry LaMothe"
+    ],
+    "emitted_edges": [
+      "e99031",
+      "e99022",
+      "e107175",
+      "e179676"
+    ],
+    "optimal_path": [
+      "Armie Hammer",
+      "2081",
+      "Chandler Tuttle"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0015",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "what genres do the films directed by [S\u00f6nke Wortmann] fall under",
+    "start_node": "S\u00f6nke Wortmann",
+    "emitted_nodes": [
+      "Sport"
+    ],
+    "emitted_edges": [
+      "e110649",
+      "e110656"
+    ],
+    "optimal_path": [
+      "S\u00f6nke Wortmann",
+      "The Miracle of Bern",
+      "Sport"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0016",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "what genres are the films directed by [Michael Fengler] in",
+    "start_node": "Michael Fengler",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e123069",
+      "e123078"
+    ],
+    "optimal_path": [
+      "Michael Fengler",
+      "Why Does Herr R. Run Amok?",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0017",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "what are the movies that have the same screenwriter of [October Baby]",
+    "start_node": "October Baby",
+    "emitted_nodes": [
+      "Moms' Night Out"
+    ],
+    "emitted_edges": [
+      "e238076",
+      "e135069"
+    ],
+    "optimal_path": [
+      "October Baby",
+      "Jon Erwin",
+      "Moms' Night Out"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0018",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who starred in the movies written by [Bob Ellis]",
+    "start_node": "Bob Ellis",
+    "emitted_nodes": [
+      "Bill Hunter",
+      "Wendy Hughes"
+    ],
+    "emitted_edges": [
+      "e180217",
+      "e180220",
+      "e180222"
+    ],
+    "optimal_path": [
+      "Bob Ellis",
+      "Newsfront",
+      "Bill Hunter"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0019",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who are the actors in the films written by [Jay Levey]",
+    "start_node": "Jay Levey",
+    "emitted_nodes": [
+      "Kevin McCarthy",
+      "Michael Richards",
+      "Victoria Jackson"
+    ],
+    "emitted_edges": [
+      "e153465",
+      "e153468",
+      "e153470",
+      "e153472"
+    ],
+    "optimal_path": [
+      "Jay Levey",
+      "UHF",
+      "Kevin McCarthy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0020",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "what genres are the movies written by [Barbara Curry] in",
+    "start_node": "Barbara Curry",
+    "emitted_nodes": [
+      "Thriller"
+    ],
+    "emitted_edges": [
+      "e105835",
+      "e105842"
+    ],
+    "optimal_path": [
+      "Barbara Curry",
+      "The Boy Next Door",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0021",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "who is listed as director of [Nicholas St. John] written films",
+    "start_node": "Nicholas St. John",
+    "emitted_nodes": [
+      "Abel Ferrara"
+    ],
+    "emitted_edges": [
+      "e204515",
+      "e204512"
+    ],
+    "optimal_path": [
+      "Nicholas St. John",
+      "King of New York",
+      "Abel Ferrara"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0022",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "what are the films that have the same screenwriter of [Angel and the Badman]",
+    "start_node": "Angel and the Badman",
+    "emitted_nodes": [
+      "Boom Town",
+      "Sands of Iwo Jima",
+      "Support Your Local Gunfighter"
+    ],
+    "emitted_edges": [
+      "e29232",
+      "e259809",
+      "e13699",
+      "e229835"
+    ],
+    "optimal_path": [
+      "Angel and the Badman",
+      "James Edward Grant",
+      "Boom Town"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0023",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the films acted by [Shoshana Bush] were written by who",
+    "start_node": "Shoshana Bush",
+    "emitted_nodes": [
+      "Damien Dante Wayans"
+    ],
+    "emitted_edges": [
+      "e7657",
+      "e7652"
+    ],
+    "optimal_path": [
+      "Shoshana Bush",
+      "Dance Flick",
+      "Damien Dante Wayans"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_dev_0024",
+    "graph_id": "metaqa/2hop",
+    "split": "dev",
+    "query": "the movies written by [Kanika Dhillon] starred who",
+    "start_node": "Kanika Dhillon",
+    "emitted_nodes": [
+      "Shahana Goswami",
+      "Kareena Kapoor",
+      "Shah Rukh Khan",
+      "Arjun Rampal"
+    ],
+    "emitted_edges": [
+      "e69641",
+      "e69650",
+      "e69646",
+      "e69638",
+      "e69648"
+    ],
+    "optimal_path": [
+      "Kanika Dhillon",
+      "Ra.One",
+      "Shahana Goswami"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0000",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "who are the directors of the movies acted by [Michael C. Hall]",
+    "start_node": "Michael C. Hall",
+    "emitted_nodes": [
+      "Jim Mickle"
+    ],
+    "emitted_edges": [
+      "e256409",
+      "e256396"
+    ],
+    "optimal_path": [
+      "Michael C. Hall",
+      "Cold in July",
+      "Jim Mickle"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0001",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the actor [Alfred Marks] co-starred with who",
+    "start_node": "Alfred Marks",
+    "emitted_nodes": [
+      "Sean Connery",
+      "John Gregson",
+      "Herbert Lom"
+    ],
+    "emitted_edges": [
+      "e16909",
+      "e16902",
+      "e16906",
+      "e16904"
+    ],
+    "optimal_path": [
+      "Alfred Marks",
+      "The Frightened City",
+      "Sean Connery"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0002",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "who are the actors in the movies directed by [Ariel Schulman]",
+    "start_node": "Ariel Schulman",
+    "emitted_nodes": [
+      "Katie Featherston"
+    ],
+    "emitted_edges": [
+      "e261871",
+      "e261876"
+    ],
+    "optimal_path": [
+      "Ariel Schulman",
+      "Paranormal Activity 4",
+      "Katie Featherston"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0003",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the director of [Telling Lies in America] is also the director of which films",
+    "start_node": "Telling Lies in America",
+    "emitted_nodes": [
+      "The Babysitter"
+    ],
+    "emitted_edges": [
+      "e71974",
+      "e4919"
+    ],
+    "optimal_path": [
+      "Telling Lies in America",
+      "Guy Ferland",
+      "The Babysitter"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0004",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "what genres are the movies acted by [Joan Blondell] in",
+    "start_node": "Joan Blondell",
+    "emitted_nodes": [
+      "Drama",
+      "Mystery",
+      "Comedy",
+      "Musical",
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e113797",
+      "e113802",
+      "e80177",
+      "e80186",
+      "e84449",
+      "e84458",
+      "e84460",
+      "e64177",
+      "e64182"
+    ],
+    "optimal_path": [
+      "Joan Blondell",
+      "Big City Blues",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0005",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the movies directed by [Lone Scherfig] were released in which years",
+    "start_node": "Lone Scherfig",
+    "emitted_nodes": [
+      "2000",
+      "2009",
+      "2011"
+    ],
+    "emitted_edges": [
+      "e178915",
+      "e178922",
+      "e56091",
+      "e56098",
+      "e161933",
+      "e161940"
+    ],
+    "optimal_path": [
+      "Lone Scherfig",
+      "Italian for Beginners",
+      "2000"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0006",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "when did the movies written by [Ann Howard Creel] release",
+    "start_node": "Ann Howard Creel",
+    "emitted_nodes": [
+      "2005"
+    ],
+    "emitted_edges": [
+      "e168379",
+      "e168386"
+    ],
+    "optimal_path": [
+      "Ann Howard Creel",
+      "The Magic of Ordinary Days",
+      "2005"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0007",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "what genres do the films written by [Luiz Bolognesi] fall under",
+    "start_node": "Luiz Bolognesi",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e195935",
+      "e195942"
+    ],
+    "optimal_path": [
+      "Luiz Bolognesi",
+      "Brainstorm",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0008",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "which films share the same director of [The Triumph of Love]",
+    "start_node": "The Triumph of Love",
+    "emitted_nodes": [
+      "Rough Magic"
+    ],
+    "emitted_edges": [
+      "e176790",
+      "e186367"
+    ],
+    "optimal_path": [
+      "The Triumph of Love",
+      "Clare Peploe",
+      "Rough Magic"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0009",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the films acted by [Gale Storm] were released in which years",
+    "start_node": "Gale Storm",
+    "emitted_nodes": [
+      "1943"
+    ],
+    "emitted_edges": [
+      "e222111",
+      "e222112"
+    ],
+    "optimal_path": [
+      "Gale Storm",
+      "Revenge of the Zombies",
+      "1943"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0010",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "what are the genres of the movies directed by [Abderrahmane Sissako]",
+    "start_node": "Abderrahmane Sissako",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e248633",
+      "e248640"
+    ],
+    "optimal_path": [
+      "Abderrahmane Sissako",
+      "Timbuktu",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0011",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the movies starred by [Eva Green] were in which genres",
+    "start_node": "Eva Green",
+    "emitted_nodes": [
+      "Drama",
+      "Horror",
+      "Comedy",
+      "Western"
+    ],
+    "emitted_edges": [
+      "e208959",
+      "e208968",
+      "e266377",
+      "e266382",
+      "e266380",
+      "e19421",
+      "e19430"
+    ],
+    "optimal_path": [
+      "Eva Green",
+      "Cracks",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0012",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the actor [Lalita Panyopas] is a co-star of who",
+    "start_node": "Lalita Panyopas",
+    "emitted_nodes": [
+      "Ananda Everingham"
+    ],
+    "emitted_edges": [
+      "e206401",
+      "e206398"
+    ],
+    "optimal_path": [
+      "Lalita Panyopas",
+      "Ploy",
+      "Ananda Everingham"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0013",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "which person wrote the movies starred by [Olof Palme]",
+    "start_node": "Olof Palme",
+    "emitted_nodes": [
+      "Kristina Lindstr\u00f6m",
+      "Maud Nycander"
+    ],
+    "emitted_edges": [
+      "e178181",
+      "e178172",
+      "e178174"
+    ],
+    "optimal_path": [
+      "Olof Palme",
+      "Palme",
+      "Kristina Lindstr\u00f6m"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0014",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "what were the release dates of [Oris Erhuero] acted films",
+    "start_node": "Oris Erhuero",
+    "emitted_nodes": [
+      "2005"
+    ],
+    "emitted_edges": [
+      "e189781",
+      "e189784"
+    ],
+    "optimal_path": [
+      "Oris Erhuero",
+      "Sometimes in April",
+      "2005"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0015",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the movies written by [Joseph Dougherty] were released in which years",
+    "start_node": "Joseph Dougherty",
+    "emitted_nodes": [
+      "1991",
+      "1950",
+      "1996"
+    ],
+    "emitted_edges": [
+      "e132259",
+      "e132268",
+      "e115813",
+      "e251252",
+      "e115818"
+    ],
+    "optimal_path": [
+      "Joseph Dougherty",
+      "Cast a Deadly Spell",
+      "1991"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0016",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the director of [Two Drifters] is also the director of which films",
+    "start_node": "Two Drifters",
+    "emitted_nodes": [
+      "O Fantasma"
+    ],
+    "emitted_edges": [
+      "e90898",
+      "e144281"
+    ],
+    "optimal_path": [
+      "Two Drifters",
+      "Jo\u00e3o Pedro Rodrigues",
+      "O Fantasma"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0017",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the screenwriter of [When Father Was Away on Business] also wrote which movies",
+    "start_node": "When Father Was Away on Business",
+    "emitted_nodes": [
+      "The Perfect Circle"
+    ],
+    "emitted_edges": [
+      "e188970",
+      "e144571"
+    ],
+    "optimal_path": [
+      "When Father Was Away on Business",
+      "Abdulah Sidran",
+      "The Perfect Circle"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0018",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the director of [Invisible Ghost] also directed which movies",
+    "start_node": "Invisible Ghost",
+    "emitted_nodes": [
+      "Gun Crazy",
+      "The Big Combo",
+      "The Undercover Man",
+      "My Name Is Julia Ross",
+      "A Lawless Street",
+      "7th Cavalry",
+      "Pride of the Bowery",
+      "Desperate Search"
+    ],
+    "emitted_edges": [
+      "e182446",
+      "e201331",
+      "e234281",
+      "e190891",
+      "e252403",
+      "e161789",
+      "e110625",
+      "e235175",
+      "e517"
+    ],
+    "optimal_path": [
+      "Invisible Ghost",
+      "Joseph H. Lewis",
+      "Gun Crazy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0019",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the director [G\u00e9rard Pir\u00e8s] co-directed films with who",
+    "start_node": "G\u00e9rard Pir\u00e8s",
+    "emitted_nodes": [
+      "Tim Story"
+    ],
+    "emitted_edges": [
+      "e254191",
+      "e123298"
+    ],
+    "optimal_path": [
+      "G\u00e9rard Pir\u00e8s",
+      "Taxi",
+      "Tim Story"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0020",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the films written by [Elie Samaha] were released in which years",
+    "start_node": "Elie Samaha",
+    "emitted_nodes": [
+      "1995"
+    ],
+    "emitted_edges": [
+      "e223979",
+      "e223988"
+    ],
+    "optimal_path": [
+      "Elie Samaha",
+      "The Immortals",
+      "1995"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0021",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the movies written by [Harry Kleiner] were released in which years",
+    "start_node": "Harry Kleiner",
+    "emitted_nodes": [
+      "1955",
+      "1954",
+      "1966",
+      "1968"
+    ],
+    "emitted_edges": [
+      "e247987",
+      "e247990",
+      "e117697",
+      "e117704",
+      "e155177",
+      "e155188",
+      "e81159",
+      "e81168"
+    ],
+    "optimal_path": [
+      "Harry Kleiner",
+      "House of Bamboo",
+      "1955"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0022",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "who are the actors in the movies written by [Elmer Rice]",
+    "start_node": "Elmer Rice",
+    "emitted_nodes": [
+      "Sylvia Sidney",
+      "Beulah Bondi",
+      "Estelle Taylor"
+    ],
+    "emitted_edges": [
+      "e85771",
+      "e85772",
+      "e85774",
+      "e85776"
+    ],
+    "optimal_path": [
+      "Elmer Rice",
+      "Street Scene",
+      "Sylvia Sidney"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0023",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "the films written by [Luis Alfaro] were in which genres",
+    "start_node": "Luis Alfaro",
+    "emitted_nodes": [
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e189061",
+      "e189066"
+    ],
+    "optimal_path": [
+      "Luis Alfaro",
+      "From Prada to Nada",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_2hop_test_0024",
+    "graph_id": "metaqa/2hop",
+    "split": "test",
+    "query": "who co-wrote films with [Alex Gregory]",
+    "start_node": "Alex Gregory",
+    "emitted_nodes": [
+      "Peter Huyck"
+    ],
+    "emitted_edges": [
+      "e13593",
+      "e13594"
+    ],
+    "optimal_path": [
+      "Alex Gregory",
+      "A Good Old Fashioned Orgy",
+      "Peter Huyck"
+    ]
+  }
+]

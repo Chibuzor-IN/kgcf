@@ -125,29 +125,44 @@ def supported_crosscodeeval_graph_ids() -> tuple[str, ...]:
             graph_ids.append(f"{repo_id}/{graph_path.stem}")
     return tuple(graph_ids)
 
+
+METAQA_GRAPH_IDS = tuple(
+    f"metaqa/{path.stem}"
+    for path in sorted((DATA_DIR / "graphs" / "metaqa").glob("*.json"))
+)
+
+
+def supported_metaqa_graph_ids() -> tuple[str, ...]:
+    """Return every indexed MetaQA graph."""
+    return METAQA_GRAPH_IDS
+
+
+def _rollout_example(task: dict) -> dict:
+    """Convert one RL task into a rollout training example."""
+    repo_id = task["graph_id"].split("/", maxsplit=1)[0]
+    rollout_prompt = {
+        "task_id": task["id"],
+        "repo_id": repo_id,
+        "graph_id": task["graph_id"],
+        "query": task["query"],
+        "start_node": task["start_node"],
+    }
+    return {
+        "prompt": json.dumps(rollout_prompt),
+        "task_id": task["id"],
+        "repo_id": repo_id,
+        "graph_id": task["graph_id"],
+        "target_nodes": task["emitted_nodes"],
+        "target_edges": task["emitted_edges"],
+        "optimal_path": task["optimal_path"],
+    }
+
+
 def _build_rl_examples(graph_ids: tuple[str, ...]) -> list[dict]:
-    examples = []
-    for task in load_rl_tasks_by_graph_ids(graph_ids):
-        repo_id = task["graph_id"].split("/", maxsplit=1)[0]
-        rollout_prompt = {
-            "task_id": task["id"],
-            "repo_id": repo_id,
-            "graph_id": task["graph_id"],
-            "query": task["query"],
-            "start_node": task["start_node"],
-        }
-        examples.append(
-            {
-                "prompt": json.dumps(rollout_prompt),
-                "task_id": task["id"],
-                "repo_id": repo_id,
-                "graph_id": task["graph_id"],
-                "target_nodes": task["emitted_nodes"],
-                "target_edges": task["emitted_edges"],
-                "optimal_path": task["optimal_path"],
-            }
-        )
-    return examples
+    return [
+        _rollout_example(task)
+        for task in load_rl_tasks_by_graph_ids(graph_ids)
+    ]
 
 train_sft_examples = load_sft_examples_by_graph_ids(TRAIN_GRAPH_IDS)
 val_sft_examples = load_sft_examples_by_graph_ids(VAL_GRAPH_IDS)
@@ -166,6 +181,7 @@ def build_sft_dataset() -> DatasetDict:
 
 
 def build_rl_dataset() -> DatasetDict:
+    return build_metaqa_rl_dataset()
     """Train on CrossCodeEval and evaluate on the default dummy graphs."""
     return DatasetDict(
         {
@@ -175,4 +191,15 @@ def build_rl_dataset() -> DatasetDict:
             "validation": Dataset.from_list(_build_rl_examples(DUMMY_RL_GRAPH_IDS)),
             "test": Dataset.from_list(_build_rl_examples(DUMMY_RL_GRAPH_IDS)),
         }
+    )
+
+
+def build_metaqa_rl_dataset() -> DatasetDict:
+    """Build the RL dataset from the MetaQA tasks, split by their split field."""
+    examples = {"train": [], "validation": [], "test": []}
+    split_names = {"train": "train", "dev": "validation", "test": "test"}
+    for task in load_rl_tasks_by_graph_ids(supported_metaqa_graph_ids()):
+        examples[split_names[task["split"]]].append(_rollout_example(task))
+    return DatasetDict(
+        {split: Dataset.from_list(split_examples) for split, split_examples in examples.items()}
     )

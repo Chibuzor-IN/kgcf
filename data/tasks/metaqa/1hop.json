@@ -1,0 +1,2792 @@
+[
+  {
+    "id": "metaqa_1hop_train_0000",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what type of film is [Bait]",
+    "start_node": "Bait",
+    "emitted_nodes": [
+      "Crime"
+    ],
+    "emitted_edges": [
+      "e164144"
+    ],
+    "optimal_path": [
+      "Bait",
+      "Crime"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0001",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what genre does [The Boys] fall under",
+    "start_node": "The Boys",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e113680"
+    ],
+    "optimal_path": [
+      "The Boys",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0002",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which movies was [Edna L. Lee] a writer on",
+    "start_node": "Edna L. Lee",
+    "emitted_nodes": [
+      "All That Heaven Allows",
+      "Queen Bee"
+    ],
+    "emitted_edges": [
+      "e140875",
+      "e204423"
+    ],
+    "optimal_path": [
+      "Edna L. Lee",
+      "All That Heaven Allows"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0003",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which person wrote the movie [Here Comes the Groom]",
+    "start_node": "Here Comes the Groom",
+    "emitted_nodes": [
+      "Robert Riskin",
+      "Liam O'Brien"
+    ],
+    "emitted_edges": [
+      "e168860",
+      "e168862"
+    ],
+    "optimal_path": [
+      "Here Comes the Groom",
+      "Robert Riskin"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0004",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who acted in the movie [Silent Night, Deadly Night]",
+    "start_node": "Silent Night, Deadly Night",
+    "emitted_nodes": [
+      "Lilyan Chauvin",
+      "Robert Brian Wilson",
+      "Gilmer McCormick",
+      "Toni Nero"
+    ],
+    "emitted_edges": [
+      "e47588",
+      "e47590",
+      "e47592",
+      "e47594"
+    ],
+    "optimal_path": [
+      "Silent Night, Deadly Night",
+      "Lilyan Chauvin"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0005",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the movie [The Killer Inside Me] starred who",
+    "start_node": "The Killer Inside Me",
+    "emitted_nodes": [
+      "Jessica Alba",
+      "Kate Hudson",
+      "Casey Affleck"
+    ],
+    "emitted_edges": [
+      "e11494",
+      "e11496",
+      "e11498"
+    ],
+    "optimal_path": [
+      "The Killer Inside Me",
+      "Jessica Alba"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0006",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what genre of movie is [Berlin Calling]",
+    "start_node": "Berlin Calling",
+    "emitted_nodes": [
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e127564"
+    ],
+    "optimal_path": [
+      "Berlin Calling",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0007",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who wrote the screenplay for [Love, Marilyn]",
+    "start_node": "Love, Marilyn",
+    "emitted_nodes": [
+      "Marilyn Monroe",
+      "Liz Garbus"
+    ],
+    "emitted_edges": [
+      "e209656",
+      "e209654"
+    ],
+    "optimal_path": [
+      "Love, Marilyn",
+      "Marilyn Monroe"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0008",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who acted in the movie [Thunder Rock]",
+    "start_node": "Thunder Rock",
+    "emitted_nodes": [
+      "James Mason",
+      "Michael Redgrave",
+      "Lilli Palmer",
+      "Barbara Mullen"
+    ],
+    "emitted_edges": [
+      "e119864",
+      "e119866",
+      "e119868",
+      "e119870"
+    ],
+    "optimal_path": [
+      "Thunder Rock",
+      "James Mason"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0009",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what language is the movie [Flyboys] in",
+    "start_node": "Flyboys",
+    "emitted_nodes": [
+      "French"
+    ],
+    "emitted_edges": [
+      "e243592"
+    ],
+    "optimal_path": [
+      "Flyboys",
+      "French"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0010",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the director of [The Merchant of Venice]",
+    "start_node": "The Merchant of Venice",
+    "emitted_nodes": [
+      "Michael Radford"
+    ],
+    "emitted_edges": [
+      "e79332"
+    ],
+    "optimal_path": [
+      "The Merchant of Venice",
+      "Michael Radford"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0011",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the movie [The Anniversary], when was it released",
+    "start_node": "The Anniversary",
+    "emitted_nodes": [
+      "1968"
+    ],
+    "emitted_edges": [
+      "e14490"
+    ],
+    "optimal_path": [
+      "The Anniversary",
+      "1968"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0012",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who stars in [The Lacemaker]",
+    "start_node": "The Lacemaker",
+    "emitted_nodes": [
+      "Isabelle Huppert"
+    ],
+    "emitted_edges": [
+      "e177116"
+    ],
+    "optimal_path": [
+      "The Lacemaker",
+      "Isabelle Huppert"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0013",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what terms are applicable to [Barcelona]",
+    "start_node": "Barcelona",
+    "emitted_nodes": [
+      "spain",
+      "barcelona",
+      "whit stillman"
+    ],
+    "emitted_edges": [
+      "e215076",
+      "e215078",
+      "e215080"
+    ],
+    "optimal_path": [
+      "Barcelona",
+      "spain"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0014",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who was [Autopsy] written by",
+    "start_node": "Autopsy",
+    "emitted_nodes": [
+      "Armando Crispino"
+    ],
+    "emitted_edges": [
+      "e115392"
+    ],
+    "optimal_path": [
+      "Autopsy",
+      "Armando Crispino"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0015",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "describe [Black Moon Rising]",
+    "start_node": "Black Moon Rising",
+    "emitted_nodes": [
+      "tommy lee jones",
+      "car"
+    ],
+    "emitted_edges": [
+      "e248926",
+      "e248928"
+    ],
+    "optimal_path": [
+      "Black Moon Rising",
+      "tommy lee jones"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0016",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which topics is [Water Lilies] about",
+    "start_node": "Water Lilies",
+    "emitted_nodes": [
+      "c\u00e9line sciamma"
+    ],
+    "emitted_edges": [
+      "e102304"
+    ],
+    "optimal_path": [
+      "Water Lilies",
+      "c\u00e9line sciamma"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0017",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who was [Head in the Clouds] directed by",
+    "start_node": "Head in the Clouds",
+    "emitted_nodes": [
+      "John Duigan"
+    ],
+    "emitted_edges": [
+      "e196528"
+    ],
+    "optimal_path": [
+      "Head in the Clouds",
+      "John Duigan"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0018",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "[Fireworks Wednesday], when was it released",
+    "start_node": "Fireworks Wednesday",
+    "emitted_nodes": [
+      "2006"
+    ],
+    "emitted_edges": [
+      "e222076"
+    ],
+    "optimal_path": [
+      "Fireworks Wednesday",
+      "2006"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0019",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who acted in the movie [Ryan's Daughter]",
+    "start_node": "Ryan's Daughter",
+    "emitted_nodes": [
+      "Robert Mitchum",
+      "Trevor Howard",
+      "John Mills",
+      "Christopher Jones"
+    ],
+    "emitted_edges": [
+      "e76718",
+      "e76720",
+      "e76722",
+      "e76724"
+    ],
+    "optimal_path": [
+      "Ryan's Daughter",
+      "Robert Mitchum"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0020",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what films did [Chris Stapp] star in",
+    "start_node": "Chris Stapp",
+    "emitted_nodes": [
+      "The Devil Dared Me To"
+    ],
+    "emitted_edges": [
+      "e135431"
+    ],
+    "optimal_path": [
+      "Chris Stapp",
+      "The Devil Dared Me To"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0021",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the director of [Jubal] was",
+    "start_node": "Jubal",
+    "emitted_nodes": [
+      "Delmer Daves"
+    ],
+    "emitted_edges": [
+      "e211894"
+    ],
+    "optimal_path": [
+      "Jubal",
+      "Delmer Daves"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0022",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "describe the movie [The Best Man] in a few words",
+    "start_node": "The Best Man",
+    "emitted_nodes": [
+      "taye diggs"
+    ],
+    "emitted_edges": [
+      "e54490"
+    ],
+    "optimal_path": [
+      "The Best Man",
+      "taye diggs"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0023",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who in the world wrote [Ain't Them Bodies Saints]",
+    "start_node": "Ain't Them Bodies Saints",
+    "emitted_nodes": [
+      "David Lowery"
+    ],
+    "emitted_edges": [
+      "e2298"
+    ],
+    "optimal_path": [
+      "Ain't Them Bodies Saints",
+      "David Lowery"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0024",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what topics is [Scream] about",
+    "start_node": "Scream",
+    "emitted_nodes": [
+      "horror",
+      "high school",
+      "slasher",
+      "united states",
+      "wes craven",
+      "neve campbell",
+      "rose mcgowan",
+      "skeet ulrich"
+    ],
+    "emitted_edges": [
+      "e169554",
+      "e169556",
+      "e169558",
+      "e169560",
+      "e169562",
+      "e169564",
+      "e169566",
+      "e169568"
+    ],
+    "optimal_path": [
+      "Scream",
+      "horror"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0025",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which film did [Miranda July] write the story for",
+    "start_node": "Miranda July",
+    "emitted_nodes": [
+      "Me and You and Everyone We Know",
+      "The Future"
+    ],
+    "emitted_edges": [
+      "e72973",
+      "e103973"
+    ],
+    "optimal_path": [
+      "Miranda July",
+      "Me and You and Everyone We Know"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0026",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what films did [Ed Flanders] act in",
+    "start_node": "Ed Flanders",
+    "emitted_nodes": [
+      "The Exorcist III",
+      "Citizen Cohn"
+    ],
+    "emitted_edges": [
+      "e1405",
+      "e39383"
+    ],
+    "optimal_path": [
+      "Ed Flanders",
+      "The Exorcist III"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0027",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who was the writer of [Marlowe]",
+    "start_node": "Marlowe",
+    "emitted_nodes": [
+      "Raymond Chandler",
+      "Stirling Silliphant"
+    ],
+    "emitted_edges": [
+      "e40566",
+      "e40568"
+    ],
+    "optimal_path": [
+      "Marlowe",
+      "Raymond Chandler"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0028",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which movie was [Ate de Jong] the director for",
+    "start_node": "Ate de Jong",
+    "emitted_nodes": [
+      "Drop Dead Fred",
+      "Highway to Hell"
+    ],
+    "emitted_edges": [
+      "e152995",
+      "e154909"
+    ],
+    "optimal_path": [
+      "Ate de Jong",
+      "Drop Dead Fred"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0029",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who are the actors in [The Deer Hunter]",
+    "start_node": "The Deer Hunter",
+    "emitted_nodes": [
+      "Robert De Niro",
+      "Christopher Walken",
+      "John Cazale",
+      "John Savage"
+    ],
+    "emitted_edges": [
+      "e30334",
+      "e30336",
+      "e30338",
+      "e30340"
+    ],
+    "optimal_path": [
+      "The Deer Hunter",
+      "Robert De Niro"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0030",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which topics is [Bounty Killer] about",
+    "start_node": "Bounty Killer",
+    "emitted_nodes": [
+      "apocalypse"
+    ],
+    "emitted_edges": [
+      "e132108"
+    ],
+    "optimal_path": [
+      "Bounty Killer",
+      "apocalypse"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0031",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what is the language spoken in the movie [Felicia's Journey]",
+    "start_node": "Felicia's Journey",
+    "emitted_nodes": [
+      "Irish"
+    ],
+    "emitted_edges": [
+      "e61758"
+    ],
+    "optimal_path": [
+      "Felicia's Journey",
+      "Irish"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0032",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what was the genre of the film [Black Sabbath]",
+    "start_node": "Black Sabbath",
+    "emitted_nodes": [
+      "Horror"
+    ],
+    "emitted_edges": [
+      "e106006"
+    ],
+    "optimal_path": [
+      "Black Sabbath",
+      "Horror"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0033",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the creator of the film script for [Avanti!]",
+    "start_node": "Avanti!",
+    "emitted_nodes": [
+      "Billy Wilder",
+      "I.A.L. Diamond"
+    ],
+    "emitted_edges": [
+      "e117348",
+      "e117352"
+    ],
+    "optimal_path": [
+      "Avanti!",
+      "Billy Wilder"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0034",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who directed the movie [Windows]",
+    "start_node": "Windows",
+    "emitted_nodes": [
+      "Gordon Willis"
+    ],
+    "emitted_edges": [
+      "e119604"
+    ],
+    "optimal_path": [
+      "Windows",
+      "Gordon Willis"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0035",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who directed the film [Thank Your Lucky Stars]",
+    "start_node": "Thank Your Lucky Stars",
+    "emitted_nodes": [
+      "David Butler"
+    ],
+    "emitted_edges": [
+      "e206306"
+    ],
+    "optimal_path": [
+      "Thank Your Lucky Stars",
+      "David Butler"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0036",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "[The Nun's Story], when was it released",
+    "start_node": "The Nun's Story",
+    "emitted_nodes": [
+      "1959"
+    ],
+    "emitted_edges": [
+      "e158706"
+    ],
+    "optimal_path": [
+      "The Nun's Story",
+      "1959"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0037",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who acted in the movie [The Rite]",
+    "start_node": "The Rite",
+    "emitted_nodes": [
+      "Anthony Hopkins",
+      "Alice Braga",
+      "Colin O'Donoghue"
+    ],
+    "emitted_edges": [
+      "e69976",
+      "e69978",
+      "e69980"
+    ],
+    "optimal_path": [
+      "The Rite",
+      "Anthony Hopkins"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0038",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the movie [Mrs. Doubtfire] starred who",
+    "start_node": "Mrs. Doubtfire",
+    "emitted_nodes": [
+      "Robin Williams",
+      "Sally Field"
+    ],
+    "emitted_edges": [
+      "e254512",
+      "e254514"
+    ],
+    "optimal_path": [
+      "Mrs. Doubtfire",
+      "Robin Williams"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0039",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what is a film directed by [Bertrand Bonello]",
+    "start_node": "Bertrand Bonello",
+    "emitted_nodes": [
+      "House of Tolerance",
+      "The Pornographer",
+      "Saint Laurent",
+      "Tiresia"
+    ],
+    "emitted_edges": [
+      "e18829",
+      "e87071",
+      "e134797",
+      "e195687"
+    ],
+    "optimal_path": [
+      "Bertrand Bonello",
+      "House of Tolerance"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0040",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who acted in [Babysitting]",
+    "start_node": "Babysitting",
+    "emitted_nodes": [
+      "Vincent Desagnat",
+      "Philippe Lacheau",
+      "Alice David"
+    ],
+    "emitted_edges": [
+      "e133178",
+      "e133172",
+      "e133182"
+    ],
+    "optimal_path": [
+      "Babysitting",
+      "Vincent Desagnat"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0041",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who in the world wrote [Whatever Lola Wants]",
+    "start_node": "Whatever Lola Wants",
+    "emitted_nodes": [
+      "Nabil Ayouch"
+    ],
+    "emitted_edges": [
+      "e8422"
+    ],
+    "optimal_path": [
+      "Whatever Lola Wants",
+      "Nabil Ayouch"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0042",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what movies did [Gerald McMorrow] write",
+    "start_node": "Gerald McMorrow",
+    "emitted_nodes": [
+      "Franklyn"
+    ],
+    "emitted_edges": [
+      "e108251"
+    ],
+    "optimal_path": [
+      "Gerald McMorrow",
+      "Franklyn"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0043",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who are the actors in [Mallrats]",
+    "start_node": "Mallrats",
+    "emitted_nodes": [
+      "Jason Lee"
+    ],
+    "emitted_edges": [
+      "e26532"
+    ],
+    "optimal_path": [
+      "Mallrats",
+      "Jason Lee"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0044",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what films can be described by [pranks]",
+    "start_node": "pranks",
+    "emitted_nodes": [
+      "Jackass Number Two"
+    ],
+    "emitted_edges": [
+      "e142715"
+    ],
+    "optimal_path": [
+      "pranks",
+      "Jackass Number Two"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0045",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "describe the movie [The Devil at 4 O'Clock] in a few words",
+    "start_node": "The Devil at 4 O'Clock",
+    "emitted_nodes": [
+      "mervyn leroy"
+    ],
+    "emitted_edges": [
+      "e203524"
+    ],
+    "optimal_path": [
+      "The Devil at 4 O'Clock",
+      "mervyn leroy"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0046",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what genre of movie is [Les Mis\u00e9rables]",
+    "start_node": "Les Mis\u00e9rables",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e11134"
+    ],
+    "optimal_path": [
+      "Les Mis\u00e9rables",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0047",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what does [Joan Davis] act in",
+    "start_node": "Joan Davis",
+    "emitted_nodes": [
+      "Hold That Ghost"
+    ],
+    "emitted_edges": [
+      "e90829"
+    ],
+    "optimal_path": [
+      "Joan Davis",
+      "Hold That Ghost"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0048",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what films does [Margaret Wycherly] appear in",
+    "start_node": "Margaret Wycherly",
+    "emitted_nodes": [
+      "White Heat"
+    ],
+    "emitted_edges": [
+      "e38875"
+    ],
+    "optimal_path": [
+      "Margaret Wycherly",
+      "White Heat"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0049",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the director of [View from the Top]",
+    "start_node": "View from the Top",
+    "emitted_nodes": [
+      "Bruno Barreto"
+    ],
+    "emitted_edges": [
+      "e113068"
+    ],
+    "optimal_path": [
+      "View from the Top",
+      "Bruno Barreto"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0050",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what movies can be described by [kuwait]",
+    "start_node": "kuwait",
+    "emitted_nodes": [
+      "Lessons of Darkness"
+    ],
+    "emitted_edges": [
+      "e258225"
+    ],
+    "optimal_path": [
+      "kuwait",
+      "Lessons of Darkness"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0051",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who directed the movie [After Office Hours]",
+    "start_node": "After Office Hours",
+    "emitted_nodes": [
+      "Robert Z. Leonard"
+    ],
+    "emitted_edges": [
+      "e65790"
+    ],
+    "optimal_path": [
+      "After Office Hours",
+      "Robert Z. Leonard"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0052",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the film [Warlock] starred which actors",
+    "start_node": "Warlock",
+    "emitted_nodes": [
+      "Henry Fonda",
+      "Anthony Quinn",
+      "Richard Widmark"
+    ],
+    "emitted_edges": [
+      "e194684",
+      "e194686",
+      "e194688"
+    ],
+    "optimal_path": [
+      "Warlock",
+      "Henry Fonda"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0053",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who in the world wrote [Evilenko]",
+    "start_node": "Evilenko",
+    "emitted_nodes": [
+      "David Grieco"
+    ],
+    "emitted_edges": [
+      "e86486"
+    ],
+    "optimal_path": [
+      "Evilenko",
+      "David Grieco"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0054",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "when was the film [Elvira Madigan] released",
+    "start_node": "Elvira Madigan",
+    "emitted_nodes": [
+      "1967"
+    ],
+    "emitted_edges": [
+      "e147292"
+    ],
+    "optimal_path": [
+      "Elvira Madigan",
+      "1967"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0055",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the author of [Interkosmos]",
+    "start_node": "Interkosmos",
+    "emitted_nodes": [
+      "Jim Finn"
+    ],
+    "emitted_edges": [
+      "e194398"
+    ],
+    "optimal_path": [
+      "Interkosmos",
+      "Jim Finn"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0056",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what does [Edda Barends] appear in",
+    "start_node": "Edda Barends",
+    "emitted_nodes": [
+      "A Question of Silence"
+    ],
+    "emitted_edges": [
+      "e3377"
+    ],
+    "optimal_path": [
+      "Edda Barends",
+      "A Question of Silence"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0057",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what film did [Anthony Mann] write",
+    "start_node": "Anthony Mann",
+    "emitted_nodes": [
+      "Desperate",
+      "Follow Me Quietly"
+    ],
+    "emitted_edges": [
+      "e9203",
+      "e231323"
+    ],
+    "optimal_path": [
+      "Anthony Mann",
+      "Desperate"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0058",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what year was the movie [Paris When It Sizzles] released",
+    "start_node": "Paris When It Sizzles",
+    "emitted_nodes": [
+      "1964"
+    ],
+    "emitted_edges": [
+      "e96724"
+    ],
+    "optimal_path": [
+      "Paris When It Sizzles",
+      "1964"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0059",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the director for [The Little Fox]",
+    "start_node": "The Little Fox",
+    "emitted_nodes": [
+      "Attila Dargay"
+    ],
+    "emitted_edges": [
+      "e37506"
+    ],
+    "optimal_path": [
+      "The Little Fox",
+      "Attila Dargay"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0060",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what year was the film [Ladies of Leisure] released",
+    "start_node": "Ladies of Leisure",
+    "emitted_nodes": [
+      "1930"
+    ],
+    "emitted_edges": [
+      "e182936"
+    ],
+    "optimal_path": [
+      "Ladies of Leisure",
+      "1930"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0061",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what was the release year of the film [The Great Muppet Caper]",
+    "start_node": "The Great Muppet Caper",
+    "emitted_nodes": [
+      "1981"
+    ],
+    "emitted_edges": [
+      "e204060"
+    ],
+    "optimal_path": [
+      "The Great Muppet Caper",
+      "1981"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0062",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what words describe film [Naked Lunch]",
+    "start_node": "Naked Lunch",
+    "emitted_nodes": [
+      "drugs",
+      "dreamlike",
+      "david cronenberg",
+      "cronenberg",
+      "william s. burroughs"
+    ],
+    "emitted_edges": [
+      "e257596",
+      "e257598",
+      "e257600",
+      "e257602",
+      "e257604"
+    ],
+    "optimal_path": [
+      "Naked Lunch",
+      "drugs"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0063",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who are the actors in [The Texas Chainsaw Massacre 2]",
+    "start_node": "The Texas Chainsaw Massacre 2",
+    "emitted_nodes": [
+      "Dennis Hopper",
+      "Bill Moseley",
+      "Caroline Williams",
+      "Jim Siedow"
+    ],
+    "emitted_edges": [
+      "e9952",
+      "e9954",
+      "e9956",
+      "e9958"
+    ],
+    "optimal_path": [
+      "The Texas Chainsaw Massacre 2",
+      "Dennis Hopper"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0064",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "[Craig Moss] was the director of which films",
+    "start_node": "Craig Moss",
+    "emitted_nodes": [
+      "Bad Ass",
+      "Breaking Wind"
+    ],
+    "emitted_edges": [
+      "e88517",
+      "e89627"
+    ],
+    "optimal_path": [
+      "Craig Moss",
+      "Bad Ass"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0065",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which words describe film [Public Enemies]",
+    "start_node": "Public Enemies",
+    "emitted_nodes": [
+      "johnny depp",
+      "christian bale",
+      "michael mann",
+      "marion cotillard",
+      "great depression",
+      "dillinger"
+    ],
+    "emitted_edges": [
+      "e88676",
+      "e88678",
+      "e88680",
+      "e88682",
+      "e88684",
+      "e88686"
+    ],
+    "optimal_path": [
+      "Public Enemies",
+      "johnny depp"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0066",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what is a film written by [Scott Derrickson]",
+    "start_node": "Scott Derrickson",
+    "emitted_nodes": [
+      "Sinister",
+      "The Exorcism of Emily Rose",
+      "Deliver Us from Evil"
+    ],
+    "emitted_edges": [
+      "e141513",
+      "e256307",
+      "e233761"
+    ],
+    "optimal_path": [
+      "Scott Derrickson",
+      "Sinister"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0067",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "[Veronika Decides to Die] is a film written by this person",
+    "start_node": "Veronika Decides to Die",
+    "emitted_nodes": [
+      "Paulo Coelho"
+    ],
+    "emitted_edges": [
+      "e135146"
+    ],
+    "optimal_path": [
+      "Veronika Decides to Die",
+      "Paulo Coelho"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0068",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the film [Time Limit] starred which actors",
+    "start_node": "Time Limit",
+    "emitted_nodes": [
+      "Richard Widmark"
+    ],
+    "emitted_edges": [
+      "e66854"
+    ],
+    "optimal_path": [
+      "Time Limit",
+      "Richard Widmark"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0069",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the movie [Force of Evil] starred who",
+    "start_node": "Force of Evil",
+    "emitted_nodes": [
+      "John Garfield"
+    ],
+    "emitted_edges": [
+      "e182532"
+    ],
+    "optimal_path": [
+      "Force of Evil",
+      "John Garfield"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0070",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "describe [Stand and Deliver]",
+    "start_node": "Stand and Deliver",
+    "emitted_nodes": [
+      "true story",
+      "high school",
+      "teacher",
+      "edward james olmos"
+    ],
+    "emitted_edges": [
+      "e60100",
+      "e60102",
+      "e60104",
+      "e60106"
+    ],
+    "optimal_path": [
+      "Stand and Deliver",
+      "true story"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0071",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "[Space Milkshake] is a film written by this person",
+    "start_node": "Space Milkshake",
+    "emitted_nodes": [
+      "Armen Evrensel"
+    ],
+    "emitted_edges": [
+      "e208506"
+    ],
+    "optimal_path": [
+      "Space Milkshake",
+      "Armen Evrensel"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0072",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who are the actors in [The Joyriders]",
+    "start_node": "The Joyriders",
+    "emitted_nodes": [
+      "Martin Landau"
+    ],
+    "emitted_edges": [
+      "e96584"
+    ],
+    "optimal_path": [
+      "The Joyriders",
+      "Martin Landau"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0073",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who wrote the movie [Poor Boy's Game]",
+    "start_node": "Poor Boy's Game",
+    "emitted_nodes": [
+      "Clement Virgo",
+      "Chaz Thorne"
+    ],
+    "emitted_edges": [
+      "e243882",
+      "e243886"
+    ],
+    "optimal_path": [
+      "Poor Boy's Game",
+      "Clement Virgo"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0074",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what movies was [Fernanda Paes Leme] an actor in",
+    "start_node": "Fernanda Paes Leme",
+    "emitted_nodes": [
+      "O Homem Que Desafiou o Diabo"
+    ],
+    "emitted_edges": [
+      "e199337"
+    ],
+    "optimal_path": [
+      "Fernanda Paes Leme",
+      "O Homem Que Desafiou o Diabo"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0075",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "can you describe movie [Hell to Eternity] in a few words",
+    "start_node": "Hell to Eternity",
+    "emitted_nodes": [
+      "phil karlson"
+    ],
+    "emitted_edges": [
+      "e155676"
+    ],
+    "optimal_path": [
+      "Hell to Eternity",
+      "phil karlson"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0076",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who starred in [Dynamite]",
+    "start_node": "Dynamite",
+    "emitted_nodes": [
+      "Charles Bickford",
+      "Conrad Nagel",
+      "Kay Johnson",
+      "Julia Faye"
+    ],
+    "emitted_edges": [
+      "e41308",
+      "e41310",
+      "e41312",
+      "e41314"
+    ],
+    "optimal_path": [
+      "Dynamite",
+      "Charles Bickford"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0077",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which person wrote [Chance Pe Dance]",
+    "start_node": "Chance Pe Dance",
+    "emitted_nodes": [
+      "Ken Ghosh"
+    ],
+    "emitted_edges": [
+      "e111964"
+    ],
+    "optimal_path": [
+      "Chance Pe Dance",
+      "Ken Ghosh"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0078",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who stars in [Navajo Joe]",
+    "start_node": "Navajo Joe",
+    "emitted_nodes": [
+      "Burt Reynolds"
+    ],
+    "emitted_edges": [
+      "e30084"
+    ],
+    "optimal_path": [
+      "Navajo Joe",
+      "Burt Reynolds"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0079",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "when was the movie [Night Nurse] released",
+    "start_node": "Night Nurse",
+    "emitted_nodes": [
+      "1931"
+    ],
+    "emitted_edges": [
+      "e80180"
+    ],
+    "optimal_path": [
+      "Night Nurse",
+      "1931"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0080",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who was [Running Scared] directed by",
+    "start_node": "Running Scared",
+    "emitted_nodes": [
+      "Peter Hyams"
+    ],
+    "emitted_edges": [
+      "e203806"
+    ],
+    "optimal_path": [
+      "Running Scared",
+      "Peter Hyams"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0081",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who stars in [Circus of Horrors]",
+    "start_node": "Circus of Horrors",
+    "emitted_nodes": [
+      "Donald Pleasence",
+      "Anton Diffring",
+      "Yvonne Monlaur",
+      "Erika Remberg"
+    ],
+    "emitted_edges": [
+      "e58472",
+      "e58474",
+      "e58476",
+      "e58478"
+    ],
+    "optimal_path": [
+      "Circus of Horrors",
+      "Donald Pleasence"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0082",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who was the director of [The Polar Express]",
+    "start_node": "The Polar Express",
+    "emitted_nodes": [
+      "Robert Zemeckis"
+    ],
+    "emitted_edges": [
+      "e52780"
+    ],
+    "optimal_path": [
+      "The Polar Express",
+      "Robert Zemeckis"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0083",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the creator of the film script for [And the Band Played On]",
+    "start_node": "And the Band Played On",
+    "emitted_nodes": [
+      "Arnold Schulman",
+      "Randy Shilts"
+    ],
+    "emitted_edges": [
+      "e10550",
+      "e10552"
+    ],
+    "optimal_path": [
+      "And the Band Played On",
+      "Arnold Schulman"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0084",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what is a film directed by [Desmond Davis]",
+    "start_node": "Desmond Davis",
+    "emitted_nodes": [
+      "Girl with Green Eyes",
+      "Smashing Time"
+    ],
+    "emitted_edges": [
+      "e63731",
+      "e164207"
+    ],
+    "optimal_path": [
+      "Desmond Davis",
+      "Girl with Green Eyes"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0085",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "describe [Breakfast with Scot]",
+    "start_node": "Breakfast with Scot",
+    "emitted_nodes": [
+      "gay"
+    ],
+    "emitted_edges": [
+      "e142262"
+    ],
+    "optimal_path": [
+      "Breakfast with Scot",
+      "gay"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0086",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the director of [Renaissance Man] was",
+    "start_node": "Renaissance Man",
+    "emitted_nodes": [
+      "Penny Marshall"
+    ],
+    "emitted_edges": [
+      "e9572"
+    ],
+    "optimal_path": [
+      "Renaissance Man",
+      "Penny Marshall"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0087",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what is the genre for the film [Knucklehead]",
+    "start_node": "Knucklehead",
+    "emitted_nodes": [
+      "Comedy"
+    ],
+    "emitted_edges": [
+      "e170294"
+    ],
+    "optimal_path": [
+      "Knucklehead",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0088",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the writer of the film [Toronto Stories]",
+    "start_node": "Toronto Stories",
+    "emitted_nodes": [
+      "David Weaver",
+      "Aaron Woodley"
+    ],
+    "emitted_edges": [
+      "e259896",
+      "e259898"
+    ],
+    "optimal_path": [
+      "Toronto Stories",
+      "David Weaver"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0089",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who's the director of [The Women]",
+    "start_node": "The Women",
+    "emitted_nodes": [
+      "George Cukor"
+    ],
+    "emitted_edges": [
+      "e170930"
+    ],
+    "optimal_path": [
+      "The Women",
+      "George Cukor"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0090",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what was the release year of the film [The Baxter]",
+    "start_node": "The Baxter",
+    "emitted_nodes": [
+      "2005"
+    ],
+    "emitted_edges": [
+      "e129830"
+    ],
+    "optimal_path": [
+      "The Baxter",
+      "2005"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0091",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who is the author of [Space Raiders]",
+    "start_node": "Space Raiders",
+    "emitted_nodes": [
+      "Howard R. Cohen"
+    ],
+    "emitted_edges": [
+      "e25066"
+    ],
+    "optimal_path": [
+      "Space Raiders",
+      "Howard R. Cohen"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0092",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "when was [Key Largo] released",
+    "start_node": "Key Largo",
+    "emitted_nodes": [
+      "1948"
+    ],
+    "emitted_edges": [
+      "e121546"
+    ],
+    "optimal_path": [
+      "Key Largo",
+      "1948"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0093",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "when was the movie [My Blueberry Nights] released",
+    "start_node": "My Blueberry Nights",
+    "emitted_nodes": [
+      "2007"
+    ],
+    "emitted_edges": [
+      "e249992"
+    ],
+    "optimal_path": [
+      "My Blueberry Nights",
+      "2007"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0094",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what year was the film [King of the Jungle] released",
+    "start_node": "King of the Jungle",
+    "emitted_nodes": [
+      "2000"
+    ],
+    "emitted_edges": [
+      "e250042"
+    ],
+    "optimal_path": [
+      "King of the Jungle",
+      "2000"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0095",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "what movies was [Peter Fonda] the writer of",
+    "start_node": "Peter Fonda",
+    "emitted_nodes": [
+      "Easy Rider"
+    ],
+    "emitted_edges": [
+      "e210703"
+    ],
+    "optimal_path": [
+      "Peter Fonda",
+      "Easy Rider"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0096",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which person directed [Viridiana]",
+    "start_node": "Viridiana",
+    "emitted_nodes": [
+      "Luis Bu\u00f1uel"
+    ],
+    "emitted_edges": [
+      "e109114"
+    ],
+    "optimal_path": [
+      "Viridiana",
+      "Luis Bu\u00f1uel"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0097",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "who directed the movie [Stella Dallas]",
+    "start_node": "Stella Dallas",
+    "emitted_nodes": [
+      "King Vidor"
+    ],
+    "emitted_edges": [
+      "e197488"
+    ],
+    "optimal_path": [
+      "Stella Dallas",
+      "King Vidor"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0098",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "which screenwriter wrote the script for [The First Nudie Musical]",
+    "start_node": "The First Nudie Musical",
+    "emitted_nodes": [
+      "Bruce Kimmel"
+    ],
+    "emitted_edges": [
+      "e136306"
+    ],
+    "optimal_path": [
+      "The First Nudie Musical",
+      "Bruce Kimmel"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_train_0099",
+    "graph_id": "metaqa/1hop",
+    "split": "train",
+    "query": "the movie [The Love Bug] starred who",
+    "start_node": "The Love Bug",
+    "emitted_nodes": [
+      "David Tomlinson",
+      "Dean Jones",
+      "Buddy Hackett",
+      "Michele Lee"
+    ],
+    "emitted_edges": [
+      "e196870",
+      "e196872",
+      "e196874",
+      "e196876"
+    ],
+    "optimal_path": [
+      "The Love Bug",
+      "David Tomlinson"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0000",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "can you name a film directed by [Nick Hamm]",
+    "start_node": "Nick Hamm",
+    "emitted_nodes": [
+      "The Hole",
+      "Godsend",
+      "Killing Bono",
+      "Talk of Angels"
+    ],
+    "emitted_edges": [
+      "e202505",
+      "e108407",
+      "e4007",
+      "e149445"
+    ],
+    "optimal_path": [
+      "Nick Hamm",
+      "The Hole"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0001",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "the movie [Night Flight] starred who",
+    "start_node": "Night Flight",
+    "emitted_nodes": [
+      "Lionel Barrymore",
+      "Clark Gable",
+      "John Barrymore",
+      "Helen Hayes"
+    ],
+    "emitted_edges": [
+      "e171548",
+      "e171550",
+      "e171552",
+      "e171554"
+    ],
+    "optimal_path": [
+      "Night Flight",
+      "Lionel Barrymore"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0002",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "who acted in the movie [A Cry in the Wild]",
+    "start_node": "A Cry in the Wild",
+    "emitted_nodes": [
+      "Jared Rushton"
+    ],
+    "emitted_edges": [
+      "e13184"
+    ],
+    "optimal_path": [
+      "A Cry in the Wild",
+      "Jared Rushton"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0003",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "who stars in [The Fall of the Roman Empire]",
+    "start_node": "The Fall of the Roman Empire",
+    "emitted_nodes": [
+      "James Mason",
+      "Alec Guinness",
+      "Stephen Boyd",
+      "Sophia Loren"
+    ],
+    "emitted_edges": [
+      "e43036",
+      "e43038",
+      "e43040",
+      "e43042"
+    ],
+    "optimal_path": [
+      "The Fall of the Roman Empire",
+      "James Mason"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0004",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what movies did [Gemma Jones] act in",
+    "start_node": "Gemma Jones",
+    "emitted_nodes": [
+      "You Will Meet a Tall Dark Stranger",
+      "The Winslow Boy"
+    ],
+    "emitted_edges": [
+      "e18651",
+      "e9185"
+    ],
+    "optimal_path": [
+      "Gemma Jones",
+      "You Will Meet a Tall Dark Stranger"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0005",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what movies did [John Polson] direct",
+    "start_node": "John Polson",
+    "emitted_nodes": [
+      "Hide and Seek",
+      "Swimfan",
+      "Tenderness",
+      "Siam Sunset"
+    ],
+    "emitted_edges": [
+      "e113047",
+      "e87147",
+      "e192037",
+      "e52743"
+    ],
+    "optimal_path": [
+      "John Polson",
+      "Hide and Seek"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0006",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "which films are about [mary steenburgen]",
+    "start_node": "mary steenburgen",
+    "emitted_nodes": [
+      "Back to the Future Part III",
+      "Parenthood",
+      "Goin' South"
+    ],
+    "emitted_edges": [
+      "e261239",
+      "e240221",
+      "e94105"
+    ],
+    "optimal_path": [
+      "mary steenburgen",
+      "Back to the Future Part III"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0007",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "who is the author of [Death Watch]",
+    "start_node": "Death Watch",
+    "emitted_nodes": [
+      "Bertrand Tavernier"
+    ],
+    "emitted_edges": [
+      "e185402"
+    ],
+    "optimal_path": [
+      "Death Watch",
+      "Bertrand Tavernier"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0008",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what films can be described by [nina hoss]",
+    "start_node": "nina hoss",
+    "emitted_nodes": [
+      "Atomised",
+      "We Are the Night"
+    ],
+    "emitted_edges": [
+      "e51225",
+      "e256741"
+    ],
+    "optimal_path": [
+      "nina hoss",
+      "Atomised"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0009",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what genre is [A Streetcar Named Desire] in",
+    "start_node": "A Streetcar Named Desire",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e45496"
+    ],
+    "optimal_path": [
+      "A Streetcar Named Desire",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0010",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "when was [Bollywood/Hollywood] released",
+    "start_node": "Bollywood/Hollywood",
+    "emitted_nodes": [
+      "2002"
+    ],
+    "emitted_edges": [
+      "e210820"
+    ],
+    "optimal_path": [
+      "Bollywood/Hollywood",
+      "2002"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0011",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what is the genre for [Stranger on the Prowl]",
+    "start_node": "Stranger on the Prowl",
+    "emitted_nodes": [
+      "Drama"
+    ],
+    "emitted_edges": [
+      "e107504"
+    ],
+    "optimal_path": [
+      "Stranger on the Prowl",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0012",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "the film [The Forbidden Kingdom] was directed by who",
+    "start_node": "The Forbidden Kingdom",
+    "emitted_nodes": [
+      "Rob Minkoff"
+    ],
+    "emitted_edges": [
+      "e163834"
+    ],
+    "optimal_path": [
+      "The Forbidden Kingdom",
+      "Rob Minkoff"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0013",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "which film did [Tom McLoughlin] write the story for",
+    "start_node": "Tom McLoughlin",
+    "emitted_nodes": [
+      "Date with an Angel"
+    ],
+    "emitted_edges": [
+      "e97295"
+    ],
+    "optimal_path": [
+      "Tom McLoughlin",
+      "Date with an Angel"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0014",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "who is the writer of the film [Children of the Corn]",
+    "start_node": "Children of the Corn",
+    "emitted_nodes": [
+      "Stephen King",
+      "George Goldsmith"
+    ],
+    "emitted_edges": [
+      "e49972",
+      "e49974"
+    ],
+    "optimal_path": [
+      "Children of the Corn",
+      "Stephen King"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0015",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "which film did [Dito Montiel] write the story for",
+    "start_node": "Dito Montiel",
+    "emitted_nodes": [
+      "Fighting",
+      "A Guide to Recognizing Your Saints",
+      "The Son of No One"
+    ],
+    "emitted_edges": [
+      "e218149",
+      "e142555",
+      "e103913"
+    ],
+    "optimal_path": [
+      "Dito Montiel",
+      "Fighting"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0016",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what is the genre for the movie [Seed]",
+    "start_node": "Seed",
+    "emitted_nodes": [
+      "Horror"
+    ],
+    "emitted_edges": [
+      "e216692"
+    ],
+    "optimal_path": [
+      "Seed",
+      "Horror"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0017",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what was the release date of [One-Eyed Jacks]",
+    "start_node": "One-Eyed Jacks",
+    "emitted_nodes": [
+      "1961"
+    ],
+    "emitted_edges": [
+      "e263382"
+    ],
+    "optimal_path": [
+      "One-Eyed Jacks",
+      "1961"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0018",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what was the release year of the film [Duck Soup]",
+    "start_node": "Duck Soup",
+    "emitted_nodes": [
+      "1933"
+    ],
+    "emitted_edges": [
+      "e262310"
+    ],
+    "optimal_path": [
+      "Duck Soup",
+      "1933"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0019",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what terms are applicable to [Dogs in Space]",
+    "start_node": "Dogs in Space",
+    "emitted_nodes": [
+      "australian",
+      "melbourne"
+    ],
+    "emitted_edges": [
+      "e69524",
+      "e69526"
+    ],
+    "optimal_path": [
+      "Dogs in Space",
+      "australian"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0020",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "the movie [The Ferryman] starred who",
+    "start_node": "The Ferryman",
+    "emitted_nodes": [
+      "Amber Sainsbury"
+    ],
+    "emitted_edges": [
+      "e246354"
+    ],
+    "optimal_path": [
+      "The Ferryman",
+      "Amber Sainsbury"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0021",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "can you give a few words describing [Alfie]",
+    "start_node": "Alfie",
+    "emitted_nodes": [
+      "r",
+      "jude law"
+    ],
+    "emitted_edges": [
+      "e208502",
+      "e208504"
+    ],
+    "optimal_path": [
+      "Alfie",
+      "r"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0022",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "who acted in [The Nomi Song]",
+    "start_node": "The Nomi Song",
+    "emitted_nodes": [
+      "Klaus Nomi"
+    ],
+    "emitted_edges": [
+      "e16894"
+    ],
+    "optimal_path": [
+      "The Nomi Song",
+      "Klaus Nomi"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0023",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what year was the film [Where East Is East] released",
+    "start_node": "Where East Is East",
+    "emitted_nodes": [
+      "1929"
+    ],
+    "emitted_edges": [
+      "e119316"
+    ],
+    "optimal_path": [
+      "Where East Is East",
+      "1929"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_dev_0024",
+    "graph_id": "metaqa/1hop",
+    "split": "dev",
+    "query": "what films was [Winston Graham] a writer on",
+    "start_node": "Winston Graham",
+    "emitted_nodes": [
+      "Marnie",
+      "The Walking Stick"
+    ],
+    "emitted_edges": [
+      "e781",
+      "e266341"
+    ],
+    "optimal_path": [
+      "Winston Graham",
+      "Marnie"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0000",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "which topics is [Terror by Night] about",
+    "start_node": "Terror by Night",
+    "emitted_nodes": [
+      "bd-r",
+      "sherlock holmes",
+      "arthur conan doyle",
+      "roy william neill"
+    ],
+    "emitted_edges": [
+      "e115878",
+      "e115880",
+      "e115882",
+      "e115884"
+    ],
+    "optimal_path": [
+      "Terror by Night",
+      "bd-r"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0001",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "which person directed [While the City Sleeps]",
+    "start_node": "While the City Sleeps",
+    "emitted_nodes": [
+      "Fritz Lang"
+    ],
+    "emitted_edges": [
+      "e197998"
+    ],
+    "optimal_path": [
+      "While the City Sleeps",
+      "Fritz Lang"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0002",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what is the genre for [The Bridge at Remagen]",
+    "start_node": "The Bridge at Remagen",
+    "emitted_nodes": [
+      "War"
+    ],
+    "emitted_edges": [
+      "e3868"
+    ],
+    "optimal_path": [
+      "The Bridge at Remagen",
+      "War"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0003",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "[Abigail Spencer] appears in which movies",
+    "start_node": "Abigail Spencer",
+    "emitted_nodes": [
+      "In My Sleep"
+    ],
+    "emitted_edges": [
+      "e18265"
+    ],
+    "optimal_path": [
+      "Abigail Spencer",
+      "In My Sleep"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0004",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what kind of film is [A Star Is Born]",
+    "start_node": "A Star Is Born",
+    "emitted_nodes": [
+      "Drama",
+      "Music"
+    ],
+    "emitted_edges": [
+      "e15868",
+      "e120588"
+    ],
+    "optimal_path": [
+      "A Star Is Born",
+      "Drama"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0005",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "the film [I Dream Too Much] starred which actors",
+    "start_node": "I Dream Too Much",
+    "emitted_nodes": [
+      "Henry Fonda",
+      "Lily Pons"
+    ],
+    "emitted_edges": [
+      "e85284",
+      "e85286"
+    ],
+    "optimal_path": [
+      "I Dream Too Much",
+      "Henry Fonda"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0006",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who is the director of [Massacre at Central High]",
+    "start_node": "Massacre at Central High",
+    "emitted_nodes": [
+      "Rene Daalder"
+    ],
+    "emitted_edges": [
+      "e55888"
+    ],
+    "optimal_path": [
+      "Massacre at Central High",
+      "Rene Daalder"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0007",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "which person wrote the movie [Nanny McPhee]",
+    "start_node": "Nanny McPhee",
+    "emitted_nodes": [
+      "Emma Thompson",
+      "Christianna Brand"
+    ],
+    "emitted_edges": [
+      "e49472",
+      "e49474"
+    ],
+    "optimal_path": [
+      "Nanny McPhee",
+      "Emma Thompson"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0008",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who is the director of [Welcome to Sarajevo]",
+    "start_node": "Welcome to Sarajevo",
+    "emitted_nodes": [
+      "Michael Winterbottom"
+    ],
+    "emitted_edges": [
+      "e150626"
+    ],
+    "optimal_path": [
+      "Welcome to Sarajevo",
+      "Michael Winterbottom"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0009",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "can you describe movie [Metallica Through the Never] in a few words",
+    "start_node": "Metallica Through the Never",
+    "emitted_nodes": [
+      "metallica"
+    ],
+    "emitted_edges": [
+      "e13996"
+    ],
+    "optimal_path": [
+      "Metallica Through the Never",
+      "metallica"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0010",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "the film [Don't Bother to Knock] was written by who",
+    "start_node": "Don't Bother to Knock",
+    "emitted_nodes": [
+      "Daniel Taradash",
+      "Charlotte Armstrong"
+    ],
+    "emitted_edges": [
+      "e41146",
+      "e41148"
+    ],
+    "optimal_path": [
+      "Don't Bother to Knock",
+      "Daniel Taradash"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0011",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "[Jennifer Westfeldt] was the director of which films",
+    "start_node": "Jennifer Westfeldt",
+    "emitted_nodes": [
+      "Friends with Kids"
+    ],
+    "emitted_edges": [
+      "e148993"
+    ],
+    "optimal_path": [
+      "Jennifer Westfeldt",
+      "Friends with Kids"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0012",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who stars in [Spirited Away]",
+    "start_node": "Spirited Away",
+    "emitted_nodes": [
+      "Miyu Irino",
+      "Mari Natsuki",
+      "Rumi Hiiragi"
+    ],
+    "emitted_edges": [
+      "e173952",
+      "e173954",
+      "e173956"
+    ],
+    "optimal_path": [
+      "Spirited Away",
+      "Miyu Irino"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0013",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who starred in [Eye of the Dolphin]",
+    "start_node": "Eye of the Dolphin",
+    "emitted_nodes": [
+      "Carly Schroeder",
+      "Adrian Dunbar",
+      "Christine Adams",
+      "George Harris"
+    ],
+    "emitted_edges": [
+      "e204758",
+      "e204760",
+      "e204762",
+      "e204764"
+    ],
+    "optimal_path": [
+      "Eye of the Dolphin",
+      "Carly Schroeder"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0014",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who is listed as director for [In Their Skin]",
+    "start_node": "In Their Skin",
+    "emitted_nodes": [
+      "Jeremy Power Regimbal"
+    ],
+    "emitted_edges": [
+      "e209664"
+    ],
+    "optimal_path": [
+      "In Their Skin",
+      "Jeremy Power Regimbal"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0015",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what does [John Canada Terrell] star in",
+    "start_node": "John Canada Terrell",
+    "emitted_nodes": [
+      "She's Gotta Have It"
+    ],
+    "emitted_edges": [
+      "e126755"
+    ],
+    "optimal_path": [
+      "John Canada Terrell",
+      "She's Gotta Have It"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0016",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what films did [Vivienne Laxdal] write",
+    "start_node": "Vivienne Laxdal",
+    "emitted_nodes": [
+      "These Girls"
+    ],
+    "emitted_edges": [
+      "e171021"
+    ],
+    "optimal_path": [
+      "Vivienne Laxdal",
+      "These Girls"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0017",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "which movies are about [shirley maclaine]",
+    "start_node": "shirley maclaine",
+    "emitted_nodes": [
+      "The Apartment",
+      "In Her Shoes",
+      "Terms of Endearment",
+      "Irma la Douce",
+      "The Children's Hour",
+      "Two for the Seesaw"
+    ],
+    "emitted_edges": [
+      "e92941",
+      "e162445",
+      "e240147",
+      "e53395",
+      "e263275",
+      "e99605"
+    ],
+    "optimal_path": [
+      "shirley maclaine",
+      "The Apartment"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0018",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what movies did [Stephen Daldry] direct",
+    "start_node": "Stephen Daldry",
+    "emitted_nodes": [
+      "The Reader",
+      "The Hours",
+      "Billy Elliot",
+      "Trash"
+    ],
+    "emitted_edges": [
+      "e199713",
+      "e243049",
+      "e214935",
+      "e186425"
+    ],
+    "optimal_path": [
+      "Stephen Daldry",
+      "The Reader"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0019",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what does [Darwin Joston] act in",
+    "start_node": "Darwin Joston",
+    "emitted_nodes": [
+      "Assault on Precinct 13"
+    ],
+    "emitted_edges": [
+      "e258773"
+    ],
+    "optimal_path": [
+      "Darwin Joston",
+      "Assault on Precinct 13"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0020",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who acted in [55 Days at Peking]",
+    "start_node": "55 Days at Peking",
+    "emitted_nodes": [
+      "Charlton Heston",
+      "David Niven",
+      "Ava Gardner"
+    ],
+    "emitted_edges": [
+      "e145772",
+      "e145774",
+      "e145776"
+    ],
+    "optimal_path": [
+      "55 Days at Peking",
+      "Charlton Heston"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0021",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who directed [Invasion U.S.A.]",
+    "start_node": "Invasion U.S.A.",
+    "emitted_nodes": [
+      "Joseph Zito"
+    ],
+    "emitted_edges": [
+      "e209626"
+    ],
+    "optimal_path": [
+      "Invasion U.S.A.",
+      "Joseph Zito"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0022",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "what film did [William L. White] write",
+    "start_node": "William L. White",
+    "emitted_nodes": [
+      "They Were Expendable"
+    ],
+    "emitted_edges": [
+      "e83231"
+    ],
+    "optimal_path": [
+      "William L. White",
+      "They Were Expendable"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0023",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "the movie [Roadracers] starred who",
+    "start_node": "Roadracers",
+    "emitted_nodes": [
+      "Salma Hayek",
+      "David Arquette",
+      "Jason Wiles"
+    ],
+    "emitted_edges": [
+      "e105332",
+      "e105334",
+      "e105336"
+    ],
+    "optimal_path": [
+      "Roadracers",
+      "Salma Hayek"
+    ]
+  },
+  {
+    "id": "metaqa_1hop_test_0024",
+    "graph_id": "metaqa/1hop",
+    "split": "test",
+    "query": "who wrote the film [Remarkable Power]",
+    "start_node": "Remarkable Power",
+    "emitted_nodes": [
+      "Brandon Beckner"
+    ],
+    "emitted_edges": [
+      "e231828"
+    ],
+    "optimal_path": [
+      "Remarkable Power",
+      "Brandon Beckner"
+    ]
+  }
+]

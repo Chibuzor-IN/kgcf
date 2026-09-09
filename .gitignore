@@ -20,3 +20,6 @@ data/repos
 
 # Downloaded benchmark data
 data/crosscodeeval/*.tar.xz
+
+# Downloaded raw MetaQA distribution
+data/metaqa_raw
