@@ -23,3 +23,5 @@ data/crosscodeeval/*.tar.xz
 
 # Downloaded raw MetaQA distribution
 data/metaqa_raw
+
+CLAUDE.md
