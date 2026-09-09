@@ -156,8 +156,10 @@ class SemanticGraphCrawler:
                 continue
             if node_id in self._visited_nodes or node_id in self._seen_nodes:
                 continue
-            cum_score = score * parent_node_score
-            priority = -cum_score
+            node_level = parent_level + 1
+            full_parent_score = parent_node_score ** (max(parent_level, 1))
+            geometric_mean = (full_parent_score * score) ** (1 / node_level)
+            priority = -geometric_mean
             heapq.heappush(
                 self._priority_queue, (priority, node_id, parent_level + 1)
             )
