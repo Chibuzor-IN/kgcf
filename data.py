@@ -23,7 +23,9 @@ SYSTEM_PROMPT = (
     "scores as a JSON array of objects with node_id and score fields. Every "
     "score node_id must be copied verbatim from a neighbor node_id, and every "
     "emitted edge ID must be copied verbatim from a neighbor via_edge; never "
-    "invent, modify, or combine IDs. still_needed is strictly for tracking what information is "
+    "invent, modify, or combine IDs. Score only the nodes listed in neighbors; "
+    "never score the current node itself, and when the neighbors list is empty "
+    "return an empty scores array. still_needed is strictly for tracking what information is "
     "still required to answer the query. Respond only with valid JSON."
 )
 
