@@ -17,7 +17,7 @@ DUMMY_RL_GRAPH_IDS = tuple(
 )
 SYSTEM_PROMPT = (
     "Navigate the knowledge graph one step at a time. Score the available "
-    "neighbors, set emit_node to true only when the current node's own summary "
+    "neighbors, set emit_node to true only when the current node's own data "
     "is needed to answer the query, emit edge IDs only when their relation is "
     "needed, update what is still needed, and decide whether to stop. Return "
     "scores as a JSON array of objects with node_id and score fields. Every "
