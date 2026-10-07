@@ -16,6 +16,8 @@ from pydantic import (
     ValidationError,
 )
 
+from vllm import LLM, SamplingParams
+
 from base import generate
 from data import SYSTEM_PROMPT, load_graph_data_by_id
 
@@ -310,26 +312,10 @@ class SemanticGraphCrawler:
             "still_needed": still_needed,
         }
 
-    def turn(
+    def postprocess_turn(
         self,
-        query: str,
-        still_needed: str,
-        current_node: Node,
-        neighbors: list[Dict[str, str]],
-        generation_kwargs: Optional[dict] = None,
+        generation
     ) -> Step:
-        model_input = {
-            "query": query,
-            "still_needed": still_needed,
-            "current": current_node.summary,
-            "neighbors": neighbors,
-        }
-        generation = generate(
-            self._model,
-            prompt=json.dumps(model_input),
-            system_prompt=SYSTEM_PROMPT,
-            **(generation_kwargs or {}),
-        )
         try:
             response_data = json.loads(generation["text"])
         except json.JSONDecodeError as error:
@@ -340,11 +326,41 @@ class SemanticGraphCrawler:
         except ValidationError as error:
             raise InvalidTurnError(generation, error, INVALID_SCHEMA_REASON) from error
 
-        self._visited_nodes.add(current_node.id)
-
         return Step(
             prompt_ids=generation["prompt_ids"],
             completion_ids=generation["completion_ids"],
             logprobs=generation["logprobs"],
             response=response_data,
         )
+
+    def prepare_turn_data(self, query, still_needed, current_node, neighbors):
+        return {
+            "query": query,
+            "still_needed": still_needed,
+            "current": current_node.summary,
+            "neighbors": neighbors,
+        }
+
+    def turn(
+        self,
+        query: str,
+        still_needed: str,
+        current_node: Node,
+        neighbors: list[Dict[str, str]],
+        generation_kwargs: Optional[dict] = None,
+    ) -> Step:
+        model_input = self.prepare_turn_data(query, still_needed, current_node, neighbors)
+        generation = generate(
+            self._model,
+            prompt=json.dumps(model_input),
+            system_prompt=SYSTEM_PROMPT,
+            **(generation_kwargs or {}),
+        )
+        step = self.postprocess_turn(generation)
+        self._visited_nodes.add(current_node.id)
+        return step
+
+class BatchedCrawlerManager:
+    def __init__(self, model):
+        self.llm = LLM(model=model)
+
