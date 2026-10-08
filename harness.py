@@ -133,6 +133,11 @@ class SemanticGraphCrawler:
         self._seen_nodes = set()
         self._hallucinated_node_ids = []
         self._priority_queue = []
+        self._dirty = False
+        self._steps = []
+        self._query = None
+        self._still_needed = None
+        self._max_turns = None
 
     def dequeue_next_node(self) -> Optional[tuple[float, int, Node]]:
         if not self._priority_queue:
@@ -178,7 +183,97 @@ class SemanticGraphCrawler:
             "summary": neighbor.summary,
             "relation": edge.summary,
         }
-    
+
+    def prepare_request(self, *, query=None, start_node_id=None, max_turns=20, still_needed=None):
+        current_node = None
+        has_explored_all_nodes = False
+        current_node_score = None
+        current_level = None
+
+        if not self._dirty:
+            assert query is not None, "Query must be provided"
+            assert start_node_id is not None, "Start node ID must be provided"
+            assert still_needed is None, "still_needed must be None for initial request"
+            self._query = query
+            self._still_needed = query
+            self._max_turns = max_turns
+            self._dirty = True
+            self._start_node_id = start_node_id
+            current_node = self.graph.get_node(start_node_id)
+        else:
+            assert still_needed is not None, "still_needed must be provided for subsequent requests"
+            self._still_needed = still_needed
+            next_node_data = self.dequeue_next_node()
+            has_explored_all_nodes = next_node_data is None
+
+            if not has_explored_all_nodes:
+                current_node_score, current_level, current_node = next_node_data
+        
+        neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in current_node] if current_node else []
+        
+        query_data = {
+            "query": self._query,
+            "still_needed": self._still_needed,
+            "current": current_node.summary if current_node else None,
+            "neighbors": neighbors,
+        }
+
+        return {
+            "current_node_score": current_node_score,
+            "current_level": current_level,
+            "query_data": query_data,
+            "has_explored_all_nodes": has_explored_all_nodes,
+            "current_node": current_node,
+        }
+
+    def postprocess_request(self, step, current_node_score, current_level, current_node):
+        self._steps.append(step)
+        response_data = step.response
+        if LOG_DATA:
+            print(f"Crawling: {current_node.id}: {current_node.summary},\n"
+                    f"Still Needed: {response_data['still_needed']},\n"
+                    f"Reasoning: {response_data['reasoning']},\n"
+                    f"Scores: {response_data['scores']},\n"
+                    f"Emit Node: {response_data['emit_node']},\n"
+                    f"Emitted Edges: {response_data['emitted_edges']},\n"
+                    f"Stop: {response_data['stop']}\n")
+        scores = response_data['scores']
+        self._still_needed = response_data['still_needed']
+        emit_node = response_data['emit_node']
+        emitted_edges = response_data['emitted_edges']
+        stop = response_data['stop']
+        hallucinated = []
+
+        if emit_node:
+            self._emitted_nodes.add(current_node.id)
+        if emitted_edges:
+            self._emitted_edges.update(emitted_edges)
+
+        if scores:
+            hallucinated = self.enqueue_nodes(
+                [
+                    (score_entry["node_id"], score_entry["score"])
+                    for score_entry in scores
+                ],
+                current_node_score,
+                current_level,
+                {neighbor["node_id"] for neighbor in self.graph.neighbors(current_node.id)},
+            )
+
+            if hallucinated:
+                if LOG_DATA:
+                    print(
+                        f"Skipped unavailable neighbor IDs at node {current_node.id}: "
+                        f"{hallucinated}"
+                    )
+                self._hallucinated_node_ids.extend(hallucinated)
+        
+        return {
+            "astep": step,
+            "stop": stop,
+            "new_hallucinated_node_ids": hallucinated
+        }
+
     def crawl(
         self,
         query: str,
