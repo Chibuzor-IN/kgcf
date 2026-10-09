@@ -464,3 +464,107 @@ class BatchedCrawlerManager:
     def __init__(self, model):
         self.llm = LLM(model=model)
 
+    def generate_batch(self, requests, sampling_params=None) -> list[dict]:
+        messages = [
+            [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": json.dumps(request["query_data"])},
+            ]
+            for request in requests
+        ]
+        sampling_params = sampling_params or SamplingParams(max_tokens=2048, temperature=0, logprobs=0)
+        outputs = self.llm.chat(messages, sampling_params)
+        generations = []
+        for output in outputs:
+            completion = output.outputs[0]
+            generations.append({
+                "text": completion.text,
+                "prompt_ids": list(output.prompt_token_ids),
+                "completion_ids": list(completion.token_ids),
+                "logprobs": [lp[tid].logprob for lp, tid in zip(completion.logprobs, completion.token_ids)],
+            })
+        return generations
+
+    def crawl_batch(self, tasks, sampling_params=None, max_turns=20) -> list[dict]:
+        crawlers = []
+        requests = {}
+        for index, (graph, query, start_node_id) in enumerate(tasks):
+            crawler = SemanticGraphCrawler(None, graph)
+            crawler.reset()
+            crawlers.append(crawler)
+            requests[index] = crawler.prepare_request(
+                query=query, start_node_id=start_node_id, max_turns=max_turns
+            )
+
+        results = [None] * len(tasks)
+
+        while requests:
+            active = list(requests.keys())
+            generations = self.generate_batch(
+                [requests[index] for index in active], sampling_params
+            )
+
+            for index, generation in zip(active, generations):
+                crawler = crawlers[index]
+                request = requests.pop(index)
+                current_node = request["current_node"]
+
+                try:
+                    step = crawler.postprocess_turn(generation)
+                except InvalidTurnError as error:
+                    if LOG_DATA:
+                        print(
+                            f"Crawl error at node {current_node.id} ({error.reason}): {error}\n"
+                            f"Model response: {generation['text']}"
+                        )
+                    crawler._steps.append(
+                        Step(
+                            prompt_ids=generation["prompt_ids"],
+                            completion_ids=generation["completion_ids"],
+                            logprobs=generation["logprobs"],
+                            response={
+                                "reasoning": "Invalid model response.",
+                                "scores": [],
+                                "emit_node": False,
+                                "emitted_edges": [],
+                                "still_needed": crawler._still_needed,
+                                "stop": True,
+                            },
+                            valid=False,
+                            error=str(error),
+                        )
+                    )
+                    results[index] = crawler._result(
+                        crawler._steps,
+                        valid=False,
+                        invalid_reason=error.reason,
+                        error=str(error),
+                        still_needed=crawler._still_needed,
+                    )
+                    continue
+
+                output = crawler.postprocess_request(
+                    step,
+                    request["current_node_score"],
+                    request["current_level"],
+                    current_node,
+                )
+                step.hallucinated_node_ids = output["new_hallucinated_node_ids"]
+
+                if output["stop"] or len(crawler._steps) >= max_turns:
+                    results[index] = crawler._result(
+                        crawler._steps, valid=True, still_needed=crawler._still_needed
+                    )
+                    continue
+
+                next_request = crawler.prepare_request(still_needed=crawler._still_needed)
+                if next_request["has_explored_all_nodes"]:
+                    results[index] = crawler._result(
+                        crawler._steps, valid=True, still_needed=crawler._still_needed
+                    )
+                    continue
+
+                requests[index] = next_request
+
+        return results
+
