@@ -274,7 +274,7 @@ class SemanticGraphCrawler:
                 self._hallucinated_node_ids.extend(hallucinated)
         
         return {
-            "astep": step,
+            "step": step,
             "stop": stop,
             "new_hallucinated_node_ids": hallucinated
         }
