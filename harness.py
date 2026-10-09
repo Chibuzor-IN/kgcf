@@ -187,8 +187,8 @@ class SemanticGraphCrawler:
     def prepare_request(self, *, query=None, start_node_id=None, max_turns=20, still_needed=None):
         current_node = None
         has_explored_all_nodes = False
-        current_node_score = None
-        current_level = None
+        current_node_score = 0
+        current_level = 0
 
         if not self._dirty:
             assert query is not None, "Query must be provided"
@@ -209,7 +209,7 @@ class SemanticGraphCrawler:
             if not has_explored_all_nodes:
                 current_node_score, current_level, current_node = next_node_data
         
-        neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in current_node] if current_node else []
+        neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current_node.id)] if current_node else []
         
         query_data = {
             "query": self._query,
@@ -217,6 +217,9 @@ class SemanticGraphCrawler:
             "current": current_node.summary if current_node else None,
             "neighbors": neighbors,
         }
+
+        if current_node:
+            self._visited_nodes.add(current_node.id)
 
         return {
             "current_node_score": current_node_score,
@@ -249,6 +252,8 @@ class SemanticGraphCrawler:
         if emitted_edges:
             self._emitted_edges.update(emitted_edges)
 
+        neighbors = [self.format_neighbor(neighbor, edge) for neighbor, edge in self.graph.neighbors(current_node.id)]
+
         if scores:
             hallucinated = self.enqueue_nodes(
                 [
@@ -257,7 +262,7 @@ class SemanticGraphCrawler:
                 ],
                 current_node_score,
                 current_level,
-                {neighbor["node_id"] for neighbor in self.graph.neighbors(current_node.id)},
+                {neighbor["node_id"] for neighbor in neighbors},
             )
 
             if hallucinated:
