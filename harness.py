@@ -16,7 +16,7 @@ from pydantic import (
     ValidationError,
 )
 
-from vllm import LLM, SamplingParams
+from vllm import SamplingParams
 
 from base import generate
 from data import SYSTEM_PROMPT, load_graph_data_by_id
@@ -461,8 +461,8 @@ class SemanticGraphCrawler:
         return step
 
 class BatchedCrawlerManager:
-    def __init__(self, model):
-        self.llm = LLM(model=model)
+    def __init__(self, llm):
+        self.llm = llm
 
     def generate_batch(self, requests, sampling_params=None) -> list[dict]:
         messages = [

@@ -5,14 +5,14 @@ import torch
 
 from peft import PeftModel
 from trl import GRPOConfig, GRPOTrainer
-from trl.models import unwrap_model_for_generation
+from vllm import SamplingParams
 
 from base import model, tokenizer
 from data import build_rl_dataset
 from harness import (
     INVALID_JSON_REASON,
     INVALID_SCHEMA_REASON,
-    SemanticGraphCrawler,
+    BatchedCrawlerManager,
     load_graph_by_id,
 )
 
@@ -146,51 +146,39 @@ def reward_func(
     return rewards
 
 def rollout_func(prompts: list[str], trainer: GRPOTrainer):
+    # TRL syncs the policy weights into this vLLM engine before calling rollout_func.
+    manager = BatchedCrawlerManager(trainer.vllm_generation.llm)
+    sampling_params = SamplingParams(max_tokens=2048, temperature=1.0, top_p=1.0, logprobs=0)
+    tasks = []
+    for prompt in prompts:
+        task_data = json.loads(prompt)
+        graph = load_graph_by_id(task_data["graph_id"])
+        tasks.append((graph, task_data["query"], task_data["start_node"]))
+
+    results = manager.crawl_batch(tasks, sampling_params)
+
     prompt_ids = []
     completion_ids = []
     logprobs = []
-    trajectories = []
-    with unwrap_model_for_generation(
-        trainer.model_wrapped,
-        trainer.accelerator,
-        gather_deepspeed3_params=trainer.args.ds3_gather_for_generation,
-        generation_kwargs=trainer.generation_kwargs,
-    ) as rollout_model:
-        for prompt in prompts:
-            task_data = json.loads(prompt)
-            graph_id = task_data["graph_id"]
-            graph = load_graph_by_id(graph_id)
-            crawler = SemanticGraphCrawler(rollout_model, graph)
-            generation_kwargs = {
-                "max_new_tokens": 2048,
-                "num_beams": 1,
-                "do_sample": True,
-                "temperature": 1.0,
-                "top_p": 1.0,
-                "return_dict_in_generate": True,
-                "output_scores": True,
-            }
-            result = crawler.crawl(task_data['query'], task_data['start_node'], generation_kwargs=generation_kwargs)
-
-            steps = result["steps"]
-            prompt_ids.append(steps[0].prompt_ids)
-            completion_ids.append([
-                token
-                for step in steps
-                for token in step.completion_ids
-            ])
-            logprobs.append([
-                logprob
-                for step in steps
-                for logprob in step.logprobs
-            ])
-            trajectories.append(result)
+    for result in results:
+        steps = result["steps"]
+        prompt_ids.append(steps[0].prompt_ids)
+        completion_ids.append([
+            token
+            for step in steps
+            for token in step.completion_ids
+        ])
+        logprobs.append([
+            logprob
+            for step in steps
+            for logprob in step.logprobs
+        ])
 
     return {
         "prompt_ids": prompt_ids,
         "completion_ids": completion_ids,
         "logprobs": logprobs,
-        "trajectories": trajectories,
+         "trajectories": results,
     }
 
 class CrawlerGRPOTrainer(GRPOTrainer):
@@ -347,6 +335,8 @@ def build_trainer() -> GRPOTrainer:
         save_strategy="epoch",
         report_to="none",
         remove_unused_columns=False,
+        use_vllm=True,
+        vllm_mode="colocate",
     )
     return CrawlerGRPOTrainer(
         model=policy,
