@@ -337,6 +337,7 @@ def build_trainer() -> GRPOTrainer:
         remove_unused_columns=False,
         use_vllm=True,
         vllm_mode="colocate",
+        vllm_importance_sampling_correction=False,
     )
     return CrawlerGRPOTrainer(
         model=policy,
