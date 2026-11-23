@@ -9,19 +9,32 @@ wheels/
 # Virtual environments
 .venv
 
-# Vizualizations
-vizualizations/*
-
 # Checkpoints
 outputs/*
 
 # Benchmark repositories
 data/repos
 
-# Downloaded benchmark data
-data/crosscodeeval/*.tar.xz
-
 # Downloaded raw MetaQA distribution
 data/metaqa_raw
 
 CLAUDE.md
+# Downloaded raw KGQA datasets
+data/rog_cwq_raw
+data/rog_webqsp_raw
+data/2wiki_raw
+data/stark_raw
+
+# Generated KGQA graphs
+data/graphs/rog_cwq
+data/graphs/rog_webqsp
+data/graphs/2wiki
+data/graphs/stark_prime
+
+# Local caches, backups and logs
+data/contextbench/llm_cache.sqlite3*
+data/sherpa/repos.json.bak
+data/sherpa/logs
+
+# Graphs over GitHub's file size limit
+data/graphs/huggingface-transformers-1f9f57a
