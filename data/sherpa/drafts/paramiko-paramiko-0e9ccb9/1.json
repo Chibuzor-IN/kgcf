@@ -1,0 +1,2013 @@
+{
+  "repo_id": "paramiko-paramiko-0e9ccb9",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.267655+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:1",
+      "form": "issue",
+      "query": "Interoperating with an SSH agent that sends DER-encoded structures, our parser hit an unknown-encoding-type exception for boolean values, and one buffer with a length larger than the remaining bytes made the decoder silently return nothing instead of erroring. I want the exact rules: which tags decode into sequences and integers, what happens with identifiers above 30 and long-form lengths, when decoding stops quietly, and how the encoder picks between the short and long length form.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ber.py::function::decode_next::50",
+        "paramiko/ber.py::function::decode_sequence::97",
+        "paramiko/ber.py::function::encode_tlv::107"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451160"
+      },
+      "scenario": "BER decoding walks a byte buffer element by element, parsing multi-byte identifiers, short and long form lengths, decoding sequences recursively and integers natively, and rejecting unknown tags with an exception, while encoding writes tag-length-value elements with the long length form only above 127 bytes."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:1",
+      "form": "title",
+      "query": "BER decoder accepts sequences and integers only",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ber.py::function::decode_next::50",
+        "paramiko/ber.py::function::decode_sequence::97",
+        "paramiko/ber.py::function::encode_tlv::107"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451160"
+      },
+      "scenario": "BER decoding walks a byte buffer element by element, parsing multi-byte identifiers, short and long form lengths, decoding sequences recursively and integers natively, and rejecting unknown tags with an exception, while encoding writes tag-length-value elements with the long length form only above 127 bytes."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:1",
+      "form": "how",
+      "query": "How does the binary encoding layer decode elements from a byte buffer and encode them back?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ber.py::function::decode_next::50",
+        "paramiko/ber.py::function::decode_sequence::97",
+        "paramiko/ber.py::function::encode_tlv::107"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451160"
+      },
+      "scenario": "BER decoding walks a byte buffer element by element, parsing multi-byte identifiers, short and long form lengths, decoding sequences recursively and integers natively, and rejecting unknown tags with an exception, while encoding writes tag-length-value elements with the long length form only above 127 bytes."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:1",
+      "form": "why",
+      "query": "Why does my DER boolean value raise an unknown encoding type exception?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ber.py::function::decode_next::50",
+        "paramiko/ber.py::function::decode_sequence::97",
+        "paramiko/ber.py::function::encode_tlv::107"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451160"
+      },
+      "scenario": "BER decoding walks a byte buffer element by element, parsing multi-byte identifiers, short and long form lengths, decoding sequences recursively and integers natively, and rejecting unknown tags with an exception, while encoding writes tag-length-value elements with the long length form only above 127 bytes."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:1",
+      "form": "what",
+      "query": "What is the behavior of the binary element decoder for sequence tags, integer tags, multi-byte identifiers, and lengths that exceed the buffer?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ber.py::function::decode_next::50",
+        "paramiko/ber.py::function::decode_sequence::97",
+        "paramiko/ber.py::function::encode_tlv::107"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451160"
+      },
+      "scenario": "BER decoding walks a byte buffer element by element, parsing multi-byte identifiers, short and long form lengths, decoding sequences recursively and integers natively, and rejecting unknown tags with an exception, while encoding writes tag-length-value elements with the long length form only above 127 bytes."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:2",
+      "form": "issue",
+      "query": "We used a channel's file interface to interleave standard output and standard error of a remote command, and both streams came back interleaved on the same reader, which we traced to both file wrappers reading from the same channel. A separate constructor exists for the error stream that reads from a distinct buffer. Separately, our resource checker complains that closing the file never closes the channel. I want the stream separation rules and what close actually does.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/channel.py::class::ChannelFile::1334",
+        "paramiko/channel.py::class::ChannelStderrFile::1366"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451162"
+      },
+      "scenario": "Reading from a channel-backed file object pulls from the channel's receive buffer while the standard-error variant pulls from a separate error stream, and closing either file object merely flushes the buffer without shutting down the underlying channel."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:2",
+      "form": "title",
+      "query": "Channel file objects do not close the channel",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/channel.py::class::ChannelFile::1334",
+        "paramiko/channel.py::class::ChannelStderrFile::1366"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451162"
+      },
+      "scenario": "Reading from a channel-backed file object pulls from the channel's receive buffer while the standard-error variant pulls from a separate error stream, and closing either file object merely flushes the buffer without shutting down the underlying channel."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:2",
+      "form": "how",
+      "query": "How do the file objects created from a channel read standard output versus standard error, and what does closing them do?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/channel.py::class::ChannelFile::1334",
+        "paramiko/channel.py::class::ChannelStderrFile::1366"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451162"
+      },
+      "scenario": "Reading from a channel-backed file object pulls from the channel's receive buffer while the standard-error variant pulls from a separate error stream, and closing either file object merely flushes the buffer without shutting down the underlying channel."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:2",
+      "form": "why",
+      "query": "Why does closing the file-like object returned by a channel leave the channel open?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/channel.py::class::ChannelFile::1334",
+        "paramiko/channel.py::class::ChannelStderrFile::1366"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451162"
+      },
+      "scenario": "Reading from a channel-backed file object pulls from the channel's receive buffer while the standard-error variant pulls from a separate error stream, and closing either file object merely flushes the buffer without shutting down the underlying channel."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:2",
+      "form": "what",
+      "query": "What is the behavior of channel file wrappers when reading from the error stream, writing, or being closed while the channel is still in use?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/channel.py::class::ChannelFile::1334",
+        "paramiko/channel.py::class::ChannelStderrFile::1366"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::451162"
+      },
+      "scenario": "Reading from a channel-backed file object pulls from the channel's receive buffer while the standard-error variant pulls from a separate error stream, and closing either file object merely flushes the buffer without shutting down the underlying channel."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:3",
+      "form": "issue",
+      "query": "On our build runners the SSH agent is sometimes unavailable and code that expected a live agent connection crashed on None instead of skipping agent authentication. I want the discovery rules: which environment variable names the socket on POSIX, what failure means (an exception or a null return), and in which order the Windows agents are tried.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::450947"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451163"
+      },
+      "scenario": "Agent connection discovery uses the SSH_AUTH_SOCK environment variable and a Unix domain socket on POSIX systems, returning nothing when the socket cannot be connected, while Windows tries the Pageant agent first and the OpenSSH agent's named pipe second."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:3",
+      "form": "title",
+      "query": "SSH agent discovery prefers Unix socket, then Windows agents",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::450947"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451163"
+      },
+      "scenario": "Agent connection discovery uses the SSH_AUTH_SOCK environment variable and a Unix domain socket on POSIX systems, returning nothing when the socket cannot be connected, while Windows tries the Pageant agent first and the OpenSSH agent's named pipe second."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:3",
+      "form": "how",
+      "query": "How does the library locate a running SSH agent, and what does it return when none is reachable?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::450947"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451163"
+      },
+      "scenario": "Agent connection discovery uses the SSH_AUTH_SOCK environment variable and a Unix domain socket on POSIX systems, returning nothing when the socket cannot be connected, while Windows tries the Pageant agent first and the OpenSSH agent's named pipe second."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:3",
+      "form": "why",
+      "query": "Why does my code get no agent connection on a host where the agent socket exists but is stale?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::450947"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451163"
+      },
+      "scenario": "Agent connection discovery uses the SSH_AUTH_SOCK environment variable and a Unix domain socket on POSIX systems, returning nothing when the socket cannot be connected, while Windows tries the Pageant agent first and the OpenSSH agent's named pipe second."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:3",
+      "form": "what",
+      "query": "What is the behavior of agent discovery when the socket environment variable is unset, the socket connection fails, or both Windows agents are unavailable?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::450947"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451163"
+      },
+      "scenario": "Agent connection discovery uses the SSH_AUTH_SOCK environment variable and a Unix domain socket on POSIX systems, returning nothing when the socket cannot be connected, while Windows tries the Pageant agent first and the OpenSSH agent's named pipe second."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:4",
+      "form": "issue",
+      "query": "Debugging a failure on a Windows host, our log only had the raw error number, and the library apparently turns numbers into messages using the native message-formatting call with an allocation the caller must free. I want to confirm the exact mechanism, which flags are used, and what happens when the call fails or the buffer allocation is not freed.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::451003"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451166"
+      },
+      "scenario": "Windows error reporting converts a system error number into its human-readable message by calling the Windows formatting API with a system-allocated buffer, copying the string out and freeing the allocation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:4",
+      "form": "title",
+      "query": "Windows system errors formatted via the native API",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::451003"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451166"
+      },
+      "scenario": "Windows error reporting converts a system error number into its human-readable message by calling the Windows formatting API with a system-allocated buffer, copying the string out and freeing the allocation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:4",
+      "form": "how",
+      "query": "How are numeric Windows system errors turned into readable messages?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::451003"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451166"
+      },
+      "scenario": "Windows error reporting converts a system error number into its human-readable message by calling the Windows formatting API with a system-allocated buffer, copying the string out and freeing the allocation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:4",
+      "form": "why",
+      "query": "Why do Windows failures in my logs appear as text instead of error numbers?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::451003"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451166"
+      },
+      "scenario": "Windows error reporting converts a system error number into its human-readable message by calling the Windows formatting API with a system-allocated buffer, copying the string out and freeing the allocation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:4",
+      "form": "what",
+      "query": "What is the behavior of Windows error formatting when the formatting call fails, the message is empty, or the buffer is already freed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::451003"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::451166"
+      },
+      "scenario": "Windows error reporting converts a system error number into its human-readable message by calling the Windows formatting API with a system-allocated buffer, copying the string out and freeing the allocation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:6",
+      "form": "issue",
+      "query": "Our event loop selects on a channel's pipe and occasionally blocked forever, which we traced to the readiness event: it is set when data is fed, cleared when the buffer is drained, and, importantly, pre-set when the pipe is created already closed so select never sleeps forever. Reads with a timeout raise a specific timeout exception rather than returning partial data. I want the full signalling contract: when the event is set and cleared, what a zero timeout does, and how draining interacts with the event.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/buffered_pipe.py::class::BufferedPipe::39",
+        "paramiko/buffered_pipe.py::function::empty::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451167"
+      },
+      "scenario": "The buffered pipe is a thread-safe byte feeder: a writer thread feeds data and notifies waiting readers, readers block with an optional timeout that raises when it expires, an optional event signals readiness for select-style waiting and is pre-set when the pipe already holds data or is closed, and draining returns and clears the buffer while clearing the event."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:6",
+      "form": "title",
+      "query": "Buffered pipe readiness event and timeout semantics",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/buffered_pipe.py::class::BufferedPipe::39",
+        "paramiko/buffered_pipe.py::function::empty::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451167"
+      },
+      "scenario": "The buffered pipe is a thread-safe byte feeder: a writer thread feeds data and notifies waiting readers, readers block with an optional timeout that raises when it expires, an optional event signals readiness for select-style waiting and is pre-set when the pipe already holds data or is closed, and draining returns and clears the buffer while clearing the event."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:6",
+      "form": "how",
+      "query": "How does the internal byte pipe signal readiness to select-style waiters and handle timed reads?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/buffered_pipe.py::class::BufferedPipe::39",
+        "paramiko/buffered_pipe.py::function::empty::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451167"
+      },
+      "scenario": "The buffered pipe is a thread-safe byte feeder: a writer thread feeds data and notifies waiting readers, readers block with an optional timeout that raises when it expires, an optional event signals readiness for select-style waiting and is pre-set when the pipe already holds data or is closed, and draining returns and clears the buffer while clearing the event."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:6",
+      "form": "why",
+      "query": "Why does my select loop on a channel pipe never wake up after the remote side closes?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/buffered_pipe.py::class::BufferedPipe::39",
+        "paramiko/buffered_pipe.py::function::empty::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451167"
+      },
+      "scenario": "The buffered pipe is a thread-safe byte feeder: a writer thread feeds data and notifies waiting readers, readers block with an optional timeout that raises when it expires, an optional event signals readiness for select-style waiting and is pre-set when the pipe already holds data or is closed, and draining returns and clears the buffer while clearing the event."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:6",
+      "form": "what",
+      "query": "What is the behavior of the buffered pipe when the event is attached after data arrives, a read timeout expires, or the buffer is drained while a reader waits?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/buffered_pipe.py::class::BufferedPipe::39",
+        "paramiko/buffered_pipe.py::function::empty::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451167"
+      },
+      "scenario": "The buffered pipe is a thread-safe byte feeder: a writer thread feeds data and notifies waiting readers, readers block with an optional timeout that raises when it expires, an optional event signals readiness for select-style waiting and is pre-set when the pipe already holds data or is closed, and draining returns and clears the buffer while clearing the event."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:7",
+      "form": "issue",
+      "query": "Comparing an agent-held key with one loaded from disk, most operations behaved identically, but for an exotic key type the agent key refused operations the local copy supported. The agent key apparently reconstructs a real key object from the agent's blob when possible and keeps it as an inner reference, while signing always goes through the agent. I want the delegation rules: which operations work through the inner key, what happens for unrecognised key types, and how signing is special.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/agent.py::class::AgentKey::425",
+        "paramiko/agent.py::function::get_bits::467"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451159"
+      },
+      "scenario": "A key held by the SSH agent delegates most operations to a locally reconstructed inner key parsed from the agent's key blob when the type is recognised, falling back to agent-only behaviour such as remote signing when it is not."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:7",
+      "form": "title",
+      "query": "Agent keys proxy to a reconstructed inner key",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/agent.py::class::AgentKey::425",
+        "paramiko/agent.py::function::get_bits::467"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451159"
+      },
+      "scenario": "A key held by the SSH agent delegates most operations to a locally reconstructed inner key parsed from the agent's key blob when the type is recognised, falling back to agent-only behaviour such as remote signing when it is not."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:7",
+      "form": "how",
+      "query": "How do agent-held keys support normal key operations without holding private material?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/agent.py::class::AgentKey::425",
+        "paramiko/agent.py::function::get_bits::467"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451159"
+      },
+      "scenario": "A key held by the SSH agent delegates most operations to a locally reconstructed inner key parsed from the agent's key blob when the type is recognised, falling back to agent-only behaviour such as remote signing when it is not."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:7",
+      "form": "why",
+      "query": "Why does my agent-held key fail an operation that works for the same key loaded from a file?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/agent.py::class::AgentKey::425",
+        "paramiko/agent.py::function::get_bits::467"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451159"
+      },
+      "scenario": "A key held by the SSH agent delegates most operations to a locally reconstructed inner key parsed from the agent's key blob when the type is recognised, falling back to agent-only behaviour such as remote signing when it is not."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:7",
+      "form": "what",
+      "query": "What is the behavior of an agent key when the agent's blob parses to a known type, an unknown type, or the agent connection drops?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/agent.py::class::AgentKey::425",
+        "paramiko/agent.py::function::get_bits::467"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451159"
+      },
+      "scenario": "A key held by the SSH agent delegates most operations to a locally reconstructed inner key parsed from the agent's key blob when the type is recognised, falling back to agent-only behaviour such as remote signing when it is not."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:8",
+      "form": "issue",
+      "query": "Pointing our tooling at a user's SSH config, a Host pattern with wildcards matched more hosts than expected and a Match block referencing the canonical hostname behaved differently from OpenSSH. I want the matching model: how Host patterns are matched, when Match blocks are consulted, which tokens get expanded in values, and what the returned mapping does about case and multiple values per key.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/config.py::class::SSHConfig::45",
+        "paramiko/config.py::function::lookup::182"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451161"
+      },
+      "scenario": "SSH configuration lookup walks Host and Match blocks, expands tokens in option values, and returns a case-insensitive dictionary of resolved settings for the requested hostname."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:8",
+      "form": "title",
+      "query": "SSH config lookup matching and token expansion",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/config.py::class::SSHConfig::45",
+        "paramiko/config.py::function::lookup::182"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451161"
+      },
+      "scenario": "SSH configuration lookup walks Host and Match blocks, expands tokens in option values, and returns a case-insensitive dictionary of resolved settings for the requested hostname."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:8",
+      "form": "how",
+      "query": "How does configuration lookup decide which Host and Match blocks apply to a hostname and expand tokens?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/config.py::class::SSHConfig::45",
+        "paramiko/config.py::function::lookup::182"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451161"
+      },
+      "scenario": "SSH configuration lookup walks Host and Match blocks, expands tokens in option values, and returns a case-insensitive dictionary of resolved settings for the requested hostname."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:8",
+      "form": "why",
+      "query": "Why does my wildcard Host pattern match hosts the OpenSSH client would reject?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/config.py::class::SSHConfig::45",
+        "paramiko/config.py::function::lookup::182"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451161"
+      },
+      "scenario": "SSH configuration lookup walks Host and Match blocks, expands tokens in option values, and returns a case-insensitive dictionary of resolved settings for the requested hostname."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:8",
+      "form": "what",
+      "query": "What is the behavior of config lookup for overlapping Host patterns, Match conditions, and options appearing in multiple blocks?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/config.py::class::SSHConfig::45",
+        "paramiko/config.py::function::lookup::182"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451161"
+      },
+      "scenario": "SSH configuration lookup walks Host and Match blocks, expands tokens in option values, and returns a case-insensitive dictionary of resolved settings for the requested hostname."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:9",
+      "form": "issue",
+      "query": "A misconfigured server rejects our auth attempts with a disconnect whose description is the plain phrase service not available, and our logs needed the exact disconnect code to classify the failure. I want how the client-side auth flow proceeds through none, password, public-key and keyboard-interactive requests, and specifically what message and close behaviour the unavailable-service path produces.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_handler.py::class::AuthHandler::66",
+        "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451165"
+      },
+      "scenario": "The authentication machinery sends the various SSH auth request types and interprets the server's responses, and when the requested service is unavailable it sends a disconnect with the service-not-available code and a fixed English description, then closes the transport."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:9",
+      "form": "title",
+      "query": "Auth disconnects with service not available description",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_handler.py::class::AuthHandler::66",
+        "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451165"
+      },
+      "scenario": "The authentication machinery sends the various SSH auth request types and interprets the server's responses, and when the requested service is unavailable it sends a disconnect with the service-not-available code and a fixed English description, then closes the transport."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:9",
+      "form": "how",
+      "query": "How does the auth layer react when the server reports the auth service is unavailable?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_handler.py::class::AuthHandler::66",
+        "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451165"
+      },
+      "scenario": "The authentication machinery sends the various SSH auth request types and interprets the server's responses, and when the requested service is unavailable it sends a disconnect with the service-not-available code and a fixed English description, then closes the transport."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:9",
+      "form": "why",
+      "query": "Why does my connection drop with a plain service-not-available message during authentication?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_handler.py::class::AuthHandler::66",
+        "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451165"
+      },
+      "scenario": "The authentication machinery sends the various SSH auth request types and interprets the server's responses, and when the requested service is unavailable it sends a disconnect with the service-not-available code and a fixed English description, then closes the transport."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:9",
+      "form": "what",
+      "query": "What is the behavior of the authentication handler when the service is unavailable, a password is rejected, or keyboard-interactive is requested?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_handler.py::class::AuthHandler::66",
+        "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::451165"
+      },
+      "scenario": "The authentication machinery sends the various SSH auth request types and interprets the server's responses, and when the requested service is unavailable it sends a disconnect with the service-not-available code and a fixed English description, then closes the transport."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:11",
+      "form": "issue",
+      "query": "Seeking within a remote file object produced wrong data: the wrapper's user-level position differs from the underlying stream position because reading lines buffers ahead, and newline translation state affects what a seek means. I want to understand the two position counters, when they diverge, and how newline mode and buffering factor into seek and read behaviour.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/file.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "The base file wrapper tracks a user-visible position separately from the real stream position because line reading buffers ahead, keeps write and read buffers, and tracks newline style state for universal newline translation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:11",
+      "form": "title",
+      "query": "File wrapper keeps separate user and real positions",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/file.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "The base file wrapper tracks a user-visible position separately from the real stream position because line reading buffers ahead, keeps write and read buffers, and tracks newline style state for universal newline translation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:11",
+      "form": "how",
+      "query": "How does the base file object track its position, and why do user position and stream position differ?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/file.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "The base file wrapper tracks a user-visible position separately from the real stream position because line reading buffers ahead, keeps write and read buffers, and tracks newline style state for universal newline translation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:11",
+      "form": "why",
+      "query": "Why does seeking in my remote file object return unexpected bytes?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/file.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "The base file wrapper tracks a user-visible position separately from the real stream position because line reading buffers ahead, keeps write and read buffers, and tracks newline style state for universal newline translation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:11",
+      "form": "what",
+      "query": "What is the behavior of the file wrapper's position tracking when reading lines, seeking backwards, or switching newline modes?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/file.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "The base file wrapper tracks a user-visible position separately from the real stream position because line reading buffers ahead, keeps write and read buffers, and tracks newline style state for universal newline translation."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:13",
+      "form": "issue",
+      "query": "Porting a privilege-drop check to Windows, we needed token group information and found the library exposes a direct binding to the native token query call. I want to know which arguments it takes, what it returns, and what the failure modes are when the handle or information class is wrong.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/_winapi.py::function::GetTokenInformation::348"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451166"
+      },
+      "scenario": "A thin ctypes wrapper exposes the Windows token-information query, letting the caller ask for a specific information class about an access token and receiving the raw bytes back."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:13",
+      "form": "title",
+      "query": "Windows access token information via ctypes binding",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/_winapi.py::function::GetTokenInformation::348"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451166"
+      },
+      "scenario": "A thin ctypes wrapper exposes the Windows token-information query, letting the caller ask for a specific information class about an access token and receiving the raw bytes back."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:13",
+      "form": "how",
+      "query": "How does the Windows binding query information about an access token?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/_winapi.py::function::GetTokenInformation::348"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451166"
+      },
+      "scenario": "A thin ctypes wrapper exposes the Windows token-information query, letting the caller ask for a specific information class about an access token and receiving the raw bytes back."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:13",
+      "form": "why",
+      "query": "Why does my token group query return empty data on Windows?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/_winapi.py::function::GetTokenInformation::348"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451166"
+      },
+      "scenario": "A thin ctypes wrapper exposes the Windows token-information query, letting the caller ask for a specific information class about an access token and receiving the raw bytes back."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:13",
+      "form": "what",
+      "query": "What is the behavior of the token information binding when the token handle is invalid, the information class is unsupported, or the buffer is too small?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/_winapi.py::function::GetTokenInformation::348"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451166"
+      },
+      "scenario": "A thin ctypes wrapper exposes the Windows token-information query, letting the caller ask for a specific information class about an access token and receiving the raw bytes back."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:14",
+      "form": "issue",
+      "query": "Instrumenting our connection factory to log which configuration layer supplied each private key, the key source object accepts only three provenance labels: the SSH config file, explicit Python configuration, and implicit discovery in the home directory. Anything else is rejected with a value error. I want the accepted labels, where they are validated, and how the source renders itself in logs.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::__init__::138"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451164"
+      },
+      "scenario": "A private key authentication source records where the key came from among a fixed vocabulary of config file, Python configuration, or implicit home-directory discovery, and rejects any other provenance label at construction."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:14",
+      "form": "title",
+      "query": "Key sources track one of three provenance labels",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::__init__::138"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451164"
+      },
+      "scenario": "A private key authentication source records where the key came from among a fixed vocabulary of config file, Python configuration, or implicit home-directory discovery, and rejects any other provenance label at construction."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:14",
+      "form": "how",
+      "query": "How does a private-key auth source record and validate where the key came from?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::__init__::138"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451164"
+      },
+      "scenario": "A private key authentication source records where the key came from among a fixed vocabulary of config file, Python configuration, or implicit home-directory discovery, and rejects any other provenance label at construction."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:14",
+      "form": "why",
+      "query": "Why is my custom provenance label for a key source rejected?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::__init__::138"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451164"
+      },
+      "scenario": "A private key authentication source records where the key came from among a fixed vocabulary of config file, Python configuration, or implicit home-directory discovery, and rejects any other provenance label at construction."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:14",
+      "form": "what",
+      "query": "What is the behavior of key source construction for each accepted provenance label and for an unknown one?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::__init__::138"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451164"
+      },
+      "scenario": "A private key authentication source records where the key came from among a fixed vocabulary of config file, Python configuration, or implicit home-directory discovery, and rejects any other provenance label at construction."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:15",
+      "form": "issue",
+      "query": "Implementing a compatible server-side exchange for auditing, I need the exact exchange-hash input order for the curve25519 method: which version strings, payloads, keys and secret are hashed and in what order, when the reply is signed, and what the client does with the reply. The same question applies to how the hash is computed and the session keys activated right after the reply is sent.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451167"
+      },
+      "scenario": "The curve25519 key exchange reply computes the shared secret from the peer's public key bytes, builds the exchange hash from both version strings, both key-exchange payloads, the server key, both public keys and the shared secret, signs it with the server's host key, and immediately activates the new outbound encryption."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:15",
+      "form": "title",
+      "query": "Curve25519 exchange hash input order and activation",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451167"
+      },
+      "scenario": "The curve25519 key exchange reply computes the shared secret from the peer's public key bytes, builds the exchange hash from both version strings, both key-exchange payloads, the server key, both public keys and the shared secret, signs it with the server's host key, and immediately activates the new outbound encryption."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:15",
+      "form": "how",
+      "query": "How does the curve25519 key exchange build its exchange hash and respond to the client?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451167"
+      },
+      "scenario": "The curve25519 key exchange reply computes the shared secret from the peer's public key bytes, builds the exchange hash from both version strings, both key-exchange payloads, the server key, both public keys and the shared secret, signs it with the server's host key, and immediately activates the new outbound encryption."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:15",
+      "form": "why",
+      "query": "Why does my independent exchange-hash computation never match the library's?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451167"
+      },
+      "scenario": "The curve25519 key exchange reply computes the shared secret from the peer's public key bytes, builds the exchange hash from both version strings, both key-exchange payloads, the server key, both public keys and the shared secret, signs it with the server's host key, and immediately activates the new outbound encryption."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:15",
+      "form": "what",
+      "query": "What is the behavior of the curve25519 exchange when the peer key is malformed, the hash is computed, or the reply is sent?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451167"
+      },
+      "scenario": "The curve25519 key exchange reply computes the shared secret from the peer's public key bytes, builds the exchange hash from both version strings, both key-exchange payloads, the server key, both public keys and the shared secret, signs it with the server's host key, and immediately activates the new outbound encryption."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:16",
+      "form": "issue",
+      "query": "Loading EC keys in every way our users do: from a path, from an open file object, from wire bytes including certificate-type names, and from explicit key values, the constructor dispatches on whichever argument is present and returns early for file-based forms. I want the precedence order of the input forms, how the curve is identified for wire and value forms, and how certificate type names are handled.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ecdsakey.py::function::__init__::111"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451159"
+      },
+      "scenario": "Constructing an elliptic-curve key accepts several mutually exclusive input forms: a file object or filename with optional password, raw message bytes with a certificate suffix stripped from the type name, or explicit key values with the curve derived from the signing key's curve class."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:16",
+      "form": "title",
+      "query": "EC key construction dispatches on input form",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ecdsakey.py::function::__init__::111"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451159"
+      },
+      "scenario": "Constructing an elliptic-curve key accepts several mutually exclusive input forms: a file object or filename with optional password, raw message bytes with a certificate suffix stripped from the type name, or explicit key values with the curve derived from the signing key's curve class."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:16",
+      "form": "how",
+      "query": "How does elliptic-curve key construction choose between file, filename, message and value inputs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ecdsakey.py::function::__init__::111"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451159"
+      },
+      "scenario": "Constructing an elliptic-curve key accepts several mutually exclusive input forms: a file object or filename with optional password, raw message bytes with a certificate suffix stripped from the type name, or explicit key values with the curve derived from the signing key's curve class."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:16",
+      "form": "why",
+      "query": "Why does my EC key load differently from an open file than from raw bytes?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ecdsakey.py::function::__init__::111"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451159"
+      },
+      "scenario": "Constructing an elliptic-curve key accepts several mutually exclusive input forms: a file object or filename with optional password, raw message bytes with a certificate suffix stripped from the type name, or explicit key values with the curve derived from the signing key's curve class."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:16",
+      "form": "what",
+      "query": "What is the behavior of EC key construction when a filename and a message are both given, the type name carries a certificate suffix, or the curve is unknown?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/ecdsakey.py::function::__init__::111"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451159"
+      },
+      "scenario": "Constructing an elliptic-curve key accepts several mutually exclusive input forms: a file object or filename with optional password, raw message bytes with a certificate suffix stripped from the type name, or explicit key values with the curve derived from the signing key's curve class."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:17",
+      "form": "issue",
+      "query": "Modernising old integration code, we found module-level helpers for parsing an SSH config stream and resolving a host's settings that the docs mark as backward-compatibility wrappers around the configuration object's own methods. I want to confirm what they delegate to, whether any state is shared between calls, and what the recommended replacements are.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/util.py::function::parse_ssh_config::193"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451161"
+      },
+      "scenario": "A deprecated module-level function parses an SSH configuration stream by creating a configuration object, parsing into it, and returning it, while a companion function resolves a hostname against a given parsed configuration."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:17",
+      "form": "title",
+      "query": "Module-level config helpers wrap the config object",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/util.py::function::parse_ssh_config::193"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451161"
+      },
+      "scenario": "A deprecated module-level function parses an SSH configuration stream by creating a configuration object, parsing into it, and returning it, while a companion function resolves a hostname against a given parsed configuration."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:17",
+      "form": "how",
+      "query": "How do the module-level SSH configuration helpers relate to the configuration object's methods?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/util.py::function::parse_ssh_config::193"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451161"
+      },
+      "scenario": "A deprecated module-level function parses an SSH configuration stream by creating a configuration object, parsing into it, and returning it, while a companion function resolves a hostname against a given parsed configuration."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:17",
+      "form": "why",
+      "query": "Why are the module-level config functions marked deprecated in my linter?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/util.py::function::parse_ssh_config::193"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451161"
+      },
+      "scenario": "A deprecated module-level function parses an SSH configuration stream by creating a configuration object, parsing into it, and returning it, while a companion function resolves a hostname against a given parsed configuration."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:17",
+      "form": "what",
+      "query": "What is the behavior of the module-level config helpers when given a stream, an unparsed configuration object, or repeated calls?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/util.py::function::parse_ssh_config::193"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451161"
+      },
+      "scenario": "A deprecated module-level function parses an SSH configuration stream by creating a configuration object, parsing into it, and returning it, while a companion function resolves a hostname against a given parsed configuration."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:18",
+      "form": "issue",
+      "query": "Investigating rekey behaviour on long transfers, the packetiser apparently starts with plain eight-byte block framing, no MAC, and counters for bytes and packets sent and received, with separate overflow counters. I want the initial cipher and MAC state, what the counters measure, and how they feed the rekey decision.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/packet.py::function::__init__::81"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451165"
+      },
+      "scenario": "The packet layer initialises with no cipher or MAC engines, eight-byte block sizes and zero MAC sizes, and tracks sent and received byte and packet counts plus overflow counters used to decide when rekeying is due."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:18",
+      "form": "title",
+      "query": "Packet layer starts unciphered and counts for rekey",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/packet.py::function::__init__::81"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451165"
+      },
+      "scenario": "The packet layer initialises with no cipher or MAC engines, eight-byte block sizes and zero MAC sizes, and tracks sent and received byte and packet counts plus overflow counters used to decide when rekeying is due."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:18",
+      "form": "how",
+      "query": "How does the packet layer initialise its cipher, MAC and byte accounting state?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/packet.py::function::__init__::81"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451165"
+      },
+      "scenario": "The packet layer initialises with no cipher or MAC engines, eight-byte block sizes and zero MAC sizes, and tracks sent and received byte and packet counts plus overflow counters used to decide when rekeying is due."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:18",
+      "form": "why",
+      "query": "Why does my connection rekey after a certain volume of traffic?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/packet.py::function::__init__::81"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451165"
+      },
+      "scenario": "The packet layer initialises with no cipher or MAC engines, eight-byte block sizes and zero MAC sizes, and tracks sent and received byte and packet counts plus overflow counters used to decide when rekeying is due."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:18",
+      "form": "what",
+      "query": "What is the behavior of the packet layer at construction, after key exchange, and as counters grow toward rekey thresholds?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/packet.py::function::__init__::81"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451165"
+      },
+      "scenario": "The packet layer initialises with no cipher or MAC engines, eight-byte block sizes and zero MAC sizes, and tracks sent and received byte and packet counts plus overflow counters used to decide when rekeying is due."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:19",
+      "form": "issue",
+      "query": "Loading a custom moduli file, most of our primes were rejected with a does-not-meet-basic-requirements note even though they were strong primes. The filter insists on type at least 2, a test level of 4 or higher, and for certain test combinations at least 100 Miller-Rabin attempts, and it tolerates the stated bit length being one less than the real one. A generator of zero is silently replaced. I want the exact gates, the bit-length tolerance, and what is recorded for rejects.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/primes.py::function::_parse_modulus::63"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451160"
+      },
+      "scenario": "Parsing a line from the moduli file splits seven fields, applies quality gates on the prime's type, test level and Miller-Rabin attempts, replaces a zero generator with two, and accepts the stated bit length or exactly one more, recording rejected primes with a reason."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:19",
+      "form": "title",
+      "query": "Moduli parser rejects primes below strict quality gates",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/primes.py::function::_parse_modulus::63"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451160"
+      },
+      "scenario": "Parsing a line from the moduli file splits seven fields, applies quality gates on the prime's type, test level and Miller-Rabin attempts, replaces a zero generator with two, and accepts the stated bit length or exactly one more, recording rejected primes with a reason."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:19",
+      "form": "how",
+      "query": "How does the moduli file parser decide which candidate primes are usable?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/primes.py::function::_parse_modulus::63"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451160"
+      },
+      "scenario": "Parsing a line from the moduli file splits seven fields, applies quality gates on the prime's type, test level and Miller-Rabin attempts, replaces a zero generator with two, and accepts the stated bit length or exactly one more, recording rejected primes with a reason."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:19",
+      "form": "why",
+      "query": "Why were my custom strong primes rejected when loading the moduli file?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/primes.py::function::_parse_modulus::63"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451160"
+      },
+      "scenario": "Parsing a line from the moduli file splits seven fields, applies quality gates on the prime's type, test level and Miller-Rabin attempts, replaces a zero generator with two, and accepts the stated bit length or exactly one more, recording rejected primes with a reason."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:19",
+      "form": "what",
+      "query": "What is the behavior of modulus parsing when the type is below 2, the test level is mixed, the stated size is off by two, or the generator is zero?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/primes.py::function::_parse_modulus::63"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451160"
+      },
+      "scenario": "Parsing a line from the moduli file splits seven fields, applies quality gates on the prime's type, test level and Miller-Rabin attempts, replaces a zero generator with two, and accepts the stated bit length or exactly one more, recording rejected primes with a reason."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:20",
+      "form": "issue",
+      "query": "Our jump-host setup runs a proxy command with quoted arguments, and after a syntax tweak the connection started failing with a proxy command failure error. I want how the command line is tokenised, how the child process is spawned and which of its streams are piped, how timeouts factor into reads, and what happens when the child process exits mid-session.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/proxy.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "Creating a proxy command splits the command line with shell-like tokenisation, spawns it with all three streams piped and unbuffered, and forwards client traffic to the child's standard input while reading its standard output, reporting a proxy failure when the child dies."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:20",
+      "form": "title",
+      "query": "Proxy command lifecycle and failure reporting",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/proxy.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "Creating a proxy command splits the command line with shell-like tokenisation, spawns it with all three streams piped and unbuffered, and forwards client traffic to the child's standard input while reading its standard output, reporting a proxy failure when the child dies."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:20",
+      "form": "how",
+      "query": "How does a proxy command turn a command line into a tunnel for the transport?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/proxy.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "Creating a proxy command splits the command line with shell-like tokenisation, spawns it with all three streams piped and unbuffered, and forwards client traffic to the child's standard input while reading its standard output, reporting a proxy failure when the child dies."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:20",
+      "form": "why",
+      "query": "Why does my connection fail with a proxy command failure after editing its arguments?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/proxy.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "Creating a proxy command splits the command line with shell-like tokenisation, spawns it with all three streams piped and unbuffered, and forwards client traffic to the child's standard input while reading its standard output, reporting a proxy failure when the child dies."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:20",
+      "form": "what",
+      "query": "What is the behavior of the proxy command when the command line has quoted arguments, the child writes to standard error, or the child exits while the transport is reading?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/proxy.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::451162"
+      },
+      "scenario": "Creating a proxy command splits the command line with shell-like tokenisation, spawns it with all three streams piped and unbuffered, and forwards client traffic to the child's standard input while reading its standard output, reporting a proxy failure when the child dies."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:21",
+      "form": "issue",
+      "query": "On a host with a stale SSH_AUTH_SOCK, constructing an agent object succeeded but the first operation failed confusingly instead of the constructor reporting no agent. The constructor calls the platform connection helper and, when no connection is found, simply returns without marking the agent unavailable, leaving later calls to fail. I want the construction contract, what a dangling socket yields, and what close does.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/agent.py::function::__init__::410",
+        "paramiko/agent.py::function::get_agent_connection::220"
+      ],
+      "emitted_edges": [
+        "edge::0473669ae85973a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451163"
+      },
+      "scenario": "Opening the agent connection uses the platform-specific discovery, connects silently to a dangling Unix socket environment variable by returning an unconnected object, and closing the agent closes the underlying connection."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:21",
+      "form": "title",
+      "query": "Agent constructor silently leaves agent unconnected",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/agent.py::function::__init__::410",
+        "paramiko/agent.py::function::get_agent_connection::220"
+      ],
+      "emitted_edges": [
+        "edge::0473669ae85973a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451163"
+      },
+      "scenario": "Opening the agent connection uses the platform-specific discovery, connects silently to a dangling Unix socket environment variable by returning an unconnected object, and closing the agent closes the underlying connection."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:21",
+      "form": "how",
+      "query": "How does the agent object establish its connection at construction, and what happens when no agent is found?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/agent.py::function::__init__::410",
+        "paramiko/agent.py::function::get_agent_connection::220"
+      ],
+      "emitted_edges": [
+        "edge::0473669ae85973a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451163"
+      },
+      "scenario": "Opening the agent connection uses the platform-specific discovery, connects silently to a dangling Unix socket environment variable by returning an unconnected object, and closing the agent closes the underlying connection."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:21",
+      "form": "why",
+      "query": "Why does my agent object exist but fail on first use after the agent process died?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/agent.py::function::__init__::410",
+        "paramiko/agent.py::function::get_agent_connection::220"
+      ],
+      "emitted_edges": [
+        "edge::0473669ae85973a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451163"
+      },
+      "scenario": "Opening the agent connection uses the platform-specific discovery, connects silently to a dangling Unix socket environment variable by returning an unconnected object, and closing the agent closes the underlying connection."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:21",
+      "form": "what",
+      "query": "What is the behavior of agent construction when the socket variable points nowhere, a Windows agent is unavailable, or the connection succeeds?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/agent.py::function::__init__::410",
+        "paramiko/agent.py::function::get_agent_connection::220"
+      ],
+      "emitted_edges": [
+        "edge::0473669ae85973a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451163"
+      },
+      "scenario": "Opening the agent connection uses the platform-specific discovery, connects silently to a dangling Unix socket environment variable by returning an unconnected object, and closing the agent closes the underlying connection."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:22",
+      "form": "issue",
+      "query": "Reproducing an intermittent Windows agent failure, the request path apparently depends on a thread-specific shared memory name and a window message to the agent, with any missing window or failed reply yielding nothing rather than an error. I want the full protocol: how the mapping is named, what security attributes it gets, what the message carries, and how the response length is framed.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/win_pageant.py::function::_query_pageant::76",
+        "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      ],
+      "emitted_edges": [
+        "edge::d17686a411568d99"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451166"
+      },
+      "scenario": "Talking to the Pageant agent on Windows writes the request into a per-thread named shared memory mapping, sends the mapping's name to the agent's hidden window via a copy-data message, and reads the length-prefixed response from the same mapping, returning nothing when the window or the reply is absent."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:22",
+      "form": "title",
+      "query": "Pageant requests go through per-thread shared memory",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/win_pageant.py::function::_query_pageant::76",
+        "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      ],
+      "emitted_edges": [
+        "edge::d17686a411568d99"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451166"
+      },
+      "scenario": "Talking to the Pageant agent on Windows writes the request into a per-thread named shared memory mapping, sends the mapping's name to the agent's hidden window via a copy-data message, and reads the length-prefixed response from the same mapping, returning nothing when the window or the reply is absent."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:22",
+      "form": "how",
+      "query": "How does the library exchange messages with the Windows Pageant agent?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/win_pageant.py::function::_query_pageant::76",
+        "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      ],
+      "emitted_edges": [
+        "edge::d17686a411568d99"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451166"
+      },
+      "scenario": "Talking to the Pageant agent on Windows writes the request into a per-thread named shared memory mapping, sends the mapping's name to the agent's hidden window via a copy-data message, and reads the length-prefixed response from the same mapping, returning nothing when the window or the reply is absent."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:22",
+      "form": "why",
+      "query": "Why do my Pageant requests intermittently return nothing on Windows?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/win_pageant.py::function::_query_pageant::76",
+        "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      ],
+      "emitted_edges": [
+        "edge::d17686a411568d99"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451166"
+      },
+      "scenario": "Talking to the Pageant agent on Windows writes the request into a per-thread named shared memory mapping, sends the mapping's name to the agent's hidden window via a copy-data message, and reads the length-prefixed response from the same mapping, returning nothing when the window or the reply is absent."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:22",
+      "form": "what",
+      "query": "What is the behavior of a Pageant request when the agent window is gone, the response is empty, or two threads query concurrently?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/win_pageant.py::function::_query_pageant::76",
+        "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      ],
+      "emitted_edges": [
+        "edge::d17686a411568d99"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451166"
+      },
+      "scenario": "Talking to the Pageant agent on Windows writes the request into a per-thread named shared memory mapping, sends the mapping's name to the agent's hidden window via a copy-data message, and reads the length-prefixed response from the same mapping, returning nothing when the window or the reply is absent."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:23",
+      "form": "issue",
+      "query": "Our multi-source authentication logs show every attempted source with its outcome, and we rely on the fact that the first success short-circuits the rest. The failure mode matters too: when everything fails, a single exception is raised carrying the full record of attempts. I want the iteration and short-circuit rules, what is recorded for a failed source, and what the final failure carries.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::authenticate::262",
+        "paramiko/auth_strategy.py::class::AuthResult::170"
+      ],
+      "emitted_edges": [
+        "edge::38c495b404ccb625"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451164"
+      },
+      "scenario": "The authentication strategy walks its sources in order, tries each one, records every attempt's source and outcome in a result list, stops at the first success, and raises a failure bundling all recorded attempts when every source fails."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:23",
+      "form": "title",
+      "query": "Auth strategy records attempts and fails with full history",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::authenticate::262",
+        "paramiko/auth_strategy.py::class::AuthResult::170"
+      ],
+      "emitted_edges": [
+        "edge::38c495b404ccb625"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451164"
+      },
+      "scenario": "The authentication strategy walks its sources in order, tries each one, records every attempt's source and outcome in a result list, stops at the first success, and raises a failure bundling all recorded attempts when every source fails."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:23",
+      "form": "how",
+      "query": "How does the authentication strategy sequence its sources and report outcomes?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::authenticate::262",
+        "paramiko/auth_strategy.py::class::AuthResult::170"
+      ],
+      "emitted_edges": [
+        "edge::38c495b404ccb625"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451164"
+      },
+      "scenario": "The authentication strategy walks its sources in order, tries each one, records every attempt's source and outcome in a result list, stops at the first success, and raises a failure bundling all recorded attempts when every source fails."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:23",
+      "form": "why",
+      "query": "Why does my failed authentication raise an exception listing every attempted source?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::authenticate::262",
+        "paramiko/auth_strategy.py::class::AuthResult::170"
+      ],
+      "emitted_edges": [
+        "edge::38c495b404ccb625"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451164"
+      },
+      "scenario": "The authentication strategy walks its sources in order, tries each one, records every attempt's source and outcome in a result list, stops at the first success, and raises a failure bundling all recorded attempts when every source fails."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:23",
+      "form": "what",
+      "query": "What is the behavior of the authentication strategy when the first source succeeds, a source raises, or all sources fail?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/auth_strategy.py::function::authenticate::262",
+        "paramiko/auth_strategy.py::class::AuthResult::170"
+      ],
+      "emitted_edges": [
+        "edge::38c495b404ccb625"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451164"
+      },
+      "scenario": "The authentication strategy walks its sources in order, tries each one, records every attempt's source and outcome in a result list, stops at the first success, and raises a failure bundling all recorded attempts when every source fails."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:24",
+      "form": "issue",
+      "query": "Debugging a group-exchange handshake against an old server, our hash never matched until we learned the old-style variant omits the minimum and maximum bit fields from the exchange hash. The server also range-checks the client's public value. I want the exact hash field order for both variants, the range check on the client value, and what the client receives back.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208",
+        "paramiko/message.py::function::asbytes::67"
+      ],
+      "emitted_edges": [
+        "edge::0065c17d9e80cbc2"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451167"
+      },
+      "scenario": "The group-exchange server side validates the client's public value within one and the modulus minus one, generates its own secret, computes the shared secret, and builds the exchange hash including the negotiated minimum, preferred and maximum bit counts except in old-style mode which omits them."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:24",
+      "form": "title",
+      "query": "Group exchange hash differs in old-style mode",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208",
+        "paramiko/message.py::function::asbytes::67"
+      ],
+      "emitted_edges": [
+        "edge::0065c17d9e80cbc2"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451167"
+      },
+      "scenario": "The group-exchange server side validates the client's public value within one and the modulus minus one, generates its own secret, computes the shared secret, and builds the exchange hash including the negotiated minimum, preferred and maximum bit counts except in old-style mode which omits them."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:24",
+      "form": "how",
+      "query": "How does the group-exchange key exchange build its hash, and what does old-style mode change?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208",
+        "paramiko/message.py::function::asbytes::67"
+      ],
+      "emitted_edges": [
+        "edge::0065c17d9e80cbc2"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451167"
+      },
+      "scenario": "The group-exchange server side validates the client's public value within one and the modulus minus one, generates its own secret, computes the shared secret, and builds the exchange hash including the negotiated minimum, preferred and maximum bit counts except in old-style mode which omits them."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:24",
+      "form": "why",
+      "query": "Why does my group-exchange handshake fail against legacy servers?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208",
+        "paramiko/message.py::function::asbytes::67"
+      ],
+      "emitted_edges": [
+        "edge::0065c17d9e80cbc2"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451167"
+      },
+      "scenario": "The group-exchange server side validates the client's public value within one and the modulus minus one, generates its own secret, computes the shared secret, and builds the exchange hash including the negotiated minimum, preferred and maximum bit counts except in old-style mode which omits them."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:24",
+      "form": "what",
+      "query": "What is the behavior of the group exchange when the client value is out of range, old-style mode is negotiated, or the reply is constructed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208",
+        "paramiko/message.py::function::asbytes::67"
+      ],
+      "emitted_edges": [
+        "edge::0065c17d9e80cbc2"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451167"
+      },
+      "scenario": "The group-exchange server side validates the client's public value within one and the modulus minus one, generates its own secret, computes the shared secret, and builds the exchange hash including the negotiated minimum, preferred and maximum bit counts except in old-style mode which omits them."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:25",
+      "form": "issue",
+      "query": "Loading a key that begins with a comment header line failed with a not-a-valid-key error even though OpenSSH reads it fine, and loading an Ed25519 key through the RSA path failed with an encountered-something-else error. The reader apparently scans lines for the begin marker, requires the type on that marker to match the requested tag or be the generic OpenSSH format, then dispatches. I want the scan rules, the type dispatch, and each distinct failure message.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/pkey.py::function::_read_private_key_file::544",
+        "paramiko/pkey.py::function::_read_private_key::571"
+      ],
+      "emitted_edges": [
+        "edge::00233b3cfbb348a3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451159"
+      },
+      "scenario": "Reading a private key file scans for the BEGIN and END marker lines, accepts a key type matching the requested tag or the OpenSSH format, dispatches to the PEM or OpenSSH parser accordingly, and rejects mismatched types and markerless files with distinct errors."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:25",
+      "form": "title",
+      "query": "Private key reader scans markers and dispatches on type",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/pkey.py::function::_read_private_key_file::544",
+        "paramiko/pkey.py::function::_read_private_key::571"
+      ],
+      "emitted_edges": [
+        "edge::00233b3cfbb348a3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451159"
+      },
+      "scenario": "Reading a private key file scans for the BEGIN and END marker lines, accepts a key type matching the requested tag or the OpenSSH format, dispatches to the PEM or OpenSSH parser accordingly, and rejects mismatched types and markerless files with distinct errors."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:25",
+      "form": "how",
+      "query": "How does the private key reader locate the key data in a file and choose a parser?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/pkey.py::function::_read_private_key_file::544",
+        "paramiko/pkey.py::function::_read_private_key::571"
+      ],
+      "emitted_edges": [
+        "edge::00233b3cfbb348a3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451159"
+      },
+      "scenario": "Reading a private key file scans for the BEGIN and END marker lines, accepts a key type matching the requested tag or the OpenSSH format, dispatches to the PEM or OpenSSH parser accordingly, and rejects mismatched types and markerless files with distinct errors."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:25",
+      "form": "why",
+      "query": "Why does my key file with leading comment lines fail to load?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/pkey.py::function::_read_private_key_file::544",
+        "paramiko/pkey.py::function::_read_private_key::571"
+      ],
+      "emitted_edges": [
+        "edge::00233b3cfbb348a3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451159"
+      },
+      "scenario": "Reading a private key file scans for the BEGIN and END marker lines, accepts a key type matching the requested tag or the OpenSSH format, dispatches to the PEM or OpenSSH parser accordingly, and rejects mismatched types and markerless files with distinct errors."
+    },
+    {
+      "scenario_id": "paramiko-paramiko-0e9ccb9:1:25",
+      "form": "what",
+      "query": "What is the behavior of private key reading when the begin marker is absent, the type differs from the requested one, or the file is empty?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "paramiko/pkey.py::function::_read_private_key_file::544",
+        "paramiko/pkey.py::function::_read_private_key::571"
+      ],
+      "emitted_edges": [
+        "edge::00233b3cfbb348a3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::451159"
+      },
+      "scenario": "Reading a private key file scans for the BEGIN and END marker lines, accepts a key type matching the requested tag or the OpenSSH format, dispatches to the PEM or OpenSSH parser accordingly, and rejects mismatched types and markerless files with distinct errors."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "component::1::450948"
+      ],
+      "reason": "The target is a named tuple type definition with no behaviour of its own.",
+      "raw": "{\"scenario\": \"A named tuple pairs each authentication attempt with its source and outcome so results can be inspected by field name.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a named tuple type definition with no behaviour of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "paramiko/common.py::function::byte_ord::40"
+      ],
+      "reason": "The target is a two-line type coercion helper with no meaningful behaviour to ask about.",
+      "raw": "{\"scenario\": \"A single utility accepts either an integer or a single character and returns its numeric code point.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a two-line type coercion helper with no meaningful behaviour to ask about.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "paramiko/client.py::function::__init__::67"
+      ],
+      "reason": "The target constructor only initialises empty state fields; the connection behaviour lives in connect.",
+      "raw": "{\"scenario\": \"The high-level client constructor prepares a blank slate with no transport, no default policy for unknown host keys, and no agent or key loading, leaving all connection decisions to the connect call.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target constructor only initialises empty state fields; the connection behaviour lives in connect.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}

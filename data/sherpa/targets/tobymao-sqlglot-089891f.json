@@ -1,0 +1,475 @@
+[
+  {
+    "id": "tobymao-sqlglot-089891f:1:1",
+    "name": "sqlglot-1",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::478787",
+    "targets": [
+      {
+        "path": "sqlglot/expressions/properties.py",
+        "name": "Properties",
+        "start_line": 635,
+        "node_id": "sqlglot/expressions/properties.py::class::Properties::635"
+      },
+      {
+        "path": "sqlglot/expressions/properties.py",
+        "name": "from_dict",
+        "start_line": 684,
+        "node_id": "sqlglot/expressions/properties.py::function::from_dict::684"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:2",
+    "name": "sqlglot-2",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::478782",
+    "targets": [
+      {
+        "path": "sqlglot/expressions/datatypes.py",
+        "name": "DType",
+        "start_line": 38,
+        "node_id": "sqlglot/expressions/datatypes.py::class::DType::38"
+      },
+      {
+        "path": "sqlglot/expressions/datatypes.py",
+        "name": "into_expr",
+        "start_line": 170,
+        "node_id": "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:3",
+    "name": "sqlglot-3",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478776",
+    "targets": [
+      {
+        "path": "sqlglot/jsonpath.py",
+        "name": "_match",
+        "start_line": 78,
+        "node_id": "sqlglot/jsonpath.py::function::_match::78"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:4",
+    "name": "sqlglot-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478784",
+    "targets": [
+      {
+        "path": "sqlglot/generators/postgres.py",
+        "name": "_auto_increment_to_serial",
+        "start_line": 158,
+        "node_id": "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:5",
+    "name": "sqlglot-5",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::478786",
+    "targets": [
+      {
+        "path": "sqlglot/diff.py",
+        "name": "ChangeDistiller",
+        "start_line": 165,
+        "node_id": "sqlglot/diff.py::class::ChangeDistiller::165"
+      },
+      {
+        "path": "sqlglot/diff.py",
+        "name": "_generate_move_edits",
+        "start_line": 257,
+        "node_id": "sqlglot/diff.py::function::_generate_move_edits::257"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:6",
+    "name": "sqlglot-6",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::478781",
+    "targets": [
+      {
+        "node_id": "component::1::478134"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:7",
+    "name": "sqlglot-7",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::478775",
+    "targets": [
+      {
+        "node_id": "component::1::477450"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:8",
+    "name": "sqlglot-8",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::478778",
+    "targets": [
+      {
+        "path": "sqlglot/executor/context.py",
+        "name": "Context",
+        "start_line": 11,
+        "node_id": "sqlglot/executor/context.py::class::Context::11"
+      },
+      {
+        "path": "sqlglot/executor/context.py",
+        "name": "filter",
+        "start_line": 83,
+        "node_id": "sqlglot/executor/context.py::function::filter::83"
+      },
+      {
+        "path": "sqlglot/executor/context.py",
+        "name": "sort",
+        "start_line": 89,
+        "node_id": "sqlglot/executor/context.py::function::sort::89"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:9",
+    "name": "sqlglot-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478780",
+    "targets": [
+      {
+        "path": ".github/scripts/get_integration_test_params.py",
+        "name": "_build_import_graph",
+        "start_line": 62,
+        "node_id": ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:10",
+    "name": "sqlglot-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478773",
+    "targets": [
+      {
+        "path": "pdoc/cli.py",
+        "name": "mocked_import",
+        "start_line": 17,
+        "node_id": "pdoc/cli.py::function::mocked_import::17"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:11",
+    "name": "sqlglot-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478788",
+    "targets": [
+      {
+        "path": "sqlglot/__init__.py",
+        "name": "parse",
+        "start_line": 93,
+        "node_id": "sqlglot/__init__.py::function::parse::93"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:12",
+    "name": "sqlglot-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478774",
+    "targets": [
+      {
+        "path": "sqlglot/dialects/dialect.py",
+        "name": "build_timestamp_from_parts",
+        "start_line": 2814,
+        "node_id": "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:13",
+    "name": "sqlglot-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478785",
+    "targets": [
+      {
+        "path": "sqlglot/expressions/builders.py",
+        "name": "false",
+        "start_line": 1147,
+        "node_id": "sqlglot/expressions/builders.py::function::false::1147"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:14",
+    "name": "sqlglot-14",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::478779",
+    "targets": [
+      {
+        "node_id": "component::1::478251"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:15",
+    "name": "sqlglot-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478777",
+    "targets": [
+      {
+        "path": "sqlglot/dialects/clickhouse.py",
+        "name": "generate_values_aliases",
+        "start_line": 60,
+        "node_id": "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:16",
+    "name": "sqlglot-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478783",
+    "targets": [
+      {
+        "path": "sqlglot/expressions/core.py",
+        "name": "output_name",
+        "start_line": 1982,
+        "node_id": "sqlglot/expressions/core.py::function::output_name::1982"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:17",
+    "name": "sqlglot-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478787",
+    "targets": [
+      {
+        "path": "sqlglot/generators/athena.py",
+        "name": "__init__",
+        "start_line": 137,
+        "node_id": "sqlglot/generators/athena.py::function::__init__::137"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:18",
+    "name": "sqlglot-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::478787",
+    "targets": [
+      {
+        "path": "sqlglot/expressions/properties.py",
+        "name": "from_dict",
+        "start_line": 684,
+        "node_id": "sqlglot/expressions/properties.py::function::from_dict::684"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:19",
+    "name": "sqlglot-19",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::478782",
+    "targets": [
+      {
+        "path": "sqlglot/executor/env.py",
+        "name": "sql_and",
+        "start_line": 16,
+        "node_id": "sqlglot/executor/env.py::function::sql_and::16"
+      },
+      {
+        "path": "sqlglot/executor/env.py",
+        "name": "sql_or",
+        "start_line": 31,
+        "node_id": "sqlglot/executor/env.py::function::sql_or::31"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:20",
+    "name": "sqlglot-20",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::478776",
+    "targets": [
+      {
+        "path": "sqlglot/jsonpath.py",
+        "name": "parse",
+        "start_line": 45,
+        "node_id": "sqlglot/jsonpath.py::function::parse::45"
+      },
+      {
+        "path": "sqlglot/jsonpath.py",
+        "name": "_match",
+        "start_line": 78,
+        "node_id": "sqlglot/jsonpath.py::function::_match::78"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:21",
+    "name": "sqlglot-21",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::478784",
+    "targets": [
+      {
+        "path": "sqlglot/generators/sqlite.py",
+        "name": "_transform_create",
+        "start_line": 25,
+        "node_id": "sqlglot/generators/sqlite.py::function::_transform_create::25"
+      },
+      {
+        "path": "sqlglot/expressions/query.py",
+        "name": "ColumnDef",
+        "start_line": 522,
+        "node_id": "sqlglot/expressions/query.py::class::ColumnDef::522"
+      }
+    ],
+    "edges": [
+      "edge::41a1502e8e3bcac3"
+    ]
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:22",
+    "name": "sqlglot-22",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::478786",
+    "targets": [
+      {
+        "path": "sqlglot/parsers/snowflake.py",
+        "name": "SnowflakeParser",
+        "start_line": 351,
+        "node_id": "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351"
+      },
+      {
+        "path": "sqlglot/tokenizer_core.py",
+        "name": "TokenType",
+        "start_line": 21,
+        "node_id": "sqlglot/tokenizer_core.py::class::TokenType::21"
+      }
+    ],
+    "edges": [
+      "edge::001ddb64e8b54c24"
+    ]
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:23",
+    "name": "sqlglot-23",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::478778",
+    "targets": [
+      {
+        "path": "sqlglot/executor/python.py",
+        "name": "join",
+        "start_line": 275,
+        "node_id": "sqlglot/executor/python.py::function::join::275"
+      },
+      {
+        "path": "sqlglot/executor/python.py",
+        "name": "hash_join",
+        "start_line": 365,
+        "node_id": "sqlglot/executor/python.py::function::hash_join::365"
+      }
+    ],
+    "edges": [
+      "edge::04a9998ef7143afc"
+    ]
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:24",
+    "name": "sqlglot-24",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::478778",
+    "targets": [
+      {
+        "path": "sqlglot/planner.py",
+        "name": "from_expression",
+        "start_line": 49,
+        "node_id": "sqlglot/planner.py::function::from_expression::49"
+      },
+      {
+        "path": "sqlglot/planner.py",
+        "name": "Scan",
+        "start_line": 355,
+        "node_id": "sqlglot/planner.py::class::Scan::355"
+      }
+    ],
+    "edges": [
+      "edge::09e05b1aec3dcf71"
+    ]
+  },
+  {
+    "id": "tobymao-sqlglot-089891f:1:25",
+    "name": "sqlglot-25",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::478780",
+    "targets": [
+      {
+        "path": ".github/scripts/get_integration_test_params.py",
+        "name": "_build_import_graph",
+        "start_line": 62,
+        "node_id": ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62"
+      },
+      {
+        "path": ".github/scripts/get_integration_test_params.py",
+        "name": "_walk_runtime_nodes",
+        "start_line": 53,
+        "node_id": ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      }
+    ],
+    "edges": [
+      "edge::498c5c6f8cf11762"
+    ]
+  }
+]

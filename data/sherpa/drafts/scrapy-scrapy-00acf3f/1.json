@@ -1,0 +1,2175 @@
+{
+  "repo_id": "scrapy-scrapy-00acf3f",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.285331+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:1",
+      "form": "issue",
+      "query": "Our cache layer disagrees with the crawler about which responses are fresh: the crawler's header parser splits the Cache-Control value on commas, strips whitespace, takes everything before the first equals as a lowercased directive name, and stores flag directives with no value at all. I want the exact parsing rules including case handling, multiple equals signs in a value, and empty or whitespace-only segments.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459290"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460284"
+      },
+      "scenario": "Cache-Control header parsing splits the raw header on commas, strips each directive, partitions at the first equals sign into a lowercase key and optional value, and skips empty keys, so flag directives map to a null value."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:1",
+      "form": "title",
+      "query": "Cache-Control directives parsed case-insensitively with null flags",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459290"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460284"
+      },
+      "scenario": "Cache-Control header parsing splits the raw header on commas, strips each directive, partitions at the first equals sign into a lowercase key and optional value, and skips empty keys, so flag directives map to a null value."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:1",
+      "form": "how",
+      "query": "How are Cache-Control header directives turned into a policy lookup dictionary?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459290"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460284"
+      },
+      "scenario": "Cache-Control header parsing splits the raw header on commas, strips each directive, partitions at the first equals sign into a lowercase key and optional value, and skips empty keys, so flag directives map to a null value."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:1",
+      "form": "why",
+      "query": "Why does my max-age directive check miss values the crawler sees?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459290"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460284"
+      },
+      "scenario": "Cache-Control header parsing splits the raw header on commas, strips each directive, partitions at the first equals sign into a lowercase key and optional value, and skips empty keys, so flag directives map to a null value."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:1",
+      "form": "what",
+      "query": "What is the behavior of cache header parsing for flag-only directives, mixed casing, quoted values with commas, and an empty header?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459290"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460284"
+      },
+      "scenario": "Cache-Control header parsing splits the raw header on commas, strips each directive, partitions at the first equals sign into a lowercase key and optional value, and skips empty keys, so flag directives map to a null value."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:2",
+      "form": "issue",
+      "query": "After an upgrade our logs fill with a deprecation warning from the function that builds the HTTPS policy object, recommending we stop calling it and rely on a specific download setting instead. I want to confirm the warning text, what the function still returns, and what the recommended replacement is.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459216"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460287"
+      },
+      "scenario": "A deprecated TLS context factory loader emits a deprecation warning naming the replacement setting and then delegates to an internal helper to build the policy object."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:2",
+      "form": "title",
+      "query": "Deprecated context factory loader warns and delegates",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459216"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460287"
+      },
+      "scenario": "A deprecated TLS context factory loader emits a deprecation warning naming the replacement setting and then delegates to an internal helper to build the policy object."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:2",
+      "form": "how",
+      "query": "How does the deprecated TLS policy loader behave when still called?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459216"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460287"
+      },
+      "scenario": "A deprecated TLS context factory loader emits a deprecation warning naming the replacement setting and then delegates to an internal helper to build the policy object."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:2",
+      "form": "why",
+      "query": "Why does my project log a deprecation warning whenever it builds the HTTPS policy?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459216"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460287"
+      },
+      "scenario": "A deprecated TLS context factory loader emits a deprecation warning naming the replacement setting and then delegates to an internal helper to build the policy object."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:2",
+      "form": "what",
+      "query": "What is the behavior of the deprecated policy loader when called, when the replacement setting is configured, and when TLS logging is enabled?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459216"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460287"
+      },
+      "scenario": "A deprecated TLS context factory loader emits a deprecation warning naming the replacement setting and then delegates to an internal helper to build the policy object."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:3",
+      "form": "issue",
+      "query": "Writing a custom downloader middleware that should activate only when a certain setting exists, I found the framework has a dedicated exception for this: raising it from a component's constructor or class loader makes the framework skip the component entirely, without a startup error. I want the exact contract: which methods can raise it, what happens to dependent middlewares in the chain, and whether the exception ever surfaces to the user.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459265"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460286"
+      },
+      "scenario": "The not-configured exception lets any component disable itself by being raised from its constructor or its from-crawler class method, and the framework silently skips the component rather than failing startup."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:3",
+      "form": "title",
+      "query": "NotConfigured exception silently disables components",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459265"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460286"
+      },
+      "scenario": "The not-configured exception lets any component disable itself by being raised from its constructor or its from-crawler class method, and the framework silently skips the component rather than failing startup."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:3",
+      "form": "how",
+      "query": "How does a component signal that it should not be loaded?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459265"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460286"
+      },
+      "scenario": "The not-configured exception lets any component disable itself by being raised from its constructor or its from-crawler class method, and the framework silently skips the component rather than failing startup."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:3",
+      "form": "why",
+      "query": "Why does my middleware silently not run when its setting is missing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459265"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460286"
+      },
+      "scenario": "The not-configured exception lets any component disable itself by being raised from its constructor or its from-crawler class method, and the framework silently skips the component rather than failing startup."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:3",
+      "form": "what",
+      "query": "What is the behavior of the not-configured mechanism when raised in a constructor, in the from-crawler hook, or in the middle of a chain of middlewares?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::459265"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::460286"
+      },
+      "scenario": "The not-configured exception lets any component disable itself by being raised from its constructor or its from-crawler class method, and the framework silently skips the component rather than failing startup."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:4",
+      "form": "issue",
+      "query": "Adding a custom command, the framework builds its argparse parser for us: the command's default settings are applied at a specific priority, the settings object is attached so options can mutate it, the command's own options merge into a group, and common options appear afterwards. I want the assembly order and at which priority the command settings land.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/cmdline.py::function::_build_parser::154"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460279"
+      },
+      "scenario": "Building a command's argument parser applies the command's default settings at command priority, attaches the settings to the parser namespace, merges its option group, and adds the standard process options like logging andPID."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:4",
+      "form": "title",
+      "query": "Command parser assembly and settings priority",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/cmdline.py::function::_build_parser::154"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460279"
+      },
+      "scenario": "Building a command's argument parser applies the command's default settings at command priority, attaches the settings to the parser namespace, merges its option group, and adds the standard process options like logging andPID."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:4",
+      "form": "how",
+      "query": "How does the framework assemble the argument parser for a command?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/cmdline.py::function::_build_parser::154"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460279"
+      },
+      "scenario": "Building a command's argument parser applies the command's default settings at command priority, attaches the settings to the parser namespace, merges its option group, and adds the standard process options like logging andPID."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:4",
+      "form": "why",
+      "query": "Why do my command's settings defaults override the project settings file?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/cmdline.py::function::_build_parser::154"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460279"
+      },
+      "scenario": "Building a command's argument parser applies the command's default settings at command priority, attaches the settings to the parser namespace, merges its option group, and adds the standard process options like logging andPID."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:4",
+      "form": "what",
+      "query": "What is the behavior of parser construction for commands with no option group, custom settings, or process options?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/cmdline.py::function::_build_parser::154"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460279"
+      },
+      "scenario": "Building a command's argument parser applies the command's default settings at command priority, attaches the settings to the parser namespace, merges its option group, and adds the standard process options like logging andPID."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:5",
+      "form": "issue",
+      "query": "Our exported item feeds contain escaped non-ASCII characters even though the docs suggest UTF-8, and the exporter was created even when the output stream was unusable, deferring the error. I want the default encoding and escaping behaviour, what the tolerant construction flag means, and when write errors actually surface.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/exporters.py::function::__init__::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460276"
+      },
+      "scenario": "The binary JSON item exporter writes to the given file, defaults to ASCII-escaped output with no encoding set, and is constructed without failing on a bad file through a tolerant parent constructor."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:5",
+      "form": "title",
+      "query": "JSON exporter defaults to ASCII escaping",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/exporters.py::function::__init__::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460276"
+      },
+      "scenario": "The binary JSON item exporter writes to the given file, defaults to ASCII-escaped output with no encoding set, and is constructed without failing on a bad file through a tolerant parent constructor."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:5",
+      "form": "how",
+      "query": "How does the binary exporter choose encoding and escaping for item output?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/exporters.py::function::__init__::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460276"
+      },
+      "scenario": "The binary JSON item exporter writes to the given file, defaults to ASCII-escaped output with no encoding set, and is constructed without failing on a bad file through a tolerant parent constructor."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:5",
+      "form": "why",
+      "query": "Why do non-ASCII characters in my exported items appear escaped?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/exporters.py::function::__init__::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460276"
+      },
+      "scenario": "The binary JSON item exporter writes to the given file, defaults to ASCII-escaped output with no encoding set, and is constructed without failing on a bad file through a tolerant parent constructor."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:5",
+      "form": "what",
+      "query": "What is the behavior of the exporter construction and output for an explicit encoding, an invalid output stream, and non-serialisable item fields?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/exporters.py::function::__init__::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460276"
+      },
+      "scenario": "The binary JSON item exporter writes to the given file, defaults to ASCII-escaped output with no encoding set, and is constructed without failing on a bad file through a tolerant parent constructor."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:6",
+      "form": "issue",
+      "query": "Porting an old middleware stack, we saw a deprecation warning when the manager was built without the crawler, and I want to understand how the manager orders the per-method chains: it builds a container per method name and registers every middleware implementing it. I want the construction contract, the warning, and how method chains are formed and ordered.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_middleware.py::function::__init__::38"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460291"
+      },
+      "scenario": "The middleware manager stores the middleware list, warns when constructed without a crawler for backwards compatibility, and builds per-method containers that process chains of middleware methods in a defined order."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:6",
+      "form": "title",
+      "query": "Middleware manager builds per-method chains with deprecation warning",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_middleware.py::function::__init__::38"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460291"
+      },
+      "scenario": "The middleware manager stores the middleware list, warns when constructed without a crawler for backwards compatibility, and builds per-method containers that process chains of middleware methods in a defined order."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:6",
+      "form": "how",
+      "query": "How does the middleware manager assemble and order the method chains?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_middleware.py::function::__init__::38"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460291"
+      },
+      "scenario": "The middleware manager stores the middleware list, warns when constructed without a crawler for backwards compatibility, and builds per-method containers that process chains of middleware methods in a defined order."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:6",
+      "form": "why",
+      "query": "Why does my middleware setup log a warning about a missing crawler?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_middleware.py::function::__init__::38"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460291"
+      },
+      "scenario": "The middleware manager stores the middleware list, warns when constructed without a crawler for backwards compatibility, and builds per-method containers that process chains of middleware methods in a defined order."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:6",
+      "form": "what",
+      "query": "What is the behavior of the middleware manager when middlewares share a method name, a middleware defines none of the methods, or no crawler is supplied?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_middleware.py::function::__init__::38"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460291"
+      },
+      "scenario": "The middleware manager stores the middleware list, warns when constructed without a crawler for backwards compatibility, and builds per-method containers that process chains of middleware methods in a defined order."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:7",
+      "form": "issue",
+      "query": "Migrating old spider settings, our per-domain delay randomisation changed strength: the slot constructor now takes an explicit jitter value and still accepts the old boolean randomize flag in that position for compatibility. I want the mapping from the legacy flag to jitter, the initial state of the queue and active sets, and how last-seen feeds delay enforcement.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/__init__.py::function::__init__::106"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460280"
+      },
+      "scenario": "A downloader slot tracks concurrency, delay and jitter, accepts a legacy boolean in place of the jitter argument for backwards compatibility, and records the active set, queue, transferring set and last-seen time from zero state."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:7",
+      "form": "title",
+      "query": "Downloader slot delay, jitter and legacy randomize flag",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/__init__.py::function::__init__::106"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460280"
+      },
+      "scenario": "A downloader slot tracks concurrency, delay and jitter, accepts a legacy boolean in place of the jitter argument for backwards compatibility, and records the active set, queue, transferring set and last-seen time from zero state."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:7",
+      "form": "how",
+      "query": "How does a download slot configure concurrency, delay and jitter, including the legacy flag?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/__init__.py::function::__init__::106"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460280"
+      },
+      "scenario": "A downloader slot tracks concurrency, delay and jitter, accepts a legacy boolean in place of the jitter argument for backwards compatibility, and records the active set, queue, transferring set and last-seen time from zero state."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:7",
+      "form": "why",
+      "query": "Why did my download delays change after upgrading the slot configuration?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/__init__.py::function::__init__::106"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460280"
+      },
+      "scenario": "A downloader slot tracks concurrency, delay and jitter, accepts a legacy boolean in place of the jitter argument for backwards compatibility, and records the active set, queue, transferring set and last-seen time from zero state."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:7",
+      "form": "what",
+      "query": "What is the behavior of slot construction for the legacy boolean, an explicit jitter value, and zero delay?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/__init__.py::function::__init__::106"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460280"
+      },
+      "scenario": "A downloader slot tracks concurrency, delay and jitter, accepts a legacy boolean in place of the jitter argument for backwards compatibility, and records the active set, queue, transferring set and last-seen time from zero state."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:8",
+      "form": "issue",
+      "query": "Configuring referrer sending, an empty string in the policy setting gave us the downgrade-protecting default rather than no referrer, and custom policy names from settings are merged with the built-ins. With no settings the middleware warns. I want the name registry, the empty-string mapping, custom policy resolution, and the fallback when a name is unknown.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460277"
+      },
+      "scenario": "The referrer middleware registers the built-in policies by name, maps an empty policy setting to the strict-downgrade default, and merges any custom policy names from settings, warning when constructed with no settings at all."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:8",
+      "form": "title",
+      "query": "Referrer policy registry and empty-setting default",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460277"
+      },
+      "scenario": "The referrer middleware registers the built-in policies by name, maps an empty policy setting to the strict-downgrade default, and merges any custom policy names from settings, warning when constructed with no settings at all."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:8",
+      "form": "how",
+      "query": "How does the referrer middleware resolve the configured policy name?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460277"
+      },
+      "scenario": "The referrer middleware registers the built-in policies by name, maps an empty policy setting to the strict-downgrade default, and merges any custom policy names from settings, warning when constructed with no settings at all."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:8",
+      "form": "why",
+      "query": "Why does an empty referrer policy setting still send referrers on downgrade?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460277"
+      },
+      "scenario": "The referrer middleware registers the built-in policies by name, maps an empty policy setting to the strict-downgrade default, and merges any custom policy names from settings, warning when constructed with no settings at all."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:8",
+      "form": "what",
+      "query": "What is the behavior of referrer middleware for each built-in policy name, an empty setting, a custom policy class, and no settings object?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460277"
+      },
+      "scenario": "The referrer middleware registers the built-in policies by name, maps an empty policy setting to the strict-downgrade default, and merges any custom policy names from settings, warning when constructed with no settings at all."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:9",
+      "form": "issue",
+      "query": "Profiling a cookie-heavy crawl, expired cookies were not dropped per request; instead the manager keeps a jar with creation-order tracking behind a no-op lock and sweeps for expired cookies on a timer whose interval is configurable. I want the sweep interval default and setting, what the dummy lock implies about thread safety, and how creation order affects eviction.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/http/cookies.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460278"
+      },
+      "scenario": "The cookie manager wraps a cookie jar with creation-order tracking and a dummy lock, stores the policy, and defers expiry checks to a periodic sweep on a configurable interval rather than checking every request."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:9",
+      "form": "title",
+      "query": "Cookie jar expiry swept periodically, not per request",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/http/cookies.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460278"
+      },
+      "scenario": "The cookie manager wraps a cookie jar with creation-order tracking and a dummy lock, stores the policy, and defers expiry checks to a periodic sweep on a configurable interval rather than checking every request."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:9",
+      "form": "how",
+      "query": "How does the cookie manager track and expire stored cookies?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/http/cookies.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460278"
+      },
+      "scenario": "The cookie manager wraps a cookie jar with creation-order tracking and a dummy lock, stores the policy, and defers expiry checks to a periodic sweep on a configurable interval rather than checking every request."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:9",
+      "form": "why",
+      "query": "Why are expired cookies sometimes sent before disappearing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/http/cookies.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460278"
+      },
+      "scenario": "The cookie manager wraps a cookie jar with creation-order tracking and a dummy lock, stores the policy, and defers expiry checks to a periodic sweep on a configurable interval rather than checking every request."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:9",
+      "form": "what",
+      "query": "What is the behavior of cookie management for a custom policy, a zero sweep interval, and cookies created in the same request?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/http/cookies.py::function::__init__::51"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460278"
+      },
+      "scenario": "The cookie manager wraps a cookie jar with creation-order tracking and a dummy lock, stores the policy, and defers expiry checks to a periodic sweep on a configurable interval rather than checking every request."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:10",
+      "form": "issue",
+      "query": "Packaging a reusable extension as an add-on, we need the earliest hook available: before any crawler instance exists, each configured add-on is loaded and those defining the pre-crawler settings hook can rewrite settings such as where spiders live. I want when this phase runs, what settings are fair game, whether errors in one add-on abort the others, and how ordering works.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460288"
+      },
+      "scenario": "Before any crawler exists, each add-on in the add-ons setting is loaded and, if it defines the early-settings hook, allowed to rewrite foundational settings like the spider modules list."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:10",
+      "form": "title",
+      "query": "Add-ons rewrite pre-crawler settings before crawler start",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460288"
+      },
+      "scenario": "Before any crawler exists, each add-on in the add-ons setting is loaded and, if it defines the early-settings hook, allowed to rewrite foundational settings like the spider modules list."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:10",
+      "form": "how",
+      "query": "How do add-ons influence settings before the crawler is created?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460288"
+      },
+      "scenario": "Before any crawler exists, each add-on in the add-ons setting is loaded and, if it defines the early-settings hook, allowed to rewrite foundational settings like the spider modules list."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:10",
+      "form": "why",
+      "query": "Why does my add-on's setting change apply while the same change in a spider's from-crawler does not?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460288"
+      },
+      "scenario": "Before any crawler exists, each add-on in the add-ons setting is loaded and, if it defines the early-settings hook, allowed to rewrite foundational settings like the spider modules list."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:10",
+      "form": "what",
+      "query": "What is the behavior of pre-crawler add-on loading for hooks that exist, hooks that raise, and multiple add-ons editing the same setting?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460288"
+      },
+      "scenario": "Before any crawler exists, each add-on in the add-ons setting is loaded and, if it defines the early-settings hook, allowed to rewrite foundational settings like the spider modules list."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:11",
+      "form": "issue",
+      "query": "Debugging a crawl that would not terminate, the engine's loop keeps a closing marker that starts unset, tracks requests currently in progress, and holds the scheduler plus a next-call deferred. I want how these pieces gate the idle close decision: what counts as in progress, when the closing flag is set, and how the deferred scheduler drives the loop.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/engine.py::function::__init__::143"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460275"
+      },
+      "scenario": "The engine's execution loop state includes whether to close when idle, the deferred scheduler, the scheduler itself, a set of in-progress requests, and a placeholder closing flag that later marks the shutdown phase."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:11",
+      "form": "title",
+      "query": "Engine idle close governed by in-progress request set",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/engine.py::function::__init__::143"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460275"
+      },
+      "scenario": "The engine's execution loop state includes whether to close when idle, the deferred scheduler, the scheduler itself, a set of in-progress requests, and a placeholder closing flag that later marks the shutdown phase."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:11",
+      "form": "how",
+      "query": "How does the execution engine decide the crawl is finished and close?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/engine.py::function::__init__::143"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460275"
+      },
+      "scenario": "The engine's execution loop state includes whether to close when idle, the deferred scheduler, the scheduler itself, a set of in-progress requests, and a placeholder closing flag that later marks the shutdown phase."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:11",
+      "form": "why",
+      "query": "Why does my crawl hang after the last item even with close-on-idle set?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/engine.py::function::__init__::143"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460275"
+      },
+      "scenario": "The engine's execution loop state includes whether to close when idle, the deferred scheduler, the scheduler itself, a set of in-progress requests, and a placeholder closing flag that later marks the shutdown phase."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:11",
+      "form": "what",
+      "query": "What is the behavior of the engine loop state when in-progress requests remain, the scheduler is empty, and the closing flag is set mid-shutdown?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/engine.py::function::__init__::143"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460275"
+      },
+      "scenario": "The engine's execution loop state includes whether to close when idle, the deferred scheduler, the scheduler itself, a set of in-progress requests, and a placeholder closing flag that later marks the shutdown phase."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:12",
+      "form": "issue",
+      "query": "Enabling the remote control endpoint on a legacy deployment, the component refused to load silently until we realised asyncio was unavailable, and once loaded it validated our timeout: a non-positive value fails startup with an explicit error rather than a warning. I want the enabling conditions, the settings that are read, and the validation performed at construction.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/remote_control.py::function::__init__::99"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460281"
+      },
+      "scenario": "The remote control component disables itself with the not-configured exception when the feature is off or asyncio is unavailable, and otherwise loads and validates a timeout and an output size limit, rejecting non-positive timeouts with an error."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:12",
+      "form": "title",
+      "query": "Remote control validates timeout and disables without asyncio",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/remote_control.py::function::__init__::99"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460281"
+      },
+      "scenario": "The remote control component disables itself with the not-configured exception when the feature is off or asyncio is unavailable, and otherwise loads and validates a timeout and an output size limit, rejecting non-positive timeouts with an error."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:12",
+      "form": "how",
+      "query": "How does the remote control component validate its configuration at load time?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/remote_control.py::function::__init__::99"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460281"
+      },
+      "scenario": "The remote control component disables itself with the not-configured exception when the feature is off or asyncio is unavailable, and otherwise loads and validates a timeout and an output size limit, rejecting non-positive timeouts with an error."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:12",
+      "form": "why",
+      "query": "Why does my remote control component not load despite the setting being on?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/remote_control.py::function::__init__::99"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460281"
+      },
+      "scenario": "The remote control component disables itself with the not-configured exception when the feature is off or asyncio is unavailable, and otherwise loads and validates a timeout and an output size limit, rejecting non-positive timeouts with an error."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:12",
+      "form": "what",
+      "query": "What is the behavior of remote control construction when asyncio is missing, the timeout is zero or negative, and the output size limit is unset?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/remote_control.py::function::__init__::99"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460281"
+      },
+      "scenario": "The remote control component disables itself with the not-configured exception when the feature is off or asyncio is unavailable, and otherwise loads and validates a timeout and an output size limit, rejecting non-positive timeouts with an error."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:13",
+      "form": "issue",
+      "query": "Chasing a session bug, we enabled the cookie debug flag and started seeing one debug line per request listing every cookie sent, tied to the spider name, and nothing for requests with no cookies. I want the exact conditions that produce the log line, what it contains, how multiple cookie headers are handled, and how to turn it off.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460282"
+      },
+      "scenario": "Cookie debugging logs the decoded Cookie headers of a request as a debug message tied to the current spider, but only when debug mode is enabled and at least one cookie header exists."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:13",
+      "form": "title",
+      "query": "Cookie debug logging lists sent cookies per request",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460282"
+      },
+      "scenario": "Cookie debugging logs the decoded Cookie headers of a request as a debug message tied to the current spider, but only when debug mode is enabled and at least one cookie header exists."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:13",
+      "form": "how",
+      "query": "How does the cookie middleware expose the cookies it sends for debugging?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460282"
+      },
+      "scenario": "Cookie debugging logs the decoded Cookie headers of a request as a debug message tied to the current spider, but only when debug mode is enabled and at least one cookie header exists."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:13",
+      "form": "why",
+      "query": "Why do only some of my requests show cookie debug lines?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460282"
+      },
+      "scenario": "Cookie debugging logs the decoded Cookie headers of a request as a debug message tied to the current spider, but only when debug mode is enabled and at least one cookie header exists."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:13",
+      "form": "what",
+      "query": "What is the behavior of cookie debugging when disabled, when a request carries several cookie headers, and when the header decodes to an empty value?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460282"
+      },
+      "scenario": "Cookie debugging logs the decoded Cookie headers of a request as a debug message tied to the current spider, but only when debug mode is enabled and at least one cookie header exists."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:14",
+      "form": "issue",
+      "query": "Writing a custom spider contract, registering it keyed by its declared name works, but our first version overrode the old pre and post hook methods and every startup warned us with a deprecation notice. I want how contracts are keyed and looked up, exactly which overridden methods trigger the warning, and what the replacement API is.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/contracts/__init__.py::function::__init__::168"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460289"
+      },
+      "scenario": "Registering spider contracts keys each contract class by its name and warns about any that still override the deprecated pre-hook or post-hook methods instead of the new hook API."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:14",
+      "form": "title",
+      "query": "Contract registration warns on legacy hook overrides",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/contracts/__init__.py::function::__init__::168"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460289"
+      },
+      "scenario": "Registering spider contracts keys each contract class by its name and warns about any that still override the deprecated pre-hook or post-hook methods instead of the new hook API."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:14",
+      "form": "how",
+      "query": "How does contract registration detect and report legacy hook usage?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/contracts/__init__.py::function::__init__::168"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460289"
+      },
+      "scenario": "Registering spider contracts keys each contract class by its name and warns about any that still override the deprecated pre-hook or post-hook methods instead of the new hook API."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:14",
+      "form": "why",
+      "query": "Why does my custom contract log a deprecation warning at startup?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/contracts/__init__.py::function::__init__::168"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460289"
+      },
+      "scenario": "Registering spider contracts keys each contract class by its name and warns about any that still override the deprecated pre-hook or post-hook methods instead of the new hook API."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:14",
+      "form": "what",
+      "query": "What is the behavior of contract registration for duplicate contract names, contracts overriding neither hook, and contracts overriding both?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/contracts/__init__.py::function::__init__::168"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::460289"
+      },
+      "scenario": "Registering spider contracts keys each contract class by its name and warns about any that still override the deprecated pre-hook or post-hook methods instead of the new hook API."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:15",
+      "form": "issue",
+      "query": "Writing a command for our toolkit, overriding the short description method produced a deprecation warning pointing at the long-description method, and I want the full inventory of the global options every command gets for free: log file, log level, disabling logging, profile and PID files, setting overrides and verbosity. I want the forwarding behaviour and the option list with their flags.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/commands/__init__.py::function::help::118",
+        "scrapy/commands/__init__.py::function::add_options::126"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460285"
+      },
+      "scenario": "The base command exposes a deprecated one-word description method that warns and forwards to the long description, while its option setup adds a global options group covering log file and level, logging suppression, profiling output, process-id file, configuration overrides and verbosity."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:15",
+      "form": "title",
+      "query": "Commands get global options and deprecated description method",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/commands/__init__.py::function::help::118",
+        "scrapy/commands/__init__.py::function::add_options::126"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460285"
+      },
+      "scenario": "The base command exposes a deprecated one-word description method that warns and forwards to the long description, while its option setup adds a global options group covering log file and level, logging suppression, profiling output, process-id file, configuration overrides and verbosity."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:15",
+      "form": "how",
+      "query": "How do commands contribute their description text and which standard options do they always receive?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/commands/__init__.py::function::help::118",
+        "scrapy/commands/__init__.py::function::add_options::126"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460285"
+      },
+      "scenario": "The base command exposes a deprecated one-word description method that warns and forwards to the long description, while its option setup adds a global options group covering log file and level, logging suppression, profiling output, process-id file, configuration overrides and verbosity."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:15",
+      "form": "why",
+      "query": "Why does overriding my command's short description log a deprecation warning?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/commands/__init__.py::function::help::118",
+        "scrapy/commands/__init__.py::function::add_options::126"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460285"
+      },
+      "scenario": "The base command exposes a deprecated one-word description method that warns and forwards to the long description, while its option setup adds a global options group covering log file and level, logging suppression, profiling output, process-id file, configuration overrides and verbosity."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:15",
+      "form": "what",
+      "query": "What is the behavior of command option setup for custom option groups, repeated setting overrides, and the deprecated description method?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/commands/__init__.py::function::help::118",
+        "scrapy/commands/__init__.py::function::add_options::126"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460285"
+      },
+      "scenario": "The base command exposes a deprecated one-word description method that warns and forwards to the long description, while its option setup adds a global options group covering log file and level, logging suppression, profiling output, process-id file, configuration overrides and verbosity."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:16",
+      "form": "issue",
+      "query": "Shutting down a crawl using HTTP/2, we saw connections torn down abruptly rather than gracefully, and enabling HTTP/2 apparently works by forcing the h2 protocol in the TLS negotiation and pooling connections keyed by endpoint. I want how the negotiation is constrained, how the connection key is derived, and what the shutdown abort semantics are for in-flight requests.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_http2/agent.py::function::close_connections::152",
+        "scrapy/core/_http2/agent.py::class::H2Agent::159",
+        "scrapy/core/_http2/agent.py::function::__init__::160"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460283"
+      },
+      "scenario": "The HTTP/2 agent wraps the TLS context factory to negotiate only the h2 protocol, builds endpoints and connection keys from scheme, host, port and bind address, pools connections, and a shutdown path aborts every pooled connection's transport unconditionally."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:16",
+      "form": "title",
+      "query": "HTTP/2 agent forces h2 negotiation and aborts on shutdown",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_http2/agent.py::function::close_connections::152",
+        "scrapy/core/_http2/agent.py::class::H2Agent::159",
+        "scrapy/core/_http2/agent.py::function::__init__::160"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460283"
+      },
+      "scenario": "The HTTP/2 agent wraps the TLS context factory to negotiate only the h2 protocol, builds endpoints and connection keys from scheme, host, port and bind address, pools connections, and a shutdown path aborts every pooled connection's transport unconditionally."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:16",
+      "form": "how",
+      "query": "How does the HTTP/2 agent negotiate, pool and shut down connections?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_http2/agent.py::function::close_connections::152",
+        "scrapy/core/_http2/agent.py::class::H2Agent::159",
+        "scrapy/core/_http2/agent.py::function::__init__::160"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460283"
+      },
+      "scenario": "The HTTP/2 agent wraps the TLS context factory to negotiate only the h2 protocol, builds endpoints and connection keys from scheme, host, port and bind address, pools connections, and a shutdown path aborts every pooled connection's transport unconditionally."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:16",
+      "form": "why",
+      "query": "Why are my HTTP/2 requests never downgraded to HTTP/1.1?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_http2/agent.py::function::close_connections::152",
+        "scrapy/core/_http2/agent.py::class::H2Agent::159",
+        "scrapy/core/_http2/agent.py::function::__init__::160"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460283"
+      },
+      "scenario": "The HTTP/2 agent wraps the TLS context factory to negotiate only the h2 protocol, builds endpoints and connection keys from scheme, host, port and bind address, pools connections, and a shutdown path aborts every pooled connection's transport unconditionally."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:16",
+      "form": "what",
+      "query": "What is the behavior of the HTTP/2 agent when the server refuses h2, the pool holds idle connections, and shutdown aborts transports?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_http2/agent.py::function::close_connections::152",
+        "scrapy/core/_http2/agent.py::class::H2Agent::159",
+        "scrapy/core/_http2/agent.py::function::__init__::160"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::460283"
+      },
+      "scenario": "The HTTP/2 agent wraps the TLS context factory to negotiate only the h2 protocol, builds endpoints and connection keys from scheme, host, port and bind address, pools connections, and a shutdown path aborts every pooled connection's transport unconditionally."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:17",
+      "form": "issue",
+      "query": "Using the view command to inspect a scraped PDF URL, nothing opened and the log carried an error saying a non-text response cannot be viewed, while the same command on an HTML page opened the browser fine. The command reuses the fetch machinery and hides its headers option. I want the fetch behaviour, the text-only gate and its exact error message, and what happens with redirects to binary content.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/commands/view.py::class::Command::11",
+        "scrapy/commands/view.py::function::_print_response::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460290"
+      },
+      "scenario": "The view command fetches a URL with the normal downloader and opens the response in a browser, but only for text responses, logging an error and doing nothing for binary content."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:17",
+      "form": "title",
+      "query": "view command refuses non-text responses",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/commands/view.py::class::Command::11",
+        "scrapy/commands/view.py::function::_print_response::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460290"
+      },
+      "scenario": "The view command fetches a URL with the normal downloader and opens the response in a browser, but only for text responses, logging an error and doing nothing for binary content."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:17",
+      "form": "how",
+      "query": "How does the view command fetch and display a response in the browser?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/commands/view.py::class::Command::11",
+        "scrapy/commands/view.py::function::_print_response::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460290"
+      },
+      "scenario": "The view command fetches a URL with the normal downloader and opens the response in a browser, but only for text responses, logging an error and doing nothing for binary content."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:17",
+      "form": "why",
+      "query": "Why does nothing open when I view a binary response URL?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/commands/view.py::class::Command::11",
+        "scrapy/commands/view.py::function::_print_response::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460290"
+      },
+      "scenario": "The view command fetches a URL with the normal downloader and opens the response in a browser, but only for text responses, logging an error and doing nothing for binary content."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:17",
+      "form": "what",
+      "query": "What is the behavior of the view command for HTML, JSON, binary and redirecting responses, and with the hidden headers flag?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/commands/view.py::class::Command::11",
+        "scrapy/commands/view.py::function::_print_response::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460290"
+      },
+      "scenario": "The view command fetches a URL with the normal downloader and opens the response in a browser, but only for text responses, logging an error and doing nothing for binary content."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:18",
+      "form": "issue",
+      "query": "Replaying a crawl against a flaky server, we noticed 500 responses made the crawler fall back to a previously cached copy, and one site's no-store directive was honoured while another's was ignored because of a configured ignore list. Reading the policy: no-store, 304 and 206 responses are never stored, forcing or any expiration hint stores, and stale-on-error fallback skips cached entries marked must-revalidate. I want the complete store and reuse rules including the default expiry and the configurable ignore list.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/extensions/httpcache.py::class::RFC2616Policy::72",
+        "scrapy/extensions/httpcache.py::function::should_cache_response::104",
+        "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460284"
+      },
+      "scenario": "The RFC cache policy stores responses unless they carry no-store, are 304 not-modified or 206 partial content, stores when forced or when an expiration hint exists, and serves a cached response on later server errors unless it carries must-revalidate."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:18",
+      "form": "title",
+      "query": "RFC cache policy stores and serves stale-on-error selectively",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/extensions/httpcache.py::class::RFC2616Policy::72",
+        "scrapy/extensions/httpcache.py::function::should_cache_response::104",
+        "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460284"
+      },
+      "scenario": "The RFC cache policy stores responses unless they carry no-store, are 304 not-modified or 206 partial content, stores when forced or when an expiration hint exists, and serves a cached response on later server errors unless it carries must-revalidate."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:18",
+      "form": "how",
+      "query": "How does the RFC cache policy decide which responses to store and when to reuse cached ones?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/extensions/httpcache.py::class::RFC2616Policy::72",
+        "scrapy/extensions/httpcache.py::function::should_cache_response::104",
+        "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460284"
+      },
+      "scenario": "The RFC cache policy stores responses unless they carry no-store, are 304 not-modified or 206 partial content, stores when forced or when an expiration hint exists, and serves a cached response on later server errors unless it carries must-revalidate."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:18",
+      "form": "why",
+      "query": "Why did my crawler serve a stale cached response during a server outage?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/extensions/httpcache.py::class::RFC2616Policy::72",
+        "scrapy/extensions/httpcache.py::function::should_cache_response::104",
+        "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460284"
+      },
+      "scenario": "The RFC cache policy stores responses unless they carry no-store, are 304 not-modified or 206 partial content, stores when forced or when an expiration hint exists, and serves a cached response on later server errors unless it carries must-revalidate."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:18",
+      "form": "what",
+      "query": "What is the behavior of the cache policy for no-store, 304 and 206 responses, forced storage, expiration hints, and server errors with and without must-revalidate?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/extensions/httpcache.py::class::RFC2616Policy::72",
+        "scrapy/extensions/httpcache.py::function::should_cache_response::104",
+        "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460284"
+      },
+      "scenario": "The RFC cache policy stores responses unless they carry no-store, are 304 not-modified or 206 partial content, stores when forced or when an expiration hint exists, and serves a cached response on later server errors unless it carries must-revalidate."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:20",
+      "form": "issue",
+      "query": "We want a crawl to abort after five minutes without items, and the extension that does this reads five separate close settings for total timeout, item count, page count, error count and the no-item timeout, and does not load at all when none are configured. On normal spider completion its timer task is cancelled. I want each setting's effect, the arming conditions, and the cleanup order when the spider finishes by itself.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/closespider.py::class::CloseSpider::34",
+        "scrapy/extensions/closespider.py::function::spider_closed::112",
+        "scrapy/extensions/closespider.py::function::__init__::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460286"
+      },
+      "scenario": "The close-spider extension arms itself from timeout, item-count, page-count, error-count and no-item timeout settings, disabling itself via the not-configured exception when none are set, cancels its timer task when the spider finishes, and stops the no-item timer if it is running."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:20",
+      "form": "title",
+      "query": "CloseSpider arms from five thresholds and cancels timers",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/closespider.py::class::CloseSpider::34",
+        "scrapy/extensions/closespider.py::function::spider_closed::112",
+        "scrapy/extensions/closespider.py::function::__init__::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460286"
+      },
+      "scenario": "The close-spider extension arms itself from timeout, item-count, page-count, error-count and no-item timeout settings, disabling itself via the not-configured exception when none are set, cancels its timer task when the spider finishes, and stops the no-item timer if it is running."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:20",
+      "form": "how",
+      "query": "How does the close-spider extension arm itself and clean up at spider close?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/closespider.py::class::CloseSpider::34",
+        "scrapy/extensions/closespider.py::function::spider_closed::112",
+        "scrapy/extensions/closespider.py::function::__init__::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460286"
+      },
+      "scenario": "The close-spider extension arms itself from timeout, item-count, page-count, error-count and no-item timeout settings, disabling itself via the not-configured exception when none are set, cancels its timer task when the spider finishes, and stops the no-item timer if it is running."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:20",
+      "form": "why",
+      "query": "Why does my crawl never auto-close despite setting an item limit?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/closespider.py::class::CloseSpider::34",
+        "scrapy/extensions/closespider.py::function::spider_closed::112",
+        "scrapy/extensions/closespider.py::function::__init__::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460286"
+      },
+      "scenario": "The close-spider extension arms itself from timeout, item-count, page-count, error-count and no-item timeout settings, disabling itself via the not-configured exception when none are set, cancels its timer task when the spider finishes, and stops the no-item timer if it is running."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:20",
+      "form": "what",
+      "query": "What is the behavior of the close-spider extension for each threshold setting, none set, a threshold already exceeded at arm time, and a spider closing naturally?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/extensions/closespider.py::class::CloseSpider::34",
+        "scrapy/extensions/closespider.py::function::spider_closed::112",
+        "scrapy/extensions/closespider.py::function::__init__::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::460286"
+      },
+      "scenario": "The close-spider extension arms itself from timeout, item-count, page-count, error-count and no-item timeout settings, disabling itself via the not-configured exception when none are set, cancels its timer task when the spider finishes, and stops the no-item timer if it is running."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:21",
+      "form": "issue",
+      "query": "Debugging which scrapy.ini actually takes effect, the loader gathers system-wide, Windows, XDG and home locations and, by default, the closest project file, reading them into a single parser where earlier files win on duplicate options. I want the full location order, what the closest-project lookup keys on, and the precedence rule for duplicated settings.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/utils/conf.py::function::get_config::107",
+        "scrapy/utils/conf.py::function::get_sources::115"
+      ],
+      "emitted_edges": [
+        "edge::10a89c63037ec700"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460279"
+      },
+      "scenario": "Loading project configuration collects candidate file locations spanning system-wide, Windows, XDG and home directories plus the nearest project directory, then reads them in order into a config parser that keeps the first value seen for duplicated options."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:21",
+      "form": "title",
+      "query": "Config loading searches system, XDG, home and project files",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/utils/conf.py::function::get_config::107",
+        "scrapy/utils/conf.py::function::get_sources::115"
+      ],
+      "emitted_edges": [
+        "edge::10a89c63037ec700"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460279"
+      },
+      "scenario": "Loading project configuration collects candidate file locations spanning system-wide, Windows, XDG and home directories plus the nearest project directory, then reads them in order into a config parser that keeps the first value seen for duplicated options."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:21",
+      "form": "how",
+      "query": "How does the configuration loader find and merge candidate config files?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/utils/conf.py::function::get_config::107",
+        "scrapy/utils/conf.py::function::get_sources::115"
+      ],
+      "emitted_edges": [
+        "edge::10a89c63037ec700"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460279"
+      },
+      "scenario": "Loading project configuration collects candidate file locations spanning system-wide, Windows, XDG and home directories plus the nearest project directory, then reads them in order into a config parser that keeps the first value seen for duplicated options."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:21",
+      "form": "why",
+      "query": "Why does my home config override the project's scrapy.ini?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/utils/conf.py::function::get_config::107",
+        "scrapy/utils/conf.py::function::get_sources::115"
+      ],
+      "emitted_edges": [
+        "edge::10a89c63037ec700"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460279"
+      },
+      "scenario": "Loading project configuration collects candidate file locations spanning system-wide, Windows, XDG and home directories plus the nearest project directory, then reads them in order into a config parser that keeps the first value seen for duplicated options."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:21",
+      "form": "what",
+      "query": "What is the behavior of config loading with no project found, duplicate sections across files, and the closest-project flag disabled?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "scrapy/utils/conf.py::function::get_config::107",
+        "scrapy/utils/conf.py::function::get_sources::115"
+      ],
+      "emitted_edges": [
+        "edge::10a89c63037ec700"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460279"
+      },
+      "scenario": "Loading project configuration collects candidate file locations spanning system-wide, Windows, XDG and home directories plus the nearest project directory, then reads them in order into a config parser that keeps the first value seen for duplicated options."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:22",
+      "form": "issue",
+      "query": "Serialising scraped item data to JSON, sets appeared as lists, timestamps as ISO strings, and one field holding a request object produced a compact URL description instead of a full dump. I want every type the fallback handles and what each becomes, including how request objects are rendered and what still fails.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/serialize.py::function::default::13",
+        "scrapy/http/request/__init__.py::class::Request::146"
+      ],
+      "emitted_edges": [
+        "edge::565fff9d6c855969"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460276"
+      },
+      "scenario": "The JSON fallback encoder turns sets into lists, dates and times into ISO strings, and decimals and deferreds into strings, and special-cases the framework's own request objects into a short description with the URL."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:22",
+      "form": "title",
+      "query": "JSON fallback encodes sets, dates, decimals and requests",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/serialize.py::function::default::13",
+        "scrapy/http/request/__init__.py::class::Request::146"
+      ],
+      "emitted_edges": [
+        "edge::565fff9d6c855969"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460276"
+      },
+      "scenario": "The JSON fallback encoder turns sets into lists, dates and times into ISO strings, and decimals and deferreds into strings, and special-cases the framework's own request objects into a short description with the URL."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:22",
+      "form": "how",
+      "query": "How does the serializer's JSON fallback handle non-standard item field types?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/serialize.py::function::default::13",
+        "scrapy/http/request/__init__.py::class::Request::146"
+      ],
+      "emitted_edges": [
+        "edge::565fff9d6c855969"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460276"
+      },
+      "scenario": "The JSON fallback encoder turns sets into lists, dates and times into ISO strings, and decimals and deferreds into strings, and special-cases the framework's own request objects into a short description with the URL."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:22",
+      "form": "why",
+      "query": "Why do sets and request objects in my items serialise differently than expected?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/serialize.py::function::default::13",
+        "scrapy/http/request/__init__.py::class::Request::146"
+      ],
+      "emitted_edges": [
+        "edge::565fff9d6c855969"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460276"
+      },
+      "scenario": "The JSON fallback encoder turns sets into lists, dates and times into ISO strings, and decimals and deferreds into strings, and special-cases the framework's own request objects into a short description with the URL."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:22",
+      "form": "what",
+      "query": "What is the behavior of the JSON fallback for set values, timezone-aware datetimes, decimal values, request objects, and types with no handler?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/serialize.py::function::default::13",
+        "scrapy/http/request/__init__.py::class::Request::146"
+      ],
+      "emitted_edges": [
+        "edge::565fff9d6c855969"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460276"
+      },
+      "scenario": "The JSON fallback encoder turns sets into lists, dates and times into ISO strings, and decimals and deferreds into strings, and special-cases the framework's own request objects into a short description with the URL."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:23",
+      "form": "issue",
+      "query": "Tracing backpressure in a slow crawl, the scraper component builds the spider middleware chain and loads the item processor from a setting, warns about deprecated processor methods, and starts with no slot; the slot appears when a spider opens and tracks pending responses, active requests and item pressure. I want the construction wiring, the deprecated-method check, and what the slot's pressure metric drives.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_scraper.py::function::__init__::122",
+        "scrapy/core/_scraper.py::class::_Slot::77"
+      ],
+      "emitted_edges": [
+        "edge::0003c94c3c0b414d"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460291"
+      },
+      "scenario": "The scraper wires the spider middleware manager and the configured item processor together, checks the processor for deprecated methods, and defers all per-spider bookkeeping to a slot holding the pending response queue, active request count and item-processing pressure."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:23",
+      "form": "title",
+      "query": "Scraper defers backpressure to a per-spider slot",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_scraper.py::function::__init__::122",
+        "scrapy/core/_scraper.py::class::_Slot::77"
+      ],
+      "emitted_edges": [
+        "edge::0003c94c3c0b414d"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460291"
+      },
+      "scenario": "The scraper wires the spider middleware manager and the configured item processor together, checks the processor for deprecated methods, and defers all per-spider bookkeeping to a slot holding the pending response queue, active request count and item-processing pressure."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:23",
+      "form": "how",
+      "query": "How does the scraper set up middleware, the item processor, and per-spider state?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_scraper.py::function::__init__::122",
+        "scrapy/core/_scraper.py::class::_Slot::77"
+      ],
+      "emitted_edges": [
+        "edge::0003c94c3c0b414d"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460291"
+      },
+      "scenario": "The scraper wires the spider middleware manager and the configured item processor together, checks the processor for deprecated methods, and defers all per-spider bookkeeping to a slot holding the pending response queue, active request count and item-processing pressure."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:23",
+      "form": "why",
+      "query": "Why does my crawl slow down while items are being processed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_scraper.py::function::__init__::122",
+        "scrapy/core/_scraper.py::class::_Slot::77"
+      ],
+      "emitted_edges": [
+        "edge::0003c94c3c0b414d"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460291"
+      },
+      "scenario": "The scraper wires the spider middleware manager and the configured item processor together, checks the processor for deprecated methods, and defers all per-spider bookkeeping to a slot holding the pending response queue, active request count and item-processing pressure."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:23",
+      "form": "what",
+      "query": "What is the behavior of scraper construction for a custom item processor, deprecated processor methods, and the slot lifecycle from spider open to close?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/_scraper.py::function::__init__::122",
+        "scrapy/core/_scraper.py::class::_Slot::77"
+      ],
+      "emitted_edges": [
+        "edge::0003c94c3c0b414d"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460291"
+      },
+      "scenario": "The scraper wires the spider middleware manager and the configured item processor together, checks the processor for deprecated methods, and defers all per-spider bookkeeping to a slot holding the pending response queue, active request count and item-processing pressure."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:24",
+      "form": "issue",
+      "query": "Upgrading a project that constructed the browser-like TLS factory directly, we now get a deprecation warning recommending a specific download setting for certificate verification, and the underlying factory accepts the SSL method, TLS logging, ciphers, verification and minimum and maximum TLS versions. I want the warning, the recommended replacement, and the full parameter surface of the underlying factory.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/contextfactory.py::function::__init__::211",
+        "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      ],
+      "emitted_edges": [
+        "edge::01325e8dd7ea3265"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460280"
+      },
+      "scenario": "The browser-like TLS context factory is deprecated in favour of a download setting that enables certificate verification, and constructing it emits a warning before delegating to the parent factory, which itself takes the SSL method, TLS logging, cipher choice, verification toggle and version bounds."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:24",
+      "form": "title",
+      "query": "Browser-like TLS factory deprecated for verification setting",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/contextfactory.py::function::__init__::211",
+        "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      ],
+      "emitted_edges": [
+        "edge::01325e8dd7ea3265"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460280"
+      },
+      "scenario": "The browser-like TLS context factory is deprecated in favour of a download setting that enables certificate verification, and constructing it emits a warning before delegating to the parent factory, which itself takes the SSL method, TLS logging, cipher choice, verification toggle and version bounds."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:24",
+      "form": "how",
+      "query": "How do the TLS context factories handle deprecation and configuration?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/contextfactory.py::function::__init__::211",
+        "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      ],
+      "emitted_edges": [
+        "edge::01325e8dd7ea3265"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460280"
+      },
+      "scenario": "The browser-like TLS context factory is deprecated in favour of a download setting that enables certificate verification, and constructing it emits a warning before delegating to the parent factory, which itself takes the SSL method, TLS logging, cipher choice, verification toggle and version bounds."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:24",
+      "form": "why",
+      "query": "Why does creating my TLS context factory log a deprecation warning?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/contextfactory.py::function::__init__::211",
+        "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      ],
+      "emitted_edges": [
+        "edge::01325e8dd7ea3265"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460280"
+      },
+      "scenario": "The browser-like TLS context factory is deprecated in favour of a download setting that enables certificate verification, and constructing it emits a warning before delegating to the parent factory, which itself takes the SSL method, TLS logging, cipher choice, verification toggle and version bounds."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:24",
+      "form": "what",
+      "query": "What is the behavior of TLS factory construction for custom SSL methods, verification off, and explicit TLS version bounds?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/core/downloader/contextfactory.py::function::__init__::211",
+        "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      ],
+      "emitted_edges": [
+        "edge::01325e8dd7ea3265"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460280"
+      },
+      "scenario": "The browser-like TLS context factory is deprecated in favour of a download setting that enables certificate verification, and constructing it emits a warning before delegating to the parent factory, which itself takes the SSL method, TLS logging, cipher choice, verification toggle and version bounds."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:25",
+      "form": "issue",
+      "query": "Our referrer calculations leaked userinfo into origins until we used the library's URL reducer, which strips credentials and default ports per scheme, can drop fragment or collapse to origin only, and parses each URL through a cache shared by URL across requests and responses. I want each strip option's effect, the default port table, and the cache's lifetime and sharing implications.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/url.py::function::strip_url::136",
+        "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      ],
+      "emitted_edges": [
+        "edge::c81ac9029723758e"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460277"
+      },
+      "scenario": "URL normalisation for referrer purposes strips credentials and scheme-specific default ports, optionally drops path, query and fragment or collapses to origin-only, and parses the URL through a per-URL cache shared across objects."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:25",
+      "form": "title",
+      "query": "Referrer URL stripping, default ports and shared parse cache",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/url.py::function::strip_url::136",
+        "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      ],
+      "emitted_edges": [
+        "edge::c81ac9029723758e"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460277"
+      },
+      "scenario": "URL normalisation for referrer purposes strips credentials and scheme-specific default ports, optionally drops path, query and fragment or collapses to origin-only, and parses the URL through a per-URL cache shared across objects."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:25",
+      "form": "how",
+      "query": "How are URLs normalised for referrer policy evaluation, and how is parsing cached?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/url.py::function::strip_url::136",
+        "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      ],
+      "emitted_edges": [
+        "edge::c81ac9029723758e"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460277"
+      },
+      "scenario": "URL normalisation for referrer purposes strips credentials and scheme-specific default ports, optionally drops path, query and fragment or collapses to origin-only, and parses the URL through a per-URL cache shared across objects."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:25",
+      "form": "why",
+      "query": "Why do referrers keep default ports off while custom ports stay?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/url.py::function::strip_url::136",
+        "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      ],
+      "emitted_edges": [
+        "edge::c81ac9029723758e"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460277"
+      },
+      "scenario": "URL normalisation for referrer purposes strips credentials and scheme-specific default ports, optionally drops path, query and fragment or collapses to origin-only, and parses the URL through a per-URL cache shared across objects."
+    },
+    {
+      "scenario_id": "scrapy-scrapy-00acf3f:1:25",
+      "form": "what",
+      "query": "What is the behavior of URL stripping for credentials, non-default ports, origin-only mode, and repeated URLs across many objects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "scrapy/utils/url.py::function::strip_url::136",
+        "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      ],
+      "emitted_edges": [
+        "edge::c81ac9029723758e"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::460277"
+      },
+      "scenario": "URL normalisation for referrer purposes strips credentials and scheme-specific default ports, optionally drops path, query and fragment or collapses to origin-only, and parses the URL through a per-URL cache shared across objects."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "scrapy/dupefilters.py::class::BaseDupeFilter::46",
+        "scrapy/dupefilters.py::function::log::63"
+      ],
+      "reason": "The spec targets are abstract protocol definitions and the shared interface description; the concrete deduplication behaviour lives in subclasses and the fingerprint helper, leaving no single concrete behaviour to ask about.",
+      "raw": "{\"scenario\": \"The duplicate-filter base class defines the request-seen protocol that concrete filters implement, and the request fingerprinting that feeds it hashes request method, URL and body to a compact digest.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The spec targets are abstract protocol definitions and the shared interface description; the concrete deduplication behaviour lives in subclasses and the fingerprint helper, leaving no single concrete behaviour to ask about.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}

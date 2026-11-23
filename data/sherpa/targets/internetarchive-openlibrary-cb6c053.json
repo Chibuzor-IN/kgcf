@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:1",
+    "name": "openlibrary",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409134",
+    "targets": [
+      {
+        "path": "openlibrary/utils/dateutil.py",
+        "name": "within_date_range",
+        "start_line": 122,
+        "node_id": "openlibrary/utils/dateutil.py::function::within_date_range::122"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:2",
+    "name": "openlibrary-2",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/utils/isbn.py",
+        "name": "isbn_13_to_isbn_10",
+        "start_line": 40,
+        "node_id": "openlibrary/utils/isbn.py::function::isbn_13_to_isbn_10::40"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:3",
+    "name": "openlibrary-3",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/utils/isbn.py",
+        "name": "check_digit_10",
+        "start_line": 5,
+        "node_id": "openlibrary/utils/isbn.py::function::check_digit_10::5"
+      },
+      {
+        "path": "openlibrary/utils/isbn.py",
+        "name": "check_digit_13",
+        "start_line": 21,
+        "node_id": "openlibrary/utils/isbn.py::function::check_digit_13::21"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:4",
+    "name": "openlibrary-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409134",
+    "targets": [
+      {
+        "path": "openlibrary/utils/dateutil.py",
+        "name": "parse_date",
+        "start_line": 48,
+        "node_id": "openlibrary/utils/dateutil.py::function::parse_date::48"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:5",
+    "name": "openlibrary-5",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409134",
+    "targets": [
+      {
+        "path": "openlibrary/utils/dateutil.py",
+        "name": "get_reading_goals_year",
+        "start_line": 115,
+        "node_id": "openlibrary/utils/dateutil.py::function::get_reading_goals_year::115"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:6",
+    "name": "openlibrary-6",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "get_provider_order",
+        "start_line": 294,
+        "node_id": "openlibrary/book_providers.py::function::get_provider_order::294"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:7",
+    "name": "openlibrary-7",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "get_book_providers",
+        "start_line": 320,
+        "node_id": "openlibrary/book_providers.py::function::get_book_providers::320"
+      },
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "is_non_ia_ocaid",
+        "start_line": 278,
+        "node_id": "openlibrary/book_providers.py::function::is_non_ia_ocaid::278"
+      }
+    ],
+    "edges": [
+      "edge::471eb6fbb1003d3e"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:8",
+    "name": "openlibrary-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "get_best_edition",
+        "start_line": 351,
+        "node_id": "openlibrary/book_providers.py::function::get_best_edition::351"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:9",
+    "name": "openlibrary-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "choose_best_identifier",
+        "start_line": 69,
+        "node_id": "openlibrary/book_providers.py::function::choose_best_identifier::69"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:10",
+    "name": "openlibrary-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409166",
+    "targets": [
+      {
+        "path": "openlibrary/book_providers.py",
+        "name": "is_non_ia_ocaid",
+        "start_line": 278,
+        "node_id": "openlibrary/book_providers.py::function::is_non_ia_ocaid::278"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:11",
+    "name": "openlibrary-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409135",
+    "targets": [
+      {
+        "path": "openlibrary/core/seq.py",
+        "name": "get_new_keys",
+        "start_line": 14,
+        "node_id": "openlibrary/core/seq.py::function::get_new_keys::14"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:12",
+    "name": "openlibrary-12",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409167",
+    "targets": [
+      {
+        "path": "openlibrary/data/mapreduce.py",
+        "name": "Disk",
+        "start_line": 79,
+        "node_id": "openlibrary/data/mapreduce.py::class::Disk::79"
+      },
+      {
+        "path": "openlibrary/data/mapreduce.py",
+        "name": "__init__",
+        "start_line": 85,
+        "node_id": "openlibrary/data/mapreduce.py::function::__init__::85"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:13",
+    "name": "openlibrary-13",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409167",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/openlibrary/processors.py",
+        "name": "CORSProcessor",
+        "start_line": 43,
+        "node_id": "openlibrary/plugins/openlibrary/processors.py::class::CORSProcessor::43"
+      },
+      {
+        "path": "openlibrary/plugins/openlibrary/processors.py",
+        "name": "add_cors_headers",
+        "start_line": 66,
+        "node_id": "openlibrary/plugins/openlibrary/processors.py::function::add_cors_headers::66"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:14",
+    "name": "openlibrary-14",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409152",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/utils/edit.py",
+        "name": "fix_authors",
+        "start_line": 77,
+        "node_id": "openlibrary/catalog/utils/edit.py::function::fix_authors::77"
+      },
+      {
+        "path": "openlibrary/catalog/utils/edit.py",
+        "name": "fix_edition",
+        "start_line": 91,
+        "node_id": "openlibrary/catalog/utils/edit.py::function::fix_edition::91"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:15",
+    "name": "openlibrary-15",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409154",
+    "targets": [
+      {
+        "path": "openlibrary/admin/numbers.py",
+        "name": "query_single_thing",
+        "start_line": 38,
+        "node_id": "openlibrary/admin/numbers.py::function::query_single_thing::38"
+      },
+      {
+        "path": "openlibrary/admin/numbers.py",
+        "name": "single_thing_skeleton",
+        "start_line": 56,
+        "node_id": "openlibrary/admin/numbers.py::function::single_thing_skeleton::56"
+      },
+      {
+        "path": "openlibrary/admin/numbers.py",
+        "name": "admin_range__human_edits",
+        "start_line": 72,
+        "node_id": "openlibrary/admin/numbers.py::function::admin_range__human_edits::72"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:16",
+    "name": "openlibrary-16",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409156",
+    "targets": [
+      {
+        "path": "openlibrary/core/imports.py",
+        "name": "Batch",
+        "start_line": 32,
+        "node_id": "openlibrary/core/imports.py::class::Batch::32"
+      },
+      {
+        "path": "openlibrary/core/imports.py",
+        "name": "add_items",
+        "start_line": 85,
+        "node_id": "openlibrary/core/imports.py::function::add_items::85"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:17",
+    "name": "openlibrary-17",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409165",
+    "targets": [
+      {
+        "path": "openlibrary/coverstore/archive.py",
+        "name": "Batch",
+        "start_line": 70,
+        "node_id": "openlibrary/coverstore/archive.py::class::Batch::70"
+      },
+      {
+        "path": "openlibrary/coverstore/archive.py",
+        "name": "finalize",
+        "start_line": 186,
+        "node_id": "openlibrary/coverstore/archive.py::function::finalize::186"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:18",
+    "name": "openlibrary-18",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409163",
+    "targets": [
+      {
+        "path": "openlibrary/core/middleware.py",
+        "name": "GZipMiddleware",
+        "start_line": 8,
+        "node_id": "openlibrary/core/middleware.py::class::GZipMiddleware::8"
+      },
+      {
+        "path": "openlibrary/core/middleware.py",
+        "name": "get_response_header",
+        "start_line": 21,
+        "node_id": "openlibrary/core/middleware.py::function::get_response_header::21"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:19",
+    "name": "openlibrary-19",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409148",
+    "targets": [
+      {
+        "path": "openlibrary/core/helpers.py",
+        "name": "NothingEncoder",
+        "start_line": 106,
+        "node_id": "openlibrary/core/helpers.py::class::NothingEncoder::106"
+      },
+      {
+        "path": "openlibrary/core/helpers.py",
+        "name": "default",
+        "start_line": 107,
+        "node_id": "openlibrary/core/helpers.py::function::default::107"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:20",
+    "name": "openlibrary-20",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409147",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/inside/code.py",
+        "name": "search_inside",
+        "start_line": 14,
+        "node_id": "openlibrary/plugins/inside/code.py::class::search_inside::14"
+      },
+      {
+        "path": "openlibrary/plugins/inside/code.py",
+        "name": "GET",
+        "start_line": 17,
+        "node_id": "openlibrary/plugins/inside/code.py::function::GET::17"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:21",
+    "name": "openlibrary-21",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409173",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/merge/merge_marc.py",
+        "name": "compare_author_fields",
+        "start_line": 146,
+        "node_id": "openlibrary/catalog/merge/merge_marc.py::function::compare_author_fields::146"
+      },
+      {
+        "path": "openlibrary/catalog/merge/merge_marc.py",
+        "name": "compare_author_keywords",
+        "start_line": 156,
+        "node_id": "openlibrary/catalog/merge/merge_marc.py::function::compare_author_keywords::156"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:22",
+    "name": "openlibrary-22",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409141",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/openlibrary/code.py",
+        "name": "opds",
+        "start_line": 572,
+        "node_id": "openlibrary/plugins/openlibrary/code.py::class::opds::572"
+      },
+      {
+        "path": "openlibrary/plugins/openlibrary/code.py",
+        "name": "GET",
+        "start_line": 576,
+        "node_id": "openlibrary/plugins/openlibrary/code.py::function::GET::576"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:23",
+    "name": "openlibrary-23",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409142",
+    "targets": [
+      {
+        "path": "openlibrary/utils/schema.py",
+        "name": "AbstractAdapter",
+        "start_line": 45,
+        "node_id": "openlibrary/utils/schema.py::class::AbstractAdapter::45"
+      },
+      {
+        "path": "openlibrary/utils/schema.py",
+        "name": "type_to_sql",
+        "start_line": 46,
+        "node_id": "openlibrary/utils/schema.py::function::type_to_sql::46"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:24",
+    "name": "openlibrary-24",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::409159",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/admin/code.py",
+        "name": "_reload",
+        "start_line": 149,
+        "node_id": "openlibrary/plugins/admin/code.py::class::_reload::149"
+      },
+      {
+        "path": "openlibrary/plugins/admin/code.py",
+        "name": "GET",
+        "start_line": 150,
+        "node_id": "openlibrary/plugins/admin/code.py::function::GET::150"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:25",
+    "name": "openlibrary-25",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409159",
+    "targets": [
+      {
+        "path": "openlibrary/i18n/__init__.py",
+        "name": "_validate_catalog",
+        "start_line": 49,
+        "node_id": "openlibrary/i18n/__init__.py::function::_validate_catalog::49"
+      },
+      {
+        "path": "openlibrary/i18n/__init__.py",
+        "name": "validate_translations",
+        "start_line": 64,
+        "node_id": "openlibrary/i18n/__init__.py::function::validate_translations::64"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:26",
+    "name": "openlibrary-26",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409162",
+    "targets": [
+      {
+        "path": "openlibrary/accounts/__init__.py",
+        "name": "get_current_user",
+        "start_line": 48,
+        "node_id": "openlibrary/accounts/__init__.py::function::get_current_user::48"
+      },
+      {
+        "path": "openlibrary/accounts/__init__.py",
+        "name": "find",
+        "start_line": 55,
+        "node_id": "openlibrary/accounts/__init__.py::function::find::55"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:27",
+    "name": "openlibrary-27",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::409169",
+    "targets": [
+      {
+        "path": "openlibrary/core/lists/engine.py",
+        "name": "add_subjects",
+        "start_line": 71,
+        "node_id": "openlibrary/core/lists/engine.py::function::add_subjects::71"
+      },
+      {
+        "path": "openlibrary/core/lists/engine.py",
+        "name": "_most_used",
+        "start_line": 93,
+        "node_id": "openlibrary/core/lists/engine.py::function::_most_used::93"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:28",
+    "name": "openlibrary-28",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409138",
+    "targets": [
+      {
+        "path": "scripts/lc_marc_update.py",
+        "name": "iter_marc",
+        "start_line": 103,
+        "node_id": "scripts/lc_marc_update.py::function::iter_marc::103"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:29",
+    "name": "openlibrary-29",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409140",
+    "targets": [
+      {
+        "path": "openlibrary/solr/solrwriter.py",
+        "name": "__init__",
+        "start_line": 16,
+        "node_id": "openlibrary/solr/solrwriter.py::function::__init__::16"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:30",
+    "name": "openlibrary-30",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409172",
+    "targets": [
+      {
+        "path": "openlibrary/core/booknotes.py",
+        "name": "add",
+        "start_line": 158,
+        "node_id": "openlibrary/core/booknotes.py::function::add::158"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:31",
+    "name": "openlibrary-31",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409158",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/add_book/__init__.py",
+        "name": "add_cover",
+        "start_line": 296,
+        "node_id": "openlibrary/catalog/add_book/__init__.py::function::add_cover::296"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:32",
+    "name": "openlibrary-32",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409136",
+    "targets": [
+      {
+        "path": "openlibrary/solr/facet_hash.py",
+        "name": "coerce_str",
+        "start_line": 22,
+        "node_id": "openlibrary/solr/facet_hash.py::function::coerce_str::22"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:33",
+    "name": "openlibrary-33",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409139",
+    "targets": [
+      {
+        "path": "openlibrary/solr/find_modified_works.py",
+        "name": "extract_works",
+        "start_line": 61,
+        "node_id": "openlibrary/solr/find_modified_works.py::function::extract_works::61"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:34",
+    "name": "openlibrary-34",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409143",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/merge_authors.py",
+        "name": "POST",
+        "start_line": 358,
+        "node_id": "openlibrary/plugins/upstream/merge_authors.py::function::POST::358"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:35",
+    "name": "openlibrary-35",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409161",
+    "targets": [
+      {
+        "path": "openlibrary/accounts/model.py",
+        "name": "add_tag",
+        "start_line": 304,
+        "node_id": "openlibrary/accounts/model.py::function::add_tag::304"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:36",
+    "name": "openlibrary-36",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409171",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/importapi/code.py",
+        "name": "POST",
+        "start_line": 727,
+        "node_id": "openlibrary/plugins/importapi/code.py::function::POST::727"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:37",
+    "name": "openlibrary-37",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409145",
+    "targets": [
+      {
+        "path": "openlibrary/records/driver.py",
+        "name": "compare",
+        "start_line": 85,
+        "node_id": "openlibrary/records/driver.py::function::compare::85"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:38",
+    "name": "openlibrary-38",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409144",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/data.py",
+        "name": "GET",
+        "start_line": 47,
+        "node_id": "openlibrary/plugins/upstream/data.py::function::GET::47"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:39",
+    "name": "openlibrary-39",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409168",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/utils.py",
+        "name": "urlencode",
+        "start_line": 576,
+        "node_id": "openlibrary/plugins/upstream/utils.py::function::urlencode::576"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:40",
+    "name": "openlibrary-40",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409155",
+    "targets": [
+      {
+        "path": "openlibrary/data/db.py",
+        "name": "setup_memcache",
+        "start_line": 53,
+        "node_id": "openlibrary/data/db.py::function::setup_memcache::53"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:41",
+    "name": "openlibrary-41",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409149",
+    "targets": [
+      {
+        "path": "openlibrary/core/cache.py",
+        "name": "_get_cache",
+        "start_line": 400,
+        "node_id": "openlibrary/core/cache.py::function::_get_cache::400"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:42",
+    "name": "openlibrary-42",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409174",
+    "targets": [
+      {
+        "path": "openlibrary/config.py",
+        "name": "load",
+        "start_line": 13,
+        "node_id": "openlibrary/config.py::function::load::13"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:43",
+    "name": "openlibrary-43",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409164",
+    "targets": [
+      {
+        "path": "scripts/cron_watcher.py",
+        "name": "find_last_months_dumps_on_ia",
+        "start_line": 22,
+        "node_id": "scripts/cron_watcher.py::function::find_last_months_dumps_on_ia::22"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:44",
+    "name": "openlibrary-44",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409153",
+    "targets": [
+      {
+        "path": "openlibrary/core/civicrm.py",
+        "name": "get_contact",
+        "start_line": 14,
+        "node_id": "openlibrary/core/civicrm.py::function::get_contact::14"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:45",
+    "name": "openlibrary-45",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409160",
+    "targets": [
+      {
+        "path": "openlibrary/core/ia.py",
+        "name": "__init__",
+        "start_line": 143,
+        "node_id": "openlibrary/core/ia.py::function::__init__::143"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:46",
+    "name": "openlibrary-46",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409150",
+    "targets": [
+      {
+        "path": "openlibrary/core/schema.py",
+        "name": "get_schema",
+        "start_line": 7,
+        "node_id": "openlibrary/core/schema.py::function::get_schema::7"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:47",
+    "name": "openlibrary-47",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409146",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/marc/html.py",
+        "name": "__init__",
+        "start_line": 22,
+        "node_id": "openlibrary/catalog/marc/html.py::function::__init__::22"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:48",
+    "name": "openlibrary-48",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409151",
+    "targets": [
+      {
+        "path": "openlibrary/api.py",
+        "name": "__init__",
+        "start_line": 32,
+        "node_id": "openlibrary/api.py::function::__init__::32"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:49",
+    "name": "openlibrary-49",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409170",
+    "targets": [
+      {
+        "path": "openlibrary/core/stats.py",
+        "name": "increment",
+        "start_line": 47,
+        "node_id": "openlibrary/core/stats.py::function::increment::47"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:50",
+    "name": "openlibrary-50",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409137",
+    "targets": [
+      {
+        "path": "scripts/sitemaps/sitemap.py",
+        "name": "elapsed_time",
+        "start_line": 59,
+        "node_id": "scripts/sitemaps/sitemap.py::function::elapsed_time::59"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:51",
+    "name": "openlibrary-51",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409157",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/get_ia.py",
+        "name": "get_from_archive_bulk",
+        "start_line": 63,
+        "node_id": "openlibrary/catalog/get_ia.py::function::get_from_archive_bulk::63"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:52",
+    "name": "openlibrary-52",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409135",
+    "targets": [
+      {
+        "node_id": "component::1::407393"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:53",
+    "name": "openlibrary-53",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409167",
+    "targets": [
+      {
+        "path": "openlibrary/data/__init__.py",
+        "name": "parse_data_table",
+        "start_line": 8,
+        "node_id": "openlibrary/data/__init__.py::function::parse_data_table::8"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:54",
+    "name": "openlibrary-54",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409152",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/utils/query.py",
+        "name": "get_all_ia",
+        "start_line": 57,
+        "node_id": "openlibrary/catalog/utils/query.py::function::get_all_ia::57"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:55",
+    "name": "openlibrary-55",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409152",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/utils/edit.py",
+        "name": "fix_authors",
+        "start_line": 77,
+        "node_id": "openlibrary/catalog/utils/edit.py::function::fix_authors::77"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:56",
+    "name": "openlibrary-56",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::409154",
+    "targets": [
+      {
+        "path": "openlibrary/admin/stats.py",
+        "name": "connect_to_pg",
+        "start_line": 26,
+        "node_id": "openlibrary/admin/stats.py::function::connect_to_pg::26"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:57",
+    "name": "openlibrary-57",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409156",
+    "targets": [
+      {
+        "path": "openlibrary/core/waitinglist.py",
+        "name": "get_available_waiting_loans",
+        "start_line": 179,
+        "node_id": "openlibrary/core/waitinglist.py::function::get_available_waiting_loans::179"
+      },
+      {
+        "path": "openlibrary/core/waitinglist.py",
+        "name": "WaitingLoan",
+        "start_line": 38,
+        "node_id": "openlibrary/core/waitinglist.py::class::WaitingLoan::38"
+      }
+    ],
+    "edges": [
+      "edge::08f69d0541ce731e"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:58",
+    "name": "openlibrary-58",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409165",
+    "targets": [
+      {
+        "path": "openlibrary/coverstore/code.py",
+        "name": "notfound",
+        "start_line": 234,
+        "node_id": "openlibrary/coverstore/code.py::function::notfound::234"
+      },
+      {
+        "path": "openlibrary/coverstore/coverlib.py",
+        "name": "read_file",
+        "start_line": 116,
+        "node_id": "openlibrary/coverstore/coverlib.py::function::read_file::116"
+      }
+    ],
+    "edges": [
+      "edge::025a5c608eb78093"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:59",
+    "name": "openlibrary-59",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409163",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/recentchanges.py",
+        "name": "GET",
+        "start_line": 189,
+        "node_id": "openlibrary/plugins/upstream/recentchanges.py::function::GET::189"
+      },
+      {
+        "path": "openlibrary/plugins/upstream/recentchanges.py",
+        "name": "history",
+        "start_line": 188,
+        "node_id": "openlibrary/plugins/upstream/recentchanges.py::class::history::188"
+      }
+    ],
+    "edges": [
+      "edge::26c1e2d68dfdeae7"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:60",
+    "name": "openlibrary-60",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409148",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/openlibrary/lists.py",
+        "name": "_preload_lists",
+        "start_line": 843,
+        "node_id": "openlibrary/plugins/openlibrary/lists.py::function::_preload_lists::843"
+      },
+      {
+        "path": "openlibrary/plugins/openlibrary/lists.py",
+        "name": "lists",
+        "start_line": 207,
+        "node_id": "openlibrary/plugins/openlibrary/lists.py::class::lists::207"
+      }
+    ],
+    "edges": [
+      "edge::0e7b91d4199c981d"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:61",
+    "name": "openlibrary-61",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409147",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/openlibrary/home.py",
+        "name": "get_featured_subjects",
+        "start_line": 140,
+        "node_id": "openlibrary/plugins/openlibrary/home.py::function::get_featured_subjects::140"
+      },
+      {
+        "path": "openlibrary/plugins/worksearch/subjects.py",
+        "name": "get_subject",
+        "start_line": 133,
+        "node_id": "openlibrary/plugins/worksearch/subjects.py::function::get_subject::133"
+      }
+    ],
+    "edges": [
+      "edge::2724d3eafd46b744"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:62",
+    "name": "openlibrary-62",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409173",
+    "targets": [
+      {
+        "path": "openlibrary/catalog/merge/names.py",
+        "name": "match_name",
+        "start_line": 250,
+        "node_id": "openlibrary/catalog/merge/names.py::function::match_name::250"
+      },
+      {
+        "path": "openlibrary/catalog/merge/names.py",
+        "name": "match_surname",
+        "start_line": 216,
+        "node_id": "openlibrary/catalog/merge/names.py::function::match_surname::216"
+      }
+    ],
+    "edges": [
+      "edge::07ac53961f841c6e"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:63",
+    "name": "openlibrary-63",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409141",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/openlibrary/opds.py",
+        "name": "add_rel_links",
+        "start_line": 182,
+        "node_id": "openlibrary/plugins/openlibrary/opds.py::function::add_rel_links::182"
+      },
+      {
+        "path": "openlibrary/plugins/openlibrary/opds.py",
+        "name": "create_rel_link",
+        "start_line": 82,
+        "node_id": "openlibrary/plugins/openlibrary/opds.py::function::create_rel_link::82"
+      }
+    ],
+    "edges": [
+      "edge::033f845272d57fbf"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:64",
+    "name": "openlibrary-64",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409142",
+    "targets": [
+      {
+        "path": "openlibrary/coverstore/schema.py",
+        "name": "get_schema",
+        "start_line": 6,
+        "node_id": "openlibrary/coverstore/schema.py::function::get_schema::6"
+      },
+      {
+        "path": "openlibrary/utils/schema.py",
+        "name": "Schema",
+        "start_line": 213,
+        "node_id": "openlibrary/utils/schema.py::class::Schema::213"
+      }
+    ],
+    "edges": [
+      "edge::383c623747d7f74a"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:65",
+    "name": "openlibrary-65",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409159",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/jsdef.py",
+        "name": "emit",
+        "start_line": 103,
+        "node_id": "openlibrary/plugins/upstream/jsdef.py::function::emit::103"
+      },
+      {
+        "path": "openlibrary/plugins/upstream/jsdef.py",
+        "name": "jsemit",
+        "start_line": 110,
+        "node_id": "openlibrary/plugins/upstream/jsdef.py::function::jsemit::110"
+      }
+    ],
+    "edges": [
+      "edge::024bdfa20d48041b"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:66",
+    "name": "openlibrary-66",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409162",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/account.py",
+        "name": "get_form",
+        "start_line": 246,
+        "node_id": "openlibrary/plugins/upstream/account.py::function::get_form::246"
+      },
+      {
+        "path": "openlibrary/plugins/upstream/account.py",
+        "name": "get_recap",
+        "start_line": 254,
+        "node_id": "openlibrary/plugins/upstream/account.py::function::get_recap::254"
+      }
+    ],
+    "edges": [
+      "edge::0ba75c955db76632"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:67",
+    "name": "openlibrary-67",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409162",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/upstream/forms.py",
+        "name": "RegisterForm",
+        "start_line": 74,
+        "node_id": "openlibrary/plugins/upstream/forms.py::class::RegisterForm::74"
+      },
+      {
+        "path": "openlibrary/utils/form.py",
+        "name": "Checkbox",
+        "start_line": 99,
+        "node_id": "openlibrary/utils/form.py::class::Checkbox::99"
+      }
+    ],
+    "edges": [
+      "edge::2292bb164c0d345e"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:68",
+    "name": "openlibrary-68",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409169",
+    "targets": [
+      {
+        "path": "openlibrary/plugins/worksearch/publishers.py",
+        "name": "process",
+        "start_line": 75,
+        "node_id": "openlibrary/plugins/worksearch/publishers.py::function::process::75"
+      },
+      {
+        "path": "openlibrary/utils/solr.py",
+        "name": "select",
+        "start_line": 71,
+        "node_id": "openlibrary/utils/solr.py::function::select::71"
+      }
+    ],
+    "edges": [
+      "edge::0967ca6661581c06"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:69",
+    "name": "openlibrary-69",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409138",
+    "targets": [
+      {
+        "node_id": "component::1::408524"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:70",
+    "name": "openlibrary-70",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::409140",
+    "targets": [
+      {
+        "path": "openlibrary/solr/solrwriter.py",
+        "name": "flush",
+        "start_line": 59,
+        "node_id": "openlibrary/solr/solrwriter.py::function::flush::59"
+      },
+      {
+        "path": "openlibrary/solr/solrwriter.py",
+        "name": "request",
+        "start_line": 32,
+        "node_id": "openlibrary/solr/solrwriter.py::function::request::32"
+      }
+    ],
+    "edges": [
+      "edge::03e47cc50355c32e"
+    ]
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:71",
+    "name": "openlibrary-71",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409172",
+    "targets": [
+      {
+        "node_id": "component::1::407032"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:72",
+    "name": "openlibrary-72",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409158",
+    "targets": [
+      {
+        "node_id": "component::1::407097"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:73",
+    "name": "openlibrary-73",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409136",
+    "targets": [
+      {
+        "node_id": "component::1::408288"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:74",
+    "name": "openlibrary-74",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409139",
+    "targets": [
+      {
+        "node_id": "component::1::408291"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "internetarchive-openlibrary-cb6c053:1:75",
+    "name": "openlibrary-75",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::409143",
+    "targets": [
+      {
+        "node_id": "component::1::408042"
+      }
+    ],
+    "edges": []
+  }
+]

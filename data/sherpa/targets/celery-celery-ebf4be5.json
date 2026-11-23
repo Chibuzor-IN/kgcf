@@ -1,0 +1,493 @@
+[
+  {
+    "id": "celery-celery-ebf4be5:1:1",
+    "name": "celery-1",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::471199",
+    "targets": [
+      {
+        "path": "celery/app/log.py",
+        "name": "Logging",
+        "start_line": 46,
+        "node_id": "celery/app/log.py::class::Logging::46"
+      },
+      {
+        "path": "celery/app/log.py",
+        "name": "_detect_handler",
+        "start_line": 234,
+        "node_id": "celery/app/log.py::function::_detect_handler::234"
+      },
+      {
+        "path": "celery/app/log.py",
+        "name": "setup_handlers",
+        "start_line": 224,
+        "node_id": "celery/app/log.py::function::setup_handlers::224"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:2",
+    "name": "celery-2",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::471183",
+    "targets": [
+      {
+        "path": "celery/app/control.py",
+        "name": "Control",
+        "start_line": 426,
+        "node_id": "celery/app/control.py::class::Control::426"
+      },
+      {
+        "path": "celery/app/control.py",
+        "name": "add_consumer",
+        "start_line": 600,
+        "node_id": "celery/app/control.py::function::add_consumer::600"
+      },
+      {
+        "path": "celery/app/control.py",
+        "name": "cancel_consumer",
+        "start_line": 637,
+        "node_id": "celery/app/control.py::function::cancel_consumer::637"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:3",
+    "name": "celery-3",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::471186",
+    "targets": [
+      {
+        "path": "celery/apps/multi.py",
+        "name": "Cluster",
+        "start_line": 399,
+        "node_id": "celery/apps/multi.py::class::Cluster::399"
+      },
+      {
+        "path": "celery/apps/multi.py",
+        "name": "shutdown_nodes",
+        "start_line": 488,
+        "node_id": "celery/apps/multi.py::function::shutdown_nodes::488"
+      },
+      {
+        "path": "celery/apps/multi.py",
+        "name": "_start_node",
+        "start_line": 447,
+        "node_id": "celery/apps/multi.py::function::_start_node::447"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:4",
+    "name": "celery-4",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::471201",
+    "targets": [
+      {
+        "path": "celery/app/amqp.py",
+        "name": "AMQP",
+        "start_line": 259,
+        "node_id": "celery/app/amqp.py::class::AMQP::259"
+      },
+      {
+        "path": "celery/app/amqp.py",
+        "name": "Router",
+        "start_line": 352,
+        "node_id": "celery/app/amqp.py::function::Router::352"
+      },
+      {
+        "path": "celery/app/amqp.py",
+        "name": "TaskConsumer",
+        "start_line": 361,
+        "node_id": "celery/app/amqp.py::function::TaskConsumer::361"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:5",
+    "name": "celery-5",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471192",
+    "targets": [
+      {
+        "path": "celery/app/builtins.py",
+        "name": "add_unlock_chord_task",
+        "start_line": 37,
+        "node_id": "celery/app/builtins.py::function::add_unlock_chord_task::37"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:6",
+    "name": "celery-6",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471180",
+    "targets": [
+      {
+        "path": "celery/bin/amqp.py",
+        "name": "__init__",
+        "start_line": 23,
+        "node_id": "celery/bin/amqp.py::function::__init__::23"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:7",
+    "name": "celery-7",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471181",
+    "targets": [
+      {
+        "path": "celery/bin/worker.py",
+        "name": "_concurrency_value",
+        "start_line": 23,
+        "node_id": "celery/bin/worker.py::function::_concurrency_value::23"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:8",
+    "name": "celery-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471190",
+    "targets": [
+      {
+        "path": "celery/__init__.py",
+        "name": "_find_option_with_arg",
+        "start_line": 84,
+        "node_id": "celery/__init__.py::function::_find_option_with_arg::84"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:9",
+    "name": "celery-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471191",
+    "targets": [
+      {
+        "path": "celery/bin/graph.py",
+        "name": "__init__",
+        "start_line": 74,
+        "node_id": "celery/bin/graph.py::function::__init__::74"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:10",
+    "name": "celery-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471188",
+    "targets": [
+      {
+        "path": "celery/events/cursesmon.py",
+        "name": "__init__",
+        "start_line": 51,
+        "node_id": "celery/events/cursesmon.py::function::__init__::51"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:11",
+    "name": "celery-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471184",
+    "targets": [
+      {
+        "path": "celery/events/state.py",
+        "name": "__init__",
+        "start_line": 161,
+        "node_id": "celery/events/state.py::function::__init__::161"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:12",
+    "name": "celery-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471178",
+    "targets": [
+      {
+        "path": "celery/events/dispatcher.py",
+        "name": "__init__",
+        "start_line": 58,
+        "node_id": "celery/events/dispatcher.py::function::__init__::58"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:13",
+    "name": "celery-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471195",
+    "targets": [
+      {
+        "path": "celery/bin/base.py",
+        "name": "__init__",
+        "start_line": 239,
+        "node_id": "celery/bin/base.py::function::__init__::239"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:14",
+    "name": "celery-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471189",
+    "targets": [
+      {
+        "path": "celery/backends/database/__init__.py",
+        "name": "ResultSession",
+        "start_line": 138,
+        "node_id": "celery/backends/database/__init__.py::function::ResultSession::138"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:15",
+    "name": "celery-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::471185",
+    "targets": [
+      {
+        "path": "celery/utils/saferepr.py",
+        "name": "_chaindict",
+        "start_line": 80,
+        "node_id": "celery/utils/saferepr.py::function::_chaindict::80"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:16",
+    "name": "celery-16",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::471193",
+    "targets": [
+      {
+        "path": "celery/canvas.py",
+        "name": "_link_error_to_body_tasks",
+        "start_line": 2891,
+        "node_id": "celery/canvas.py::function::_link_error_to_body_tasks::2891"
+      },
+      {
+        "path": "celery/canvas.py",
+        "name": "maybe_signature",
+        "start_line": 2914,
+        "node_id": "celery/canvas.py::function::maybe_signature::2914"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:17",
+    "name": "celery-17",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::471200",
+    "targets": [
+      {
+        "path": "celery/backends/arangodb.py",
+        "name": "delete",
+        "start_line": 164,
+        "node_id": "celery/backends/arangodb.py::function::delete::164"
+      },
+      {
+        "path": "celery/backends/arangodb.py",
+        "name": "cleanup",
+        "start_line": 175,
+        "node_id": "celery/backends/arangodb.py::function::cleanup::175"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:18",
+    "name": "celery-18",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::471179",
+    "targets": [
+      {
+        "node_id": "component::1::470284"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:19",
+    "name": "celery-19",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::471177",
+    "targets": [
+      {
+        "node_id": "component::1::470186"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:20",
+    "name": "celery-20",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::471182",
+    "targets": [
+      {
+        "node_id": "component::1::470197"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:21",
+    "name": "celery-21",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::471196",
+    "targets": [
+      {
+        "path": "celery/worker/autoscale.py",
+        "name": "_maybe_scale",
+        "start_line": 91,
+        "node_id": "celery/worker/autoscale.py::function::_maybe_scale::91"
+      },
+      {
+        "path": "celery/worker/autoscale.py",
+        "name": "scale_down",
+        "start_line": 128,
+        "node_id": "celery/worker/autoscale.py::function::scale_down::128"
+      }
+    ],
+    "edges": [
+      "edge::04d9110a4cd49d35"
+    ]
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:22",
+    "name": "celery-22",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::471198",
+    "targets": [
+      {
+        "path": "celery/platforms.py",
+        "name": "set_mp_process_title",
+        "start_line": 805,
+        "node_id": "celery/platforms.py::function::set_mp_process_title::805"
+      },
+      {
+        "path": "celery/platforms.py",
+        "name": "set_process_title",
+        "start_line": 787,
+        "node_id": "celery/platforms.py::function::set_process_title::787"
+      }
+    ],
+    "edges": [
+      "edge::003d9c5ee1c26f0a"
+    ]
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:23",
+    "name": "celery-23",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::471194",
+    "targets": [
+      {
+        "path": "celery/app/trace.py",
+        "name": "trace_task",
+        "start_line": 454,
+        "node_id": "celery/app/trace.py::function::trace_task::454"
+      },
+      {
+        "path": "celery/app/trace.py",
+        "name": "_dispatch_callbacks_and_chain",
+        "start_line": 405,
+        "node_id": "celery/app/trace.py::function::_dispatch_callbacks_and_chain::405"
+      }
+    ],
+    "edges": [
+      "edge::03757e181ba76141"
+    ]
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:24",
+    "name": "celery-24",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::471197",
+    "targets": [
+      {
+        "path": "celery/app/routes.py",
+        "name": "expand_route",
+        "start_line": 125,
+        "node_id": "celery/app/routes.py::function::expand_route::125"
+      },
+      {
+        "path": "celery/app/routes.py",
+        "name": "expand_router_string",
+        "start_line": 114,
+        "node_id": "celery/app/routes.py::function::expand_router_string::114"
+      }
+    ],
+    "edges": [
+      "edge::02510800fabf46ae"
+    ]
+  },
+  {
+    "id": "celery-celery-ebf4be5:1:25",
+    "name": "celery-25",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::471187",
+    "targets": [
+      {
+        "path": "celery/utils/collections.py",
+        "name": "_pop_to_evict",
+        "start_line": 919,
+        "node_id": "celery/utils/collections.py::function::_pop_to_evict::919"
+      },
+      {
+        "path": "celery/utils/collections.py",
+        "name": "_LRUkey",
+        "start_line": 61,
+        "node_id": "celery/utils/collections.py::function::_LRUkey::61"
+      }
+    ],
+    "edges": [
+      "edge::130ac550875a5c56"
+    ]
+  }
+]

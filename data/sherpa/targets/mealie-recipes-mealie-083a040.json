@@ -1,0 +1,493 @@
+[
+  {
+    "id": "mealie-recipes-mealie-083a040:1:1",
+    "name": "mealie-1",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::443555",
+    "targets": [
+      {
+        "path": "mealie/schema/openai/_base.py",
+        "name": "OpenAIBase",
+        "start_line": 14,
+        "node_id": "mealie/schema/openai/_base.py::class::OpenAIBase::14"
+      },
+      {
+        "path": "mealie/schema/openai/_base.py",
+        "name": "_preprocess_response",
+        "start_line": 23,
+        "node_id": "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:2",
+    "name": "mealie-2",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::443536",
+    "targets": [
+      {
+        "path": "mealie/scripts/reprocess_images.py",
+        "name": "fetch_recipe_ids",
+        "start_line": 59,
+        "node_id": "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59"
+      },
+      {
+        "path": "mealie/scripts/reprocess_images.py",
+        "name": "reprocess_recipe_images",
+        "start_line": 74,
+        "node_id": "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74"
+      },
+      {
+        "path": "mealie/scripts/reprocess_images.py",
+        "name": "process_recipe",
+        "start_line": 122,
+        "node_id": "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:3",
+    "name": "mealie-3",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::443550",
+    "targets": [
+      {
+        "path": "mealie/routes/admin/admin_about.py",
+        "name": "AdminAboutController",
+        "start_line": 12,
+        "node_id": "mealie/routes/admin/admin_about.py::class::AdminAboutController::12"
+      },
+      {
+        "path": "mealie/routes/admin/admin_about.py",
+        "name": "get_app_statistics",
+        "start_line": 43,
+        "node_id": "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:4",
+    "name": "mealie-4",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::443553",
+    "targets": [
+      {
+        "path": "mealie/core/security/providers/auth_provider.py",
+        "name": "AuthProvider",
+        "start_line": 11,
+        "node_id": "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11"
+      },
+      {
+        "path": "mealie/core/security/providers/auth_provider.py",
+        "name": "__init__",
+        "start_line": 14,
+        "node_id": "mealie/core/security/providers/auth_provider.py::function::__init__::14"
+      },
+      {
+        "path": "mealie/core/security/providers/auth_provider.py",
+        "name": "get_access_token",
+        "start_line": 24,
+        "node_id": "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:5",
+    "name": "mealie-5",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::443554",
+    "targets": [
+      {
+        "path": "mealie/core/settings/directories.py",
+        "name": "AppDirectories",
+        "start_line": 4,
+        "node_id": "mealie/core/settings/directories.py::class::AppDirectories::4"
+      },
+      {
+        "path": "mealie/core/settings/directories.py",
+        "name": "__init__",
+        "start_line": 5,
+        "node_id": "mealie/core/settings/directories.py::function::__init__::5"
+      },
+      {
+        "path": "mealie/core/settings/directories.py",
+        "name": "ensure_directories",
+        "start_line": 27,
+        "node_id": "mealie/core/settings/directories.py::function::ensure_directories::27"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:6",
+    "name": "mealie-6",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::443535",
+    "targets": [
+      {
+        "path": "mealie/core/settings/db_providers.py",
+        "name": "PostgresProvider",
+        "start_line": 36,
+        "node_id": "mealie/core/settings/db_providers.py::class::PostgresProvider::36"
+      },
+      {
+        "path": "mealie/core/settings/db_providers.py",
+        "name": "_parse_override_url",
+        "start_line": 46,
+        "node_id": "mealie/core/settings/db_providers.py::function::_parse_override_url::46"
+      },
+      {
+        "path": "mealie/core/settings/db_providers.py",
+        "name": "db_url",
+        "start_line": 61,
+        "node_id": "mealie/core/settings/db_providers.py::function::db_url::61"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:7",
+    "name": "mealie-7",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::443551",
+    "targets": [
+      {
+        "path": "mealie/db/models/household/shopping_list.py",
+        "name": "ShoppingListItem",
+        "start_line": 50,
+        "node_id": "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50"
+      },
+      {
+        "path": "mealie/db/models/_model_utils/guid.py",
+        "name": "GUID",
+        "start_line": 9,
+        "node_id": "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      }
+    ],
+    "edges": [
+      "edge::003fa0d4722155a5"
+    ]
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:8",
+    "name": "mealie-8",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::443542",
+    "targets": [
+      {
+        "path": "mealie/schema/_mealie/datetime_parse.py",
+        "name": "parse_duration",
+        "start_line": 217,
+        "node_id": "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217"
+      },
+      {
+        "path": "mealie/schema/_mealie/datetime_parse.py",
+        "name": "standard_duration_re",
+        "start_line": 19,
+        "node_id": "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      }
+    ],
+    "edges": [
+      "edge::04b153f8b548bf77"
+    ]
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:9",
+    "name": "mealie-9",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::443552",
+    "targets": [
+      {
+        "path": "mealie/routes/recipe/recipe_crud_routes.py",
+        "name": "parse_recipe_url",
+        "start_line": 247,
+        "node_id": "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247"
+      },
+      {
+        "path": "mealie/schema/response/responses.py",
+        "name": "respond",
+        "start_line": 14,
+        "node_id": "mealie/schema/response/responses.py::function::respond::14"
+      }
+    ],
+    "edges": [
+      "edge::010f5e4d3894a927"
+    ]
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:10",
+    "name": "mealie-10",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::443531",
+    "targets": [
+      {
+        "path": "mealie/pkgs/img/minify.py",
+        "name": "minify",
+        "start_line": 184,
+        "node_id": "mealie/pkgs/img/minify.py::function::minify::184"
+      },
+      {
+        "path": "mealie/pkgs/img/minify.py",
+        "name": "crop_center",
+        "start_line": 149,
+        "node_id": "mealie/pkgs/img/minify.py::function::crop_center::149"
+      }
+    ],
+    "edges": [
+      "edge::104cfae5c97a53ea"
+    ]
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:11",
+    "name": "mealie-11",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::443537",
+    "targets": [
+      {
+        "path": "mealie/services/scheduler/scheduler_service.py",
+        "name": "start",
+        "start_line": 22,
+        "node_id": "mealie/services/scheduler/scheduler_service.py::function::start::22"
+      },
+      {
+        "path": "mealie/services/scheduler/scheduler_service.py",
+        "name": "schedule_daily",
+        "start_line": 30,
+        "node_id": "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      }
+    ],
+    "edges": [
+      "edge::06494ee0617d8554"
+    ]
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:12",
+    "name": "mealie-12",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::443545",
+    "targets": [
+      {
+        "node_id": "component::1::442013"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:13",
+    "name": "mealie-13",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::443532",
+    "targets": [
+      {
+        "node_id": "component::1::442554"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:14",
+    "name": "mealie-14",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::443534",
+    "targets": [
+      {
+        "node_id": "component::1::441892"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:15",
+    "name": "mealie-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443533",
+    "targets": [
+      {
+        "path": "mealie/services/recipe/recipe_pdf_service.py",
+        "name": "__init__",
+        "start_line": 82,
+        "node_id": "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:16",
+    "name": "mealie-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443549",
+    "targets": [
+      {
+        "path": "mealie/repos/repository_household.py",
+        "name": "create",
+        "start_line": 28,
+        "node_id": "mealie/repos/repository_household.py::function::create::28"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:17",
+    "name": "mealie-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443546",
+    "targets": [
+      {
+        "path": "mealie/routes/_base/base_controllers.py",
+        "name": "publish_event",
+        "start_line": 189,
+        "node_id": "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:18",
+    "name": "mealie-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443541",
+    "targets": [
+      {
+        "path": "mealie/routes/users/registration.py",
+        "name": "register_new_user",
+        "start_line": 21,
+        "node_id": "mealie/routes/users/registration.py::function::register_new_user::21"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:19",
+    "name": "mealie-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443548",
+    "targets": [
+      {
+        "path": "mealie/db/db_setup.py",
+        "name": "set_sqlite_pragma_journal_wal",
+        "start_line": 16,
+        "node_id": "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:20",
+    "name": "mealie-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443544",
+    "targets": [
+      {
+        "path": "mealie/repos/repository_cookbooks.py",
+        "name": "create",
+        "start_line": 16,
+        "node_id": "mealie/repos/repository_cookbooks.py::function::create::16"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:21",
+    "name": "mealie-21",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443547",
+    "targets": [
+      {
+        "path": ".semgrep/xss.py",
+        "name": "script_tags",
+        "start_line": 30,
+        "node_id": ".semgrep/xss.py::function::script_tags::30"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:22",
+    "name": "mealie-22",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443530",
+    "targets": [
+      {
+        "path": "mealie/routes/shared/__init__.py",
+        "name": "create_one",
+        "start_line": 34,
+        "node_id": "mealie/routes/shared/__init__.py::function::create_one::34"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:23",
+    "name": "mealie-23",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443539",
+    "targets": [
+      {
+        "path": "mealie/schema/recipe/recipe_ingredient.py",
+        "name": "_format_display",
+        "start_line": 427,
+        "node_id": "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:24",
+    "name": "mealie-24",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443543",
+    "targets": [
+      {
+        "path": "mealie/app.py",
+        "name": "api_routers",
+        "start_line": 157,
+        "node_id": "mealie/app.py::function::api_routers::157"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "mealie-recipes-mealie-083a040:1:25",
+    "name": "mealie-25",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::443538",
+    "targets": [
+      {
+        "path": "mealie/pkgs/safehttp/fetch.py",
+        "name": "_attempt",
+        "start_line": 165,
+        "node_id": "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      }
+    ],
+    "edges": []
+  }
+]

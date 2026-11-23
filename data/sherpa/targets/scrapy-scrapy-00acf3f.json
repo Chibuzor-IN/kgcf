@@ -1,0 +1,487 @@
+[
+  {
+    "id": "scrapy-scrapy-00acf3f:1:1",
+    "name": "scrapy-1",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::460284",
+    "targets": [
+      {
+        "node_id": "component::1::459290"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:2",
+    "name": "scrapy-2",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::460287",
+    "targets": [
+      {
+        "node_id": "component::1::459216"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:3",
+    "name": "scrapy-3",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::460286",
+    "targets": [
+      {
+        "node_id": "component::1::459265"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:4",
+    "name": "scrapy-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460279",
+    "targets": [
+      {
+        "path": "scrapy/cmdline.py",
+        "name": "_build_parser",
+        "start_line": 154,
+        "node_id": "scrapy/cmdline.py::function::_build_parser::154"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:5",
+    "name": "scrapy-5",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460276",
+    "targets": [
+      {
+        "path": "scrapy/exporters.py",
+        "name": "__init__",
+        "start_line": 189,
+        "node_id": "scrapy/exporters.py::function::__init__::189"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:6",
+    "name": "scrapy-6",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460291",
+    "targets": [
+      {
+        "path": "scrapy/_middleware.py",
+        "name": "__init__",
+        "start_line": 38,
+        "node_id": "scrapy/_middleware.py::function::__init__::38"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:7",
+    "name": "scrapy-7",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460280",
+    "targets": [
+      {
+        "path": "scrapy/core/downloader/__init__.py",
+        "name": "__init__",
+        "start_line": 106,
+        "node_id": "scrapy/core/downloader/__init__.py::function::__init__::106"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:8",
+    "name": "scrapy-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460277",
+    "targets": [
+      {
+        "path": "scrapy/spidermiddlewares/referer.py",
+        "name": "__init__",
+        "start_line": 291,
+        "node_id": "scrapy/spidermiddlewares/referer.py::function::__init__::291"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:9",
+    "name": "scrapy-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460278",
+    "targets": [
+      {
+        "path": "scrapy/http/cookies.py",
+        "name": "__init__",
+        "start_line": 51,
+        "node_id": "scrapy/http/cookies.py::function::__init__::51"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:10",
+    "name": "scrapy-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460288",
+    "targets": [
+      {
+        "path": "scrapy/_addons.py",
+        "name": "load_pre_crawler_settings",
+        "start_line": 58,
+        "node_id": "scrapy/_addons.py::function::load_pre_crawler_settings::58"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:11",
+    "name": "scrapy-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460275",
+    "targets": [
+      {
+        "path": "scrapy/core/engine.py",
+        "name": "__init__",
+        "start_line": 143,
+        "node_id": "scrapy/core/engine.py::function::__init__::143"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:12",
+    "name": "scrapy-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460281",
+    "targets": [
+      {
+        "path": "scrapy/extensions/remote_control.py",
+        "name": "__init__",
+        "start_line": 99,
+        "node_id": "scrapy/extensions/remote_control.py::function::__init__::99"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:13",
+    "name": "scrapy-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460282",
+    "targets": [
+      {
+        "path": "scrapy/downloadermiddlewares/cookies.py",
+        "name": "_debug_cookie",
+        "start_line": 125,
+        "node_id": "scrapy/downloadermiddlewares/cookies.py::function::_debug_cookie::125"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:14",
+    "name": "scrapy-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::460289",
+    "targets": [
+      {
+        "path": "scrapy/contracts/__init__.py",
+        "name": "__init__",
+        "start_line": 168,
+        "node_id": "scrapy/contracts/__init__.py::function::__init__::168"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:15",
+    "name": "scrapy-15",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::460285",
+    "targets": [
+      {
+        "path": "scrapy/commands/__init__.py",
+        "name": "help",
+        "start_line": 118,
+        "node_id": "scrapy/commands/__init__.py::function::help::118"
+      },
+      {
+        "path": "scrapy/commands/__init__.py",
+        "name": "add_options",
+        "start_line": 126,
+        "node_id": "scrapy/commands/__init__.py::function::add_options::126"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:16",
+    "name": "scrapy-16",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::460283",
+    "targets": [
+      {
+        "path": "scrapy/core/_http2/agent.py",
+        "name": "close_connections",
+        "start_line": 152,
+        "node_id": "scrapy/core/_http2/agent.py::function::close_connections::152"
+      },
+      {
+        "path": "scrapy/core/_http2/agent.py",
+        "name": "H2Agent",
+        "start_line": 159,
+        "node_id": "scrapy/core/_http2/agent.py::class::H2Agent::159"
+      },
+      {
+        "path": "scrapy/core/_http2/agent.py",
+        "name": "__init__",
+        "start_line": 160,
+        "node_id": "scrapy/core/_http2/agent.py::function::__init__::160"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:17",
+    "name": "scrapy-17",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::460290",
+    "targets": [
+      {
+        "path": "scrapy/commands/view.py",
+        "name": "Command",
+        "start_line": 11,
+        "node_id": "scrapy/commands/view.py::class::Command::11"
+      },
+      {
+        "path": "scrapy/commands/view.py",
+        "name": "_print_response",
+        "start_line": 24,
+        "node_id": "scrapy/commands/view.py::function::_print_response::24"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:18",
+    "name": "scrapy-18",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::460284",
+    "targets": [
+      {
+        "path": "scrapy/extensions/httpcache.py",
+        "name": "RFC2616Policy",
+        "start_line": 72,
+        "node_id": "scrapy/extensions/httpcache.py::class::RFC2616Policy::72"
+      },
+      {
+        "path": "scrapy/extensions/httpcache.py",
+        "name": "should_cache_response",
+        "start_line": 104,
+        "node_id": "scrapy/extensions/httpcache.py::function::should_cache_response::104"
+      },
+      {
+        "path": "scrapy/extensions/httpcache.py",
+        "name": "is_cached_response_valid",
+        "start_line": 175,
+        "node_id": "scrapy/extensions/httpcache.py::function::is_cached_response_valid::175"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:19",
+    "name": "scrapy-19",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::460287",
+    "targets": [
+      {
+        "path": "scrapy/dupefilters.py",
+        "name": "BaseDupeFilter",
+        "start_line": 46,
+        "node_id": "scrapy/dupefilters.py::class::BaseDupeFilter::46"
+      },
+      {
+        "path": "scrapy/dupefilters.py",
+        "name": "log",
+        "start_line": 63,
+        "node_id": "scrapy/dupefilters.py::function::log::63"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:20",
+    "name": "scrapy-20",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::460286",
+    "targets": [
+      {
+        "path": "scrapy/extensions/closespider.py",
+        "name": "CloseSpider",
+        "start_line": 34,
+        "node_id": "scrapy/extensions/closespider.py::class::CloseSpider::34"
+      },
+      {
+        "path": "scrapy/extensions/closespider.py",
+        "name": "spider_closed",
+        "start_line": 112,
+        "node_id": "scrapy/extensions/closespider.py::function::spider_closed::112"
+      },
+      {
+        "path": "scrapy/extensions/closespider.py",
+        "name": "__init__",
+        "start_line": 35,
+        "node_id": "scrapy/extensions/closespider.py::function::__init__::35"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:21",
+    "name": "scrapy-21",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::460279",
+    "targets": [
+      {
+        "path": "scrapy/utils/conf.py",
+        "name": "get_config",
+        "start_line": 107,
+        "node_id": "scrapy/utils/conf.py::function::get_config::107"
+      },
+      {
+        "path": "scrapy/utils/conf.py",
+        "name": "get_sources",
+        "start_line": 115,
+        "node_id": "scrapy/utils/conf.py::function::get_sources::115"
+      }
+    ],
+    "edges": [
+      "edge::10a89c63037ec700"
+    ]
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:22",
+    "name": "scrapy-22",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::460276",
+    "targets": [
+      {
+        "path": "scrapy/utils/serialize.py",
+        "name": "default",
+        "start_line": 13,
+        "node_id": "scrapy/utils/serialize.py::function::default::13"
+      },
+      {
+        "path": "scrapy/http/request/__init__.py",
+        "name": "Request",
+        "start_line": 146,
+        "node_id": "scrapy/http/request/__init__.py::class::Request::146"
+      }
+    ],
+    "edges": [
+      "edge::565fff9d6c855969"
+    ]
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:23",
+    "name": "scrapy-23",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::460291",
+    "targets": [
+      {
+        "path": "scrapy/core/_scraper.py",
+        "name": "__init__",
+        "start_line": 122,
+        "node_id": "scrapy/core/_scraper.py::function::__init__::122"
+      },
+      {
+        "path": "scrapy/core/_scraper.py",
+        "name": "_Slot",
+        "start_line": 77,
+        "node_id": "scrapy/core/_scraper.py::class::_Slot::77"
+      }
+    ],
+    "edges": [
+      "edge::0003c94c3c0b414d"
+    ]
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:24",
+    "name": "scrapy-24",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::460280",
+    "targets": [
+      {
+        "path": "scrapy/core/downloader/contextfactory.py",
+        "name": "__init__",
+        "start_line": 211,
+        "node_id": "scrapy/core/downloader/contextfactory.py::function::__init__::211"
+      },
+      {
+        "path": "scrapy/core/downloader/contextfactory.py",
+        "name": "__init__",
+        "start_line": 69,
+        "node_id": "scrapy/core/downloader/contextfactory.py::function::__init__::69"
+      }
+    ],
+    "edges": [
+      "edge::01325e8dd7ea3265"
+    ]
+  },
+  {
+    "id": "scrapy-scrapy-00acf3f:1:25",
+    "name": "scrapy-25",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::460277",
+    "targets": [
+      {
+        "path": "scrapy/utils/url.py",
+        "name": "strip_url",
+        "start_line": 136,
+        "node_id": "scrapy/utils/url.py::function::strip_url::136"
+      },
+      {
+        "path": "scrapy/utils/httpobj.py",
+        "name": "urlparse_cached",
+        "start_line": 32,
+        "node_id": "scrapy/utils/httpobj.py::function::urlparse_cached::32"
+      }
+    ],
+    "edges": [
+      "edge::c81ac9029723758e"
+    ]
+  }
+]

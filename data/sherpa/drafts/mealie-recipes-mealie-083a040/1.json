@@ -1,0 +1,2184 @@
+{
+  "repo_id": "mealie-recipes-mealie-083a040",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.242602+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:1",
+      "form": "issue",
+      "query": "Recipe imports using the AI scraper intermittently failed to parse the model's response, and the failures clustered on outputs wrapped in Markdown code fences or containing literal null escape sequences. The schema base class cleans the raw response before parsing: it removes null artifacts with a regular expression, strips whitespace, and unwraps a fenced JSON block. I want the cleaning pipeline order, which fence forms are recognised, and what an empty response becomes.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/openai/_base.py::class::OpenAIBase::14",
+        "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443555"
+      },
+      "scenario": "Structured model responses from the AI provider are cleaned before parsing: null literal artifacts are stripped, whitespace trimmed, and a Markdown code fence wrapping the JSON payload is unwrapped, with empty input yielding an empty string."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:1",
+      "form": "title",
+      "query": "AI responses cleaned of nulls and code fences",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/openai/_base.py::class::OpenAIBase::14",
+        "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443555"
+      },
+      "scenario": "Structured model responses from the AI provider are cleaned before parsing: null literal artifacts are stripped, whitespace trimmed, and a Markdown code fence wrapping the JSON payload is unwrapped, with empty input yielding an empty string."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:1",
+      "form": "how",
+      "query": "How does the AI schema layer clean raw model responses before parsing them?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/openai/_base.py::class::OpenAIBase::14",
+        "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443555"
+      },
+      "scenario": "Structured model responses from the AI provider are cleaned before parsing: null literal artifacts are stripped, whitespace trimmed, and a Markdown code fence wrapping the JSON payload is unwrapped, with empty input yielding an empty string."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:1",
+      "form": "why",
+      "query": "Why do some AI-scraped imports fail to parse the model's output?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/openai/_base.py::class::OpenAIBase::14",
+        "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443555"
+      },
+      "scenario": "Structured model responses from the AI provider are cleaned before parsing: null literal artifacts are stripped, whitespace trimmed, and a Markdown code fence wrapping the JSON payload is unwrapped, with empty input yielding an empty string."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:1",
+      "form": "what",
+      "query": "What is the behavior of response preprocessing for fenced JSON, embedded null literals, empty output, and leading whitespace?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/openai/_base.py::class::OpenAIBase::14",
+        "mealie/schema/openai/_base.py::function::_preprocess_response::23"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443555"
+      },
+      "scenario": "Structured model responses from the AI provider are cleaned before parsing: null literal artifacts are stripped, whitespace trimmed, and a Markdown code fence wrapping the JSON payload is unwrapped, with empty input yielding an empty string."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:2",
+      "form": "issue",
+      "query": "After a storage migration, we ran the image reprocessing script and wanted to know which recipes it would touch: in default mode only recipes failing the check are selected, and with the force flag every recipe is. Each recipe's derived images are deleted and regenerated from the original, with missing originals and processing errors logged rather than aborting the run. I want the selection rule, the regeneration steps, and how failures are reported.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59",
+        "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74",
+        "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443536"
+      },
+      "scenario": "The image reprocessing script selects recipe IDs either wholesale or only those whose derived images fail the freshness check, regenerates each recipe's derived images from the original while tolerating missing originals and per-recipe failures, and reports each recipe's identifier with a success flag."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:2",
+      "form": "title",
+      "query": "Image reprocessing selects stale recipes or all with force",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59",
+        "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74",
+        "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443536"
+      },
+      "scenario": "The image reprocessing script selects recipe IDs either wholesale or only those whose derived images fail the freshness check, regenerates each recipe's derived images from the original while tolerating missing originals and per-recipe failures, and reports each recipe's identifier with a success flag."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:2",
+      "form": "how",
+      "query": "How does the image reprocessing script choose recipes and handle failures?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59",
+        "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74",
+        "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443536"
+      },
+      "scenario": "The image reprocessing script selects recipe IDs either wholesale or only those whose derived images fail the freshness check, regenerates each recipe's derived images from the original while tolerating missing originals and per-recipe failures, and reports each recipe's identifier with a success flag."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:2",
+      "form": "why",
+      "query": "Why did my reprocessing run skip recipes I expected it to fix?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59",
+        "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74",
+        "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443536"
+      },
+      "scenario": "The image reprocessing script selects recipe IDs either wholesale or only those whose derived images fail the freshness check, regenerates each recipe's derived images from the original while tolerating missing originals and per-recipe failures, and reports each recipe's identifier with a success flag."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:2",
+      "form": "what",
+      "query": "What is the behavior of image reprocessing for stale images, missing originals, per-recipe exceptions, and the force flag?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/scripts/reprocess_images.py::function::fetch_recipe_ids::59",
+        "mealie/scripts/reprocess_images.py::function::reprocess_recipe_images::74",
+        "mealie/scripts/reprocess_images.py::function::process_recipe::122"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443536"
+      },
+      "scenario": "The image reprocessing script selects recipe IDs either wholesale or only those whose derived images fail the freshness check, regenerates each recipe's derived images from the original while tolerating missing originals and per-recipe failures, and reports each recipe's identifier with a success flag."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:3",
+      "form": "issue",
+      "query": "Building a monitoring dashboard against the admin API, the statistics endpoint returns counts of recipes including the uncategorized and untagged subsets, plus users, households and groups, each queried from its own repository. I want the exact field inventory of the statistics response and the other endpoints this controller exposes, so our polling is minimal.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/admin/admin_about.py::class::AdminAboutController::12",
+        "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443550"
+      },
+      "scenario": "The admin about controller exposes application info and statistics endpoints, where statistics counts total, uncategorized and untagged recipes plus users, households and groups from their respective repositories."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:3",
+      "form": "title",
+      "query": "Admin statistics counts recipes, users, households, groups",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/admin/admin_about.py::class::AdminAboutController::12",
+        "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443550"
+      },
+      "scenario": "The admin about controller exposes application info and statistics endpoints, where statistics counts total, uncategorized and untagged recipes plus users, households and groups from their respective repositories."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:3",
+      "form": "how",
+      "query": "How does the admin statistics endpoint assemble its counts?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/admin/admin_about.py::class::AdminAboutController::12",
+        "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443550"
+      },
+      "scenario": "The admin about controller exposes application info and statistics endpoints, where statistics counts total, uncategorized and untagged recipes plus users, households and groups from their respective repositories."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:3",
+      "form": "why",
+      "query": "Why does my dashboard need only one admin call for all its counters?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/admin/admin_about.py::class::AdminAboutController::12",
+        "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443550"
+      },
+      "scenario": "The admin about controller exposes application info and statistics endpoints, where statistics counts total, uncategorized and untagged recipes plus users, households and groups from their respective repositories."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:3",
+      "form": "what",
+      "query": "What is the behavior of the statistics endpoint for empty databases, large counts, and concurrent recipe edits?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/admin/admin_about.py::class::AdminAboutController::12",
+        "mealie/routes/admin/admin_about.py::function::get_app_statistics::43"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443550"
+      },
+      "scenario": "The admin about controller exposes application info and statistics endpoints, where statistics counts total, uncategorized and untagged recipes plus users, households and groups from their respective repositories."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:4",
+      "form": "issue",
+      "query": "Writing a custom login provider, the base class stores the session and data, resolves the user record lazily with a guard so the lookup happens at most once, and exposes token minting that embeds the user id and a remember-me claim plus returns the fixed token lifetime. I want the lazy resolution contract, the claims embedded in the token, and how the remember-me flag changes the lifetime.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11",
+        "mealie/core/security/providers/auth_provider.py::function::__init__::14",
+        "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443553"
+      },
+      "scenario": "Authentication providers are handed a session and their provider-specific data, resolve the user lazily with a tried-once guard, and mint access tokens embedding the user id as subject and a remember-me claim, returned together with the token lifetime."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:4",
+      "form": "title",
+      "query": "Auth providers mint tokens with remember-me claim",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11",
+        "mealie/core/security/providers/auth_provider.py::function::__init__::14",
+        "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443553"
+      },
+      "scenario": "Authentication providers are handed a session and their provider-specific data, resolve the user lazily with a tried-once guard, and mint access tokens embedding the user id as subject and a remember-me claim, returned together with the token lifetime."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:4",
+      "form": "how",
+      "query": "How do authentication providers resolve users and mint session tokens?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11",
+        "mealie/core/security/providers/auth_provider.py::function::__init__::14",
+        "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443553"
+      },
+      "scenario": "Authentication providers are handed a session and their provider-specific data, resolve the user lazily with a tried-once guard, and mint access tokens embedding the user id as subject and a remember-me claim, returned together with the token lifetime."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:4",
+      "form": "why",
+      "query": "Why does my custom provider's user lookup run only once per request?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11",
+        "mealie/core/security/providers/auth_provider.py::function::__init__::14",
+        "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443553"
+      },
+      "scenario": "Authentication providers are handed a session and their provider-specific data, resolve the user lazily with a tried-once guard, and mint access tokens embedding the user id as subject and a remember-me claim, returned together with the token lifetime."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:4",
+      "form": "what",
+      "query": "What is the behavior of provider token minting with and without remember-me, for a missing user, and on repeated user access?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/security/providers/auth_provider.py::class::AuthProvider::11",
+        "mealie/core/security/providers/auth_provider.py::function::__init__::14",
+        "mealie/core/security/providers/auth_provider.py::function::get_access_token::24"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443553"
+      },
+      "scenario": "Authentication providers are handed a session and their provider-specific data, resolve the user lazily with a tried-once guard, and mint access tokens embedding the user id as subject and a remember-me claim, returned together with the token lifetime."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:5",
+      "form": "issue",
+      "query": "Running the app with a custom data directory, all the storage folders are created automatically on startup including missing parents, and the older temp and image paths still exist as deprecated read-only properties for compatibility. I want which directories are ensured, how the paths are derived, and what happens when creation fails or a path exists as a file.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/settings/directories.py::class::AppDirectories::4",
+        "mealie/core/settings/directories.py::function::__init__::5",
+        "mealie/core/settings/directories.py::function::ensure_directories::27"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443554"
+      },
+      "scenario": "Application directories derive the data subdirectories for backups, users, recipes, templates and groups from a base path, retain deprecated temp and image paths behind read-only properties, and create the required directories including parents at startup."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:5",
+      "form": "title",
+      "query": "Data directories derived and ensured at startup",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/settings/directories.py::class::AppDirectories::4",
+        "mealie/core/settings/directories.py::function::__init__::5",
+        "mealie/core/settings/directories.py::function::ensure_directories::27"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443554"
+      },
+      "scenario": "Application directories derive the data subdirectories for backups, users, recipes, templates and groups from a base path, retain deprecated temp and image paths behind read-only properties, and create the required directories including parents at startup."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:5",
+      "form": "how",
+      "query": "How does the application lay out and create its data directories?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/settings/directories.py::class::AppDirectories::4",
+        "mealie/core/settings/directories.py::function::__init__::5",
+        "mealie/core/settings/directories.py::function::ensure_directories::27"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443554"
+      },
+      "scenario": "Application directories derive the data subdirectories for backups, users, recipes, templates and groups from a base path, retain deprecated temp and image paths behind read-only properties, and create the required directories including parents at startup."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:5",
+      "form": "why",
+      "query": "Why are all my data folders recreated after I delete them and restart?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/settings/directories.py::class::AppDirectories::4",
+        "mealie/core/settings/directories.py::function::__init__::5",
+        "mealie/core/settings/directories.py::function::ensure_directories::27"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443554"
+      },
+      "scenario": "Application directories derive the data subdirectories for backups, users, recipes, templates and groups from a base path, retain deprecated temp and image paths behind read-only properties, and create the required directories including parents at startup."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:5",
+      "form": "what",
+      "query": "What is the behavior of directory setup for a custom base path, pre-existing files at directory paths, and the deprecated temp path?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/core/settings/directories.py::class::AppDirectories::4",
+        "mealie/core/settings/directories.py::function::__init__::5",
+        "mealie/core/settings/directories.py::function::ensure_directories::27"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::443554"
+      },
+      "scenario": "Application directories derive the data subdirectories for backups, users, recipes, templates and groups from a base path, retain deprecated temp and image paths behind read-only properties, and create the required directories including parents at startup."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:6",
+      "form": "issue",
+      "query": "Moving to a managed Postgres, we supplied a full connection URL override containing special characters in the password and got connection failures: the override must start with the postgres scheme or it is rejected, the scheme is rewritten to explicitly select the psycopg2 driver, and any username and password in the URL are re-encoded. I want the validation, the rewrite, and how the composed URL encodes the password when building from individual settings.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/core/settings/db_providers.py::class::PostgresProvider::36",
+        "mealie/core/settings/db_providers.py::function::_parse_override_url::46",
+        "mealie/core/settings/db_providers.py::function::db_url::61"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443535"
+      },
+      "scenario": "The Postgres settings provider builds a connection URL from individual settings with defaults, or accepts an override URL that must use the postgres scheme, is rewritten to the psycopg2 driver scheme, and has credentials URL-encoded."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:6",
+      "form": "title",
+      "query": "Postgres URL override validated, rewritten and encoded",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/core/settings/db_providers.py::class::PostgresProvider::36",
+        "mealie/core/settings/db_providers.py::function::_parse_override_url::46",
+        "mealie/core/settings/db_providers.py::function::db_url::61"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443535"
+      },
+      "scenario": "The Postgres settings provider builds a connection URL from individual settings with defaults, or accepts an override URL that must use the postgres scheme, is rewritten to the psycopg2 driver scheme, and has credentials URL-encoded."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:6",
+      "form": "how",
+      "query": "How does the settings layer build and validate the PostgreSQL connection URL?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/core/settings/db_providers.py::class::PostgresProvider::36",
+        "mealie/core/settings/db_providers.py::function::_parse_override_url::46",
+        "mealie/core/settings/db_providers.py::function::db_url::61"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443535"
+      },
+      "scenario": "The Postgres settings provider builds a connection URL from individual settings with defaults, or accepts an override URL that must use the postgres scheme, is rewritten to the psycopg2 driver scheme, and has credentials URL-encoded."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:6",
+      "form": "why",
+      "query": "Why is my database URL override with a special-character password rejected?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/core/settings/db_providers.py::class::PostgresProvider::36",
+        "mealie/core/settings/db_providers.py::function::_parse_override_url::46",
+        "mealie/core/settings/db_providers.py::function::db_url::61"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443535"
+      },
+      "scenario": "The Postgres settings provider builds a connection URL from individual settings with defaults, or accepts an override URL that must use the postgres scheme, is rewritten to the psycopg2 driver scheme, and has credentials URL-encoded."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:6",
+      "form": "what",
+      "query": "What is the behavior of the database URL builder for an override with the wrong scheme, no credentials, and defaults for every setting?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/core/settings/db_providers.py::class::PostgresProvider::36",
+        "mealie/core/settings/db_providers.py::function::_parse_override_url::46",
+        "mealie/core/settings/db_providers.py::function::db_url::61"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::443535"
+      },
+      "scenario": "The Postgres settings provider builds a connection URL from individual settings with defaults, or accepts an override URL that must use the postgres scheme, is rewritten to the psycopg2 driver scheme, and has credentials URL-encoded."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:7",
+      "form": "issue",
+      "query": "Inspecting the database schema for shopping lists, the identifier columns use a portable UUID type: native UUID on Postgres and a 32-character hex column on other databases, converted transparently in both directions. I want the storage formats per engine, how conversion errors surface, and how the column behaves in queries and joins.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50",
+        "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      ],
+      "emitted_edges": [
+        "edge::003fa0d4722155a5"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443551"
+      },
+      "scenario": "Shopping list items are stored with a platform-independent UUID column type that uses the native Postgres UUID type and falls back to 32-character hex characters elsewhere, converting values on write and read."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:7",
+      "form": "title",
+      "query": "Portable UUID columns use hex on non-Postgres engines",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50",
+        "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      ],
+      "emitted_edges": [
+        "edge::003fa0d4722155a5"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443551"
+      },
+      "scenario": "Shopping list items are stored with a platform-independent UUID column type that uses the native Postgres UUID type and falls back to 32-character hex characters elsewhere, converting values on write and read."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:7",
+      "form": "how",
+      "query": "How does the database layer store UUID identifiers across database engines?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50",
+        "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      ],
+      "emitted_edges": [
+        "edge::003fa0d4722155a5"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443551"
+      },
+      "scenario": "Shopping list items are stored with a platform-independent UUID column type that uses the native Postgres UUID type and falls back to 32-character hex characters elsewhere, converting values on write and read."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:7",
+      "form": "why",
+      "query": "Why does my SQLite database show 32-character strings for recipe identifiers?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50",
+        "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      ],
+      "emitted_edges": [
+        "edge::003fa0d4722155a5"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443551"
+      },
+      "scenario": "Shopping list items are stored with a platform-independent UUID column type that uses the native Postgres UUID type and falls back to 32-character hex characters elsewhere, converting values on write and read."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:7",
+      "form": "what",
+      "query": "What is the behavior of the UUID column type on Postgres, SQLite, invalid UUID strings, and mixed-engine migrations?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/models/household/shopping_list.py::class::ShoppingListItem::50",
+        "mealie/db/models/_model_utils/guid.py::class::GUID::9"
+      ],
+      "emitted_edges": [
+        "edge::003fa0d4722155a5"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443551"
+      },
+      "scenario": "Shopping list items are stored with a platform-independent UUID column type that uses the native Postgres UUID type and falls back to 32-character hex characters elsewhere, converting values on write and read."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:8",
+      "form": "issue",
+      "query": "Importing recipes with durations supplied as ISO 8601 strings, plain numbers and Django-style strings, the parser accepts all of them and returns timedeltas, with the standard format matched by a dedicated pattern capturing days through microseconds. I want every accepted input form, the sign handling, and what error an unparseable string raises.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217",
+        "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      ],
+      "emitted_edges": [
+        "edge::04b153f8b548bf77"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443542"
+      },
+      "scenario": "Duration parsing accepts timedeltas, strings in the Django duration format and ISO 8601, bytes, ints and floats, handling signs and microseconds, with a compiled pattern for the standard format and a typed error for unparseable input."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:8",
+      "form": "title",
+      "query": "Duration parsing accepts Django and ISO 8601 forms",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217",
+        "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      ],
+      "emitted_edges": [
+        "edge::04b153f8b548bf77"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443542"
+      },
+      "scenario": "Duration parsing accepts timedeltas, strings in the Django duration format and ISO 8601, bytes, ints and floats, handling signs and microseconds, with a compiled pattern for the standard format and a typed error for unparseable input."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:8",
+      "form": "how",
+      "query": "How does the duration parser handle its many accepted input formats?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217",
+        "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      ],
+      "emitted_edges": [
+        "edge::04b153f8b548bf77"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443542"
+      },
+      "scenario": "Duration parsing accepts timedeltas, strings in the Django duration format and ISO 8601, bytes, ints and floats, handling signs and microseconds, with a compiled pattern for the standard format and a typed error for unparseable input."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:8",
+      "form": "why",
+      "query": "Why does my ISO duration import while a plain seconds string fails?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217",
+        "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      ],
+      "emitted_edges": [
+        "edge::04b153f8b548bf77"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443542"
+      },
+      "scenario": "Duration parsing accepts timedeltas, strings in the Django duration format and ISO 8601, bytes, ints and floats, handling signs and microseconds, with a compiled pattern for the standard format and a typed error for unparseable input."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:8",
+      "form": "what",
+      "query": "What is the behavior of duration parsing for negative durations, microsecond precision, bytes input, and malformed strings?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/schema/_mealie/datetime_parse.py::function::parse_duration::217",
+        "mealie/schema/_mealie/datetime_parse.py::variable::standard_duration_re::19"
+      ],
+      "emitted_edges": [
+        "edge::04b153f8b548bf77"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443542"
+      },
+      "scenario": "Duration parsing accepts timedeltas, strings in the Django duration format and ISO 8601, bytes, ints and floats, handling signs and microseconds, with a compiled pattern for the standard format and a typed error for unparseable input."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:9",
+      "form": "issue",
+      "query": "Automating recipe imports from URLs, the endpoint reports progress as a stream of events and ends either with the new recipe's slug or a bad-request error whose message comes from the scraper's failure event. I want the event stream's shape, what the success result contains, and how scraper failures surface to the API client.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247",
+        "mealie/schema/response/responses.py::function::respond::14"
+      ],
+      "emitted_edges": [
+        "edge::010f5e4d3894a927"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443552"
+      },
+      "scenario": "The recipe URL import endpoint streams progress events from the scraping pipeline, returning the created recipe's slug on the done event and raising a bad-request error carrying the failure message on error events."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:9",
+      "form": "title",
+      "query": "URL imports stream events and surface scraper errors",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247",
+        "mealie/schema/response/responses.py::function::respond::14"
+      ],
+      "emitted_edges": [
+        "edge::010f5e4d3894a927"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443552"
+      },
+      "scenario": "The recipe URL import endpoint streams progress events from the scraping pipeline, returning the created recipe's slug on the done event and raising a bad-request error carrying the failure message on error events."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:9",
+      "form": "how",
+      "query": "How does the URL import endpoint report scraping progress and failures?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247",
+        "mealie/schema/response/responses.py::function::respond::14"
+      ],
+      "emitted_edges": [
+        "edge::010f5e4d3894a927"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443552"
+      },
+      "scenario": "The recipe URL import endpoint streams progress events from the scraping pipeline, returning the created recipe's slug on the done event and raising a bad-request error carrying the failure message on error events."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:9",
+      "form": "why",
+      "query": "Why does my failed recipe import return a 400 with the scraper's message?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247",
+        "mealie/schema/response/responses.py::function::respond::14"
+      ],
+      "emitted_edges": [
+        "edge::010f5e4d3894a927"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443552"
+      },
+      "scenario": "The recipe URL import endpoint streams progress events from the scraping pipeline, returning the created recipe's slug on the done event and raising a bad-request error carrying the failure message on error events."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:9",
+      "form": "what",
+      "query": "What is the behavior of URL import for successful scrapes, site-specific failures, and events other than done or error?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/recipe/recipe_crud_routes.py::function::parse_recipe_url::247",
+        "mealie/schema/response/responses.py::function::respond::14"
+      ],
+      "emitted_edges": [
+        "edge::010f5e4d3894a927"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443552"
+      },
+      "scenario": "The recipe URL import endpoint streams progress events from the scraping pipeline, returning the created recipe's slug on the done event and raising a bad-request error carrying the failure message on error events."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:10",
+      "form": "issue",
+      "query": "Storage tuning for our recipe images: the minifier always writes WebP, producing a capped original, a mid-size miniature and a square thumbnail, and skips regenerating variants that already exist unless forced; the thumbnail path uses a center crop that leaves small images alone and can double its target size for high-resolution displays. I want the exact size ladder, the skip rules, and the crop's behaviour for small and retina images.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/img/minify.py::function::minify::184",
+        "mealie/pkgs/img/minify.py::function::crop_center::149"
+      ],
+      "emitted_edges": [
+        "edge::104cfae5c97a53ea"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443531"
+      },
+      "scenario": "Image minification produces three WebP variants, a resized original capped at 2048 pixels, a miniature at 1024 and a center-cropped tiny square at 300, skipping existing formats unless forced, with the crop returning small images unchanged and doubling the target for retina mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:10",
+      "form": "title",
+      "query": "Recipe images minified to three WebP size tiers",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/img/minify.py::function::minify::184",
+        "mealie/pkgs/img/minify.py::function::crop_center::149"
+      ],
+      "emitted_edges": [
+        "edge::104cfae5c97a53ea"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443531"
+      },
+      "scenario": "Image minification produces three WebP variants, a resized original capped at 2048 pixels, a miniature at 1024 and a center-cropped tiny square at 300, skipping existing formats unless forced, with the crop returning small images unchanged and doubling the target for retina mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:10",
+      "form": "how",
+      "query": "How does image minification derive its WebP variants and when does it skip work?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/img/minify.py::function::minify::184",
+        "mealie/pkgs/img/minify.py::function::crop_center::149"
+      ],
+      "emitted_edges": [
+        "edge::104cfae5c97a53ea"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443531"
+      },
+      "scenario": "Image minification produces three WebP variants, a resized original capped at 2048 pixels, a miniature at 1024 and a center-cropped tiny square at 300, skipping existing formats unless forced, with the crop returning small images unchanged and doubling the target for retina mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:10",
+      "form": "why",
+      "query": "Why does my recipe import produce three image files instead of one?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/img/minify.py::function::minify::184",
+        "mealie/pkgs/img/minify.py::function::crop_center::149"
+      ],
+      "emitted_edges": [
+        "edge::104cfae5c97a53ea"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443531"
+      },
+      "scenario": "Image minification produces three WebP variants, a resized original capped at 2048 pixels, a miniature at 1024 and a center-cropped tiny square at 300, skipping existing formats unless forced, with the crop returning small images unchanged and doubling the target for retina mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:10",
+      "form": "what",
+      "query": "What is the behavior of minification for existing variants, small originals, the force flag, and retina thumbnails?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/img/minify.py::function::minify::184",
+        "mealie/pkgs/img/minify.py::function::crop_center::149"
+      ],
+      "emitted_edges": [
+        "edge::104cfae5c97a53ea"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443531"
+      },
+      "scenario": "Image minification produces three WebP variants, a resized original capped at 2048 pixels, a miniature at 1024 and a center-cropped tiny square at 300, skipping existing formats unless forced, with the crop returning small images unchanged and doubling the target for retina mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:11",
+      "form": "issue",
+      "query": "Scheduling a nightly cleanup job, the startup sequence runs the shorter tick loops first and then hands the daily job to the event loop as a background task, which sleeps until the next occurrence of the configured UTC time and reschedules itself after running. I want the startup order, how the next run time is computed including the already-passed case, and what timezone the configured time is interpreted in.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/scheduler/scheduler_service.py::function::start::22",
+        "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      ],
+      "emitted_edges": [
+        "edge::06494ee0617d8554"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443537"
+      },
+      "scenario": "The scheduler startup runs the minute and hour tick loops to completion, then launches the daily job as a background task that computes the next UTC occurrence of the configured time, adds a day if it already passed, sleeps until then, runs, and repeats."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:11",
+      "form": "title",
+      "query": "Daily scheduler sleeps to next UTC occurrence and repeats",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/scheduler/scheduler_service.py::function::start::22",
+        "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      ],
+      "emitted_edges": [
+        "edge::06494ee0617d8554"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443537"
+      },
+      "scenario": "The scheduler startup runs the minute and hour tick loops to completion, then launches the daily job as a background task that computes the next UTC occurrence of the configured time, adds a day if it already passed, sleeps until then, runs, and repeats."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:11",
+      "form": "how",
+      "query": "How does the background scheduler run its daily jobs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/scheduler/scheduler_service.py::function::start::22",
+        "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      ],
+      "emitted_edges": [
+        "edge::06494ee0617d8554"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443537"
+      },
+      "scenario": "The scheduler startup runs the minute and hour tick loops to completion, then launches the daily job as a background task that computes the next UTC occurrence of the configured time, adds a day if it already passed, sleeps until then, runs, and repeats."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:11",
+      "form": "why",
+      "query": "Why did my daily task run an hour after I configured it?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/scheduler/scheduler_service.py::function::start::22",
+        "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      ],
+      "emitted_edges": [
+        "edge::06494ee0617d8554"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443537"
+      },
+      "scenario": "The scheduler startup runs the minute and hour tick loops to completion, then launches the daily job as a background task that computes the next UTC occurrence of the configured time, adds a day if it already passed, sleeps until then, runs, and repeats."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:11",
+      "form": "what",
+      "query": "What is the behavior of the daily scheduler when the configured time already passed, the app restarts mid-sleep, and the task raises?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/scheduler/scheduler_service.py::function::start::22",
+        "mealie/services/scheduler/scheduler_service.py::function::schedule_daily::30"
+      ],
+      "emitted_edges": [
+        "edge::06494ee0617d8554"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::443537"
+      },
+      "scenario": "The scheduler startup runs the minute and hour tick loops to completion, then launches the daily job as a background task that computes the next UTC occurrence of the configured time, adds a day if it already passed, sleeps until then, runs, and repeats."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:13",
+      "form": "issue",
+      "query": "Localising our deployment, translations load from JSON, keys are dotted paths, placeholders use brace syntax, and pluralisation follows the Vue-i18n convention driven by a count, with fallback to the default language for missing keys. I want the resolution order for a missing key, the plural selection rule for English-like and other plural rules, and how the loader handles a dictionary versus a file path.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::442554"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443532"
+      },
+      "scenario": "The JSON translation loader reads translations from a file or dictionary, resolves dotted keys, substitutes named placeholders, and picks Vue-style plural forms by count, falling back to the default language when a key is missing."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:13",
+      "form": "title",
+      "query": "JSON translations with dotted keys and Vue plurals",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::442554"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443532"
+      },
+      "scenario": "The JSON translation loader reads translations from a file or dictionary, resolves dotted keys, substitutes named placeholders, and picks Vue-style plural forms by count, falling back to the default language when a key is missing."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:13",
+      "form": "how",
+      "query": "How does the translation loader resolve keys, placeholders and plurals?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::442554"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443532"
+      },
+      "scenario": "The JSON translation loader reads translations from a file or dictionary, resolves dotted keys, substitutes named placeholders, and picks Vue-style plural forms by count, falling back to the default language when a key is missing."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:13",
+      "form": "why",
+      "query": "Why does my pluralised string always show the singular form?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::442554"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443532"
+      },
+      "scenario": "The JSON translation loader reads translations from a file or dictionary, resolves dotted keys, substitutes named placeholders, and picks Vue-style plural forms by count, falling back to the default language when a key is missing."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:13",
+      "form": "what",
+      "query": "What is the behavior of translation loading for missing keys, no plural forms, nested fallback, and placeholder values containing braces?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::442554"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443532"
+      },
+      "scenario": "The JSON translation loader reads translations from a file or dictionary, resolves dotted keys, substitutes named placeholders, and picks Vue-style plural forms by count, falling back to the default language when a key is missing."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:14",
+      "form": "issue",
+      "query": "Ingredient lines like 2 cups flour (sifted) confuse our parser because the parenthetical looks like a unit annotation: a helper detects the parenthesized part via pattern search, removes it from where it sits, and appends it to the end of the line before parsing. I want the detection pattern, the exact move semantics including separators, and what happens when no parentheses exist or several do.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::441892"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443534"
+      },
+      "scenario": "A text helper moves a parenthesized section of an ingredient line to the end of the string, removing it from its original position and reappending it, so units parse before annotations."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:14",
+      "form": "title",
+      "query": "Parenthesized ingredient notes moved to line end",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::441892"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443534"
+      },
+      "scenario": "A text helper moves a parenthesized section of an ingredient line to the end of the string, removing it from its original position and reappending it, so units parse before annotations."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:14",
+      "form": "how",
+      "query": "How does ingredient parsing relocate parenthesized annotations before tokenising?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::441892"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443534"
+      },
+      "scenario": "A text helper moves a parenthesized section of an ingredient line to the end of the string, removing it from its original position and reappending it, so units parse before annotations."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:14",
+      "form": "why",
+      "query": "Why do my parenthetical ingredient notes not break unit parsing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::441892"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443534"
+      },
+      "scenario": "A text helper moves a parenthesized section of an ingredient line to the end of the string, removing it from its original position and reappending it, so units parse before annotations."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:14",
+      "form": "what",
+      "query": "What is the behavior of the parenthesis move for lines with one, several, or no parentheses, and nested pairs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::441892"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::443534"
+      },
+      "scenario": "A text helper moves a parenthesized section of an ingredient line to the end of the string, removing it from its original position and reappending it, so units parse before annotations."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:15",
+      "form": "issue",
+      "query": "Customising exported recipe PDFs, the renderer is initialised with the translation machinery and an image toggle, and the document uses A4 size, automatic page breaks, fixed margins, and zero cell padding specifically so text lines up with rules and images. I want the page setup parameters, what the image option controls, and how translations reach the header labels.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443533"
+      },
+      "scenario": "The PDF recipe renderer is constructed with a translator, translation helper and image option, and creates an A4 document with automatic page breaks, set margins and zero cell padding so text aligns with rules and images."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:15",
+      "form": "title",
+      "query": "Recipe PDFs use A4 with aligned cells and margins",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443533"
+      },
+      "scenario": "The PDF recipe renderer is constructed with a translator, translation helper and image option, and creates an A4 document with automatic page breaks, set margins and zero cell padding so text aligns with rules and images."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:15",
+      "form": "how",
+      "query": "How is the recipe PDF document initialised and laid out?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443533"
+      },
+      "scenario": "The PDF recipe renderer is constructed with a translator, translation helper and image option, and creates an A4 document with automatic page breaks, set margins and zero cell padding so text aligns with rules and images."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:15",
+      "form": "why",
+      "query": "Why does text in my exported recipe PDF align exactly with the divider rules?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443533"
+      },
+      "scenario": "The PDF recipe renderer is constructed with a translator, translation helper and image option, and creates an A4 document with automatic page breaks, set margins and zero cell padding so text aligns with rules and images."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:15",
+      "form": "what",
+      "query": "What is the behavior of PDF construction with images disabled, long recipes spanning pages, and non-default margins?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/services/recipe/recipe_pdf_service.py::function::__init__::82"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443533"
+      },
+      "scenario": "The PDF recipe renderer is constructed with a translator, translation helper and image option, and creates an A4 document with automatic page breaks, set margins and zero cell padding so text aligns with rules and images."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:16",
+      "form": "issue",
+      "query": "Creating households through the API, the repository accepts either the typed create object or a plain dictionary, fills in the owning group when omitted, slugs the name, and when the insert hits an integrity error such as a duplicate slug it rolls the session back and re-raises for the caller to handle. I want the input coercion, the defaults, and the failure semantics.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_household.py::function::create::28"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443549"
+      },
+      "scenario": "Creating a household accepts a typed object or dictionary, defaults the group to the repository's current group, generates a slug from the name, and on an integrity error rolls back the session and re-raises."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:16",
+      "form": "title",
+      "query": "Household creation slugs names and rolls back duplicates",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_household.py::function::create::28"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443549"
+      },
+      "scenario": "Creating a household accepts a typed object or dictionary, defaults the group to the repository's current group, generates a slug from the name, and on an integrity error rolls back the session and re-raises."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:16",
+      "form": "how",
+      "query": "How does household creation normalise input and handle integrity failures?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_household.py::function::create::28"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443549"
+      },
+      "scenario": "Creating a household accepts a typed object or dictionary, defaults the group to the repository's current group, generates a slug from the name, and on an integrity error rolls back the session and re-raises."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:16",
+      "form": "why",
+      "query": "Why does creating a household with a duplicate name fail with a database error?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_household.py::function::create::28"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443549"
+      },
+      "scenario": "Creating a household accepts a typed object or dictionary, defaults the group to the repository's current group, generates a slug from the name, and on an integrity error rolls back the session and re-raises."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:16",
+      "form": "what",
+      "query": "What is the behavior of household creation for dictionary input, a missing group, and a slug collision?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_household.py::function::create::28"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443549"
+      },
+      "scenario": "Creating a household accepts a typed object or dictionary, defaults the group to the repository's current group, generates a slug from the name, and on an integrity error rolls back the session and re-raises."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:17",
+      "form": "issue",
+      "query": "Wiring a webhook to recipe changes, routes announce changes by forwarding an event to the bus with identifiers for the integration, group and household, the event type, the document payload, and an optional message. I want the event dispatch signature, what each identifier selects, and how the bus uses the message field in notifications.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443546"
+      },
+      "scenario": "Controllers publish domain events by dispatching to the event bus with the integration id, group and household ids, the event type, the document payload and an optional message defaulting to empty."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:17",
+      "form": "title",
+      "query": "Controllers dispatch events with group and household scope",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443546"
+      },
+      "scenario": "Controllers publish domain events by dispatching to the event bus with the integration id, group and household ids, the event type, the document payload and an optional message defaulting to empty."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:17",
+      "form": "how",
+      "query": "How do routes publish domain events to the bus?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443546"
+      },
+      "scenario": "Controllers publish domain events by dispatching to the event bus with the integration id, group and household ids, the event type, the document payload and an optional message defaulting to empty."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:17",
+      "form": "why",
+      "query": "Why does my webhook only fire for events in its household?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443546"
+      },
+      "scenario": "Controllers publish domain events by dispatching to the event bus with the integration id, group and household ids, the event type, the document payload and an optional message defaulting to empty."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:17",
+      "form": "what",
+      "query": "What is the behavior of event publishing for missing household scope, an empty message, and events the bus has no subscribers for?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/_base/base_controllers.py::function::publish_event::189"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443546"
+      },
+      "scenario": "Controllers publish domain events by dispatching to the event bus with the integration id, group and household ids, the event type, the document payload and an optional message defaulting to empty."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:18",
+      "form": "issue",
+      "query": "Running a private instance with signups closed, registration still succeeds with a valid group invite token but returns forbidden without one, and with signups open anyone can register. The endpoint checks the signup setting first, treats a missing or empty token as absent, and delegates to the registration service otherwise. I want the gating logic, the token requirement, and the exact refusal.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/users/registration.py::function::register_new_user::21"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443541"
+      },
+      "scenario": "User registration checks whether open signup is allowed and, when it is not, requires a non-empty group token or refuses with a forbidden error, before handing off to the registration service."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:18",
+      "form": "title",
+      "query": "Registration gated by signup setting and group token",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/users/registration.py::function::register_new_user::21"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443541"
+      },
+      "scenario": "User registration checks whether open signup is allowed and, when it is not, requires a non-empty group token or refuses with a forbidden error, before handing off to the registration service."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:18",
+      "form": "how",
+      "query": "How does registration decide whether a signup is permitted?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/users/registration.py::function::register_new_user::21"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443541"
+      },
+      "scenario": "User registration checks whether open signup is allowed and, when it is not, requires a non-empty group token or refuses with a forbidden error, before handing off to the registration service."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:18",
+      "form": "why",
+      "query": "Why can invited users register on my closed instance while strangers cannot?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/users/registration.py::function::register_new_user::21"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443541"
+      },
+      "scenario": "User registration checks whether open signup is allowed and, when it is not, requires a non-empty group token or refuses with a forbidden error, before handing off to the registration service."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:18",
+      "form": "what",
+      "query": "What is the behavior of registration with signups open, closed with a token, and closed with an empty token?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/users/registration.py::function::register_new_user::21"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443541"
+      },
+      "scenario": "User registration checks whether open signup is allowed and, when it is not, requires a non-empty group token or refuses with a forbidden error, before handing off to the registration service."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:19",
+      "form": "issue",
+      "query": "Enabling WAL mode for our SQLite deployment, a connection hook runs the pragma only when the engine is SQLite and the specific setting is enabled, otherwise doing nothing. I want the setting name, when the hook fires in the connection lifecycle, and what happens on Postgres deployments or when the pragma fails.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443548"
+      },
+      "scenario": "A SQLite connection hook enables write-ahead logging only when the engine is SQLite and the dedicated setting is on, running the journal mode pragma on connection."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:19",
+      "form": "title",
+      "query": "SQLite WAL enabled by connection hook and setting",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443548"
+      },
+      "scenario": "A SQLite connection hook enables write-ahead logging only when the engine is SQLite and the dedicated setting is on, running the journal mode pragma on connection."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:19",
+      "form": "how",
+      "query": "How is write-ahead logging enabled for SQLite deployments?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443548"
+      },
+      "scenario": "A SQLite connection hook enables write-ahead logging only when the engine is SQLite and the dedicated setting is on, running the journal mode pragma on connection."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:19",
+      "form": "why",
+      "query": "Why did my SQLite journal mode stay default after upgrading?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443548"
+      },
+      "scenario": "A SQLite connection hook enables write-ahead logging only when the engine is SQLite and the dedicated setting is on, running the journal mode pragma on connection."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:19",
+      "form": "what",
+      "query": "What is the behavior of the WAL hook on Postgres, with the setting off, and on read-only databases?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/db/db_setup.py::function::set_sqlite_pragma_journal_wal::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443548"
+      },
+      "scenario": "A SQLite connection hook enables write-ahead logging only when the engine is SQLite and the dedicated setting is on, running the journal mode pragma on connection."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:20",
+      "form": "issue",
+      "query": "Creating cookbooks programmatically, duplicate names produce a rolled-back transaction and a re-raised database error rather than a friendly validation message, because slug generation collides. I want the input coercion, slug generation, and the failure semantics, so our client can detect and message duplicates properly.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_cookbooks.py::function::create::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443544"
+      },
+      "scenario": "Creating a cookbook accepts a dictionary or typed object, generates a slug from the name, and on an integrity error rolls the session back and re-raises rather than returning the partial record."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:20",
+      "form": "title",
+      "query": "Cookbook creation rolls back on slug collisions",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_cookbooks.py::function::create::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443544"
+      },
+      "scenario": "Creating a cookbook accepts a dictionary or typed object, generates a slug from the name, and on an integrity error rolls the session back and re-raises rather than returning the partial record."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:20",
+      "form": "how",
+      "query": "How does cookbook creation normalise input and fail on duplicates?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_cookbooks.py::function::create::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443544"
+      },
+      "scenario": "Creating a cookbook accepts a dictionary or typed object, generates a slug from the name, and on an integrity error rolls the session back and re-raises rather than returning the partial record."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:20",
+      "form": "why",
+      "query": "Why does my duplicate cookbook name raise instead of returning an error response?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_cookbooks.py::function::create::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443544"
+      },
+      "scenario": "Creating a cookbook accepts a dictionary or typed object, generates a slug from the name, and on an integrity error rolls the session back and re-raises rather than returning the partial record."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:20",
+      "form": "what",
+      "query": "What is the behavior of cookbook creation for dictionary input, unicode names, and an existing slug?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/repos/repository_cookbooks.py::function::create::16"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443544"
+      },
+      "scenario": "Creating a cookbook accepts a dictionary or typed object, generates a slug from the name, and on an integrity error rolls the session back and re-raises rather than returning the partial record."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:21",
+      "form": "issue",
+      "query": "Contributing a security fix, our change needed a rule test: the helper constructs script tags two unsafe ways, embedding raw JSON output and an unescaped name, which the XSS rule must flag, and a third using the dedicated escaping helper that must pass. I want what each constructed snippet embeds, why the first two are flagged, and which escaping helper the safe variant uses.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".semgrep/xss.py::function::script_tags::30"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443547"
+      },
+      "scenario": "A static-analysis test helper builds script tags embedding raw JSON and unescaped names to prove the XSS rule flags them, and a third using the safe escaping helper passes."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:21",
+      "form": "title",
+      "query": "XSS rule test helper builds unsafe and safe script tags",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".semgrep/xss.py::function::script_tags::30"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443547"
+      },
+      "scenario": "A static-analysis test helper builds script tags embedding raw JSON and unescaped names to prove the XSS rule flags them, and a third using the safe escaping helper passes."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:21",
+      "form": "how",
+      "query": "How does the security rule's test helper demonstrate unsafe script tag construction?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".semgrep/xss.py::function::script_tags::30"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443547"
+      },
+      "scenario": "A static-analysis test helper builds script tags embedding raw JSON and unescaped names to prove the XSS rule flags them, and a third using the safe escaping helper passes."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:21",
+      "form": "why",
+      "query": "Why does my template change fail the static security scan?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".semgrep/xss.py::function::script_tags::30"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443547"
+      },
+      "scenario": "A static-analysis test helper builds script tags embedding raw JSON and unescaped names to prove the XSS rule flags them, and a third using the safe escaping helper passes."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:21",
+      "form": "what",
+      "query": "What is the behavior of the rule test helper for raw JSON, unescaped names, and the safely escaped variant?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".semgrep/xss.py::function::script_tags::30"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443547"
+      },
+      "scenario": "A static-analysis test helper builds script tags embedding raw JSON and unescaped names to prove the XSS rule flags them, and a third using the safe escaping helper passes."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:22",
+      "form": "issue",
+      "query": "Sharing recipes outside a household, the endpoint looks the recipe up scoped to the user's group and returns not found both for genuinely missing recipes and ones belonging to other groups, then attaches the group identifier to the new token. I want the lookup scoping, the not-found semantics, and what the token carries.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/shared/__init__.py::function::create_one::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443530"
+      },
+      "scenario": "Creating a recipe share token first resolves the recipe within the requesting user's group, 404ing for missing or cross-group recipes, then stamps the group onto the token before creation."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:22",
+      "form": "title",
+      "query": "Share tokens scoped to the requesting group",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/shared/__init__.py::function::create_one::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443530"
+      },
+      "scenario": "Creating a recipe share token first resolves the recipe within the requesting user's group, 404ing for missing or cross-group recipes, then stamps the group onto the token before creation."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:22",
+      "form": "how",
+      "query": "How are recipe share tokens created and scoped?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/shared/__init__.py::function::create_one::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443530"
+      },
+      "scenario": "Creating a recipe share token first resolves the recipe within the requesting user's group, 404ing for missing or cross-group recipes, then stamps the group onto the token before creation."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:22",
+      "form": "why",
+      "query": "Why does sharing a recipe from another group return not found?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/shared/__init__.py::function::create_one::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443530"
+      },
+      "scenario": "Creating a recipe share token first resolves the recipe within the requesting user's group, 404ing for missing or cross-group recipes, then stamps the group onto the token before creation."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:22",
+      "form": "what",
+      "query": "What is the behavior of share token creation for a valid recipe, a foreign-group recipe, and an existing token for the same recipe?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/routes/shared/__init__.py::function::create_one::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443530"
+      },
+      "scenario": "Creating a recipe share token first resolves the recipe within the requesting user's group, 404ing for missing or cross-group recipes, then stamps the group onto the token before creation."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:23",
+      "form": "issue",
+      "query": "Our English users see cups flour while other locales show different plural handling of the food name, and with no locale set the unit is dropped entirely from the display string. I want the composition order of the display parts, the pluralisation rule and where the locale comes from, and the exact no-locale fallback.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443539"
+      },
+      "scenario": "Ingredient display strings are composed from the quantity, unit and food, with pluralisation of food names driven by the locale settings and the unit omitted when no locale is configured."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:23",
+      "form": "title",
+      "query": "Ingredient display strings locale-aware with unit fallback",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443539"
+      },
+      "scenario": "Ingredient display strings are composed from the quantity, unit and food, with pluralisation of food names driven by the locale settings and the unit omitted when no locale is configured."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:23",
+      "form": "how",
+      "query": "How is an ingredient's display string composed and pluralised?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443539"
+      },
+      "scenario": "Ingredient display strings are composed from the quantity, unit and food, with pluralisation of food names driven by the locale settings and the unit omitted when no locale is configured."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:23",
+      "form": "why",
+      "query": "Why do my ingredient lines lose the unit on a fresh install?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443539"
+      },
+      "scenario": "Ingredient display strings are composed from the quantity, unit and food, with pluralisation of food names driven by the locale settings and the unit omitted when no locale is configured."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:23",
+      "form": "what",
+      "query": "What is the behavior of ingredient display formatting for plural quantities, missing foods, and locales with different plural rules?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "mealie/schema/recipe/recipe_ingredient.py::function::_format_display::427"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443539"
+      },
+      "scenario": "Ingredient display strings are composed from the quantity, unit and food, with pluralisation of food names driven by the locale settings and the unit omitted when no locale is configured."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:24",
+      "form": "issue",
+      "query": "Developing the frontend separately from the API, the SPA is only mounted when the app runs in production mode, while the API routers are always registered. I want which routers are registered and in what order, what production mode checks, and how the served SPA relates to the media router for images.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/app.py::function::api_routers::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443543"
+      },
+      "scenario": "API route registration mounts the main router, media router and utility routes, and the single-page frontend is mounted only when the application is running in production mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:24",
+      "form": "title",
+      "query": "SPA mounted only in production, API routers always",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/app.py::function::api_routers::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443543"
+      },
+      "scenario": "API route registration mounts the main router, media router and utility routes, and the single-page frontend is mounted only when the application is running in production mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:24",
+      "form": "how",
+      "query": "How does the application register its API routes and frontend?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/app.py::function::api_routers::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443543"
+      },
+      "scenario": "API route registration mounts the main router, media router and utility routes, and the single-page frontend is mounted only when the application is running in production mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:24",
+      "form": "why",
+      "query": "Why does my development instance serve no frontend at the root path?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/app.py::function::api_routers::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443543"
+      },
+      "scenario": "API route registration mounts the main router, media router and utility routes, and the single-page frontend is mounted only when the application is running in production mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:24",
+      "form": "what",
+      "query": "What is the behavior of route registration in development mode, production mode, and when static assets are missing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/app.py::function::api_routers::157"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443543"
+      },
+      "scenario": "API route registration mounts the main router, media router and utility routes, and the single-page frontend is mounted only when the application is running in production mode."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:25",
+      "form": "issue",
+      "query": "Scraping recipe sites that bot-block default clients, each attempt sends the request impersonating a specific browser fingerprint through an optional proxy, and returns a flag when the response looks like a bot challenge, signalling the caller to retry with another fingerprint. I want the fingerprint vocabulary, the challenge detection, and how proxies interact with retries.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443538"
+      },
+      "scenario": "A single fetch attempt sends the request with a chosen browser-impersonation fingerprint and proxy, returning the result on success and a flag when a bot challenge is detected so the caller can retry with a different fingerprint."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:25",
+      "form": "title",
+      "query": "Safe fetch impersonates browsers and flags bot challenges",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443538"
+      },
+      "scenario": "A single fetch attempt sends the request with a chosen browser-impersonation fingerprint and proxy, returning the result on success and a flag when a bot challenge is detected so the caller can retry with a different fingerprint."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:25",
+      "form": "how",
+      "query": "How does the safe HTTP client attempt a fetch and signal bot challenges?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443538"
+      },
+      "scenario": "A single fetch attempt sends the request with a chosen browser-impersonation fingerprint and proxy, returning the result on success and a flag when a bot challenge is detected so the caller can retry with a different fingerprint."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:25",
+      "form": "why",
+      "query": "Why does my recipe import sometimes succeed only on a retry?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443538"
+      },
+      "scenario": "A single fetch attempt sends the request with a chosen browser-impersonation fingerprint and proxy, returning the result on success and a flag when a bot challenge is detected so the caller can retry with a different fingerprint."
+    },
+    {
+      "scenario_id": "mealie-recipes-mealie-083a040:1:25",
+      "form": "what",
+      "query": "What is the behavior of a fetch attempt through a proxy, with challenge detection, and after exhausting all fingerprints?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "mealie/pkgs/safehttp/fetch.py::function::_attempt::165"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::443538"
+      },
+      "scenario": "A single fetch attempt sends the request with a chosen browser-impersonation fingerprint and proxy, returning the result on success and a flag when a bot challenge is detected so the caller can retry with a different fingerprint."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "component::1::442013"
+      ],
+      "reason": "The target is a router instance declaration with prefix configuration only; there is no behaviour beyond route grouping.",
+      "raw": "{\"scenario\": \"An admin API router instance groups all admin endpoints under the /admin prefix.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a router instance declaration with prefix configuration only; there is no behaviour beyond route grouping.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+[
+  {
+    "id": "beetbox-beets-458390e:1:1",
+    "name": "beets-1",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::465841",
+    "targets": [
+      {
+        "node_id": "component::1::464287"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:2",
+    "name": "beets-2",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::465839",
+    "targets": [
+      {
+        "node_id": "component::1::464864"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:3",
+    "name": "beets-3",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::465847",
+    "targets": [
+      {
+        "node_id": "component::1::464276"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:4",
+    "name": "beets-4",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::465846",
+    "targets": [
+      {
+        "path": "beetsplug/lastgenre/__init__.py",
+        "name": "_load_c14n_tree",
+        "start_line": 179,
+        "node_id": "beetsplug/lastgenre/__init__.py::function::_load_c14n_tree::179"
+      },
+      {
+        "path": "beetsplug/lastgenre/__init__.py",
+        "name": "flatten_tree",
+        "start_line": 57,
+        "node_id": "beetsplug/lastgenre/__init__.py::function::flatten_tree::57"
+      }
+    ],
+    "edges": [
+      "edge::0115ed25ad833f59"
+    ]
+  },
+  {
+    "id": "beetbox-beets-458390e:1:5",
+    "name": "beets-5",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::465844",
+    "targets": [
+      {
+        "path": "beetsplug/tidal/api_types.py",
+        "name": "Document",
+        "start_line": 195,
+        "node_id": "beetsplug/tidal/api_types.py::class::Document::195"
+      },
+      {
+        "path": "beetsplug/tidal/api_types.py",
+        "name": "TidalAlbum",
+        "start_line": 149,
+        "node_id": "beetsplug/tidal/api_types.py::class::TidalAlbum::149"
+      }
+    ],
+    "edges": [
+      "edge::4dfc5a8752955a75"
+    ]
+  },
+  {
+    "id": "beetbox-beets-458390e:1:6",
+    "name": "beets-6",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::465832",
+    "targets": [
+      {
+        "path": "beetsplug/_utils/musicbrainz.py",
+        "name": "__init__",
+        "start_line": 565,
+        "node_id": "beetsplug/_utils/musicbrainz.py::function::__init__::565"
+      },
+      {
+        "path": "beetsplug/_utils/requests.py",
+        "name": "__init__",
+        "start_line": 24,
+        "node_id": "beetsplug/_utils/requests.py::function::__init__::24"
+      }
+    ],
+    "edges": [
+      "edge::00d8c509319dcc75"
+    ]
+  },
+  {
+    "id": "beetbox-beets-458390e:1:7",
+    "name": "beets-7",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::465850",
+    "targets": [
+      {
+        "path": "beets/ui/commands/import_/display.py",
+        "name": "show_match_tracks",
+        "start_line": 303,
+        "node_id": "beets/ui/commands/import_/display.py::function::show_match_tracks::303"
+      },
+      {
+        "path": "beets/ui/__init__.py",
+        "name": "print_",
+        "start_line": 97,
+        "node_id": "beets/ui/__init__.py::function::print_::97"
+      }
+    ],
+    "edges": [
+      "edge::0850c482ed043eb0"
+    ]
+  },
+  {
+    "id": "beetbox-beets-458390e:1:8",
+    "name": "beets-8",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::465826",
+    "targets": [
+      {
+        "path": "beetsplug/advancedrewrite.py",
+        "name": "rewriter",
+        "start_line": 31,
+        "node_id": "beetsplug/advancedrewrite.py::function::rewriter::31"
+      },
+      {
+        "path": "beets/library/models.py",
+        "name": "LibModel",
+        "start_line": 49,
+        "node_id": "beets/library/models.py::class::LibModel::49"
+      }
+    ],
+    "edges": [
+      "edge::0ede8715e49383e1"
+    ]
+  },
+  {
+    "id": "beetbox-beets-458390e:1:9",
+    "name": "beets-9",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::465828",
+    "targets": [
+      {
+        "path": "beetsplug/web/static/backbone.js",
+        "name": "_prepareModel",
+        "start_line": 567,
+        "node_id": "beetsplug/web/static/backbone.js::function::_prepareModel::567"
+      },
+      {
+        "path": "beetsplug/web/static/backbone.js",
+        "name": "_add",
+        "start_line": 581,
+        "node_id": "beetsplug/web/static/backbone.js::function::_add::581"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:10",
+    "name": "beets-10",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::465827",
+    "targets": [
+      {
+        "path": "beets/dbcore/query.py",
+        "name": "__init__",
+        "start_line": 45,
+        "node_id": "beets/dbcore/query.py::function::__init__::45"
+      },
+      {
+        "path": "beets/dbcore/query.py",
+        "name": "InvalidQueryArgumentValueError",
+        "start_line": 54,
+        "node_id": "beets/dbcore/query.py::class::InvalidQueryArgumentValueError::54"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:11",
+    "name": "beets-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465829",
+    "targets": [
+      {
+        "path": "beets/context.py",
+        "name": "music_dir",
+        "start_line": 28,
+        "node_id": "beets/context.py::function::music_dir::28"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:12",
+    "name": "beets-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465845",
+    "targets": [
+      {
+        "path": "beets/util/functemplate.py",
+        "name": "__init__",
+        "start_line": 157,
+        "node_id": "beets/util/functemplate.py::function::__init__::157"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:13",
+    "name": "beets-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465843",
+    "targets": [
+      {
+        "path": "beets/plugins.py",
+        "name": "commands",
+        "start_line": 584,
+        "node_id": "beets/plugins.py::function::commands::584"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:14",
+    "name": "beets-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465831",
+    "targets": [
+      {
+        "path": "beets/dbcore/pathutils.py",
+        "name": "_is_same_path_or_child",
+        "start_line": 13,
+        "node_id": "beets/dbcore/pathutils.py::function::_is_same_path_or_child::13"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:15",
+    "name": "beets-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465834",
+    "targets": [
+      {
+        "path": "beets/autotag/match.py",
+        "name": "apply_metadata",
+        "start_line": 186,
+        "node_id": "beets/autotag/match.py::function::apply_metadata::186"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:16",
+    "name": "beets-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465833",
+    "targets": [
+      {
+        "path": "beets/__init__.py",
+        "name": "log_sources",
+        "start_line": 40,
+        "node_id": "beets/__init__.py::function::log_sources::40"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:17",
+    "name": "beets-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465842",
+    "targets": [
+      {
+        "path": "beets/util/config.py",
+        "name": "sanitize_pairs",
+        "start_line": 29,
+        "node_id": "beets/util/config.py::function::sanitize_pairs::29"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:18",
+    "name": "beets-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465840",
+    "targets": [
+      {
+        "path": "beetsplug/export.py",
+        "name": "__init__",
+        "start_line": 196,
+        "node_id": "beetsplug/export.py::function::__init__::196"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:19",
+    "name": "beets-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465837",
+    "targets": [
+      {
+        "path": "beetsplug/albumtypes.py",
+        "name": "__init__",
+        "start_line": 18,
+        "node_id": "beetsplug/albumtypes.py::function::__init__::18"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:20",
+    "name": "beets-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465830",
+    "targets": [
+      {
+        "path": "beets/autotag/distance.py",
+        "name": "_eq",
+        "start_line": 270,
+        "node_id": "beets/autotag/distance.py::function::_eq::270"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:21",
+    "name": "beets-21",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::465836",
+    "targets": [
+      {
+        "path": "beets/importer/stages.py",
+        "name": "_apply_choice",
+        "start_line": 396,
+        "node_id": "beets/importer/stages.py::function::_apply_choice::396"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:22",
+    "name": "beets-22",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::465848",
+    "targets": [
+      {
+        "path": "beetsplug/replaygain.py",
+        "name": "AudioToolsBackend",
+        "start_line": 1070,
+        "node_id": "beetsplug/replaygain.py::class::AudioToolsBackend::1070"
+      },
+      {
+        "path": "beetsplug/replaygain.py",
+        "name": "open_audio_file",
+        "start_line": 1098,
+        "node_id": "beetsplug/replaygain.py::function::open_audio_file::1098"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:23",
+    "name": "beets-23",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::465849",
+    "targets": [
+      {
+        "path": "beets/logging.py",
+        "name": "BeetsLogger",
+        "start_line": 204,
+        "node_id": "beets/logging.py::class::BeetsLogger::204"
+      },
+      {
+        "path": "beets/logging.py",
+        "name": "extra_debug",
+        "start_line": 207,
+        "node_id": "beets/logging.py::function::extra_debug::207"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:24",
+    "name": "beets-24",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::465838",
+    "targets": [
+      {
+        "path": "beets/dbcore/db.py",
+        "name": "DBCustomFunctionError",
+        "start_line": 78,
+        "node_id": "beets/dbcore/db.py::class::DBCustomFunctionError::78"
+      },
+      {
+        "path": "beets/dbcore/db.py",
+        "name": "__init__",
+        "start_line": 81,
+        "node_id": "beets/dbcore/db.py::function::__init__::81"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "beetbox-beets-458390e:1:25",
+    "name": "beets-25",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::465835",
+    "targets": [
+      {
+        "path": "beetsplug/ftintitle.py",
+        "name": "FtInTitlePlugin",
+        "start_line": 160,
+        "node_id": "beetsplug/ftintitle.py::class::FtInTitlePlugin::160"
+      },
+      {
+        "path": "beetsplug/ftintitle.py",
+        "name": "update_metadata",
+        "start_line": 284,
+        "node_id": "beetsplug/ftintitle.py::function::update_metadata::284"
+      }
+    ],
+    "edges": []
+  }
+]

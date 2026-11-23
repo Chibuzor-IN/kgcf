@@ -1,0 +1,549 @@
+[
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+    "name": "sherpa",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/reference_finder.py",
+        "name": "LSPWorker",
+        "start_line": 12,
+        "node_id": "indexer/reference_finder.py::class::LSPWorker::12"
+      },
+      {
+        "path": "indexer/reference_finder.py",
+        "name": "file_has_symbols",
+        "start_line": 103,
+        "node_id": "indexer/reference_finder.py::function::file_has_symbols::103"
+      },
+      {
+        "path": "indexer/reference_finder.py",
+        "name": "find_references",
+        "start_line": 250,
+        "node_id": "indexer/reference_finder.py::function::find_references::250"
+      },
+      {
+        "path": "indexer/reference_finder.py",
+        "name": "clear_worker_state",
+        "start_line": 313,
+        "node_id": "indexer/reference_finder.py::function::clear_worker_state::313"
+      }
+    ],
+    "edges": [
+      "edge::df982edf31f6c102",
+      "edge::fbc6bf7497370c95"
+    ]
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+    "name": "sherpa-2",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/authentication.py",
+        "name": "authenticate",
+        "start_line": 10,
+        "node_id": "indexer/authentication.py::function::authenticate::10"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+    "name": "sherpa-3",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/llm.py",
+        "name": "prompt",
+        "start_line": 56,
+        "node_id": "indexer/llm.py::function::prompt::56"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+    "name": "sherpa-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/llm.py",
+        "name": "aprompt",
+        "start_line": 79,
+        "node_id": "indexer/llm.py::function::aprompt::79"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+    "name": "sherpa-5",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/llm.py",
+        "name": "client",
+        "start_line": 18,
+        "node_id": "indexer/llm.py::function::client::18"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+    "name": "sherpa-6",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/views.py",
+        "name": "query",
+        "start_line": 73,
+        "node_id": "indexer/views.py::function::query::73"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+    "name": "sherpa-7",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/views.py",
+        "name": "start_new_conversation",
+        "start_line": 63,
+        "node_id": "indexer/views.py::function::start_new_conversation::63"
+      },
+      {
+        "path": "indexer/views.py",
+        "name": "create",
+        "start_line": 56,
+        "node_id": "indexer/views.py::function::create::56"
+      },
+      {
+        "path": "indexer/views.py",
+        "name": "destroy",
+        "start_line": 59,
+        "node_id": "indexer/views.py::function::destroy::59"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+    "name": "sherpa-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/models.py",
+        "name": "get_nesting_entity",
+        "start_line": 605,
+        "node_id": "indexer/models.py::function::get_nesting_entity::605"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+    "name": "sherpa-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/models.py",
+        "name": "get_top_level_entities",
+        "start_line": 638,
+        "node_id": "indexer/models.py::function::get_top_level_entities::638"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+    "name": "sherpa-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397992",
+    "targets": [
+      {
+        "path": "indexer/models.py",
+        "name": "generate_descriptions",
+        "start_line": 619,
+        "node_id": "indexer/models.py::function::generate_descriptions::619"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+    "name": "sherpa-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397990",
+    "targets": [
+      {
+        "path": "query/agent.py",
+        "name": "add_items",
+        "start_line": 52,
+        "node_id": "query/agent.py::function::add_items::52"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+    "name": "sherpa-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/base.py",
+        "name": "__init__",
+        "start_line": 25,
+        "node_id": "indexer/parser/base.py::function::__init__::25"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+    "name": "sherpa-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/go.py",
+        "name": "find_references",
+        "start_line": 72,
+        "node_id": "indexer/parser/go.py::function::find_references::72"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+    "name": "sherpa-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/utils.py",
+        "name": "compute_resolution_param",
+        "start_line": 5,
+        "node_id": "indexer/utils.py::function::compute_resolution_param::5"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:15",
+    "name": "sherpa-15",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::397988",
+    "targets": [
+      {
+        "node_id": "component::1::397920"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+    "name": "sherpa-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/serializers.py",
+        "name": "get_parent_entity",
+        "start_line": 35,
+        "node_id": "indexer/serializers.py::function::get_parent_entity::35"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+    "name": "sherpa-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397990",
+    "targets": [
+      {
+        "path": "query/agent.py",
+        "name": "pop_item",
+        "start_line": 104,
+        "node_id": "query/agent.py::function::pop_item::104"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+    "name": "sherpa-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/js.py",
+        "name": "find_references",
+        "start_line": 112,
+        "node_id": "indexer/parser/js.py::function::find_references::112"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+    "name": "sherpa-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/base.py",
+        "name": "find_node_by_position_and_text",
+        "start_line": 223,
+        "node_id": "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+    "name": "sherpa-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/utils.py",
+        "name": "semaphored_routine",
+        "start_line": 44,
+        "node_id": "indexer/utils.py::function::semaphored_routine::44"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:21",
+    "name": "sherpa-21",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::397988",
+    "targets": [
+      {
+        "node_id": "component::1::397921"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+    "name": "sherpa-22",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/authentication.py",
+        "name": "APIKeyAuthentication",
+        "start_line": 9,
+        "node_id": "indexer/authentication.py::class::APIKeyAuthentication::9"
+      },
+      {
+        "path": "indexer/authentication.py",
+        "name": "authenticate",
+        "start_line": 10,
+        "node_id": "indexer/authentication.py::function::authenticate::10"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+    "name": "sherpa-23",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::397990",
+    "targets": [
+      {
+        "path": "query/agent.py",
+        "name": "ChatSession",
+        "start_line": 43,
+        "node_id": "query/agent.py::class::ChatSession::43"
+      },
+      {
+        "path": "query/agent.py",
+        "name": "pop_item",
+        "start_line": 104,
+        "node_id": "query/agent.py::function::pop_item::104"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+    "name": "sherpa-24",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/go.py",
+        "name": "GoParser",
+        "start_line": 16,
+        "node_id": "indexer/parser/go.py::class::GoParser::16"
+      },
+      {
+        "path": "indexer/parser/go.py",
+        "name": "find_references",
+        "start_line": 72,
+        "node_id": "indexer/parser/go.py::function::find_references::72"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+    "name": "sherpa-25",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::397989",
+    "targets": [
+      {
+        "path": "indexer/parser/js.py",
+        "name": "find_references",
+        "start_line": 112,
+        "node_id": "indexer/parser/js.py::function::find_references::112"
+      },
+      {
+        "path": "indexer/constants.py",
+        "name": "ReferenceTypeChoices",
+        "start_line": 4,
+        "node_id": "indexer/constants.py::class::ReferenceTypeChoices::4"
+      }
+    ],
+    "edges": [
+      "edge::ac8c664f708a9d06"
+    ]
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+    "name": "sherpa-26",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::397993",
+    "targets": [
+      {
+        "path": "indexer/serializers.py",
+        "name": "ProjectSerializer",
+        "start_line": 43,
+        "node_id": "indexer/serializers.py::class::ProjectSerializer::43"
+      },
+      {
+        "path": "indexer/serializers.py",
+        "name": "EntitySerializer",
+        "start_line": 13,
+        "node_id": "indexer/serializers.py::class::EntitySerializer::13"
+      }
+    ],
+    "edges": [
+      "edge::da5624bb8bdddc10"
+    ]
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+    "name": "sherpa-27",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/models.py",
+        "name": "generate_key",
+        "start_line": 468,
+        "node_id": "indexer/models.py::function::generate_key::468"
+      },
+      {
+        "path": "indexer/models.py",
+        "name": "UserAPIKey",
+        "start_line": 456,
+        "node_id": "indexer/models.py::class::UserAPIKey::456"
+      }
+    ],
+    "edges": [
+      "edge::106d901f8e374354"
+    ]
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+    "name": "sherpa-28",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/views.py",
+        "name": "AuthView",
+        "start_line": 18,
+        "node_id": "indexer/views.py::class::AuthView::18"
+      },
+      {
+        "path": "indexer/authentication.py",
+        "name": "APIKeyAuthentication",
+        "start_line": 9,
+        "node_id": "indexer/authentication.py::class::APIKeyAuthentication::9"
+      }
+    ],
+    "edges": [
+      "edge::6b044378209659a0"
+    ]
+  },
+  {
+    "id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+    "name": "sherpa-29",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::397991",
+    "targets": [
+      {
+        "path": "indexer/serializers.py",
+        "name": "EntitySerializer",
+        "start_line": 13,
+        "node_id": "indexer/serializers.py::class::EntitySerializer::13"
+      },
+      {
+        "path": "indexer/serializers.py",
+        "name": "Meta",
+        "start_line": 17,
+        "node_id": "indexer/serializers.py::class::Meta::17"
+      }
+    ],
+    "edges": []
+  }
+]

@@ -1,0 +1,469 @@
+[
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:1",
+    "name": "healthchecks-1",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412136",
+    "targets": [
+      {
+        "path": "hc/logs/__init__.py",
+        "name": "emit",
+        "start_line": 12,
+        "node_id": "hc/logs/__init__.py::function::emit::12"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:2",
+    "name": "healthchecks-2",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412133",
+    "targets": [
+      {
+        "path": "hc/accounts/backends.py",
+        "name": "authenticate",
+        "start_line": 23,
+        "node_id": "hc/accounts/backends.py::function::authenticate::23"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:3",
+    "name": "healthchecks-3",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412138",
+    "targets": [
+      {
+        "path": "hc/integrations/apprise/apps.py",
+        "name": "apprise_installed_check",
+        "start_line": 16,
+        "node_id": "hc/integrations/apprise/apps.py::function::apprise_installed_check::16"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:4",
+    "name": "healthchecks-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412144",
+    "targets": [
+      {
+        "path": "hc/api/management/commands/settelegramwebhook.py",
+        "name": "handle",
+        "start_line": 17,
+        "node_id": "hc/api/management/commands/settelegramwebhook.py::function::handle::17"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:5",
+    "name": "healthchecks-5",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412137",
+    "targets": [
+      {
+        "path": "hc/api/admin.py",
+        "name": "lookups",
+        "start_line": 276,
+        "node_id": "hc/api/admin.py::function::lookups::276"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:6",
+    "name": "healthchecks-6",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412146",
+    "targets": [
+      {
+        "path": "hc/accounts/admin.py",
+        "name": "_format_usage",
+        "start_line": 26,
+        "node_id": "hc/accounts/admin.py::function::_format_usage::26"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:7",
+    "name": "healthchecks-7",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412139",
+    "targets": [
+      {
+        "path": "hc/api/models.py",
+        "name": "discord_webhook_url",
+        "start_line": 1268,
+        "node_id": "hc/api/models.py::function::discord_webhook_url::1268"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:8",
+    "name": "healthchecks-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412142",
+    "targets": [
+      {
+        "path": "hc/api/management/commands/submitchallenge.py",
+        "name": "add_arguments",
+        "start_line": 16,
+        "node_id": "hc/api/management/commands/submitchallenge.py::function::add_arguments::16"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:9",
+    "name": "healthchecks-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412135",
+    "targets": [
+      {
+        "path": "hc/front/validators.py",
+        "name": "add_tld",
+        "start_line": 17,
+        "node_id": "hc/front/validators.py::function::add_tld::17"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:10",
+    "name": "healthchecks-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412140",
+    "targets": [
+      {
+        "path": "hc/front/context_processors.py",
+        "name": "branding",
+        "start_line": 7,
+        "node_id": "hc/front/context_processors.py::function::branding::7"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:11",
+    "name": "healthchecks-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::412145",
+    "targets": [
+      {
+        "path": "hc/api/apps.py",
+        "name": "mariadb_uuid_check",
+        "start_line": 86,
+        "node_id": "hc/api/apps.py::function::mariadb_uuid_check::86"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:12",
+    "name": "healthchecks-12",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::412143",
+    "targets": [
+      {
+        "path": "hc/front/views.py",
+        "name": "serve_doc",
+        "start_line": 476,
+        "node_id": "hc/front/views.py::function::serve_doc::476"
+      },
+      {
+        "path": "hc/front/views.py",
+        "name": "_replace_placeholders",
+        "start_line": 445,
+        "node_id": "hc/front/views.py::function::_replace_placeholders::445"
+      }
+    ],
+    "edges": [
+      "edge::068fc36502a6c744"
+    ]
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:13",
+    "name": "healthchecks-13",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::412141",
+    "targets": [
+      {
+        "path": "hc/accounts/views.py",
+        "name": "_make_user",
+        "start_line": 76,
+        "node_id": "hc/accounts/views.py::function::_make_user::76"
+      },
+      {
+        "path": "hc/accounts/models.py",
+        "name": "Project",
+        "start_line": 456,
+        "node_id": "hc/accounts/models.py::class::Project::456"
+      }
+    ],
+    "edges": [
+      "edge::0025127f4d8dc847"
+    ]
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:14",
+    "name": "healthchecks-14",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::412134",
+    "targets": [
+      {
+        "path": "hc/front/templatetags/asciitable.py",
+        "name": "render",
+        "start_line": 22,
+        "node_id": "hc/front/templatetags/asciitable.py::function::render::22"
+      },
+      {
+        "path": "hc/front/templatetags/asciitable.py",
+        "name": "row",
+        "start_line": 91,
+        "node_id": "hc/front/templatetags/asciitable.py::function::row::91"
+      }
+    ],
+    "edges": [
+      "edge::60ec3c4a9e402d4e"
+    ]
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:15",
+    "name": "healthchecks-15",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::412136",
+    "targets": [
+      {
+        "path": "hc/logs/management/commands/sendlogs.py",
+        "name": "handle",
+        "start_line": 17,
+        "node_id": "hc/logs/management/commands/sendlogs.py::function::handle::17"
+      },
+      {
+        "path": "hc/logs/models.py",
+        "name": "Record",
+        "start_line": 18,
+        "node_id": "hc/logs/models.py::class::Record::18"
+      }
+    ],
+    "edges": [
+      "edge::682147e528d86a4a"
+    ]
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:16",
+    "name": "healthchecks-16",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::412133",
+    "targets": [
+      {
+        "path": "hc/accounts/backends.py",
+        "name": "authenticate",
+        "start_line": 72,
+        "node_id": "hc/accounts/backends.py::function::authenticate::72"
+      },
+      {
+        "path": "hc/accounts/views.py",
+        "name": "_make_user",
+        "start_line": 76,
+        "node_id": "hc/accounts/views.py::function::_make_user::76"
+      }
+    ],
+    "edges": [
+      "edge::355a9d4546c08f37"
+    ]
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:17",
+    "name": "healthchecks-17",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::412138",
+    "targets": [
+      {
+        "node_id": "component::1::411537"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:18",
+    "name": "healthchecks-18",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::412144",
+    "targets": [
+      {
+        "path": "hc/integrations/github/forms.py",
+        "name": "AddGitHubForm",
+        "start_line": 6,
+        "node_id": "hc/integrations/github/forms.py::class::AddGitHubForm::6"
+      },
+      {
+        "path": "hc/integrations/github/forms.py",
+        "name": "get_labels",
+        "start_line": 10,
+        "node_id": "hc/integrations/github/forms.py::function::get_labels::10"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:19",
+    "name": "healthchecks-19",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::412137",
+    "targets": [
+      {
+        "path": "hc/api/forms.py",
+        "name": "TimestampField",
+        "start_line": 9,
+        "node_id": "hc/api/forms.py::class::TimestampField::9"
+      },
+      {
+        "path": "hc/api/forms.py",
+        "name": "to_python",
+        "start_line": 10,
+        "node_id": "hc/api/forms.py::function::to_python::10"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:20",
+    "name": "healthchecks-20",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::412146",
+    "targets": [
+      {
+        "path": "hc/accounts/management/commands/pruneusers.py",
+        "name": "Command",
+        "start_line": 14,
+        "node_id": "hc/accounts/management/commands/pruneusers.py::class::Command::14"
+      },
+      {
+        "path": "hc/accounts/management/commands/pruneusers.py",
+        "name": "handle",
+        "start_line": 25,
+        "node_id": "hc/accounts/management/commands/pruneusers.py::function::handle::25"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:21",
+    "name": "healthchecks-21",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::412139",
+    "targets": [
+      {
+        "path": "hc/front/forms.py",
+        "name": "PhoneNumberForm",
+        "start_line": 135,
+        "node_id": "hc/front/forms.py::class::PhoneNumberForm::135"
+      },
+      {
+        "path": "hc/front/forms.py",
+        "name": "clean_phone",
+        "start_line": 140,
+        "node_id": "hc/front/forms.py::function::clean_phone::140"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:22",
+    "name": "healthchecks-22",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::412142",
+    "targets": [
+      {
+        "node_id": "component::1::411392"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:23",
+    "name": "healthchecks-23",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::412135",
+    "targets": [
+      {
+        "node_id": "component::1::411428"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:24",
+    "name": "healthchecks-24",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::412140",
+    "targets": [
+      {
+        "path": "hc/front/forms.py",
+        "name": "FilteringRulesForm",
+        "start_line": 79,
+        "node_id": "hc/front/forms.py::class::FilteringRulesForm::79"
+      },
+      {
+        "path": "hc/front/forms.py",
+        "name": "TimeoutForm",
+        "start_line": 91,
+        "node_id": "hc/front/forms.py::class::TimeoutForm::91"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "healthchecks-healthchecks-ac59dec:1:25",
+    "name": "healthchecks-25",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::412145",
+    "targets": [
+      {
+        "path": "hc/api/management/commands/pruneobjects.py",
+        "name": "Command",
+        "start_line": 14,
+        "node_id": "hc/api/management/commands/pruneobjects.py::class::Command::14"
+      },
+      {
+        "path": "hc/api/management/commands/pruneobjects.py",
+        "name": "handle",
+        "start_line": 17,
+        "node_id": "hc/api/management/commands/pruneobjects.py::function::handle::17"
+      }
+    ],
+    "edges": []
+  }
+]

@@ -1,0 +1,1779 @@
+{
+  "repo_id": "tobymao-sqlglot-089891f",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.359824+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:1",
+      "form": "issue",
+      "query": "Translating table options between dialects, I pass dictionaries of DDL properties like engine, comment and partitioning, and the builder resolves each uppercased key to a property class and constructs it, silently ignoring unknown keys. I want the mapping table's coverage, the value conversion for each property, and which keys disappear without warning.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::class::Properties::635",
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478787"
+      },
+      "scenario": "DDL properties are built from dictionaries by looking each uppercased key up in a table of property classes, creating the matching property expression with the converted value, and ignoring keys with no corresponding class."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:1",
+      "form": "title",
+      "query": "DDL property dictionaries mapped by uppercased key lookup",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::class::Properties::635",
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478787"
+      },
+      "scenario": "DDL properties are built from dictionaries by looking each uppercased key up in a table of property classes, creating the matching property expression with the converted value, and ignoring keys with no corresponding class."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:1",
+      "form": "how",
+      "query": "How are DDL property dictionaries turned into property expressions?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::class::Properties::635",
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478787"
+      },
+      "scenario": "DDL properties are built from dictionaries by looking each uppercased key up in a table of property classes, creating the matching property expression with the converted value, and ignoring keys with no corresponding class."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:1",
+      "form": "why",
+      "query": "Why did one of my table options vanish during dialect translation?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::class::Properties::635",
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478787"
+      },
+      "scenario": "DDL properties are built from dictionaries by looking each uppercased key up in a table of property classes, creating the matching property expression with the converted value, and ignoring keys with no corresponding class."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:1",
+      "form": "what",
+      "query": "What is the behavior of property construction for known keys, unknown keys, and values needing conversion?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::class::Properties::635",
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478787"
+      },
+      "scenario": "DDL properties are built from dictionaries by looking each uppercased key up in a table of property classes, creating the matching property expression with the converted value, and ignoring keys with no corresponding class."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:2",
+      "form": "issue",
+      "query": "Building type expressions programmatically, enum members for SQL types turn into full type nodes by supplying themselves as the core argument and forwarding any extra options like size or precision. I want the conversion's argument wiring, which options reach the constructor, and how a parameterised type like varchar differs from a bare one.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/datatypes.py::class::DType::38",
+        "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478782"
+      },
+      "scenario": "A data type enum member converts to a full type expression by wrapping itself as the type's core argument and forwarding extra keyword arguments to the type node constructor."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:2",
+      "form": "title",
+      "query": "Data type enum members convert to type expressions",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/datatypes.py::class::DType::38",
+        "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478782"
+      },
+      "scenario": "A data type enum member converts to a full type expression by wrapping itself as the type's core argument and forwarding extra keyword arguments to the type node constructor."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:2",
+      "form": "how",
+      "query": "How does a type enumeration member become a full type expression?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/datatypes.py::class::DType::38",
+        "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478782"
+      },
+      "scenario": "A data type enum member converts to a full type expression by wrapping itself as the type's core argument and forwarding extra keyword arguments to the type node constructor."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:2",
+      "form": "why",
+      "query": "Why does my enum-based type render with its parameters intact?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/datatypes.py::class::DType::38",
+        "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478782"
+      },
+      "scenario": "A data type enum member converts to a full type expression by wrapping itself as the type's core argument and forwarding extra keyword arguments to the type node constructor."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:2",
+      "form": "what",
+      "query": "What is the behavior of the type conversion for bare types, parameterised types, and unsupported extra arguments?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/datatypes.py::class::DType::38",
+        "sqlglot/expressions/datatypes.py::function::into_expr::170"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478782"
+      },
+      "scenario": "A data type enum member converts to a full type expression by wrapping itself as the type's core argument and forwarding extra keyword arguments to the type node constructor."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:3",
+      "form": "issue",
+      "query": "Extending JSON path parsing with a new selector, the internal matcher advances on success and on failure either raises a parse error naming the mismatch or quietly signals failure, depending on a flag that defaults to raising. I want the flag's default, the error content on a raise, and how non-raising failures propagate through the grammar.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser's token matcher consumes the token on a match, and on a mismatch either raises a parse error or returns a failure depending on a raise flag, defaulting to raising."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:3",
+      "form": "title",
+      "query": "JSON path matcher raises or quietly fails by flag",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser's token matcher consumes the token on a match, and on a mismatch either raises a parse error or returns a failure depending on a raise flag, defaulting to raising."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:3",
+      "form": "how",
+      "query": "How does the JSON path parser report unmatched tokens?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser's token matcher consumes the token on a match, and on a mismatch either raises a parse error or returns a failure depending on a raise flag, defaulting to raising."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:3",
+      "form": "why",
+      "query": "Why does my malformed JSON path raise an error while a probe call returns nothing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser's token matcher consumes the token on a match, and on a mismatch either raises a parse error or returns a failure depending on a raise flag, defaulting to raising."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:3",
+      "form": "what",
+      "query": "What is the behavior of the JSON path matcher on matches, mismatches with raising on and off, and end-of-input?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser's token matcher consumes the token on a match, and on a mismatch either raises a parse error or returns a failure depending on a raise flag, defaulting to raising."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:4",
+      "form": "issue",
+      "query": "Translating a table from another dialect to Postgres, auto-increment columns arrive as a constraint on an integer type, and the Postgres output shows serial types instead: the transform removes the constraint, swaps the type in the serial family by width, and reorders what remains. I want the type mapping, the constraint removal, and the ordering rule.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478784"
+      },
+      "scenario": "The Postgres generator rewrites auto-increment columns by removing the constraint and switching the column type to the serial family, mapping int to serial, smallint to smallserial and bigint to bigserial, then reordering the remaining constraints."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:4",
+      "form": "title",
+      "query": "Postgres auto-increment rewritten into serial type family",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478784"
+      },
+      "scenario": "The Postgres generator rewrites auto-increment columns by removing the constraint and switching the column type to the serial family, mapping int to serial, smallint to smallserial and bigint to bigserial, then reordering the remaining constraints."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:4",
+      "form": "how",
+      "query": "How does the Postgres generator handle auto-increment constraints from other dialects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478784"
+      },
+      "scenario": "The Postgres generator rewrites auto-increment columns by removing the constraint and switching the column type to the serial family, mapping int to serial, smallint to smallserial and bigint to bigserial, then reordering the remaining constraints."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:4",
+      "form": "why",
+      "query": "Why does my translated Postgres table use serial instead of a sequence constraint?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478784"
+      },
+      "scenario": "The Postgres generator rewrites auto-increment columns by removing the constraint and switching the column type to the serial family, mapping int to serial, smallint to smallserial and bigint to bigserial, then reordering the remaining constraints."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:4",
+      "form": "what",
+      "query": "What is the behavior of the serial rewrite for int, smallint and bigint columns, columns with extra constraints, and already-serial types?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/postgres.py::function::_auto_increment_to_serial::158"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478784"
+      },
+      "scenario": "The Postgres generator rewrites auto-increment columns by removing the constraint and switching the column type to the serial family, mapping int to serial, smallint to smallserial and bigint to bigserial, then reordering the remaining constraints."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:5",
+      "form": "issue",
+      "query": "Computing diffs between two versions of a query for our migration tool, the differ follows the change distiller approach: leaves match first, inner nodes by text bigram similarity, and within matched nodes, arguments are aligned by longest common subsequence over their identifiers, with leftovers becoming inserts, deletes or moves. I want the matching metric, the LCS alignment, and what edit kinds come out.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/diff.py::class::ChangeDistiller::165",
+        "sqlglot/diff.py::function::_generate_move_edits::257"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478786"
+      },
+      "scenario": "The tree differ matches leaves then inner nodes by Dice coefficient over SQL text bigrams, and move edits are derived by comparing expression-only arguments of matched nodes via a longest common subsequence over argument ids, classifying unmatched arguments as inserts, deletes or moves."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:5",
+      "form": "title",
+      "query": "Tree diffs use bigram similarity and LCS argument alignment",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/diff.py::class::ChangeDistiller::165",
+        "sqlglot/diff.py::function::_generate_move_edits::257"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478786"
+      },
+      "scenario": "The tree differ matches leaves then inner nodes by Dice coefficient over SQL text bigrams, and move edits are derived by comparing expression-only arguments of matched nodes via a longest common subsequence over argument ids, classifying unmatched arguments as inserts, deletes or moves."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:5",
+      "form": "how",
+      "query": "How does the expression differ compute edit scripts between two syntax trees?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/diff.py::class::ChangeDistiller::165",
+        "sqlglot/diff.py::function::_generate_move_edits::257"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478786"
+      },
+      "scenario": "The tree differ matches leaves then inner nodes by Dice coefficient over SQL text bigrams, and move edits are derived by comparing expression-only arguments of matched nodes via a longest common subsequence over argument ids, classifying unmatched arguments as inserts, deletes or moves."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:5",
+      "form": "why",
+      "query": "Why does my query diff show a move rather than a delete plus insert?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/diff.py::class::ChangeDistiller::165",
+        "sqlglot/diff.py::function::_generate_move_edits::257"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478786"
+      },
+      "scenario": "The tree differ matches leaves then inner nodes by Dice coefficient over SQL text bigrams, and move edits are derived by comparing expression-only arguments of matched nodes via a longest common subsequence over argument ids, classifying unmatched arguments as inserts, deletes or moves."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:5",
+      "form": "what",
+      "query": "What is the behavior of tree diffing for identical trees, reordered arguments, and structurally different queries?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/diff.py::class::ChangeDistiller::165",
+        "sqlglot/diff.py::function::_generate_move_edits::257"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478786"
+      },
+      "scenario": "The tree differ matches leaves then inner nodes by Dice coefficient over SQL text bigrams, and move edits are derived by comparing expression-only arguments of matched nodes via a longest common subsequence over argument ids, classifying unmatched arguments as inserts, deletes or moves."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:8",
+      "form": "issue",
+      "query": "Running the in-memory SQL engine over multiple tables, a WHERE filter keeps the matching rows and writes the same surviving row list back onto every table in the context, and ORDER BY builds per-row sort keys as tuples of an is-null flag and value so nulls sort first. I want the filter's row propagation semantics, the sort key construction, and how the outer scope affects evaluation in subqueries.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/context.py::class::Context::11",
+        "sqlglot/executor/context.py::function::filter::83",
+        "sqlglot/executor/context.py::function::sort::89"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478778"
+      },
+      "scenario": "The query execution context holds tables and row readers with an optional outer scope, filtering keeps rows where the condition evaluates truthy and reassigns the surviving rows to every table, and sorting evaluates key expressions per row returning tuples that place null keys first."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:8",
+      "form": "title",
+      "query": "Execution context filters propagate and null-first sorts",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/context.py::class::Context::11",
+        "sqlglot/executor/context.py::function::filter::83",
+        "sqlglot/executor/context.py::function::sort::89"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478778"
+      },
+      "scenario": "The query execution context holds tables and row readers with an optional outer scope, filtering keeps rows where the condition evaluates truthy and reassigns the surviving rows to every table, and sorting evaluates key expressions per row returning tuples that place null keys first."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:8",
+      "form": "how",
+      "query": "How does the execution context filter and sort table rows?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/context.py::class::Context::11",
+        "sqlglot/executor/context.py::function::filter::83",
+        "sqlglot/executor/context.py::function::sort::89"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478778"
+      },
+      "scenario": "The query execution context holds tables and row readers with an optional outer scope, filtering keeps rows where the condition evaluates truthy and reassigns the surviving rows to every table, and sorting evaluates key expressions per row returning tuples that place null keys first."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:8",
+      "form": "why",
+      "query": "Why do nulls come first in my in-memory ORDER BY results?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/context.py::class::Context::11",
+        "sqlglot/executor/context.py::function::filter::83",
+        "sqlglot/executor/context.py::function::sort::89"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478778"
+      },
+      "scenario": "The query execution context holds tables and row readers with an optional outer scope, filtering keeps rows where the condition evaluates truthy and reassigns the surviving rows to every table, and sorting evaluates key expressions per row returning tuples that place null keys first."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:8",
+      "form": "what",
+      "query": "What is the behavior of context filtering for multiple tables, empty results, and sorts over expressions with nulls?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/context.py::class::Context::11",
+        "sqlglot/executor/context.py::function::filter::83",
+        "sqlglot/executor/context.py::function::sort::89"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::478778"
+      },
+      "scenario": "The query execution context holds tables and row readers with an optional outer scope, filtering keeps rows where the condition evaluates truthy and reassigns the surviving rows to every table, and sorting evaluates key expressions per row returning tuples that place null keys first."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:10",
+      "form": "issue",
+      "query": "Generating API documentation for the package, optional dependencies that are not installed would normally break the import walk, and the tooling instead substitutes a mock object carrying the module's name. I want which failures are tolerated, what the mock provides, and whether the substitution can leak into rendered documentation.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "pdoc/cli.py::function::mocked_import::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478773"
+      },
+      "scenario": "A documentation tooling helper tries to import a module and returns a mock object named after the module on any import failure, so documentation generation tolerates missing optional dependencies."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:10",
+      "form": "title",
+      "query": "Doc tooling substitutes mocks for unimportable modules",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "pdoc/cli.py::function::mocked_import::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478773"
+      },
+      "scenario": "A documentation tooling helper tries to import a module and returns a mock object named after the module on any import failure, so documentation generation tolerates missing optional dependencies."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:10",
+      "form": "how",
+      "query": "How does the documentation tooling survive missing optional dependencies?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "pdoc/cli.py::function::mocked_import::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478773"
+      },
+      "scenario": "A documentation tooling helper tries to import a module and returns a mock object named after the module on any import failure, so documentation generation tolerates missing optional dependencies."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:10",
+      "form": "why",
+      "query": "Why does my documentation build succeed without the optional packages installed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "pdoc/cli.py::function::mocked_import::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478773"
+      },
+      "scenario": "A documentation tooling helper tries to import a module and returns a mock object named after the module on any import failure, so documentation generation tolerates missing optional dependencies."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:10",
+      "form": "what",
+      "query": "What is the behavior of the mock import fallback for import errors, arbitrary exceptions, and modules with import-time side effects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "pdoc/cli.py::function::mocked_import::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478773"
+      },
+      "scenario": "A documentation tooling helper tries to import a module and returns a mock object named after the module on any import failure, so documentation generation tolerates missing optional dependencies."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:11",
+      "form": "issue",
+      "query": "Parsing multi-statement scripts, the entry point returns a list with one tree per statement, accepts the dialect under two alias spellings, and errors on an unknown dialect name. I want the aliasing, the error for unknown dialects, the default when none is given, and how statement boundaries are detected.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/__init__.py::function::parse::93"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478788"
+      },
+      "scenario": "The top-level parse entry point accepts a SQL string and an optional dialect under two alias argument names, resolves the dialect with an error for unknown names, and returns one syntax tree per statement."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:11",
+      "form": "title",
+      "query": "Top-level parse yields one tree per statement",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/__init__.py::function::parse::93"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478788"
+      },
+      "scenario": "The top-level parse entry point accepts a SQL string and an optional dialect under two alias argument names, resolves the dialect with an error for unknown names, and returns one syntax tree per statement."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:11",
+      "form": "how",
+      "query": "How does the top-level parse entry point resolve dialects and split statements?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/__init__.py::function::parse::93"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478788"
+      },
+      "scenario": "The top-level parse entry point accepts a SQL string and an optional dialect under two alias argument names, resolves the dialect with an error for unknown names, and returns one syntax tree per statement."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:11",
+      "form": "why",
+      "query": "Why does my multi-statement script parse into a list of trees?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/__init__.py::function::parse::93"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478788"
+      },
+      "scenario": "The top-level parse entry point accepts a SQL string and an optional dialect under two alias argument names, resolves the dialect with an error for unknown names, and returns one syntax tree per statement."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:11",
+      "form": "what",
+      "query": "What is the behavior of top-level parsing for an unknown dialect, no dialect, and an empty script?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/__init__.py::function::parse::93"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478788"
+      },
+      "scenario": "The top-level parse entry point accepts a SQL string and an optional dialect under two alias argument names, resolves the dialect with an error for unknown names, and returns one syntax tree per statement."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:12",
+      "form": "issue",
+      "query": "Translating timestamp construction calls between dialects, the two-argument date-plus-time form renders as a generic function call because not every dialect supports that exact signature, while the full form maps to the dedicated expression with named year, month and day parts. I want the branch condition, what each form builds, and how the choice affects downstream generation.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478774"
+      },
+      "scenario": "Building a timestamp-from-parts expression distinguishes the two-argument form, which becomes an anonymous function call because other dialects lack that exact signature, from longer argument lists which construct the dedicated expression with named parts."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:12",
+      "form": "title",
+      "query": "Timestamp from parts branches on argument count",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478774"
+      },
+      "scenario": "Building a timestamp-from-parts expression distinguishes the two-argument form, which becomes an anonymous function call because other dialects lack that exact signature, from longer argument lists which construct the dedicated expression with named parts."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:12",
+      "form": "how",
+      "query": "How is the timestamp-from-parts call built for different argument counts?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478774"
+      },
+      "scenario": "Building a timestamp-from-parts expression distinguishes the two-argument form, which becomes an anonymous function call because other dialects lack that exact signature, from longer argument lists which construct the dedicated expression with named parts."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:12",
+      "form": "why",
+      "query": "Why does my two-argument timestamp call render differently from the six-argument one?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478774"
+      },
+      "scenario": "Building a timestamp-from-parts expression distinguishes the two-argument form, which becomes an anonymous function call because other dialects lack that exact signature, from longer argument lists which construct the dedicated expression with named parts."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:12",
+      "form": "what",
+      "query": "What is the behavior of timestamp construction for two arguments, the full argument list, and unusual argument counts?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/dialect.py::function::build_timestamp_from_parts::2814"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478774"
+      },
+      "scenario": "Building a timestamp-from-parts expression distinguishes the two-argument form, which becomes an anonymous function call because other dialects lack that exact signature, from longer argument lists which construct the dedicated expression with named parts."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:15",
+      "form": "issue",
+      "query": "Generating SQL for a dialect that requires named VALUES columns, the aliases come from the structure string embedded in the VALUES, such as a declaration naming columns and types, and default generated names when it is absent. I want how the structure string is split into names, what the default aliases look like, and how column count mismatches are handled.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478777"
+      },
+      "scenario": "Column aliases for VALUES clauses come either from an embedded structure string naming the columns and their types, or from generated default aliases when no structure is present."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:15",
+      "form": "title",
+      "query": "VALUES column aliases from structure string or defaults",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478777"
+      },
+      "scenario": "Column aliases for VALUES clauses come either from an embedded structure string naming the columns and their types, or from generated default aliases when no structure is present."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:15",
+      "form": "how",
+      "query": "How are column aliases derived for VALUES clauses in the analytics dialect?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478777"
+      },
+      "scenario": "Column aliases for VALUES clauses come either from an embedded structure string naming the columns and their types, or from generated default aliases when no structure is present."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:15",
+      "form": "why",
+      "query": "Why do my VALUES columns get generated names instead of my declared ones?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478777"
+      },
+      "scenario": "Column aliases for VALUES clauses come either from an embedded structure string naming the columns and their types, or from generated default aliases when no structure is present."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:15",
+      "form": "what",
+      "query": "What is the behavior of VALUES alias generation with an embedded structure string, without one, and with mismatched column counts?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/dialects/clickhouse.py::function::generate_values_aliases::60"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478777"
+      },
+      "scenario": "Column aliases for VALUES clauses come either from an embedded structure string naming the columns and their types, or from generated default aliases when no structure is present."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:16",
+      "form": "issue",
+      "query": "Naming derived columns, an expression wrapper's output name comes from its single inner expression, and only when the wrapper holds exactly one expression; otherwise the base behaviour applies. I want the delegation rule, what the base fallback yields, and how aliases interact with the output name.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/core.py::function::output_name::1982"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478783"
+      },
+      "scenario": "The output name of an expression-bearing object delegates to its single contained expression's output name, falling back to the parent class's behaviour when it holds any other number of expressions."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:16",
+      "form": "title",
+      "query": "Output names delegate through single wrapped expressions",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/core.py::function::output_name::1982"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478783"
+      },
+      "scenario": "The output name of an expression-bearing object delegates to its single contained expression's output name, falling back to the parent class's behaviour when it holds any other number of expressions."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:16",
+      "form": "how",
+      "query": "How is an expression wrapper's output name determined?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/core.py::function::output_name::1982"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478783"
+      },
+      "scenario": "The output name of an expression-bearing object delegates to its single contained expression's output name, falling back to the parent class's behaviour when it holds any other number of expressions."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:16",
+      "form": "why",
+      "query": "Why does my derived column lose its name when the wrapper holds several expressions?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/core.py::function::output_name::1982"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478783"
+      },
+      "scenario": "The output name of an expression-bearing object delegates to its single contained expression's output name, falling back to the parent class's behaviour when it holds any other number of expressions."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:16",
+      "form": "what",
+      "query": "What is the behavior of output name resolution for one expression, several expressions, and explicitly aliased expressions?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/expressions/core.py::function::output_name::1982"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478783"
+      },
+      "scenario": "The output name of an expression-bearing object delegates to its single contained expression's output name, falling back to the parent class's behaviour when it holds any other number of expressions."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:17",
+      "form": "issue",
+      "query": "Configuring generator output for the analytics dialect, its constructor mirrors the base option surface, pretty printing, indent width, normalisation strategies, identifier handling and comment placement, packs them into a shared options object and passes it to the base. I want the option inventory, how they are bundled, and which options the dialect layer itself reads.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/athena.py::function::__init__::137"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478787"
+      },
+      "scenario": "The analytics-dialect SQL generator constructor accepts the full formatting option surface including pretty-printing, indentation, normalisation, identifier settings and comments, packs them into shared keyword arguments, and initialises the base generator with them."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:17",
+      "form": "title",
+      "query": "Analytics generator packs formatting options for the base",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/athena.py::function::__init__::137"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478787"
+      },
+      "scenario": "The analytics-dialect SQL generator constructor accepts the full formatting option surface including pretty-printing, indentation, normalisation, identifier settings and comments, packs them into shared keyword arguments, and initialises the base generator with them."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:17",
+      "form": "how",
+      "query": "How does the analytics dialect's generator configure its formatting options?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/athena.py::function::__init__::137"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478787"
+      },
+      "scenario": "The analytics-dialect SQL generator constructor accepts the full formatting option surface including pretty-printing, indentation, normalisation, identifier settings and comments, packs them into shared keyword arguments, and initialises the base generator with them."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:17",
+      "form": "why",
+      "query": "Why do my generator options apply even though the dialect overrides the constructor?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/athena.py::function::__init__::137"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478787"
+      },
+      "scenario": "The analytics-dialect SQL generator constructor accepts the full formatting option surface including pretty-printing, indentation, normalisation, identifier settings and comments, packs them into shared keyword arguments, and initialises the base generator with them."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:17",
+      "form": "what",
+      "query": "What is the behavior of generator construction with pretty printing on, custom indent widths, and normalisation settings?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/generators/athena.py::function::__init__::137"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::478787"
+      },
+      "scenario": "The analytics-dialect SQL generator constructor accepts the full formatting option surface including pretty-printing, indentation, normalisation, identifier settings and comments, packs them into shared keyword arguments, and initialises the base generator with them."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:19",
+      "form": "issue",
+      "query": "Reproducing query results with nulls, our engine matches SQL semantics: a false AND skips evaluating the right side entirely, an unknown AND a true stays unknown, OR mirrors it with true short-circuiting, and both return null rather than false when nothing decides. I want the exact truth tables including the short-circuit guarantees and what happens to side effects in the skipped operand.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/env.py::function::sql_and::16",
+        "sqlglot/executor/env.py::function::sql_or::31"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478782"
+      },
+      "scenario": "The in-memory evaluator implements SQL three-valued logic: AND short-circuits on a false left operand leaving the right unevaluated and returns null only when neither side decides, while OR short-circuits on a true left operand and returns null only when both sides are null."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:19",
+      "form": "title",
+      "query": "Three-valued AND and OR with short-circuit evaluation",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/env.py::function::sql_and::16",
+        "sqlglot/executor/env.py::function::sql_or::31"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478782"
+      },
+      "scenario": "The in-memory evaluator implements SQL three-valued logic: AND short-circuits on a false left operand leaving the right unevaluated and returns null only when neither side decides, while OR short-circuits on a true left operand and returns null only when both sides are null."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:19",
+      "form": "how",
+      "query": "How does the in-memory evaluator implement SQL null logic for AND and OR?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/env.py::function::sql_and::16",
+        "sqlglot/executor/env.py::function::sql_or::31"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478782"
+      },
+      "scenario": "The in-memory evaluator implements SQL three-valued logic: AND short-circuits on a false left operand leaving the right unevaluated and returns null only when neither side decides, while OR short-circuits on a true left operand and returns null only when both sides are null."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:19",
+      "form": "why",
+      "query": "Why does my null-producing expression never get evaluated in some rows?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/env.py::function::sql_and::16",
+        "sqlglot/executor/env.py::function::sql_or::31"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478782"
+      },
+      "scenario": "The in-memory evaluator implements SQL three-valued logic: AND short-circuits on a false left operand leaving the right unevaluated and returns null only when neither side decides, while OR short-circuits on a true left operand and returns null only when both sides are null."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:19",
+      "form": "what",
+      "query": "What is the behavior of the null-aware AND and OR for false and null operands, true and null operands, and both-null operands?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/env.py::function::sql_and::16",
+        "sqlglot/executor/env.py::function::sql_or::31"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478782"
+      },
+      "scenario": "The in-memory evaluator implements SQL three-valued logic: AND short-circuits on a false left operand leaving the right unevaluated and returns null only when neither side decides, while OR short-circuits on a true left operand and returns null only when both sides are null."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:20",
+      "form": "issue",
+      "query": "Parsing JSON paths like dollar-dot-a-bracket-zero-dot-b, the parser first normalises paths missing the root prefix, then walks tokens producing key, subscript, slice and union path nodes, with token matching that raises a parse error on anything unexpected. I want the normalisation rule, the node types produced for each syntax, and which shapes are rejected.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::parse::45",
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser normalises the input so it starts from the root token, then parses dot and colon keys, bracket subscripts, slices and unions into a path expression, matching each token type with a matcher that raises on unexpected tokens."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:20",
+      "form": "title",
+      "query": "JSON paths normalised to root then parsed into nodes",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::parse::45",
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser normalises the input so it starts from the root token, then parses dot and colon keys, bracket subscripts, slices and unions into a path expression, matching each token type with a matcher that raises on unexpected tokens."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:20",
+      "form": "how",
+      "query": "How are JSON path strings normalised and parsed into path expressions?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::parse::45",
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser normalises the input so it starts from the root token, then parses dot and colon keys, bracket subscripts, slices and unions into a path expression, matching each token type with a matcher that raises on unexpected tokens."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:20",
+      "form": "why",
+      "query": "Why does my path without the root prefix still parse correctly?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::parse::45",
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser normalises the input so it starts from the root token, then parses dot and colon keys, bracket subscripts, slices and unions into a path expression, matching each token type with a matcher that raises on unexpected tokens."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:20",
+      "form": "what",
+      "query": "What is the behavior of JSON path parsing for missing roots, slices and unions, and malformed subscripts?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/jsonpath.py::function::parse::45",
+        "sqlglot/jsonpath.py::function::_match::78"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::478776"
+      },
+      "scenario": "The JSON path parser normalises the input so it starts from the root token, then parses dot and colon keys, bracket subscripts, slices and unions into a path expression, matching each token type with a matcher that raises on unexpected tokens."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:21",
+      "form": "issue",
+      "query": "Round-tripping a CREATE TABLE through SQLite, single-column primary keys moved from the table level onto the column, and the column's constraint order changed so auto-increment precedes the primary key, which SQLite requires. I want the folding condition, the table-level entry removal, and the constraint ordering rule, plus what happens for composite keys.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/generators/sqlite.py::function::_transform_create::25",
+        "sqlglot/expressions/query.py::class::ColumnDef::522"
+      ],
+      "emitted_edges": [
+        "edge::41a1502e8e3bcac3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478784"
+      },
+      "scenario": "The SQLite generator transforms CREATE schemas by folding a single-column table-level primary key onto the column definition, removing the table-level entry, and reordering each column's constraints so auto-increment comes before primary key."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:21",
+      "form": "title",
+      "query": "SQLite folds single-column primary keys onto columns",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/generators/sqlite.py::function::_transform_create::25",
+        "sqlglot/expressions/query.py::class::ColumnDef::522"
+      ],
+      "emitted_edges": [
+        "edge::41a1502e8e3bcac3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478784"
+      },
+      "scenario": "The SQLite generator transforms CREATE schemas by folding a single-column table-level primary key onto the column definition, removing the table-level entry, and reordering each column's constraints so auto-increment comes before primary key."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:21",
+      "form": "how",
+      "query": "How does the SQLite generator transform CREATE TABLE schemas?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/generators/sqlite.py::function::_transform_create::25",
+        "sqlglot/expressions/query.py::class::ColumnDef::522"
+      ],
+      "emitted_edges": [
+        "edge::41a1502e8e3bcac3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478784"
+      },
+      "scenario": "The SQLite generator transforms CREATE schemas by folding a single-column table-level primary key onto the column definition, removing the table-level entry, and reordering each column's constraints so auto-increment comes before primary key."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:21",
+      "form": "why",
+      "query": "Why did my table-level primary key move onto the column after translation?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/generators/sqlite.py::function::_transform_create::25",
+        "sqlglot/expressions/query.py::class::ColumnDef::522"
+      ],
+      "emitted_edges": [
+        "edge::41a1502e8e3bcac3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478784"
+      },
+      "scenario": "The SQLite generator transforms CREATE schemas by folding a single-column table-level primary key onto the column definition, removing the table-level entry, and reordering each column's constraints so auto-increment comes before primary key."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:21",
+      "form": "what",
+      "query": "What is the behavior of the SQLite CREATE transform for single-column keys, composite keys, and columns that already have constraints?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "sqlglot/generators/sqlite.py::function::_transform_create::25",
+        "sqlglot/expressions/query.py::class::ColumnDef::522"
+      ],
+      "emitted_edges": [
+        "edge::41a1502e8e3bcac3"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478784"
+      },
+      "scenario": "The SQLite generator transforms CREATE schemas by folding a single-column table-level primary key onto the column definition, removing the table-level entry, and reordering each column's constraints so auto-increment comes before primary key."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:22",
+      "form": "issue",
+      "query": "Parsing Snowflake PIVOT clauses, the string values in the IN list behaved as identifiers rather than literals, which traced to the dialect parser setting a flag on the shared token machinery that identifies pivot strings. I want what the flag changes, how the function mapping works for dialect-specific calls, and the consequences of mutating the shared token vocabulary.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351",
+        "sqlglot/tokenizer_core.py::class::TokenType::21"
+      ],
+      "emitted_edges": [
+        "edge::001ddb64e8b54c24"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478786"
+      },
+      "scenario": "The Snowflake parser maps dialect-specific functions to common expressions, adds stages and file transfer commands, and sets a flag that makes strings in PIVOT clauses parse as identifiers by manipulating the shared token vocabulary."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:22",
+      "form": "title",
+      "query": "Snowflake pivot strings parsed as identifiers via token flag",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351",
+        "sqlglot/tokenizer_core.py::class::TokenType::21"
+      ],
+      "emitted_edges": [
+        "edge::001ddb64e8b54c24"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478786"
+      },
+      "scenario": "The Snowflake parser maps dialect-specific functions to common expressions, adds stages and file transfer commands, and sets a flag that makes strings in PIVOT clauses parse as identifiers by manipulating the shared token vocabulary."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:22",
+      "form": "how",
+      "query": "How does the Snowflake parser adapt the shared token machinery for its syntax?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351",
+        "sqlglot/tokenizer_core.py::class::TokenType::21"
+      ],
+      "emitted_edges": [
+        "edge::001ddb64e8b54c24"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478786"
+      },
+      "scenario": "The Snowflake parser maps dialect-specific functions to common expressions, adds stages and file transfer commands, and sets a flag that makes strings in PIVOT clauses parse as identifiers by manipulating the shared token vocabulary."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:22",
+      "form": "why",
+      "query": "Why do my PIVOT string literals parse as column references in Snowflake?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351",
+        "sqlglot/tokenizer_core.py::class::TokenType::21"
+      ],
+      "emitted_edges": [
+        "edge::001ddb64e8b54c24"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478786"
+      },
+      "scenario": "The Snowflake parser maps dialect-specific functions to common expressions, adds stages and file transfer commands, and sets a flag that makes strings in PIVOT clauses parse as identifiers by manipulating the shared token vocabulary."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:22",
+      "form": "what",
+      "query": "What is the behavior of the Snowflake parser for mapped functions, stages and file transfers, and pivot string identification?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/parsers/snowflake.py::class::SnowflakeParser::351",
+        "sqlglot/tokenizer_core.py::class::TokenType::21"
+      ],
+      "emitted_edges": [
+        "edge::001ddb64e8b54c24"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478786"
+      },
+      "scenario": "The Snowflake parser maps dialect-specific functions to common expressions, adds stages and file transfer commands, and sets a flag that makes strings in PIVOT clauses parse as identifiers by manipulating the shared token vocabulary."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:23",
+      "form": "issue",
+      "query": "Executing joins in the Python engine, a join with keys available runs as a hash join that skips null-keyed rows when building buckets and filters bucket pairs by the join condition, while joins without keys fall back to a nested loop. I want the strategy selection rule, the null-key behaviour in both build and probe, and how additional conditions filter the pairs.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/python.py::function::join::275",
+        "sqlglot/executor/python.py::function::hash_join::365"
+      ],
+      "emitted_edges": [
+        "edge::04a9998ef7143afc"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The in-memory join driver picks a hash join when the join step provides a source key and a nested loop join otherwise, and the hash join builds buckets keyed by join columns skipping null keys, pairing rows from matching buckets and keeping only pairs that satisfy the join condition."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:23",
+      "form": "title",
+      "query": "Hash joins skip null keys, nested loop without keys",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/python.py::function::join::275",
+        "sqlglot/executor/python.py::function::hash_join::365"
+      ],
+      "emitted_edges": [
+        "edge::04a9998ef7143afc"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The in-memory join driver picks a hash join when the join step provides a source key and a nested loop join otherwise, and the hash join builds buckets keyed by join columns skipping null keys, pairing rows from matching buckets and keeping only pairs that satisfy the join condition."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:23",
+      "form": "how",
+      "query": "How does the execution engine choose and perform join strategies?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/python.py::function::join::275",
+        "sqlglot/executor/python.py::function::hash_join::365"
+      ],
+      "emitted_edges": [
+        "edge::04a9998ef7143afc"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The in-memory join driver picks a hash join when the join step provides a source key and a nested loop join otherwise, and the hash join builds buckets keyed by join columns skipping null keys, pairing rows from matching buckets and keeping only pairs that satisfy the join condition."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:23",
+      "form": "why",
+      "query": "Why do null join keys disappear from my in-memory join results?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/python.py::function::join::275",
+        "sqlglot/executor/python.py::function::hash_join::365"
+      ],
+      "emitted_edges": [
+        "edge::04a9998ef7143afc"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The in-memory join driver picks a hash join when the join step provides a source key and a nested loop join otherwise, and the hash join builds buckets keyed by join columns skipping null keys, pairing rows from matching buckets and keeping only pairs that satisfy the join condition."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:23",
+      "form": "what",
+      "query": "What is the behavior of the join driver for keyed joins, condition-only joins, null keys on either side, and multiple join columns?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/executor/python.py::function::join::275",
+        "sqlglot/executor/python.py::function::hash_join::365"
+      ],
+      "emitted_edges": [
+        "edge::04a9998ef7143afc"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The in-memory join driver picks a hash join when the join step provides a source key and a nested loop join otherwise, and the hash join builds buckets keyed by join columns skipping null keys, pairing rows from matching buckets and keeping only pairs that satisfy the join condition."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:24",
+      "form": "issue",
+      "query": "Understanding the physical plan for a complex query, the planner resolves CTEs first, builds scan steps for the FROM sources where subqueries recurse into the planner again, and layers joins, filters, aggregation, distinct and ordering as steps in a DAG. I want the step inventory, the CTE resolution order, and how subqueries inside scans become their own subplans.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/planner.py::function::from_expression::49",
+        "sqlglot/planner.py::class::Scan::355"
+      ],
+      "emitted_edges": [
+        "edge::09e05b1aec3dcf71"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The planner turns an expression tree into a DAG of scan, join, aggregate, sort and set-operation steps, recursively resolving common table expressions first, then layering joins, filters, grouping, distinct and ordering onto the steps, with the scan step unwrapping subqueries and delegating them back to the planner."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:24",
+      "form": "title",
+      "query": "Planner builds step DAG with recursive CTE and subquery handling",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/planner.py::function::from_expression::49",
+        "sqlglot/planner.py::class::Scan::355"
+      ],
+      "emitted_edges": [
+        "edge::09e05b1aec3dcf71"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The planner turns an expression tree into a DAG of scan, join, aggregate, sort and set-operation steps, recursively resolving common table expressions first, then layering joins, filters, grouping, distinct and ordering onto the steps, with the scan step unwrapping subqueries and delegating them back to the planner."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:24",
+      "form": "how",
+      "query": "How does the planner turn a parsed query into executable steps?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/planner.py::function::from_expression::49",
+        "sqlglot/planner.py::class::Scan::355"
+      ],
+      "emitted_edges": [
+        "edge::09e05b1aec3dcf71"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The planner turns an expression tree into a DAG of scan, join, aggregate, sort and set-operation steps, recursively resolving common table expressions first, then layering joins, filters, grouping, distinct and ordering onto the steps, with the scan step unwrapping subqueries and delegating them back to the planner."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:24",
+      "form": "why",
+      "query": "Why does my subquery in the FROM clause become its own mini plan?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/planner.py::function::from_expression::49",
+        "sqlglot/planner.py::class::Scan::355"
+      ],
+      "emitted_edges": [
+        "edge::09e05b1aec3dcf71"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The planner turns an expression tree into a DAG of scan, join, aggregate, sort and set-operation steps, recursively resolving common table expressions first, then layering joins, filters, grouping, distinct and ordering onto the steps, with the scan step unwrapping subqueries and delegating them back to the planner."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:24",
+      "form": "what",
+      "query": "What is the behavior of the planner for CTEs, subquery scans, aggregation and ordering, and set operations?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "sqlglot/planner.py::function::from_expression::49",
+        "sqlglot/planner.py::class::Scan::355"
+      ],
+      "emitted_edges": [
+        "edge::09e05b1aec3dcf71"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478778"
+      },
+      "scenario": "The planner turns an expression tree into a DAG of scan, join, aggregate, sort and set-operation steps, recursively resolving common table expressions first, then layering joins, filters, grouping, distinct and ordering onto the steps, with the scan step unwrapping subqueries and delegating them back to the planner."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:25",
+      "form": "issue",
+      "query": "Understanding which dialects our CI re-tests after a core change, the tooling builds a dependency graph of the whole package by parsing every module and collecting imports that execute at runtime, deliberately skipping the conditional type-checking blocks, then mapping modules to the modules they import. I want how the graph is built, why type-checking imports are excluded, and how the graph is traversed to find affected dialects.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62",
+        ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      ],
+      "emitted_edges": [
+        "edge::498c5c6f8cf11762"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478780"
+      },
+      "scenario": "The integration test tooling builds the package's import graph by walking each module's AST for runtime-executed nodes, skipping conditional type-checking blocks, mapping each module to its imported package modules, so changed files can be traced to affected dialects."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:25",
+      "form": "title",
+      "query": "Import graph skips type-checking blocks for impact analysis",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62",
+        ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      ],
+      "emitted_edges": [
+        "edge::498c5c6f8cf11762"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478780"
+      },
+      "scenario": "The integration test tooling builds the package's import graph by walking each module's AST for runtime-executed nodes, skipping conditional type-checking blocks, mapping each module to its imported package modules, so changed files can be traced to affected dialects."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:25",
+      "form": "how",
+      "query": "How does the CI tooling determine which dialects a change affects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62",
+        ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      ],
+      "emitted_edges": [
+        "edge::498c5c6f8cf11762"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478780"
+      },
+      "scenario": "The integration test tooling builds the package's import graph by walking each module's AST for runtime-executed nodes, skipping conditional type-checking blocks, mapping each module to its imported package modules, so changed files can be traced to affected dialects."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:25",
+      "form": "why",
+      "query": "Why does editing a shared module trigger tests for only some dialects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62",
+        ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      ],
+      "emitted_edges": [
+        "edge::498c5c6f8cf11762"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478780"
+      },
+      "scenario": "The integration test tooling builds the package's import graph by walking each module's AST for runtime-executed nodes, skipping conditional type-checking blocks, mapping each module to its imported package modules, so changed files can be traced to affected dialects."
+    },
+    {
+      "scenario_id": "tobymao-sqlglot-089891f:1:25",
+      "form": "what",
+      "query": "What is the behavior of the import graph builder for type-checking-only imports, function-local imports, and cycles between modules?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62",
+        ".github/scripts/get_integration_test_params.py::function::_walk_runtime_nodes::53"
+      ],
+      "emitted_edges": [
+        "edge::498c5c6f8cf11762"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::478780"
+      },
+      "scenario": "The integration test tooling builds the package's import graph by walking each module's AST for runtime-executed nodes, skipping conditional type-checking blocks, mapping each module to its imported package modules, so changed files can be traced to affected dialects."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "component::1::478134"
+      ],
+      "reason": "The target is a tuple constant listing expression classes; the strip-frame behaviour lives in the dialect transform that consumes it.",
+      "raw": "{\"scenario\": \"A dialect constant lists the window function expression classes that cannot take a frame specification.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a tuple constant listing expression classes; the strip-frame behaviour lives in the dialect transform that consumes it.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "component::1::477450"
+      ],
+      "reason": "The target is a declarative expression builder class with two documented arguments and no logic of its own.",
+      "raw": "{\"scenario\": \"An expression builder class for the hex conversion function takes a required value argument and an optional letter-case argument.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a declarative expression builder class with two documented arguments and no logic of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        ".github/scripts/get_integration_test_params.py::function::_build_import_graph::62"
+      ],
+      "reason": "Superseded: covered together with its caller in the import-graph scenario sqlglot-25; on its own the AST walk has no user-visible behaviour.",
+      "raw": "{\"scenario\": \"The integration test impact tooling treats type-checking-only imports as non-runtime dependencies.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"Superseded: covered together with its caller in the import-graph scenario sqlglot-25; on its own the AST walk has no user-visible behaviour.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "sqlglot/expressions/builders.py::function::false::1147"
+      ],
+      "reason": "The target is a one-line constructor wrapping a Python boolean; there is no behaviour to ask about.",
+      "raw": "{\"scenario\": \"A builder function returns a Boolean expression wrapping the literal false value.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a one-line constructor wrapping a Python boolean; there is no behaviour to ask about.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "component::1::478251"
+      ],
+      "reason": "The target is a single-optional-key TypedDict schema with no behaviour of its own.",
+      "raw": "{\"scenario\": \"An optional-key typed dictionary schema allows keyword arguments to carry a dialect without requiring one.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a single-optional-key TypedDict schema with no behaviour of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "sqlglot/expressions/properties.py::function::from_dict::684"
+      ],
+      "reason": "Duplicate of the property-building scenario already covered by sqlglot-1 for the same targets.",
+      "raw": "{\"scenario\": \"Building the property container from a dictionary looks each uppercased key up in the name-to-property table, constructs the matching property expression with the converted value, and skips keys with no class.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"Duplicate of the property-building scenario already covered by sqlglot-1 for the same targets.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+[
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:1",
+    "name": "paramiko-1",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::451160",
+    "targets": [
+      {
+        "path": "paramiko/ber.py",
+        "name": "decode_next",
+        "start_line": 50,
+        "node_id": "paramiko/ber.py::function::decode_next::50"
+      },
+      {
+        "path": "paramiko/ber.py",
+        "name": "decode_sequence",
+        "start_line": 97,
+        "node_id": "paramiko/ber.py::function::decode_sequence::97"
+      },
+      {
+        "path": "paramiko/ber.py",
+        "name": "encode_tlv",
+        "start_line": 107,
+        "node_id": "paramiko/ber.py::function::encode_tlv::107"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:2",
+    "name": "paramiko-2",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::451162",
+    "targets": [
+      {
+        "path": "paramiko/channel.py",
+        "name": "ChannelFile",
+        "start_line": 1334,
+        "node_id": "paramiko/channel.py::class::ChannelFile::1334"
+      },
+      {
+        "path": "paramiko/channel.py",
+        "name": "ChannelStderrFile",
+        "start_line": 1366,
+        "node_id": "paramiko/channel.py::class::ChannelStderrFile::1366"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:3",
+    "name": "paramiko-3",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::451163",
+    "targets": [
+      {
+        "node_id": "component::1::450947"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:4",
+    "name": "paramiko-4",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::451166",
+    "targets": [
+      {
+        "node_id": "component::1::451003"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:5",
+    "name": "paramiko-5",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::451164",
+    "targets": [
+      {
+        "node_id": "component::1::450948"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:6",
+    "name": "paramiko-6",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::451167",
+    "targets": [
+      {
+        "path": "paramiko/buffered_pipe.py",
+        "name": "BufferedPipe",
+        "start_line": 39,
+        "node_id": "paramiko/buffered_pipe.py::class::BufferedPipe::39"
+      },
+      {
+        "path": "paramiko/buffered_pipe.py",
+        "name": "empty",
+        "start_line": 170,
+        "node_id": "paramiko/buffered_pipe.py::function::empty::170"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:7",
+    "name": "paramiko-7",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::451159",
+    "targets": [
+      {
+        "path": "paramiko/agent.py",
+        "name": "AgentKey",
+        "start_line": 425,
+        "node_id": "paramiko/agent.py::class::AgentKey::425"
+      },
+      {
+        "path": "paramiko/agent.py",
+        "name": "get_bits",
+        "start_line": 467,
+        "node_id": "paramiko/agent.py::function::get_bits::467"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:8",
+    "name": "paramiko-8",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::451161",
+    "targets": [
+      {
+        "path": "paramiko/config.py",
+        "name": "SSHConfig",
+        "start_line": 45,
+        "node_id": "paramiko/config.py::class::SSHConfig::45"
+      },
+      {
+        "path": "paramiko/config.py",
+        "name": "lookup",
+        "start_line": 182,
+        "node_id": "paramiko/config.py::function::lookup::182"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:9",
+    "name": "paramiko-9",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::451165",
+    "targets": [
+      {
+        "path": "paramiko/auth_handler.py",
+        "name": "AuthHandler",
+        "start_line": 66,
+        "node_id": "paramiko/auth_handler.py::class::AuthHandler::66"
+      },
+      {
+        "path": "paramiko/auth_handler.py",
+        "name": "_disconnect_service_not_available",
+        "start_line": 157,
+        "node_id": "paramiko/auth_handler.py::function::_disconnect_service_not_available::157"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:10",
+    "name": "paramiko-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451160",
+    "targets": [
+      {
+        "path": "paramiko/common.py",
+        "name": "byte_ord",
+        "start_line": 40,
+        "node_id": "paramiko/common.py::function::byte_ord::40"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:11",
+    "name": "paramiko-11",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451162",
+    "targets": [
+      {
+        "path": "paramiko/file.py",
+        "name": "__init__",
+        "start_line": 51,
+        "node_id": "paramiko/file.py::function::__init__::51"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:12",
+    "name": "paramiko-12",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451163",
+    "targets": [
+      {
+        "path": "paramiko/client.py",
+        "name": "__init__",
+        "start_line": 67,
+        "node_id": "paramiko/client.py::function::__init__::67"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:13",
+    "name": "paramiko-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451166",
+    "targets": [
+      {
+        "path": "paramiko/_winapi.py",
+        "name": "GetTokenInformation",
+        "start_line": 348,
+        "node_id": "paramiko/_winapi.py::function::GetTokenInformation::348"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:14",
+    "name": "paramiko-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451164",
+    "targets": [
+      {
+        "path": "paramiko/auth_strategy.py",
+        "name": "__init__",
+        "start_line": 138,
+        "node_id": "paramiko/auth_strategy.py::function::__init__::138"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:15",
+    "name": "paramiko-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451167",
+    "targets": [
+      {
+        "path": "paramiko/kex_curve25519.py",
+        "name": "_parse_kexecdh_init",
+        "start_line": 69,
+        "node_id": "paramiko/kex_curve25519.py::function::_parse_kexecdh_init::69"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:16",
+    "name": "paramiko-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451159",
+    "targets": [
+      {
+        "path": "paramiko/ecdsakey.py",
+        "name": "__init__",
+        "start_line": 111,
+        "node_id": "paramiko/ecdsakey.py::function::__init__::111"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:17",
+    "name": "paramiko-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451161",
+    "targets": [
+      {
+        "path": "paramiko/util.py",
+        "name": "parse_ssh_config",
+        "start_line": 193,
+        "node_id": "paramiko/util.py::function::parse_ssh_config::193"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:18",
+    "name": "paramiko-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451165",
+    "targets": [
+      {
+        "path": "paramiko/packet.py",
+        "name": "__init__",
+        "start_line": 81,
+        "node_id": "paramiko/packet.py::function::__init__::81"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:19",
+    "name": "paramiko-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451160",
+    "targets": [
+      {
+        "path": "paramiko/primes.py",
+        "name": "_parse_modulus",
+        "start_line": 63,
+        "node_id": "paramiko/primes.py::function::_parse_modulus::63"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:20",
+    "name": "paramiko-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::451162",
+    "targets": [
+      {
+        "path": "paramiko/proxy.py",
+        "name": "__init__",
+        "start_line": 51,
+        "node_id": "paramiko/proxy.py::function::__init__::51"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:21",
+    "name": "paramiko-21",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::451163",
+    "targets": [
+      {
+        "path": "paramiko/agent.py",
+        "name": "__init__",
+        "start_line": 410,
+        "node_id": "paramiko/agent.py::function::__init__::410"
+      },
+      {
+        "path": "paramiko/agent.py",
+        "name": "get_agent_connection",
+        "start_line": 220,
+        "node_id": "paramiko/agent.py::function::get_agent_connection::220"
+      }
+    ],
+    "edges": [
+      "edge::0473669ae85973a0"
+    ]
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:22",
+    "name": "paramiko-22",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::451166",
+    "targets": [
+      {
+        "path": "paramiko/win_pageant.py",
+        "name": "_query_pageant",
+        "start_line": 76,
+        "node_id": "paramiko/win_pageant.py::function::_query_pageant::76"
+      },
+      {
+        "path": "paramiko/win_pageant.py",
+        "name": "COPYDATASTRUCT",
+        "start_line": 63,
+        "node_id": "paramiko/win_pageant.py::class::COPYDATASTRUCT::63"
+      }
+    ],
+    "edges": [
+      "edge::d17686a411568d99"
+    ]
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:23",
+    "name": "paramiko-23",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::451164",
+    "targets": [
+      {
+        "path": "paramiko/auth_strategy.py",
+        "name": "authenticate",
+        "start_line": 262,
+        "node_id": "paramiko/auth_strategy.py::function::authenticate::262"
+      },
+      {
+        "path": "paramiko/auth_strategy.py",
+        "name": "AuthResult",
+        "start_line": 170,
+        "node_id": "paramiko/auth_strategy.py::class::AuthResult::170"
+      }
+    ],
+    "edges": [
+      "edge::38c495b404ccb625"
+    ]
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:24",
+    "name": "paramiko-24",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::451167",
+    "targets": [
+      {
+        "path": "paramiko/kex_gex.py",
+        "name": "_parse_kexdh_gex_init",
+        "start_line": 208,
+        "node_id": "paramiko/kex_gex.py::function::_parse_kexdh_gex_init::208"
+      },
+      {
+        "path": "paramiko/message.py",
+        "name": "asbytes",
+        "start_line": 67,
+        "node_id": "paramiko/message.py::function::asbytes::67"
+      }
+    ],
+    "edges": [
+      "edge::0065c17d9e80cbc2"
+    ]
+  },
+  {
+    "id": "paramiko-paramiko-0e9ccb9:1:25",
+    "name": "paramiko-25",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::451159",
+    "targets": [
+      {
+        "path": "paramiko/pkey.py",
+        "name": "_read_private_key_file",
+        "start_line": 544,
+        "node_id": "paramiko/pkey.py::function::_read_private_key_file::544"
+      },
+      {
+        "path": "paramiko/pkey.py",
+        "name": "_read_private_key",
+        "start_line": 571,
+        "node_id": "paramiko/pkey.py::function::_read_private_key::571"
+      }
+    ],
+    "edges": [
+      "edge::00233b3cfbb348a3"
+    ]
+  }
+]

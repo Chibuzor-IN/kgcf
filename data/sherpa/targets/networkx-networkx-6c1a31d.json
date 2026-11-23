@@ -1,0 +1,493 @@
+[
+  {
+    "id": "networkx-networkx-6c1a31d:1:1",
+    "name": "networkx-1",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::456073",
+    "targets": [
+      {
+        "path": "networkx/algorithms/planar_drawing.py",
+        "name": "triangulate_embedding",
+        "start_line": 336,
+        "node_id": "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336"
+      },
+      {
+        "path": "networkx/algorithms/planar_drawing.py",
+        "name": "triangulate_face",
+        "start_line": 307,
+        "node_id": "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      }
+    ],
+    "edges": [
+      "edge::0975b7d68c2e950f"
+    ]
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:2",
+    "name": "networkx-2",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::456050",
+    "targets": [
+      {
+        "path": "networkx/algorithms/similarity.py",
+        "name": "simrank_similarity",
+        "start_line": 1199,
+        "node_id": "networkx/algorithms/similarity.py::function::simrank_similarity::1199"
+      },
+      {
+        "path": "networkx/algorithms/similarity.py",
+        "name": "_simrank_similarity_numpy",
+        "start_line": 1402,
+        "node_id": "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      }
+    ],
+    "edges": [
+      "edge::24e29167432b0895"
+    ]
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:3",
+    "name": "networkx-3",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::456030",
+    "targets": [
+      {
+        "path": "networkx/algorithms/graphical.py",
+        "name": "is_graphical",
+        "start_line": 18,
+        "node_id": "networkx/algorithms/graphical.py::function::is_graphical::18"
+      },
+      {
+        "path": "networkx/algorithms/graphical.py",
+        "name": "is_valid_degree_sequence_erdos_gallai",
+        "start_line": 187,
+        "node_id": "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      }
+    ],
+    "edges": [
+      "edge::6b6a62044ac85d9a"
+    ]
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:4",
+    "name": "networkx-4",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::456025",
+    "targets": [
+      {
+        "path": "networkx/algorithms/cuts.py",
+        "name": "normalized_cut_size",
+        "start_line": 129,
+        "node_id": "networkx/algorithms/cuts.py::function::normalized_cut_size::129"
+      },
+      {
+        "path": "networkx/algorithms/cuts.py",
+        "name": "volume",
+        "start_line": 86,
+        "node_id": "networkx/algorithms/cuts.py::function::volume::86"
+      }
+    ],
+    "edges": [
+      "edge::130a2852cbede619"
+    ]
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:5",
+    "name": "networkx-5",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::456058",
+    "targets": [
+      {
+        "path": "networkx/readwrite/graphml.py",
+        "name": "GraphML",
+        "start_line": 424,
+        "node_id": "networkx/readwrite/graphml.py::class::GraphML::424"
+      },
+      {
+        "path": "networkx/readwrite/graphml.py",
+        "name": "get_xml_type",
+        "start_line": 491,
+        "node_id": "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:6",
+    "name": "networkx-6",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::456064",
+    "targets": [
+      {
+        "path": "networkx/linalg/algebraicconnectivity.py",
+        "name": "_LUSolver",
+        "start_line": 77,
+        "node_id": "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77"
+      },
+      {
+        "path": "networkx/linalg/algebraicconnectivity.py",
+        "name": "solve",
+        "start_line": 98,
+        "node_id": "networkx/linalg/algebraicconnectivity.py::function::solve::98"
+      },
+      {
+        "path": "networkx/linalg/algebraicconnectivity.py",
+        "name": "__init__",
+        "start_line": 88,
+        "node_id": "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:7",
+    "name": "networkx-7",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::456016",
+    "targets": [
+      {
+        "path": "networkx/algorithms/flow/utils.py",
+        "name": "CurrentEdge",
+        "start_line": 19,
+        "node_id": "networkx/algorithms/flow/utils.py::class::CurrentEdge::19"
+      },
+      {
+        "path": "networkx/algorithms/flow/utils.py",
+        "name": "move_to_next",
+        "start_line": 34,
+        "node_id": "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:8",
+    "name": "networkx-8",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::456010",
+    "targets": [
+      {
+        "path": "networkx/utils/decorators.py",
+        "name": "argmap",
+        "start_line": 371,
+        "node_id": "networkx/utils/decorators.py::class::argmap::371"
+      },
+      {
+        "path": "networkx/utils/decorators.py",
+        "name": "assemble",
+        "start_line": 920,
+        "node_id": "networkx/utils/decorators.py::function::assemble::920"
+      },
+      {
+        "path": "networkx/utils/decorators.py",
+        "name": "get_name",
+        "start_line": 1011,
+        "node_id": "networkx/utils/decorators.py::function::get_name::1011"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:9",
+    "name": "networkx-9",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::456032",
+    "targets": [
+      {
+        "path": "networkx/generators/degree_seq.py",
+        "name": "random_degree_sequence_graph",
+        "start_line": 713,
+        "node_id": "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713"
+      },
+      {
+        "path": "networkx/generators/degree_seq.py",
+        "name": "generate",
+        "start_line": 790,
+        "node_id": "networkx/generators/degree_seq.py::function::generate::790"
+      }
+    ],
+    "edges": [
+      "edge::0c86ca7d9e3216aa"
+    ]
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:10",
+    "name": "networkx-10",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::456037",
+    "targets": [
+      {
+        "node_id": "component::1::454455"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:11",
+    "name": "networkx-11",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::456006",
+    "targets": [
+      {
+        "node_id": "component::1::455263"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:12",
+    "name": "networkx-12",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::456034",
+    "targets": [
+      {
+        "node_id": "component::1::454644"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:13",
+    "name": "networkx-13",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456065",
+    "targets": [
+      {
+        "path": "networkx/algorithms/isomorphism/vf2pp.py",
+        "name": "_all_morphisms",
+        "start_line": 458,
+        "node_id": "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:14",
+    "name": "networkx-14",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456068",
+    "targets": [
+      {
+        "path": "networkx/algorithms/connectivity/edge_kcomponents.py",
+        "name": "_high_degree_components",
+        "start_line": 482,
+        "node_id": "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:15",
+    "name": "networkx-15",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456011",
+    "targets": [
+      {
+        "path": "networkx/algorithms/asteroidal.py",
+        "name": "create_component_structure",
+        "start_line": 123,
+        "node_id": "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:16",
+    "name": "networkx-16",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456017",
+    "targets": [
+      {
+        "path": "networkx/utils/heaps.py",
+        "name": "__init__",
+        "start_line": 144,
+        "node_id": "networkx/utils/heaps.py::function::__init__::144"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:17",
+    "name": "networkx-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456027",
+    "targets": [
+      {
+        "path": "networkx/algorithms/link_prediction.py",
+        "name": "_apply_prediction",
+        "start_line": 22,
+        "node_id": "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:18",
+    "name": "networkx-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456062",
+    "targets": [
+      {
+        "path": "networkx/algorithms/shortest_paths/unweighted.py",
+        "name": "_bidirectional_pred_succ",
+        "start_line": 292,
+        "node_id": "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:19",
+    "name": "networkx-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456005",
+    "targets": [
+      {
+        "path": "networkx/classes/digraph.py",
+        "name": "__init__",
+        "start_line": 343,
+        "node_id": "networkx/classes/digraph.py::function::__init__::343"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:20",
+    "name": "networkx-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456046",
+    "targets": [
+      {
+        "path": "networkx/utils/backends.py",
+        "name": "__init__",
+        "start_line": 2150,
+        "node_id": "networkx/utils/backends.py::function::__init__::2150"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:21",
+    "name": "networkx-21",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456029",
+    "targets": [
+      {
+        "path": "networkx/algorithms/cycles.py",
+        "name": "_bounded_cycle_search",
+        "start_line": 416,
+        "node_id": "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:22",
+    "name": "networkx-22",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456070",
+    "targets": [
+      {
+        "path": "networkx/drawing/nx_pylab.py",
+        "name": "__init__",
+        "start_line": 116,
+        "node_id": "networkx/drawing/nx_pylab.py::function::__init__::116"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:23",
+    "name": "networkx-23",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::456047",
+    "targets": [
+      {
+        "path": "networkx/algorithms/centrality/betweenness.py",
+        "name": "_accumulate_basic",
+        "start_line": 461,
+        "node_id": "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:24",
+    "name": "networkx-24",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::456072",
+    "targets": [
+      {
+        "path": "networkx/algorithms/isomorphism/isomorph.py",
+        "name": "_properties_consistent",
+        "start_line": 69,
+        "node_id": "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69"
+      },
+      {
+        "path": "networkx/algorithms/isomorphism/isomorph.py",
+        "name": "fast_could_be_isomorphic",
+        "start_line": 106,
+        "node_id": "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106"
+      },
+      {
+        "path": "networkx/algorithms/isomorphism/isomorph.py",
+        "name": "faster_could_be_isomorphic",
+        "start_line": 125,
+        "node_id": "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "networkx-networkx-6c1a31d:1:25",
+    "name": "networkx-25",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::456053",
+    "targets": [
+      {
+        "path": "networkx/utils/misc.py",
+        "name": "choice",
+        "start_line": 400,
+        "node_id": "networkx/utils/misc.py::function::choice::400"
+      },
+      {
+        "path": "networkx/utils/misc.py",
+        "name": "randint",
+        "start_line": 421,
+        "node_id": "networkx/utils/misc.py::function::randint::421"
+      },
+      {
+        "path": "networkx/utils/misc.py",
+        "name": "create_py_random_state",
+        "start_line": 462,
+        "node_id": "networkx/utils/misc.py::function::create_py_random_state::462"
+      }
+    ],
+    "edges": []
+  }
+]

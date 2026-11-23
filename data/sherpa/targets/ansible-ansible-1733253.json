@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "ansible-ansible-1733253:1:1",
+    "name": "ansible",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402860",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/find.py",
+        "name": "pfilter",
+        "start_line": 225,
+        "node_id": "lib/ansible/modules/find.py::function::pfilter::225"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:2",
+    "name": "ansible-2",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402834",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/apt_key.py",
+        "name": "parse_key_id",
+        "start_line": 133,
+        "node_id": "lib/ansible/modules/apt_key.py::function::parse_key_id::133"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:3",
+    "name": "ansible-3",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402834",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/apt_key.py",
+        "name": "all_keys",
+        "start_line": 170,
+        "node_id": "lib/ansible/modules/apt_key.py::function::all_keys::170"
+      },
+      {
+        "path": "lib/ansible/modules/apt_key.py",
+        "name": "shorten_key_ids",
+        "start_line": 189,
+        "node_id": "lib/ansible/modules/apt_key.py::function::shorten_key_ids::189"
+      }
+    ],
+    "edges": [
+      "edge::3583494d5a3a5cec"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:4",
+    "name": "ansible-4",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402828",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/copy.py",
+        "name": "split_pre_existing_dir",
+        "start_line": 301,
+        "node_id": "lib/ansible/modules/copy.py::function::split_pre_existing_dir::301"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:5",
+    "name": "ansible-5",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402868",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/file.py",
+        "name": "get_state",
+        "start_line": 306,
+        "node_id": "lib/ansible/modules/file.py::function::get_state::306"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:6",
+    "name": "ansible-6",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402868",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/file.py",
+        "name": "additional_parameter_handling",
+        "start_line": 260,
+        "node_id": "lib/ansible/modules/file.py::function::additional_parameter_handling::260"
+      },
+      {
+        "path": "lib/ansible/modules/file.py",
+        "name": "get_state",
+        "start_line": 306,
+        "node_id": "lib/ansible/modules/file.py::function::get_state::306"
+      }
+    ],
+    "edges": [
+      "edge::0da29ba7620b2e71"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:7",
+    "name": "ansible-7",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402808",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/get_url.py",
+        "name": "url_filename",
+        "start_line": 342,
+        "node_id": "lib/ansible/modules/get_url.py::function::url_filename::342"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:8",
+    "name": "ansible-8",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402808",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/get_url.py",
+        "name": "url_get",
+        "start_line": 349,
+        "node_id": "lib/ansible/modules/get_url.py::function::url_get::349"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:9",
+    "name": "ansible-9",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402813",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/git.py",
+        "name": "has_local_mods",
+        "start_line": 538,
+        "node_id": "lib/ansible/modules/git.py::function::has_local_mods::538"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:10",
+    "name": "ansible-10",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402813",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/git.py",
+        "name": "head_splitter",
+        "start_line": 315,
+        "node_id": "lib/ansible/modules/git.py::function::head_splitter::315"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:11",
+    "name": "ansible-11",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402851",
+    "targets": [
+      {
+        "path": "lib/ansible/playbook/base.py",
+        "name": "BaseMeta",
+        "start_line": 79,
+        "node_id": "lib/ansible/playbook/base.py::class::BaseMeta::79"
+      },
+      {
+        "path": "lib/ansible/playbook/base.py",
+        "name": "_create_attrs",
+        "start_line": 87,
+        "node_id": "lib/ansible/playbook/base.py::function::_create_attrs::87"
+      },
+      {
+        "path": "lib/ansible/playbook/base.py",
+        "name": "_process_parents",
+        "start_line": 126,
+        "node_id": "lib/ansible/playbook/base.py::function::_process_parents::126"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:12",
+    "name": "ansible-12",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402814",
+    "targets": [
+      {
+        "path": "lib/ansible/cli/doc.py",
+        "name": "post_process_args",
+        "start_line": 108,
+        "node_id": "lib/ansible/cli/doc.py::function::post_process_args::108"
+      },
+      {
+        "path": "lib/ansible/cli/doc.py",
+        "name": "display_plugin_list",
+        "start_line": 115,
+        "node_id": "lib/ansible/cli/doc.py::function::display_plugin_list::115"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:13",
+    "name": "ansible-13",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402810",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/facts/system/apparmor.py",
+        "name": "ApparmorFactCollector",
+        "start_line": 26,
+        "node_id": "lib/ansible/module_utils/facts/system/apparmor.py::class::ApparmorFactCollector::26"
+      },
+      {
+        "path": "lib/ansible/module_utils/facts/system/apparmor.py",
+        "name": "collect",
+        "start_line": 30,
+        "node_id": "lib/ansible/module_utils/facts/system/apparmor.py::function::collect::30"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:14",
+    "name": "ansible-14",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402826",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/apt.py",
+        "name": "package_versions",
+        "start_line": 432,
+        "node_id": "lib/ansible/modules/apt.py::function::package_versions::432"
+      },
+      {
+        "path": "lib/ansible/modules/apt.py",
+        "name": "package_version_compare",
+        "start_line": 445,
+        "node_id": "lib/ansible/modules/apt.py::function::package_version_compare::445"
+      },
+      {
+        "path": "lib/ansible/modules/apt.py",
+        "name": "package_status",
+        "start_line": 452,
+        "node_id": "lib/ansible/modules/apt.py::function::package_status::452"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:15",
+    "name": "ansible-15",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402808",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/assemble.py",
+        "name": "cleanup",
+        "start_line": 163,
+        "node_id": "lib/ansible/modules/assemble.py::function::cleanup::163"
+      },
+      {
+        "path": "lib/ansible/modules/assemble.py",
+        "name": "main",
+        "start_line": 174,
+        "node_id": "lib/ansible/modules/assemble.py::function::main::174"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:16",
+    "name": "ansible-16",
+    "kind": "same_file",
+    "relation": "same_file",
+    "community": "component::2::402832",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/unarchive.py",
+        "name": "_get_tar_type",
+        "start_line": 642,
+        "node_id": "lib/ansible/modules/unarchive.py::function::_get_tar_type::642"
+      },
+      {
+        "path": "lib/ansible/modules/unarchive.py",
+        "name": "files_in_archive",
+        "start_line": 653,
+        "node_id": "lib/ansible/modules/unarchive.py::function::files_in_archive::653"
+      },
+      {
+        "path": "lib/ansible/modules/unarchive.py",
+        "name": "is_unarchived",
+        "start_line": 693,
+        "node_id": "lib/ansible/modules/unarchive.py::function::is_unarchived::693"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:17",
+    "name": "ansible-17",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402860",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/find.py",
+        "name": "agefilter",
+        "start_line": 264,
+        "node_id": "lib/ansible/modules/find.py::function::agefilter::264"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:18",
+    "name": "ansible-18",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402844",
+    "targets": [
+      {
+        "path": "lib/ansible/utils/cmd_functions.py",
+        "name": "run_cmd",
+        "start_line": 31,
+        "node_id": "lib/ansible/utils/cmd_functions.py::function::run_cmd::31"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:19",
+    "name": "ansible-19",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402842",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/wait_for.py",
+        "name": "__init__",
+        "start_line": 271,
+        "node_id": "lib/ansible/modules/wait_for.py::function::__init__::271"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:20",
+    "name": "ansible-20",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402819",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/service.py",
+        "name": "__init__",
+        "start_line": 172,
+        "node_id": "lib/ansible/modules/service.py::function::__init__::172"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:21",
+    "name": "ansible-21",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402850",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/filter/core.py",
+        "name": "combine",
+        "start_line": 310,
+        "node_id": "lib/ansible/plugins/filter/core.py::function::combine::310"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:22",
+    "name": "ansible-22",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402841",
+    "targets": [
+      {
+        "path": "lib/ansible/utils/unsafe_proxy.py",
+        "name": "_wrap_sequence",
+        "start_line": 104,
+        "node_id": "lib/ansible/utils/unsafe_proxy.py::function::_wrap_sequence::104"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:23",
+    "name": "ansible-23",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402824",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/callback/__init__.py",
+        "name": "__init__",
+        "start_line": 64,
+        "node_id": "lib/ansible/plugins/callback/__init__.py::function::__init__::64"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:24",
+    "name": "ansible-24",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402828",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/copy.py",
+        "name": "adjust_recursive_directory_permissions",
+        "start_line": 319,
+        "node_id": "lib/ansible/modules/copy.py::function::adjust_recursive_directory_permissions::319"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:25",
+    "name": "ansible-25",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402862",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/async_wrapper.py",
+        "name": "_filter_non_json_lines",
+        "start_line": 71,
+        "node_id": "lib/ansible/modules/async_wrapper.py::function::_filter_non_json_lines::71"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:26",
+    "name": "ansible-26",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402854",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/strategy/__init__.py",
+        "name": "__init__",
+        "start_line": 1254,
+        "node_id": "lib/ansible/plugins/strategy/__init__.py::function::__init__::1254"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:27",
+    "name": "ansible-27",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402834",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/apt_key.py",
+        "name": "add_key",
+        "start_line": 237,
+        "node_id": "lib/ansible/modules/apt_key.py::function::add_key::237"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:28",
+    "name": "ansible-28",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402859",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/loader.py",
+        "name": "__init__",
+        "start_line": 122,
+        "node_id": "lib/ansible/plugins/loader.py::function::__init__::122"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:29",
+    "name": "ansible-29",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402871",
+    "targets": [
+      {
+        "path": "lib/ansible/executor/module_common.py",
+        "name": "__init__",
+        "start_line": 446,
+        "node_id": "lib/ansible/executor/module_common.py::function::__init__::446"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:30",
+    "name": "ansible-30",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402863",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/facts/hardware/aix.py",
+        "name": "get_cpu_facts",
+        "start_line": 57,
+        "node_id": "lib/ansible/module_utils/facts/hardware/aix.py::function::get_cpu_facts::57"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:31",
+    "name": "ansible-31",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402821",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/apt_repository.py",
+        "name": "__init__",
+        "start_line": 177,
+        "node_id": "lib/ansible/modules/apt_repository.py::function::__init__::177"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:32",
+    "name": "ansible-32",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402825",
+    "targets": [
+      {
+        "path": "lib/ansible/executor/discovery/python_target.py",
+        "name": "get_platform_info",
+        "start_line": 25,
+        "node_id": "lib/ansible/executor/discovery/python_target.py::function::get_platform_info::25"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:33",
+    "name": "ansible-33",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402823",
+    "targets": [
+      {
+        "path": "lib/ansible/parsing/yaml/constructor.py",
+        "name": "__init__",
+        "start_line": 37,
+        "node_id": "lib/ansible/parsing/yaml/constructor.py::function::__init__::37"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:34",
+    "name": "ansible-34",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402869",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/common/text/converters.py",
+        "name": "_json_encode_fallback",
+        "start_line": 262,
+        "node_id": "lib/ansible/module_utils/common/text/converters.py::function::_json_encode_fallback::262"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:35",
+    "name": "ansible-35",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402845",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/urls.py",
+        "name": "RedirectHandlerFactory",
+        "start_line": 668,
+        "node_id": "lib/ansible/module_utils/urls.py::function::RedirectHandlerFactory::668"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:36",
+    "name": "ansible-36",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402839",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/action/reboot.py",
+        "name": "_check_delay",
+        "start_line": 96,
+        "node_id": "lib/ansible/plugins/action/reboot.py::function::_check_delay::96"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:37",
+    "name": "ansible-37",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402855",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/basic.py",
+        "name": "__init__",
+        "start_line": 578,
+        "node_id": "lib/ansible/module_utils/basic.py::function::__init__::578"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:38",
+    "name": "ansible-38",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402815",
+    "targets": [
+      {
+        "path": "lib/ansible/utils/encrypt.py",
+        "name": "__init__",
+        "start_line": 131,
+        "node_id": "lib/ansible/utils/encrypt.py::function::__init__::131"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:39",
+    "name": "ansible-39",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402817",
+    "targets": [
+      {
+        "path": "lib/ansible/utils/collection_loader/__init__.py",
+        "name": "resource_from_fqcr",
+        "start_line": 13,
+        "node_id": "lib/ansible/utils/collection_loader/__init__.py::function::resource_from_fqcr::13"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:40",
+    "name": "ansible-40",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402874",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/facts/ansible_collector.py",
+        "name": "__init__",
+        "start_line": 48,
+        "node_id": "lib/ansible/module_utils/facts/ansible_collector.py::function::__init__::48"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:41",
+    "name": "ansible-41",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402838",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/common/validation.py",
+        "name": "check_missing_parameters",
+        "start_line": 280,
+        "node_id": "lib/ansible/module_utils/common/validation.py::function::check_missing_parameters::280"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:42",
+    "name": "ansible-42",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402809",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/common/_utils.py",
+        "name": "get_all_subclasses",
+        "start_line": 14,
+        "node_id": "lib/ansible/module_utils/common/_utils.py::function::get_all_subclasses::14"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:43",
+    "name": "ansible-43",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402864",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/user.py",
+        "name": "__init__",
+        "start_line": 2059,
+        "node_id": "lib/ansible/modules/user.py::function::__init__::2059"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:44",
+    "name": "ansible-44",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402812",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/lineinfile.py",
+        "name": "absent",
+        "start_line": 456,
+        "node_id": "lib/ansible/modules/lineinfile.py::function::absent::456"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:45",
+    "name": "ansible-45",
+    "kind": "single_function",
+    "relation": "single",
+    "community": "component::2::402849",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/uri.py",
+        "name": "absolute_location",
+        "start_line": 463,
+        "node_id": "lib/ansible/modules/uri.py::function::absolute_location::463"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:46",
+    "name": "ansible-46",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402873",
+    "targets": [
+      {
+        "path": "lib/ansible/cli/inventory.py",
+        "name": "_show_vars",
+        "start_line": 241,
+        "node_id": "lib/ansible/cli/inventory.py::function::_show_vars::241"
+      },
+      {
+        "path": "lib/ansible/cli/inventory.py",
+        "name": "InventoryCLI",
+        "start_line": 46,
+        "node_id": "lib/ansible/cli/inventory.py::class::InventoryCLI::46"
+      }
+    ],
+    "edges": [
+      "edge::030e44f3eacb2135"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:47",
+    "name": "ansible-47",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402831",
+    "targets": [
+      {
+        "path": "lib/ansible/utils/display.py",
+        "name": "__init__",
+        "start_line": 208,
+        "node_id": "lib/ansible/utils/display.py::function::__init__::208"
+      },
+      {
+        "path": "lib/ansible/utils/display.py",
+        "name": "set_cowsay_info",
+        "start_line": 236,
+        "node_id": "lib/ansible/utils/display.py::function::set_cowsay_info::236"
+      }
+    ],
+    "edges": [
+      "edge::0916a13cd94c3f50"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:48",
+    "name": "ansible-48",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402856",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/connection/ssh.py",
+        "name": "_bare_run",
+        "start_line": 784,
+        "node_id": "lib/ansible/plugins/connection/ssh.py::function::_bare_run::784"
+      },
+      {
+        "path": "lib/ansible/plugins/connection/ssh.py",
+        "name": "_send_initial_data",
+        "start_line": 702,
+        "node_id": "lib/ansible/plugins/connection/ssh.py::function::_send_initial_data::702"
+      }
+    ],
+    "edges": [
+      "edge::08b3edcb2d497436"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:49",
+    "name": "ansible-49",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402830",
+    "targets": [
+      {
+        "path": "lib/ansible/galaxy/role.py",
+        "name": "install",
+        "start_line": 214,
+        "node_id": "lib/ansible/galaxy/role.py::function::install::214"
+      },
+      {
+        "path": "lib/ansible/galaxy/role.py",
+        "name": "spec",
+        "start_line": 367,
+        "node_id": "lib/ansible/galaxy/role.py::function::spec::367"
+      }
+    ],
+    "edges": [
+      "edge::37c7a6def63b932d"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:50",
+    "name": "ansible-50",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402843",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/action/normal.py",
+        "name": "run",
+        "start_line": 26,
+        "node_id": "lib/ansible/plugins/action/normal.py::function::run::26"
+      },
+      {
+        "path": "lib/ansible/plugins/action/normal.py",
+        "name": "ActionModule",
+        "start_line": 24,
+        "node_id": "lib/ansible/plugins/action/normal.py::class::ActionModule::24"
+      }
+    ],
+    "edges": [
+      "edge::0090684ca4c5c13c"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:51",
+    "name": "ansible-51",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402833",
+    "targets": [
+      {
+        "path": "lib/ansible/cli/arguments/option_helpers.py",
+        "name": "add_connect_options",
+        "start_line": 243,
+        "node_id": "lib/ansible/cli/arguments/option_helpers.py::function::add_connect_options::243"
+      },
+      {
+        "path": "lib/ansible/cli/arguments/option_helpers.py",
+        "name": "unfrack_path",
+        "start_line": 88,
+        "node_id": "lib/ansible/cli/arguments/option_helpers.py::function::unfrack_path::88"
+      }
+    ],
+    "edges": [
+      "edge::23a1ebcd02da1d8a"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:52",
+    "name": "ansible-52",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402801",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/cliconf/__init__.py",
+        "name": "check_edit_config_capability",
+        "start_line": 434,
+        "node_id": "lib/ansible/plugins/cliconf/__init__.py::function::check_edit_config_capability::434"
+      },
+      {
+        "path": "lib/ansible/plugins/cliconf/__init__.py",
+        "name": "commit",
+        "start_line": 299,
+        "node_id": "lib/ansible/plugins/cliconf/__init__.py::function::commit::299"
+      }
+    ],
+    "edges": [
+      "edge::04697a8d33e2d78b"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:53",
+    "name": "ansible-53",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402870",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/cache/__init__.py",
+        "name": "contains",
+        "start_line": 216,
+        "node_id": "lib/ansible/plugins/cache/__init__.py::function::contains::216"
+      },
+      {
+        "path": "lib/ansible/plugins/cache/__init__.py",
+        "name": "_get_cache_file_name",
+        "start_line": 141,
+        "node_id": "lib/ansible/plugins/cache/__init__.py::function::_get_cache_file_name::141"
+      }
+    ],
+    "edges": [
+      "edge::0b4075eac7d3b75c"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:54",
+    "name": "ansible-54",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402813",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/git.py",
+        "name": "main",
+        "start_line": 1067,
+        "node_id": "lib/ansible/modules/git.py::function::main::1067"
+      },
+      {
+        "path": "lib/ansible/modules/git.py",
+        "name": "submodules_fetch",
+        "start_line": 832,
+        "node_id": "lib/ansible/modules/git.py::function::submodules_fetch::832"
+      }
+    ],
+    "edges": [
+      "edge::09a9eeb1bcaa22d8"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:55",
+    "name": "ansible-55",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402847",
+    "targets": [
+      {
+        "path": "lib/ansible/inventory/manager.py",
+        "name": "_match_one_pattern",
+        "start_line": 440,
+        "node_id": "lib/ansible/inventory/manager.py::function::_match_one_pattern::440"
+      },
+      {
+        "path": "lib/ansible/inventory/manager.py",
+        "name": "_apply_subscript",
+        "start_line": 525,
+        "node_id": "lib/ansible/inventory/manager.py::function::_apply_subscript::525"
+      }
+    ],
+    "edges": [
+      "edge::0d64cbdf41774307"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:56",
+    "name": "ansible-56",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402822",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/six/__init__.py",
+        "name": "with_metaclass",
+        "start_line": 834,
+        "node_id": "lib/ansible/module_utils/six/__init__.py::function::with_metaclass::834"
+      },
+      {
+        "path": "lib/ansible/module_utils/six/__init__.py",
+        "name": "metaclass",
+        "start_line": 839,
+        "node_id": "lib/ansible/module_utils/six/__init__.py::class::metaclass::839"
+      }
+    ],
+    "edges": [
+      "edge::10e91d7425a142e8"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:57",
+    "name": "ansible-57",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402836",
+    "targets": [
+      {
+        "path": "lib/ansible/errors/__init__.py",
+        "name": "__init__",
+        "start_line": 255,
+        "node_id": "lib/ansible/errors/__init__.py::function::__init__::255"
+      },
+      {
+        "path": "lib/ansible/errors/__init__.py",
+        "name": "AnsibleFileNotFound",
+        "start_line": 252,
+        "node_id": "lib/ansible/errors/__init__.py::class::AnsibleFileNotFound::252"
+      }
+    ],
+    "edges": [
+      "edge::2ae66e607ed082bc"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:58",
+    "name": "ansible-58",
+    "kind": "caller_callee",
+    "relation": "caller_callee",
+    "community": "component::2::402858",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/subversion.py",
+        "name": "needs_update",
+        "start_line": 233,
+        "node_id": "lib/ansible/modules/subversion.py::function::needs_update::233"
+      },
+      {
+        "path": "lib/ansible/modules/subversion.py",
+        "name": "get_revision",
+        "start_line": 211,
+        "node_id": "lib/ansible/modules/subversion.py::function::get_revision::211"
+      }
+    ],
+    "edges": [
+      "edge::204288fac28fd2ec"
+    ]
+  },
+  {
+    "id": "ansible-ansible-1733253:1:59",
+    "name": "ansible-59",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402861",
+    "targets": [
+      {
+        "node_id": "component::1::400505"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:60",
+    "name": "ansible-60",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402866",
+    "targets": [
+      {
+        "node_id": "component::1::401654"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:61",
+    "name": "ansible-61",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402872",
+    "targets": [
+      {
+        "node_id": "component::1::401360"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:62",
+    "name": "ansible-62",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402820",
+    "targets": [
+      {
+        "node_id": "component::1::400690"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:63",
+    "name": "ansible-63",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402857",
+    "targets": [
+      {
+        "node_id": "component::1::400428"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:64",
+    "name": "ansible-64",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402804",
+    "targets": [
+      {
+        "node_id": "component::1::401397"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:65",
+    "name": "ansible-65",
+    "kind": "community",
+    "relation": "community",
+    "community": "component::2::402816",
+    "targets": [
+      {
+        "node_id": "component::1::400473"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:66",
+    "name": "ansible-66",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402818",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/facts/virtual/base.py",
+        "name": "VirtualCollector",
+        "start_line": 54,
+        "node_id": "lib/ansible/module_utils/facts/virtual/base.py::class::VirtualCollector::54"
+      },
+      {
+        "path": "lib/ansible/module_utils/facts/virtual/base.py",
+        "name": "collect",
+        "start_line": 60,
+        "node_id": "lib/ansible/module_utils/facts/virtual/base.py::function::collect::60"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:67",
+    "name": "ansible-67",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402802",
+    "targets": [
+      {
+        "path": "lib/ansible/module_utils/facts/network/aix.py",
+        "name": "AIXNetwork",
+        "start_line": 25,
+        "node_id": "lib/ansible/module_utils/facts/network/aix.py::class::AIXNetwork::25"
+      },
+      {
+        "path": "lib/ansible/module_utils/facts/network/aix.py",
+        "name": "parse_interface_line",
+        "start_line": 134,
+        "node_id": "lib/ansible/module_utils/facts/network/aix.py::function::parse_interface_line::134"
+      },
+      {
+        "path": "lib/ansible/module_utils/facts/network/aix.py",
+        "name": "get_interfaces_info",
+        "start_line": 53,
+        "node_id": "lib/ansible/module_utils/facts/network/aix.py::function::get_interfaces_info::53"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:68",
+    "name": "ansible-68",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402811",
+    "targets": [
+      {
+        "path": "lib/ansible/modules/service_facts.py",
+        "name": "ServiceScanService",
+        "start_line": 93,
+        "node_id": "lib/ansible/modules/service_facts.py::class::ServiceScanService::93"
+      },
+      {
+        "path": "lib/ansible/modules/service_facts.py",
+        "name": "gather_services",
+        "start_line": 95,
+        "node_id": "lib/ansible/modules/service_facts.py::function::gather_services::95"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:69",
+    "name": "ansible-69",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402827",
+    "targets": [
+      {
+        "path": "lib/ansible/cli/galaxy.py",
+        "name": "GalaxyCLI",
+        "start_line": 98,
+        "node_id": "lib/ansible/cli/galaxy.py::class::GalaxyCLI::98"
+      },
+      {
+        "path": "lib/ansible/cli/galaxy.py",
+        "name": "execute_delete",
+        "start_line": 1529,
+        "node_id": "lib/ansible/cli/galaxy.py::function::execute_delete::1529"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:70",
+    "name": "ansible-70",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402848",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/lookup/password.py",
+        "name": "LookupModule",
+        "start_line": 300,
+        "node_id": "lib/ansible/plugins/lookup/password.py::class::LookupModule::300"
+      },
+      {
+        "path": "lib/ansible/plugins/lookup/password.py",
+        "name": "run",
+        "start_line": 301,
+        "node_id": "lib/ansible/plugins/lookup/password.py::function::run::301"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:71",
+    "name": "ansible-71",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402867",
+    "targets": [
+      {
+        "path": "lib/ansible/executor/task_executor.py",
+        "name": "TaskExecutor",
+        "start_line": 77,
+        "node_id": "lib/ansible/executor/task_executor.py::class::TaskExecutor::77"
+      },
+      {
+        "path": "lib/ansible/executor/task_executor.py",
+        "name": "_get_action_handler",
+        "start_line": 962,
+        "node_id": "lib/ansible/executor/task_executor.py::function::_get_action_handler::962"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:72",
+    "name": "ansible-72",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402853",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/connection/__init__.py",
+        "name": "ConnectionBase",
+        "start_line": 39,
+        "node_id": "lib/ansible/plugins/connection/__init__.py::class::ConnectionBase::39"
+      },
+      {
+        "path": "lib/ansible/plugins/connection/__init__.py",
+        "name": "check_incorrect_password",
+        "start_line": 251,
+        "node_id": "lib/ansible/plugins/connection/__init__.py::function::check_incorrect_password::251"
+      },
+      {
+        "path": "lib/ansible/plugins/connection/__init__.py",
+        "name": "__init__",
+        "start_line": 61,
+        "node_id": "lib/ansible/plugins/connection/__init__.py::function::__init__::61"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:73",
+    "name": "ansible-73",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402853",
+    "targets": [
+      {
+        "path": "lib/ansible/plugins/connection/__init__.py",
+        "name": "NetworkConnectionBase",
+        "start_line": 266,
+        "node_id": "lib/ansible/plugins/connection/__init__.py::class::NetworkConnectionBase::266"
+      },
+      {
+        "path": "lib/ansible/plugins/connection/__init__.py",
+        "name": "set_options",
+        "start_line": 343,
+        "node_id": "lib/ansible/plugins/connection/__init__.py::function::set_options::343"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:74",
+    "name": "ansible-74",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402807",
+    "targets": [
+      {
+        "path": "lib/ansible/config/data.py",
+        "name": "ConfigData",
+        "start_line": 8,
+        "node_id": "lib/ansible/config/data.py::class::ConfigData::8"
+      },
+      {
+        "path": "lib/ansible/config/data.py",
+        "name": "get_setting",
+        "start_line": 14,
+        "node_id": "lib/ansible/config/data.py::function::get_setting::14"
+      }
+    ],
+    "edges": []
+  },
+  {
+    "id": "ansible-ansible-1733253:1:75",
+    "name": "ansible-75",
+    "kind": "class_method",
+    "relation": "class_method",
+    "community": "component::2::402806",
+    "targets": [
+      {
+        "path": "lib/ansible/parsing/ajson.py",
+        "name": "AnsibleJSONDecoder",
+        "start_line": 18,
+        "node_id": "lib/ansible/parsing/ajson.py::class::AnsibleJSONDecoder::18"
+      },
+      {
+        "path": "lib/ansible/parsing/ajson.py",
+        "name": "object_hook",
+        "start_line": 30,
+        "node_id": "lib/ansible/parsing/ajson.py::function::object_hook::30"
+      }
+    ],
+    "edges": []
+  }
+]

@@ -1,0 +1,2441 @@
+{
+  "repo_id": "Chibuzor-IN-sherpa-a8ec5db",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.085233+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+      "form": "issue",
+      "query": "I'm using the indexer to build references for a large Python project. Occasionally an LSP request fails (timeout or crashed server), and I can see from the logs that the pool tears down and restarts the offending worker and retries the lookup up to 3 times. However, the retries also fail - the fresh server keeps reporting errors for the same file - until the error is finally re-raised and indexing of that file's references gives up. It looks like the replacement server process never receives the file at all, even though the code clearly re-checks whether the file has been indexed before retrying. Expected: after a worker is replaced, the retry should re-open the file in the new server and succeed.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/reference_finder.py::class::LSPWorker::12",
+        "indexer/reference_finder.py::function::file_has_symbols::103",
+        "indexer/reference_finder.py::function::find_references::250",
+        "indexer/reference_finder.py::function::clear_worker_state::313"
+      ],
+      "emitted_edges": [
+        "edge::df982edf31f6c102",
+        "edge::fbc6bf7497370c95"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397993"
+      },
+      "scenario": "When an LSP lookup fails and the pool replaces the crashed worker, the per-worker bookkeeping of already-opened files lives on the worker class itself and is never cleared, so retries ask a brand-new LSP server process for symbols of files it never opened."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+      "form": "title",
+      "query": "Reference lookup retries fail after worker restart",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/reference_finder.py::class::LSPWorker::12",
+        "indexer/reference_finder.py::function::file_has_symbols::103",
+        "indexer/reference_finder.py::function::find_references::250",
+        "indexer/reference_finder.py::function::clear_worker_state::313"
+      ],
+      "emitted_edges": [
+        "edge::df982edf31f6c102",
+        "edge::fbc6bf7497370c95"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397993"
+      },
+      "scenario": "When an LSP lookup fails and the pool replaces the crashed worker, the per-worker bookkeeping of already-opened files lives on the worker class itself and is never cleared, so retries ask a brand-new LSP server process for symbols of files it never opened."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+      "form": "how",
+      "query": "How does the indexer decide whether a file needs to be opened in a language server before asking it for references, and what state is preserved when a broken worker process is replaced?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/reference_finder.py::class::LSPWorker::12",
+        "indexer/reference_finder.py::function::file_has_symbols::103",
+        "indexer/reference_finder.py::function::find_references::250",
+        "indexer/reference_finder.py::function::clear_worker_state::313"
+      ],
+      "emitted_edges": [
+        "edge::df982edf31f6c102",
+        "edge::fbc6bf7497370c95"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397993"
+      },
+      "scenario": "When an LSP lookup fails and the pool replaces the crashed worker, the per-worker bookkeeping of already-opened files lives on the worker class itself and is never cleared, so retries ask a brand-new LSP server process for symbols of files it never opened."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+      "form": "why",
+      "query": "Why do retried reference lookups keep failing on a freshly restarted language server process?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/reference_finder.py::class::LSPWorker::12",
+        "indexer/reference_finder.py::function::file_has_symbols::103",
+        "indexer/reference_finder.py::function::find_references::250",
+        "indexer/reference_finder.py::function::clear_worker_state::313"
+      ],
+      "emitted_edges": [
+        "edge::df982edf31f6c102",
+        "edge::fbc6bf7497370c95"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397993"
+      },
+      "scenario": "When an LSP lookup fails and the pool replaces the crashed worker, the per-worker bookkeeping of already-opened files lives on the worker class itself and is never cleared, so retries ask a brand-new LSP server process for symbols of files it never opened."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:1",
+      "form": "what",
+      "query": "What is the behavior of the reference-finding retry path when the tracking of already-indexed files is shared between all language server workers?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/reference_finder.py::class::LSPWorker::12",
+        "indexer/reference_finder.py::function::file_has_symbols::103",
+        "indexer/reference_finder.py::function::find_references::250",
+        "indexer/reference_finder.py::function::clear_worker_state::313"
+      ],
+      "emitted_edges": [
+        "edge::df982edf31f6c102",
+        "edge::fbc6bf7497370c95"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397993"
+      },
+      "scenario": "When an LSP lookup fails and the pool replaces the crashed worker, the per-worker bookkeeping of already-opened files lives on the worker class itself and is never cleared, so retries ask a brand-new LSP server process for symbols of files it never opened."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+      "form": "issue",
+      "query": "I am integrating a client with the indexer's REST API using an API key. I could not find the key documented anywhere in the request body or a standard Authorization header, and eventually found that a custom header is used. I want to confirm how the key is transmitted and verified: which header name is expected, how the key is matched against stored keys, and what error an unknown key produces. I also want to know what happens when the header is absent entirely.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "API requests authenticate by reading a specific request header, hashing the presented key with SHA-256, and looking the hash up among stored user API keys, rejecting unknown keys with an authentication failure."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+      "form": "title",
+      "query": "API key authentication via custom request header",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "API requests authenticate by reading a specific request header, hashing the presented key with SHA-256, and looking the hash up among stored user API keys, rejecting unknown keys with an authentication failure."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+      "form": "how",
+      "query": "How does the API authenticate requests that present an API key?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "API requests authenticate by reading a specific request header, hashing the presented key with SHA-256, and looking the hash up among stored user API keys, rejecting unknown keys with an authentication failure."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+      "form": "why",
+      "query": "Why does my API key in the Authorization header not authenticate my request?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "API requests authenticate by reading a specific request header, hashing the presented key with SHA-256, and looking the hash up among stored user API keys, rejecting unknown keys with an authentication failure."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:2",
+      "form": "what",
+      "query": "What is the behavior of API key authentication when the header is missing, the key is unknown, or the key is valid?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "API requests authenticate by reading a specific request header, hashing the presented key with SHA-256, and looking the hash up among stored user API keys, rejecting unknown keys with an authentication failure."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+      "form": "issue",
+      "query": "During a large indexing run the synchronous summarisation path hammered the LLM provider with back-to-back retries when the service had a hiccup, and eventually some calls still failed after four attempts. The async path seems to wait between retries but the sync one does not. I want to confirm the retry policy of the synchronous helper: how many attempts, which exceptions trigger a retry, whether there is any backoff, and how JSON output mode is handled.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::prompt::56"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Synchronous LLM calls retry up to three times on any exception with no delay between attempts, and JSON-formatted responses are parsed before being returned."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+      "form": "title",
+      "query": "Synchronous LLM helper retries without backoff",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::prompt::56"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Synchronous LLM calls retry up to three times on any exception with no delay between attempts, and JSON-formatted responses are parsed before being returned."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+      "form": "how",
+      "query": "How does the synchronous LLM helper handle failures and retries, and how does it differ from the async one?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::prompt::56"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Synchronous LLM calls retry up to three times on any exception with no delay between attempts, and JSON-formatted responses are parsed before being returned."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+      "form": "why",
+      "query": "Why do my synchronous LLM calls retry immediately with no delay when the provider errors?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::prompt::56"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Synchronous LLM calls retry up to three times on any exception with no delay between attempts, and JSON-formatted responses are parsed before being returned."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:3",
+      "form": "what",
+      "query": "What is the behavior of the synchronous LLM call wrapper when the provider raises or returns JSON output?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::prompt::56"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Synchronous LLM calls retry up to three times on any exception with no delay between attempts, and JSON-formatted responses are parsed before being returned."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+      "form": "issue",
+      "query": "I am tuning the indexer's resilience against provider timeouts. In the async LLM helper I measured delays of 1, then 2, then 4 seconds between timeout retries, but other errors such as rate-limit responses appear to be retried instantly. I want to confirm the exact retry policy per exception type so I can decide whether to add backoff for non-timeout errors.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::aprompt::79"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Asynchronous LLM calls retry up to three times, sleeping an exponentially growing delay only for timeouts, while other exceptions are retried immediately."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+      "form": "title",
+      "query": "Async LLM retries back off only on timeouts",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::aprompt::79"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Asynchronous LLM calls retry up to three times, sleeping an exponentially growing delay only for timeouts, while other exceptions are retried immediately."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+      "form": "how",
+      "query": "How does the async LLM helper schedule retries for timeouts versus other errors?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::aprompt::79"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Asynchronous LLM calls retry up to three times, sleeping an exponentially growing delay only for timeouts, while other exceptions are retried immediately."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+      "form": "why",
+      "query": "Why do some async LLM retries wait between attempts while others fire immediately?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::aprompt::79"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Asynchronous LLM calls retry up to three times, sleeping an exponentially growing delay only for timeouts, while other exceptions are retried immediately."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:4",
+      "form": "what",
+      "query": "What is the behavior of the async LLM retry loop on a timeout, a generic error, and after the retry budget is exhausted?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::aprompt::79"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Asynchronous LLM calls retry up to three times, sleeping an exponentially growing delay only for timeouts, while other exceptions are retried immediately."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+      "form": "issue",
+      "query": "We configured a second OpenAI key to spread load during indexing, and I am trying to verify that it is actually used. Every time a client is constructed, a coin-flip style choice is made between the two environment variables. I want to understand how key selection works, whether it happens once per process or per request, and what happens if only one of the two variables is set.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::client::18"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397992"
+      },
+      "scenario": "Each LLM client construction randomly picks one of two API keys from the environment, spreading requests across the two configured keys."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+      "form": "title",
+      "query": "LLM client randomly alternates between two API keys",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::client::18"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397992"
+      },
+      "scenario": "Each LLM client construction randomly picks one of two API keys from the environment, spreading requests across the two configured keys."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+      "form": "how",
+      "query": "How does the LLM layer choose which API key to use for a request?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::client::18"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397992"
+      },
+      "scenario": "Each LLM client construction randomly picks one of two API keys from the environment, spreading requests across the two configured keys."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+      "form": "why",
+      "query": "Why do my LLM requests alternate between two API keys?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::client::18"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397992"
+      },
+      "scenario": "Each LLM client construction randomly picks one of two API keys from the environment, spreading requests across the two configured keys."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:5",
+      "form": "what",
+      "query": "What is the behavior of API key selection when one or both key environment variables are set?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/llm.py::function::client::18"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397992"
+      },
+      "scenario": "Each LLM client construction randomly picks one of two API keys from the environment, spreading requests across the two configured keys."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+      "form": "issue",
+      "query": "I am calling the project query API repeatedly for the same project and noticed my follow-up questions inherit context from earlier questions, because the endpoint looks up an existing conversation rather than starting fresh each time. There is also a mode parameter that asserts only one value is supported. I want to confirm how the conversation is selected per request, when a new one is created, and what happens if I pass a different mode.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::query::73"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project query endpoint reuses the most recently created conversation for the requesting user's project visibility, creating one on first use, and only supports the simple query mode."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+      "form": "title",
+      "query": "Query endpoint reuses latest conversation per project",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::query::73"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project query endpoint reuses the most recently created conversation for the requesting user's project visibility, creating one on first use, and only supports the simple query mode."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+      "form": "how",
+      "query": "How does the query endpoint pick which conversation a new question belongs to?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::query::73"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project query endpoint reuses the most recently created conversation for the requesting user's project visibility, creating one on first use, and only supports the simple query mode."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+      "form": "why",
+      "query": "Why does my API query remember the previous question's context?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::query::73"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project query endpoint reuses the most recently created conversation for the requesting user's project visibility, creating one on first use, and only supports the simple query mode."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:6",
+      "form": "what",
+      "query": "What is the behavior of the query endpoint when no conversation exists yet or an unsupported mode is requested?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::query::73"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project query endpoint reuses the most recently created conversation for the requesting user's project visibility, creating one on first use, and only supports the simple query mode."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+      "form": "issue",
+      "query": "I tried the endpoint that begins a fresh conversation for a project, and for a project that had been shared with me earlier it worked, but for another project I got an error because no visibility record exists for my user. I also noticed the standard create and delete project endpoints do nothing. I want to confirm the preconditions of starting a conversation and which project operations the API actually implements.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::start_new_conversation::63",
+        "indexer/views.py::function::create::56",
+        "indexer/views.py::function::destroy::59"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397993"
+      },
+      "scenario": "Starting a new conversation requires an existing project visibility row for the signed-in user and returns the new conversation's id, while creation and deletion of projects through the API are not implemented."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+      "form": "title",
+      "query": "Starting a conversation requires a project visibility record",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::start_new_conversation::63",
+        "indexer/views.py::function::create::56",
+        "indexer/views.py::function::destroy::59"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397993"
+      },
+      "scenario": "Starting a new conversation requires an existing project visibility row for the signed-in user and returns the new conversation's id, while creation and deletion of projects through the API are not implemented."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+      "form": "how",
+      "query": "How does the conversation-start endpoint validate access to a project?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::start_new_conversation::63",
+        "indexer/views.py::function::create::56",
+        "indexer/views.py::function::destroy::59"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397993"
+      },
+      "scenario": "Starting a new conversation requires an existing project visibility row for the signed-in user and returns the new conversation's id, while creation and deletion of projects through the API are not implemented."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+      "form": "why",
+      "query": "Why does starting a conversation fail for a project I can otherwise view?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::start_new_conversation::63",
+        "indexer/views.py::function::create::56",
+        "indexer/views.py::function::destroy::59"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397993"
+      },
+      "scenario": "Starting a new conversation requires an existing project visibility row for the signed-in user and returns the new conversation's id, while creation and deletion of projects through the API are not implemented."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:7",
+      "form": "what",
+      "query": "What is the behavior of the conversation-start and project create/delete endpoints when access records are missing?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::function::start_new_conversation::63",
+        "indexer/views.py::function::create::56",
+        "indexer/views.py::function::destroy::59"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397993"
+      },
+      "scenario": "Starting a new conversation requires an existing project visibility row for the signed-in user and returns the new conversation's id, while creation and deletion of projects through the API are not implemented."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+      "form": "issue",
+      "query": "I am building a tool that needs to know, for each function, which class or method syntactically contains it. The indexer must already compute this. From what I can tell it searches entities in the same file whose line range fully encloses the target's range and picks the innermost one by start line. I want to confirm this rule, including how ties or partial overlaps are handled and what happens for top-level entities that are contained by nothing.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_nesting_entity::605"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "The nesting entity of a code entity is found by scanning same-file entities whose line span fully contains it and taking the one with the latest start line, i.e. the innermost enclosing definition."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+      "form": "title",
+      "query": "Nesting entity lookup picks the innermost enclosing definition",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_nesting_entity::605"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "The nesting entity of a code entity is found by scanning same-file entities whose line span fully contains it and taking the one with the latest start line, i.e. the innermost enclosing definition."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+      "form": "how",
+      "query": "How does the indexer determine which entity syntactically contains a given code entity?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_nesting_entity::605"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "The nesting entity of a code entity is found by scanning same-file entities whose line span fully contains it and taking the one with the latest start line, i.e. the innermost enclosing definition."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+      "form": "why",
+      "query": "Why is a method reported as nested inside its class rather than the file?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_nesting_entity::605"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "The nesting entity of a code entity is found by scanning same-file entities whose line span fully contains it and taking the one with the latest start line, i.e. the innermost enclosing definition."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:8",
+      "form": "what",
+      "query": "What is the behavior of the nesting lookup when several entities enclose the target or none does?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_nesting_entity::605"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "The nesting entity of a code entity is found by scanning same-file entities whose line span fully contains it and taking the one with the latest start line, i.e. the innermost enclosing definition."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+      "form": "issue",
+      "query": "When the indexer decides which definitions in a file are top-level versus nested, a file with two classes where one is defined inside the other ends up reporting only the outer class as top-level. I want to understand the exact test used: it appears an entity counts as nested only when another entity in the same file starts before it and ends at or after it. I would like to confirm this, including how equal boundaries and cross-file spans are treated.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_top_level_entities::638"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Top-level entities are those in the same file not fully enclosed by any other entity's line range, computed with an existence subquery over overlapping spans."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+      "form": "title",
+      "query": "Top-level entity detection via enclosing line ranges",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_top_level_entities::638"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Top-level entities are those in the same file not fully enclosed by any other entity's line range, computed with an existence subquery over overlapping spans."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+      "form": "how",
+      "query": "How does the indexer decide which entities in a file are top level rather than nested?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_top_level_entities::638"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Top-level entities are those in the same file not fully enclosed by any other entity's line range, computed with an existence subquery over overlapping spans."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+      "form": "why",
+      "query": "Why is my inner class not listed among a file's top-level entities?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_top_level_entities::638"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Top-level entities are those in the same file not fully enclosed by any other entity's line range, computed with an existence subquery over overlapping spans."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:9",
+      "form": "what",
+      "query": "What is the behavior of top-level entity detection when entities share start or end lines or span ranges overlap?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::get_top_level_entities::638"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Top-level entities are those in the same file not fully enclosed by any other entity's line range, computed with an existence subquery over overlapping spans."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+      "form": "issue",
+      "query": "I re-ran description generation over an already-summarised project and expected the LLM to refresh stale descriptions, but nothing was regenerated for entities that already have both a description and its summary. Only partially described entities were touched. I want to confirm the skip condition and what exactly is generated when an entity is missing one of the two text fields.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_descriptions::619"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Entity description generation skips entities that already have both a description and a summary, and otherwise sends the definition lines to an LLM to produce the missing pieces."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+      "form": "title",
+      "query": "Description generation skips fully described entities",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_descriptions::619"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Entity description generation skips entities that already have both a description and a summary, and otherwise sends the definition lines to an LLM to produce the missing pieces."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+      "form": "how",
+      "query": "How does description generation decide which entities need an LLM call?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_descriptions::619"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Entity description generation skips entities that already have both a description and a summary, and otherwise sends the definition lines to an LLM to produce the missing pieces."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+      "form": "why",
+      "query": "Why did re-running description generation not update my existing summaries?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_descriptions::619"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Entity description generation skips entities that already have both a description and a summary, and otherwise sends the definition lines to an LLM to produce the missing pieces."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:10",
+      "form": "what",
+      "query": "What is the behavior of entity description generation when description fields are partially populated?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_descriptions::619"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397992"
+      },
+      "scenario": "Entity description generation skips entities that already have both a description and a summary, and otherwise sends the definition lines to an LLM to produce the missing pieces."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+      "form": "issue",
+      "query": "Feeding the query agent's conversation history back in after a tool round trip, turns with structured message content stored only the first text block, silently dropping anything after it, and a custom item type we added crashed with an unsupported item type error. I want the full mapping: which item types are accepted, how message roles and text are extracted, where function calls and outputs land, and how the writes are batched.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::add_items::52"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Appending conversation items converts each item into a stored turn: messages map to a user or assistant role with text taken from a plain string or the first content block, function calls and their outputs are stored verbatim as assistant metadata, anything else raises an unsupported-type error, and all turns are inserted in one bulk write."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+      "form": "title",
+      "query": "Conversation items store only first content block",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::add_items::52"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Appending conversation items converts each item into a stored turn: messages map to a user or assistant role with text taken from a plain string or the first content block, function calls and their outputs are stored verbatim as assistant metadata, anything else raises an unsupported-type error, and all turns are inserted in one bulk write."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+      "form": "how",
+      "query": "How are incoming conversation items converted into stored turns, and which shapes are supported?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::add_items::52"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Appending conversation items converts each item into a stored turn: messages map to a user or assistant role with text taken from a plain string or the first content block, function calls and their outputs are stored verbatim as assistant metadata, anything else raises an unsupported-type error, and all turns are inserted in one bulk write."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+      "form": "why",
+      "query": "Why did part of my assistant message disappear when it was stored in the conversation?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::add_items::52"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Appending conversation items converts each item into a stored turn: messages map to a user or assistant role with text taken from a plain string or the first content block, function calls and their outputs are stored verbatim as assistant metadata, anything else raises an unsupported-type error, and all turns are inserted in one bulk write."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:11",
+      "form": "what",
+      "query": "What is the behavior of adding conversation items for plain text messages, content lists, function calls, function call outputs, and unknown item types?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::add_items::52"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Appending conversation items converts each item into a stored turn: messages map to a user or assistant role with text taken from a plain string or the first content block, function calls and their outputs are stored verbatim as assistant metadata, anything else raises an unsupported-type error, and all turns are inserted in one bulk write."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+      "form": "issue",
+      "query": "Profiling a large indexing run, most of the early memory growth traces to parser objects that read and parse the whole file in their constructor and keep the bytes, the tree, and a line split alive on the instance. I want to confirm exactly what is loaded and retained at construction time, which encoding is assumed, and what derived views of the source are kept, since we are considering pooling or lazily creating parsers.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::__init__::25"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Every parser instance reads its source file eagerly at construction, encodes the text as UTF-8 bytes, builds the syntax tree once, and keeps the raw bytes and their per-line split available for later queries."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+      "form": "title",
+      "query": "Parsers eagerly read and parse files at construction",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::__init__::25"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Every parser instance reads its source file eagerly at construction, encodes the text as UTF-8 bytes, builds the syntax tree once, and keeps the raw bytes and their per-line split available for later queries."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+      "form": "how",
+      "query": "How much does a parser instance load and retain when it is constructed for a file?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::__init__::25"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Every parser instance reads its source file eagerly at construction, encodes the text as UTF-8 bytes, builds the syntax tree once, and keeps the raw bytes and their per-line split available for later queries."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+      "form": "why",
+      "query": "Why does memory usage grow so quickly when many parsers are created?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::__init__::25"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Every parser instance reads its source file eagerly at construction, encodes the text as UTF-8 bytes, builds the syntax tree once, and keeps the raw bytes and their per-line split available for later queries."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:12",
+      "form": "what",
+      "query": "What is the behavior of parser construction when the file is large, uses a different encoding, or cannot be read?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::__init__::25"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Every parser instance reads its source file eagerly at construction, encodes the text as UTF-8 bytes, builds the syntax tree once, and keeps the raw bytes and their per-line split available for later queries."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+      "form": "issue",
+      "query": "Our Go dependency report shows struct field reads as plain references even when they happen inside composite literals, and a call through a function value is classified differently from a direct call. Reading the reference finder, each hit is re-parsed and classified by climbing the syntax tree around the node. I want the classification procedure: how the node is located, how far up the tree it walks, and which relations it can conclude.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a Go entity takes each candidate location, re-parses its file, locates the node at that position by name, and walks up the syntax tree to classify the use as a direct reference, a call, or another relation, so classification depends on the enclosing syntax rather than the identifier alone."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+      "form": "title",
+      "query": "Go reference classification walks the enclosing syntax",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a Go entity takes each candidate location, re-parses its file, locates the node at that position by name, and walks up the syntax tree to classify the use as a direct reference, a call, or another relation, so classification depends on the enclosing syntax rather than the identifier alone."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+      "form": "how",
+      "query": "How does the Go reference finder determine what kind of use a candidate reference is?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a Go entity takes each candidate location, re-parses its file, locates the node at that position by name, and walks up the syntax tree to classify the use as a direct reference, a call, or another relation, so classification depends on the enclosing syntax rather than the identifier alone."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+      "form": "why",
+      "query": "Why is the same identifier classified as different reference kinds in different files?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a Go entity takes each candidate location, re-parses its file, locates the node at that position by name, and walks up the syntax tree to classify the use as a direct reference, a call, or another relation, so classification depends on the enclosing syntax rather than the identifier alone."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:13",
+      "form": "what",
+      "query": "What is the behavior of Go reference classification when the node cannot be located, sits deep in nested expressions, or appears on the same line as another use?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a Go entity takes each candidate location, re-parses its file, locates the node at that position by name, and walks up the syntax tree to classify the use as a direct reference, a call, or another relation, so classification depends on the enclosing syntax rather than the identifier alone."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+      "form": "issue",
+      "query": "Tuning the indexer's code grouping, I noticed small projects get much finer-grained communities than large ones even with identical code structure. The resolution parameter driving the grouping apparently depends only on the node count: a floor value for trivial graphs, a smooth sigmoid in between, and a ceiling from fifty nodes up. I want the exact curve and its two endpoints, so I can predict grouping behaviour for projects of any size.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/utils.py::function::compute_resolution_param::5"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The community-detection resolution parameter scales with the size of the graph: it is held near one half for graphs with at most one node, rises along a smooth logistic curve through the middle sizes, and is pinned at one for graphs of fifty nodes or more."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+      "form": "title",
+      "query": "Community resolution follows a node-count sigmoid",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/utils.py::function::compute_resolution_param::5"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The community-detection resolution parameter scales with the size of the graph: it is held near one half for graphs with at most one node, rises along a smooth logistic curve through the middle sizes, and is pinned at one for graphs of fifty nodes or more."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+      "form": "how",
+      "query": "How does the indexer choose the community-detection resolution parameter based on graph size?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/utils.py::function::compute_resolution_param::5"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The community-detection resolution parameter scales with the size of the graph: it is held near one half for graphs with at most one node, rises along a smooth logistic curve through the middle sizes, and is pinned at one for graphs of fifty nodes or more."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+      "form": "why",
+      "query": "Why do small projects get finer-grained code groupings than large ones?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/utils.py::function::compute_resolution_param::5"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The community-detection resolution parameter scales with the size of the graph: it is held near one half for graphs with at most one node, rises along a smooth logistic curve through the middle sizes, and is pinned at one for graphs of fifty nodes or more."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:14",
+      "form": "what",
+      "query": "What is the behavior of the resolution parameter for a one-node graph, a mid-sized graph around the sigmoid's midpoint, and graphs of fifty nodes or more?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/utils.py::function::compute_resolution_param::5"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "The community-detection resolution parameter scales with the size of the graph: it is held near one half for graphs with at most one node, rises along a smooth logistic curve through the middle sizes, and is pinned at one for graphs of fifty nodes or more."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+      "form": "issue",
+      "query": "In the API output, the parent field of an entity that genuinely belongs to two communities shows only one of them, and which one appears is not documented. The serializer apparently takes the first related parent and returns its id, silently dropping any additional parents. I want to confirm the first-parent rule, what is returned for parentless entities, and whether the choice is ordered or arbitrary.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/serializers.py::function::get_parent_entity::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "Serializing an entity's parent takes the first of its related parent entities and returns that parent's primary key, or nothing when the entity has no parents, without indicating when several parents exist."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+      "form": "title",
+      "query": "Entity parent field shows only the first parent",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/serializers.py::function::get_parent_entity::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "Serializing an entity's parent takes the first of its related parent entities and returns that parent's primary key, or nothing when the entity has no parents, without indicating when several parents exist."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+      "form": "how",
+      "query": "How does the API decide which parent to report for an entity that belongs to several?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/serializers.py::function::get_parent_entity::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "Serializing an entity's parent takes the first of its related parent entities and returns that parent's primary key, or nothing when the entity has no parents, without indicating when several parents exist."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+      "form": "why",
+      "query": "Why does my entity's parent field show only one of its two communities?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/serializers.py::function::get_parent_entity::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "Serializing an entity's parent takes the first of its related parent entities and returns that parent's primary key, or nothing when the entity has no parents, without indicating when several parents exist."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:16",
+      "form": "what",
+      "query": "What is the behavior of parent serialization when an entity has no parents, exactly one, or several?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/serializers.py::function::get_parent_entity::35"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397991"
+      },
+      "scenario": "Serializing an entity's parent takes the first of its related parent entities and returns that parent's primary key, or nothing when the entity has no parents, without indicating when several parents exist."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+      "form": "issue",
+      "query": "Our retry logic rewinds a conversation by one turn before resubmitting a question, and I want to be certain of the semantics: does the removal take exactly one turn or however many share the newest timestamp, what is returned, and what happens on an empty conversation. The turns are ordered by creation time, so I also want to know how ties in creation time are handled.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Removing the latest conversation turn fetches only the single most recent stored turn, deletes it, and returns its serialized form, returning nothing when the conversation is already empty."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+      "form": "title",
+      "query": "Conversation rewind removes exactly the newest turn",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Removing the latest conversation turn fetches only the single most recent stored turn, deletes it, and returns its serialized form, returning nothing when the conversation is already empty."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+      "form": "how",
+      "query": "How does removing the latest conversation turn select, delete and return it?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Removing the latest conversation turn fetches only the single most recent stored turn, deletes it, and returns its serialized form, returning nothing when the conversation is already empty."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+      "form": "why",
+      "query": "Why does my rewind sometimes leave the conversation unchanged?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Removing the latest conversation turn fetches only the single most recent stored turn, deletes it, and returns its serialized form, returning nothing when the conversation is already empty."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:17",
+      "form": "what",
+      "query": "What is the behavior of removing the latest turn when the conversation is empty, has exactly one turn, or has several turns created at the same moment?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397990"
+      },
+      "scenario": "Removing the latest conversation turn fetches only the single most recent stored turn, deletes it, and returns its serialized form, returning nothing when the conversation is already empty."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+      "form": "issue",
+      "query": "For a JavaScript codebase, our usage report counted a method defined on a class and the same name imported and called elsewhere as one undifferentiated pile, until we found the classifier: each reference is re-parsed and its kind derived from the surrounding syntax. I want the classification walk in detail: how the node is matched, what the enclosing-node chain determines, and which reference kinds exist for JavaScript.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a JavaScript or TypeScript entity locates each candidate use, re-parses the referencing file, and classifies the use by walking up the syntax tree from the matched node, distinguishing direct references from calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+      "form": "title",
+      "query": "JavaScript reference kinds derived from enclosing syntax",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a JavaScript or TypeScript entity locates each candidate use, re-parses the referencing file, and classifies the use by walking up the syntax tree from the matched node, distinguishing direct references from calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+      "form": "how",
+      "query": "How does the JavaScript reference finder classify each located use of an entity?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a JavaScript or TypeScript entity locates each candidate use, re-parses the referencing file, and classifies the use by walking up the syntax tree from the matched node, distinguishing direct references from calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+      "form": "why",
+      "query": "Why are two occurrences of the same function name reported as different reference kinds?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a JavaScript or TypeScript entity locates each candidate use, re-parses the referencing file, and classifies the use by walking up the syntax tree from the matched node, distinguishing direct references from calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:18",
+      "form": "what",
+      "query": "What is the behavior of JavaScript reference classification for a call site, a bare identifier read, and a name that appears in a type position?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Finding references to a JavaScript or TypeScript entity locates each candidate use, re-parses the referencing file, and classifies the use by walking up the syntax tree from the matched node, distinguishing direct references from calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+      "form": "issue",
+      "query": "The reference classifier occasionally binds a reference to the wrong occurrence of a name: the lookup matches the first node that starts on the given row and whose text equals the name, so two same-named tokens on one line are conflated, and a match whose text differs even slightly in whitespace is missed entirely. I want the exact matching predicate and search order.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Locating an AST node for a reference matches on both the starting row and the exact source text of the node, returning the first match found in a recursive descent, or nothing when no node satisfies both conditions."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+      "form": "title",
+      "query": "AST node lookup matches row and exact text",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Locating an AST node for a reference matches on both the starting row and the exact source text of the node, returning the first match found in a recursive descent, or nothing when no node satisfies both conditions."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+      "form": "how",
+      "query": "How does the parser find the syntax node corresponding to a reference position?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Locating an AST node for a reference matches on both the starting row and the exact source text of the node, returning the first match found in a recursive descent, or nothing when no node satisfies both conditions."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+      "form": "why",
+      "query": "Why does a reference on a line with two same-named tokens bind to the wrong one?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Locating an AST node for a reference matches on both the starting row and the exact source text of the node, returning the first match found in a recursive descent, or nothing when no node satisfies both conditions."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:19",
+      "form": "what",
+      "query": "What is the behavior of the node lookup when several nodes start on the row, the node text differs from the reference name, or no node starts on that row?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/parser/base.py::function::find_node_by_position_and_text::223"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397989"
+      },
+      "scenario": "Locating an AST node for a reference matches on both the starting row and the exact source text of the node, returning the first match found in a recursive descent, or nothing when no node satisfies both conditions."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+      "form": "issue",
+      "query": "During indexing we want to cap concurrent language-server requests without changing the request functions themselves. The codebase has a small wrapper factory that binds an async function to a shared semaphore. I want to confirm the acquisition happens per call, that the limit is held for the whole routine including its awaits, and that the wrapper preserves arguments and return values.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/utils.py::function::semaphored_routine::44"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "Wrapping an async routine with a concurrency limiter produces a coroutine that acquires the shared semaphore, awaits the wrapped routine, and releases the limit only after it finishes, so many wrapped tasks share one cap."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+      "form": "title",
+      "query": "Semaphore wrapper caps concurrency of async routines",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/utils.py::function::semaphored_routine::44"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "Wrapping an async routine with a concurrency limiter produces a coroutine that acquires the shared semaphore, awaits the wrapped routine, and releases the limit only after it finishes, so many wrapped tasks share one cap."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+      "form": "how",
+      "query": "How does the concurrency-limited wrapper control how many wrapped routines run at once?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/utils.py::function::semaphored_routine::44"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "Wrapping an async routine with a concurrency limiter produces a coroutine that acquires the shared semaphore, awaits the wrapped routine, and releases the limit only after it finishes, so many wrapped tasks share one cap."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+      "form": "why",
+      "query": "Why do my concurrent index requests run no faster than the semaphore allows?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/utils.py::function::semaphored_routine::44"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "Wrapping an async routine with a concurrency limiter produces a coroutine that acquires the shared semaphore, awaits the wrapped routine, and releases the limit only after it finishes, so many wrapped tasks share one cap."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:20",
+      "form": "what",
+      "query": "What is the behavior of the semaphore wrapper when the limit is one, the wrapped routine raises, or many wrappers share the same semaphore?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/utils.py::function::semaphored_routine::44"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::397993"
+      },
+      "scenario": "Wrapping an async routine with a concurrency limiter produces a coroutine that acquires the shared semaphore, awaits the wrapped routine, and releases the limit only after it finishes, so many wrapped tasks share one cap."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+      "form": "issue",
+      "query": "Our monitoring client sends the API key in the standard Authorization header and gets anonymous access instead of an error, while a test with a stale key gets a firm rejection. The custom backend apparently returns not-authenticated when its header is absent, letting the request proceed anonymously, and only rejects when a key is presented that matches no stored hash. I want the three outcomes and where the key hash is looked up.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/authentication.py::class::APIKeyAuthentication::9",
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397991"
+      },
+      "scenario": "API key authentication distinguishes three outcomes: a request without the custom key header is left unauthenticated and other backends get a chance, a key whose hash matches a stored record authenticates that record's user, and any other key value is rejected with an authentication failure naming no such user."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+      "form": "title",
+      "query": "Wrong header means anonymous instead of rejected",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/authentication.py::class::APIKeyAuthentication::9",
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397991"
+      },
+      "scenario": "API key authentication distinguishes three outcomes: a request without the custom key header is left unauthenticated and other backends get a chance, a key whose hash matches a stored record authenticates that record's user, and any other key value is rejected with an authentication failure naming no such user."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+      "form": "how",
+      "query": "How does the API key backend treat a missing header, an unknown key, and a valid key differently?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/authentication.py::class::APIKeyAuthentication::9",
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397991"
+      },
+      "scenario": "API key authentication distinguishes three outcomes: a request without the custom key header is left unauthenticated and other backends get a chance, a key whose hash matches a stored record authenticates that record's user, and any other key value is rejected with an authentication failure naming no such user."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+      "form": "why",
+      "query": "Why does my client with the key in the wrong header get anonymous access rather than an error?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/authentication.py::class::APIKeyAuthentication::9",
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397991"
+      },
+      "scenario": "API key authentication distinguishes three outcomes: a request without the custom key header is left unauthenticated and other backends get a chance, a key whose hash matches a stored record authenticates that record's user, and any other key value is rejected with an authentication failure naming no such user."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:22",
+      "form": "what",
+      "query": "What is the behavior of API key authentication when the custom header is absent, present but unknown, or present and valid?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "indexer/authentication.py::class::APIKeyAuthentication::9",
+        "indexer/authentication.py::function::authenticate::10"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397991"
+      },
+      "scenario": "API key authentication distinguishes three outcomes: a request without the custom key header is left unauthenticated and other backends get a chance, a key whose hash matches a stored record authenticates that record's user, and any other key value is rejected with an authentication failure naming no such user."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+      "form": "issue",
+      "query": "Building a retry flow on top of the agent's session abstraction, I need its exact contract: how a session attaches to a stored conversation, what happens when the id does not exist, how a mixed batch of user, assistant and tool items is persisted, and how the rewind operation chooses the turn to remove. Currently a missing conversation id crashes the constructor and I want to confirm that is expected.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "query/agent.py::class::ChatSession::43",
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397990"
+      },
+      "scenario": "A chat session binds to one stored conversation by id, appends user, assistant and tool items as turns in a single bulk write, and rewinds by deleting and returning the single newest turn, with an empty conversation yielding nothing."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+      "form": "title",
+      "query": "Chat session persistence and rewind semantics",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "query/agent.py::class::ChatSession::43",
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397990"
+      },
+      "scenario": "A chat session binds to one stored conversation by id, appends user, assistant and tool items as turns in a single bulk write, and rewinds by deleting and returning the single newest turn, with an empty conversation yielding nothing."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+      "form": "how",
+      "query": "How does a chat session store mixed conversation items and rewind the latest turn?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "query/agent.py::class::ChatSession::43",
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397990"
+      },
+      "scenario": "A chat session binds to one stored conversation by id, appends user, assistant and tool items as turns in a single bulk write, and rewinds by deleting and returning the single newest turn, with an empty conversation yielding nothing."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+      "form": "why",
+      "query": "Why does opening a session with an unknown conversation id fail immediately?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "query/agent.py::class::ChatSession::43",
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397990"
+      },
+      "scenario": "A chat session binds to one stored conversation by id, appends user, assistant and tool items as turns in a single bulk write, and rewinds by deleting and returning the single newest turn, with an empty conversation yielding nothing."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:23",
+      "form": "what",
+      "query": "What is the behavior of a chat session when items of mixed types are added, the newest turn is removed twice, or the session is cleared?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "query/agent.py::class::ChatSession::43",
+        "query/agent.py::function::pop_item::104"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397990"
+      },
+      "scenario": "A chat session binds to one stored conversation by id, appends user, assistant and tool items as turns in a single bulk write, and rewinds by deleting and returning the single newest turn, with an empty conversation yielding nothing."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+      "form": "issue",
+      "query": "Extending the indexer to a Go monorepo, I want to know what the Go support actually extracts: which declaration kinds are recognised, and how a use of a function or struct anywhere in the codebase is found and classified. The answer seems to be a set of tree-sitter queries plus a classify-by-context pass per reference. I want both halves documented before trusting the resulting graph.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::class::GoParser::16",
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397989"
+      },
+      "scenario": "The Go parser defines tree queries for functions, structs, interfaces, top-level variables and identifiers, and its reference search takes each candidate use of a Go entity, re-parses the file, matches the node by position and name, and classifies the use from the enclosing syntax into direct references, calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+      "form": "title",
+      "query": "Go parser extraction and reference classification pipeline",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::class::GoParser::16",
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397989"
+      },
+      "scenario": "The Go parser defines tree queries for functions, structs, interfaces, top-level variables and identifiers, and its reference search takes each candidate use of a Go entity, re-parses the file, matches the node by position and name, and classifies the use from the enclosing syntax into direct references, calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+      "form": "how",
+      "query": "How does the Go support extract declarations and find and classify references to them?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::class::GoParser::16",
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397989"
+      },
+      "scenario": "The Go parser defines tree queries for functions, structs, interfaces, top-level variables and identifiers, and its reference search takes each candidate use of a Go entity, re-parses the file, matches the node by position and name, and classifies the use from the enclosing syntax into direct references, calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+      "form": "why",
+      "query": "Why does the Go graph contain interface methods as separate entities but never link their implementations?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::class::GoParser::16",
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397989"
+      },
+      "scenario": "The Go parser defines tree queries for functions, structs, interfaces, top-level variables and identifiers, and its reference search takes each candidate use of a Go entity, re-parses the file, matches the node by position and name, and classifies the use from the enclosing syntax into direct references, calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:24",
+      "form": "what",
+      "query": "What is the behavior of Go parsing for functions, structs, interfaces and variables, and of reference classification for calls, type positions, and field accesses?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/go.py::class::GoParser::16",
+        "indexer/parser/go.py::function::find_references::72"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::397989"
+      },
+      "scenario": "The Go parser defines tree queries for functions, structs, interfaces, top-level variables and identifiers, and its reference search takes each candidate use of a Go entity, re-parses the file, matches the node by position and name, and classifies the use from the enclosing syntax into direct references, calls and other relations."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+      "form": "issue",
+      "query": "Our coverage report over the code graph wants to know every relation kind that can exist between JavaScript entities, because each kind currently gets its own display treatment. The classifier reduces every located use to a label from a fixed vocabulary. I want that vocabulary, which labels a plain identifier read, a call, a class extension, and a decorator use receive, and how a use that fits none of them is handled.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112",
+        "indexer/constants.py::class::ReferenceTypeChoices::4"
+      ],
+      "emitted_edges": [
+        "edge::ac8c664f708a9d06"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397989"
+      },
+      "scenario": "Reference classification for JavaScript collapses each located use into one of a fixed set of relation labels, including direct references, function calls, nested entities, class inheritance, decorators and entity references, driven by the syntax around the matched node."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+      "form": "title",
+      "query": "JavaScript relation vocabulary for classified references",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112",
+        "indexer/constants.py::class::ReferenceTypeChoices::4"
+      ],
+      "emitted_edges": [
+        "edge::ac8c664f708a9d06"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397989"
+      },
+      "scenario": "Reference classification for JavaScript collapses each located use into one of a fixed set of relation labels, including direct references, function calls, nested entities, class inheritance, decorators and entity references, driven by the syntax around the matched node."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+      "form": "how",
+      "query": "How are located JavaScript uses labelled, and what is the complete set of relation kinds?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112",
+        "indexer/constants.py::class::ReferenceTypeChoices::4"
+      ],
+      "emitted_edges": [
+        "edge::ac8c664f708a9d06"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397989"
+      },
+      "scenario": "Reference classification for JavaScript collapses each located use into one of a fixed set of relation labels, including direct references, function calls, nested entities, class inheritance, decorators and entity references, driven by the syntax around the matched node."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+      "form": "why",
+      "query": "Why do some dependencies in my JavaScript graph appear as one relation kind and identical-looking code as another?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112",
+        "indexer/constants.py::class::ReferenceTypeChoices::4"
+      ],
+      "emitted_edges": [
+        "edge::ac8c664f708a9d06"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397989"
+      },
+      "scenario": "Reference classification for JavaScript collapses each located use into one of a fixed set of relation labels, including direct references, function calls, nested entities, class inheritance, decorators and entity references, driven by the syntax around the matched node."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:25",
+      "form": "what",
+      "query": "What is the behavior of reference labelling for calls, inheritance, decorators, and uses that match no special syntax?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/parser/js.py::function::find_references::112",
+        "indexer/constants.py::class::ReferenceTypeChoices::4"
+      ],
+      "emitted_edges": [
+        "edge::ac8c664f708a9d06"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397989"
+      },
+      "scenario": "Reference classification for JavaScript collapses each located use into one of a fixed set of relation labels, including direct references, function calls, nested entities, class inheritance, decorators and entity references, driven by the syntax around the matched node."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+      "form": "issue",
+      "query": "Consuming the project endpoint for a large indexed repository, the response includes every entity with its references nested inside, and it is read-only: attempts to create a project with entities are ignored. I want to confirm which fields the nested entities carry, that the nesting is one project to many entities, and why writes to the nested list are not accepted.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::ProjectSerializer::43",
+        "indexer/serializers.py::class::EntitySerializer::13"
+      ],
+      "emitted_edges": [
+        "edge::da5624bb8bdddc10"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project API embeds each project's entities as a nested, read-only list using the entity serializer, so a project response carries its full entity list with each entity's references and relationships expanded inline."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+      "form": "title",
+      "query": "Project API nests read-only entity lists",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::ProjectSerializer::43",
+        "indexer/serializers.py::class::EntitySerializer::13"
+      ],
+      "emitted_edges": [
+        "edge::da5624bb8bdddc10"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project API embeds each project's entities as a nested, read-only list using the entity serializer, so a project response carries its full entity list with each entity's references and relationships expanded inline."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+      "form": "how",
+      "query": "How does the project endpoint include related entities, and why are they read-only?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::ProjectSerializer::43",
+        "indexer/serializers.py::class::EntitySerializer::13"
+      ],
+      "emitted_edges": [
+        "edge::da5624bb8bdddc10"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project API embeds each project's entities as a nested, read-only list using the entity serializer, so a project response carries its full entity list with each entity's references and relationships expanded inline."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+      "form": "why",
+      "query": "Why can I not create a project with entities through the API?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::ProjectSerializer::43",
+        "indexer/serializers.py::class::EntitySerializer::13"
+      ],
+      "emitted_edges": [
+        "edge::da5624bb8bdddc10"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project API embeds each project's entities as a nested, read-only list using the entity serializer, so a project response carries its full entity list with each entity's references and relationships expanded inline."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:26",
+      "form": "what",
+      "query": "What is the behavior of project serialization for a project with many entities, an empty project, and nested entity references?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::ProjectSerializer::43",
+        "indexer/serializers.py::class::EntitySerializer::13"
+      ],
+      "emitted_edges": [
+        "edge::da5624bb8bdddc10"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397993"
+      },
+      "scenario": "The project API embeds each project's entities as a nested, read-only list using the entity serializer, so a project response carries its full entity list with each entity's references and relationships expanded inline."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+      "form": "issue",
+      "query": "Implementing key rotation for API access, I need to know the storage model: the key record is one-to-one with the user, so issuing a new key must replace the old one, and the database holds a hash of the hex key rather than the key itself, with the plain key returned exactly once at creation. I want the generation pipeline, what is stored, and what a second generation call does to the first key.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_key::468",
+        "indexer/models.py::class::UserAPIKey::456"
+      ],
+      "emitted_edges": [
+        "edge::106d901f8e374354"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "Generating an API key creates a random value, stores only a twice-hashed form of it linked one-to-one with the user, and returns both the stored record and the plain key, with the plain value never persisted."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+      "form": "title",
+      "query": "API keys stored twice-hashed, one per user",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_key::468",
+        "indexer/models.py::class::UserAPIKey::456"
+      ],
+      "emitted_edges": [
+        "edge::106d901f8e374354"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "Generating an API key creates a random value, stores only a twice-hashed form of it linked one-to-one with the user, and returns both the stored record and the plain key, with the plain value never persisted."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+      "form": "how",
+      "query": "How are API keys generated, stored, and returned to the user?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_key::468",
+        "indexer/models.py::class::UserAPIKey::456"
+      ],
+      "emitted_edges": [
+        "edge::106d901f8e374354"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "Generating an API key creates a random value, stores only a twice-hashed form of it linked one-to-one with the user, and returns both the stored record and the plain key, with the plain value never persisted."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+      "form": "why",
+      "query": "Why is my old API key invalid after generating a new one?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_key::468",
+        "indexer/models.py::class::UserAPIKey::456"
+      ],
+      "emitted_edges": [
+        "edge::106d901f8e374354"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "Generating an API key creates a random value, stores only a twice-hashed form of it linked one-to-one with the user, and returns both the stored record and the plain key, with the plain value never persisted."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:27",
+      "form": "what",
+      "query": "What is the behavior of key generation when the user already has a key, the plain key is lost, or the record is inspected in the database?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/models.py::function::generate_key::468",
+        "indexer/models.py::class::UserAPIKey::456"
+      ],
+      "emitted_edges": [
+        "edge::106d901f8e374354"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "Generating an API key creates a random value, stores only a twice-hashed form of it linked one-to-one with the user, and returns both the stored record and the plain key, with the plain value never persisted."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+      "form": "issue",
+      "query": "Our client wants a cheap way to verify an API key before a long indexing job, and there appears to be an endpoint that does exactly this: it demands authentication through the key header and returns an empty success response when the key is valid. I want to confirm what the endpoint returns on success, which authentication classes protect it, and what an invalid or missing key produces.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::class::AuthView::18",
+        "indexer/authentication.py::class::APIKeyAuthentication::9"
+      ],
+      "emitted_edges": [
+        "edge::6b044378209659a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "The authentication check endpoint is protected by the custom API key backend and the authenticated-only permission, and its handler simply answers an empty success response, making it a probe for whether a key is valid."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+      "form": "title",
+      "query": "Empty auth probe endpoint validates API keys",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::class::AuthView::18",
+        "indexer/authentication.py::class::APIKeyAuthentication::9"
+      ],
+      "emitted_edges": [
+        "edge::6b044378209659a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "The authentication check endpoint is protected by the custom API key backend and the authenticated-only permission, and its handler simply answers an empty success response, making it a probe for whether a key is valid."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+      "form": "how",
+      "query": "How can a client verify an API key, and what does the check endpoint return?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::class::AuthView::18",
+        "indexer/authentication.py::class::APIKeyAuthentication::9"
+      ],
+      "emitted_edges": [
+        "edge::6b044378209659a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "The authentication check endpoint is protected by the custom API key backend and the authenticated-only permission, and its handler simply answers an empty success response, making it a probe for whether a key is valid."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+      "form": "why",
+      "query": "Why does the authentication endpoint return an empty response body?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::class::AuthView::18",
+        "indexer/authentication.py::class::APIKeyAuthentication::9"
+      ],
+      "emitted_edges": [
+        "edge::6b044378209659a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "The authentication check endpoint is protected by the custom API key backend and the authenticated-only permission, and its handler simply answers an empty success response, making it a probe for whether a key is valid."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:28",
+      "form": "what",
+      "query": "What is the behavior of the authentication check endpoint for a valid key, an unknown key, and a request with no key header?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/views.py::class::AuthView::18",
+        "indexer/authentication.py::class::APIKeyAuthentication::9"
+      ],
+      "emitted_edges": [
+        "edge::6b044378209659a0"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::397991"
+      },
+      "scenario": "The authentication check endpoint is protected by the custom API key backend and the authenticated-only permission, and its handler simply answers an empty success response, making it a probe for whether a key is valid."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+      "form": "issue",
+      "query": "Mapping the entity API response to our graph model, I need the definitive field list: which fields come straight from the model, which are computed nested lists such as outgoing references and children, and how the parent field is produced. The serializer's configuration class decides the inclusion. I want the complete field inventory and which of them expand into nested objects.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::EntitySerializer::13",
+        "indexer/serializers.py::class::Meta::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397991"
+      },
+      "scenario": "The entity serializer exposes the entity's core fields plus two computed relationships: the references originating from the entity and its child entities, with the parent exposed through the first-parent rule, as configured by its inner metadata class."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+      "form": "title",
+      "query": "Entity API field inventory and nested relationships",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::EntitySerializer::13",
+        "indexer/serializers.py::class::Meta::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397991"
+      },
+      "scenario": "The entity serializer exposes the entity's core fields plus two computed relationships: the references originating from the entity and its child entities, with the parent exposed through the first-parent rule, as configured by its inner metadata class."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+      "form": "how",
+      "query": "How does the entity serializer decide which fields and nested relationships appear in the API response?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::EntitySerializer::13",
+        "indexer/serializers.py::class::Meta::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397991"
+      },
+      "scenario": "The entity serializer exposes the entity's core fields plus two computed relationships: the references originating from the entity and its child entities, with the parent exposed through the first-parent rule, as configured by its inner metadata class."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+      "form": "why",
+      "query": "Why does my entity response include outgoing references but no incoming ones?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::EntitySerializer::13",
+        "indexer/serializers.py::class::Meta::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397991"
+      },
+      "scenario": "The entity serializer exposes the entity's core fields plus two computed relationships: the references originating from the entity and its child entities, with the parent exposed through the first-parent rule, as configured by its inner metadata class."
+    },
+    {
+      "scenario_id": "Chibuzor-IN-sherpa-a8ec5db:1:29",
+      "form": "what",
+      "query": "What is the behavior of entity serialization for entities with many references, entities with children, and top-level entities with no parent?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "indexer/serializers.py::class::EntitySerializer::13",
+        "indexer/serializers.py::class::Meta::17"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::397991"
+      },
+      "scenario": "The entity serializer exposes the entity's core fields plus two computed relationships: the references originating from the entity and its child entities, with the parent exposed through the first-parent rule, as configured by its inner metadata class."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "component::1::397920"
+      ],
+      "reason": "The target is the standard framework entry-point assignment with no project-specific behaviour.",
+      "raw": "{\"scenario\": \"The module-level ASGI application object is created by the framework's loader and handed to async servers as the entry point.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is the standard framework entry-point assignment with no project-specific behaviour.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "component::1::397921"
+      ],
+      "reason": "The target is a one-line environment variable read with no behaviour of its own.",
+      "raw": "{\"scenario\": \"The environment name is read once from an environment variable at import time.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a one-line environment variable read with no behaviour of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}

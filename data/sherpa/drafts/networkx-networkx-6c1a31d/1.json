@@ -1,0 +1,1950 @@
+{
+  "repo_id": "networkx-networkx-6c1a31d",
+  "generator": {
+    "model": "claude-sonnet-4.5",
+    "prompt_version": "kgcf-query-gen-v1",
+    "created": "2026-11-22T21:50:16.260572+00:00"
+  },
+  "tasks": [
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:1",
+      "form": "issue",
+      "query": "Rendering a planar graph on a grid requires a triangulated embedding, and my hand-rolled face splitting produced edges that crossed or disconnected faces. The library's approach adds an edge from one vertex of a face to successive vertices on the same face boundary, only where it does not violate 2-connectivity, and handles disconnected inputs up front. I want the exact order of operations and the safety condition for adding each chord.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336",
+        "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      ],
+      "emitted_edges": [
+        "edge::0975b7d68c2e950f"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456073"
+      },
+      "scenario": "Triangulating a planar embedding for grid drawing first connects disconnected components, then walks each face and adds chords from a boundary vertex to later nodes on the face where it is safe, splitting faces into triangles while keeping the graph 2-connected."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:1",
+      "form": "title",
+      "query": "Planar embedding triangulation order and chord safety",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336",
+        "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      ],
+      "emitted_edges": [
+        "edge::0975b7d68c2e950f"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456073"
+      },
+      "scenario": "Triangulating a planar embedding for grid drawing first connects disconnected components, then walks each face and adds chords from a boundary vertex to later nodes on the face where it is safe, splitting faces into triangles while keeping the graph 2-connected."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:1",
+      "form": "how",
+      "query": "How does the planar drawing support triangulate an embedding before computing coordinates?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336",
+        "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      ],
+      "emitted_edges": [
+        "edge::0975b7d68c2e950f"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456073"
+      },
+      "scenario": "Triangulating a planar embedding for grid drawing first connects disconnected components, then walks each face and adds chords from a boundary vertex to later nodes on the face where it is safe, splitting faces into triangles while keeping the graph 2-connected."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:1",
+      "form": "why",
+      "query": "Why does my face-splitting add edges that the library's triangulation avoids?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336",
+        "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      ],
+      "emitted_edges": [
+        "edge::0975b7d68c2e950f"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456073"
+      },
+      "scenario": "Triangulating a planar embedding for grid drawing first connects disconnected components, then walks each face and adds chords from a boundary vertex to later nodes on the face where it is safe, splitting faces into triangles while keeping the graph 2-connected."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:1",
+      "form": "what",
+      "query": "What is the behavior of embedding triangulation for disconnected graphs, faces where a vertex repeats, and faces already bounded by a triangle?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/planar_drawing.py::function::triangulate_embedding::336",
+        "networkx/algorithms/planar_drawing.py::function::triangulate_face::307"
+      ],
+      "emitted_edges": [
+        "edge::0975b7d68c2e950f"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456073"
+      },
+      "scenario": "Triangulating a planar embedding for grid drawing first connects disconnected components, then walks each face and adds chords from a boundary vertex to later nodes on the face where it is safe, splitting faces into triangles while keeping the graph 2-connected."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:2",
+      "form": "issue",
+      "query": "Computing SimRank on a mid-sized graph, we got wildly different runtimes and an occasional convergence error saying the iteration did not converge within the maximum iterations. The public function apparently prefers a NumPy implementation that normalises the adjacency matrix by columns and iterates, and raises if the tolerance is not met in time. I want the two implementations' relationship, the convergence criterion, and what the error says.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/algorithms/similarity.py::function::simrank_similarity::1199",
+        "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      ],
+      "emitted_edges": [
+        "edge::24e29167432b0895"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456050"
+      },
+      "scenario": "SimRank similarity comes in two implementations: a pure-Python path and a NumPy path that column-normalises the adjacency matrix and iterates until convergence, raising when the iteration limit is hit, with the public function delegating to the NumPy version when it is available."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:2",
+      "form": "title",
+      "query": "SimRank delegates to NumPy with convergence failure error",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/algorithms/similarity.py::function::simrank_similarity::1199",
+        "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      ],
+      "emitted_edges": [
+        "edge::24e29167432b0895"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456050"
+      },
+      "scenario": "SimRank similarity comes in two implementations: a pure-Python path and a NumPy path that column-normalises the adjacency matrix and iterates until convergence, raising when the iteration limit is hit, with the public function delegating to the NumPy version when it is available."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:2",
+      "form": "how",
+      "query": "How does the SimRank implementation iterate and decide convergence, and when does it fail?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/algorithms/similarity.py::function::simrank_similarity::1199",
+        "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      ],
+      "emitted_edges": [
+        "edge::24e29167432b0895"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456050"
+      },
+      "scenario": "SimRank similarity comes in two implementations: a pure-Python path and a NumPy path that column-normalises the adjacency matrix and iterates until convergence, raising when the iteration limit is hit, with the public function delegating to the NumPy version when it is available."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:2",
+      "form": "why",
+      "query": "Why does my SimRank computation raise a convergence error on large graphs?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/algorithms/similarity.py::function::simrank_similarity::1199",
+        "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      ],
+      "emitted_edges": [
+        "edge::24e29167432b0895"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456050"
+      },
+      "scenario": "SimRank similarity comes in two implementations: a pure-Python path and a NumPy path that column-normalises the adjacency matrix and iterates until convergence, raising when the iteration limit is hit, with the public function delegating to the NumPy version when it is available."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:2",
+      "form": "what",
+      "query": "What is the behavior of SimRank computation when the iteration limit is reached, the decay factor is extreme, or NumPy is unavailable?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/algorithms/similarity.py::function::simrank_similarity::1199",
+        "networkx/algorithms/similarity.py::function::_simrank_similarity_numpy::1402"
+      ],
+      "emitted_edges": [
+        "edge::24e29167432b0895"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456050"
+      },
+      "scenario": "SimRank similarity comes in two implementations: a pure-Python path and a NumPy path that column-normalises the adjacency matrix and iterates until convergence, raising when the iteration limit is hit, with the public function delegating to the NumPy version when it is available."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:3",
+      "form": "issue",
+      "query": "Validating user-supplied degree sequences, we need the exact semantics of the graphicality test: the default method is Erdos-Gallai, an alternative constructive method exists, and the default path short-circuits on cheap checks like non-negativity and even sum and on a sufficient condition before running the full criterion. I want both algorithms' behaviour and which inputs are accepted or rejected quickly.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/graphical.py::function::is_graphical::18",
+        "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      ],
+      "emitted_edges": [
+        "edge::6b6a62044ac85d9a"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456030"
+      },
+      "scenario": "Testing whether a degree sequence is graphical offers two algorithms: the default Erdos-Gallai criterion, which first applies quick checks and a fast sufficient condition before the full criterion, and a Havel-Hakimi alternative selected by a method argument."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:3",
+      "form": "title",
+      "query": "Degree sequence graphicality test algorithms and shortcuts",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/graphical.py::function::is_graphical::18",
+        "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      ],
+      "emitted_edges": [
+        "edge::6b6a62044ac85d9a"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456030"
+      },
+      "scenario": "Testing whether a degree sequence is graphical offers two algorithms: the default Erdos-Gallai criterion, which first applies quick checks and a fast sufficient condition before the full criterion, and a Havel-Hakimi alternative selected by a method argument."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:3",
+      "form": "how",
+      "query": "How does the degree sequence test decide graphicality, and which method options exist?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/graphical.py::function::is_graphical::18",
+        "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      ],
+      "emitted_edges": [
+        "edge::6b6a62044ac85d9a"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456030"
+      },
+      "scenario": "Testing whether a degree sequence is graphical offers two algorithms: the default Erdos-Gallai criterion, which first applies quick checks and a fast sufficient condition before the full criterion, and a Havel-Hakimi alternative selected by a method argument."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:3",
+      "form": "why",
+      "query": "Why does my degree sequence test return instantly for some inputs and slowly for others?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/graphical.py::function::is_graphical::18",
+        "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      ],
+      "emitted_edges": [
+        "edge::6b6a62044ac85d9a"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456030"
+      },
+      "scenario": "Testing whether a degree sequence is graphical offers two algorithms: the default Erdos-Gallai criterion, which first applies quick checks and a fast sufficient condition before the full criterion, and a Havel-Hakimi alternative selected by a method argument."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:3",
+      "form": "what",
+      "query": "What is the behavior of the graphicality test for odd degree sums, negative entries, sequences meeting the sufficient condition, and the alternative constructive method?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/graphical.py::function::is_graphical::18",
+        "networkx/algorithms/graphical.py::function::is_valid_degree_sequence_erdos_gallai::187"
+      ],
+      "emitted_edges": [
+        "edge::6b6a62044ac85d9a"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456030"
+      },
+      "scenario": "Testing whether a degree sequence is graphical offers two algorithms: the default Erdos-Gallai criterion, which first applies quick checks and a fast sufficient condition before the full criterion, and a Havel-Hakimi alternative selected by a method argument."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:4",
+      "form": "issue",
+      "query": "Reproducing a paper's normalized cut values, our numbers were off for directed graphs and for multigraphs with parallel edges. The volume helper apparently uses out-degree for directed graphs, counts parallel edges in multigraphs, and supports a weight attribute; the normalized cut defaults the second set to the complement. I want the exact formula including which volume enters where, and the directed and multigraph caveats.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cuts.py::function::normalized_cut_size::129",
+        "networkx/algorithms/cuts.py::function::volume::86"
+      ],
+      "emitted_edges": [
+        "edge::130a2852cbede619"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456025"
+      },
+      "scenario": "The normalized cut between two node sets is the cut weight times the sum of reciprocal volumes of the two sides, with the second set defaulting to the complement of the first, and the volume helper sums degrees or out-degrees, honouring parallel edges in multigraphs and an optional edge weight."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:4",
+      "form": "title",
+      "query": "Normalized cut formula and volume semantics",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cuts.py::function::normalized_cut_size::129",
+        "networkx/algorithms/cuts.py::function::volume::86"
+      ],
+      "emitted_edges": [
+        "edge::130a2852cbede619"
+      ],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456025"
+      },
+      "scenario": "The normalized cut between two node sets is the cut weight times the sum of reciprocal volumes of the two sides, with the second set defaulting to the complement of the first, and the volume helper sums degrees or out-degrees, honouring parallel edges in multigraphs and an optional edge weight."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:4",
+      "form": "how",
+      "query": "How are the normalized cut and node-set volumes computed, including directed and multigraph cases?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cuts.py::function::normalized_cut_size::129",
+        "networkx/algorithms/cuts.py::function::volume::86"
+      ],
+      "emitted_edges": [
+        "edge::130a2852cbede619"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456025"
+      },
+      "scenario": "The normalized cut between two node sets is the cut weight times the sum of reciprocal volumes of the two sides, with the second set defaulting to the complement of the first, and the volume helper sums degrees or out-degrees, honouring parallel edges in multigraphs and an optional edge weight."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:4",
+      "form": "why",
+      "query": "Why do my normalized cut values differ from the paper on directed graphs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cuts.py::function::normalized_cut_size::129",
+        "networkx/algorithms/cuts.py::function::volume::86"
+      ],
+      "emitted_edges": [
+        "edge::130a2852cbede619"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456025"
+      },
+      "scenario": "The normalized cut between two node sets is the cut weight times the sum of reciprocal volumes of the two sides, with the second set defaulting to the complement of the first, and the volume helper sums degrees or out-degrees, honouring parallel edges in multigraphs and an optional edge weight."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:4",
+      "form": "what",
+      "query": "What is the behavior of the normalized cut when the second set is omitted, overlaps the first, or the graph has parallel edges or weights?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cuts.py::function::normalized_cut_size::129",
+        "networkx/algorithms/cuts.py::function::volume::86"
+      ],
+      "emitted_edges": [
+        "edge::130a2852cbede619"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456025"
+      },
+      "scenario": "The normalized cut between two node sets is the cut weight times the sum of reciprocal volumes of the two sides, with the second set defaulting to the complement of the first, and the volume helper sums degrees or out-degrees, honouring parallel edges in multigraphs and an optional edge weight."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:5",
+      "form": "issue",
+      "query": "Writing graph attributes to GraphML, a node attribute holding a NumPy float wrote fine on one machine and raised a TypeError about GraphML not supporting the data type on another, because the type mapping dictionaries include NumPy types only when NumPy is importable. A custom Python type failed on both. I want the full supported-type mapping, the NumPy dependency, and the exact error for unsupported types.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/readwrite/graphml.py::class::GraphML::424",
+        "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456058"
+      },
+      "scenario": "GraphML serialisation maps Python and NumPy scalar types to GraphML type names and back through fixed dictionaries, and writing an attribute of an unmapped type fails with a TypeError naming the unsupported key type."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:5",
+      "form": "title",
+      "query": "GraphML type mapping rejects unsupported attribute types",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/readwrite/graphml.py::class::GraphML::424",
+        "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456058"
+      },
+      "scenario": "GraphML serialisation maps Python and NumPy scalar types to GraphML type names and back through fixed dictionaries, and writing an attribute of an unmapped type fails with a TypeError naming the unsupported key type."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:5",
+      "form": "how",
+      "query": "How does the GraphML writer decide which attribute types it can serialise?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/readwrite/graphml.py::class::GraphML::424",
+        "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456058"
+      },
+      "scenario": "GraphML serialisation maps Python and NumPy scalar types to GraphML type names and back through fixed dictionaries, and writing an attribute of an unmapped type fails with a TypeError naming the unsupported key type."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:5",
+      "form": "why",
+      "query": "Why does my GraphML export fail with a data type TypeError on some machines?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/readwrite/graphml.py::class::GraphML::424",
+        "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456058"
+      },
+      "scenario": "GraphML serialisation maps Python and NumPy scalar types to GraphML type names and back through fixed dictionaries, and writing an attribute of an unmapped type fails with a TypeError naming the unsupported key type."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:5",
+      "form": "what",
+      "query": "What is the behavior of GraphML type mapping for NumPy scalars, booleans, custom types, and round-tripping back to Python values?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/readwrite/graphml.py::class::GraphML::424",
+        "networkx/readwrite/graphml.py::function::get_xml_type::491"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": true,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456058"
+      },
+      "scenario": "GraphML serialisation maps Python and NumPy scalar types to GraphML type names and back through fixed dictionaries, and writing an attribute of an unmapped type fails with a TypeError naming the unsupported key type."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:6",
+      "form": "issue",
+      "query": "Speeding up repeated Fiedler vector computations on the same graph, I found the solver caches a sparse LU factorisation at construction with a specific column ordering and pivoting strategy, and the solution routine handles a matrix right-hand side column by column into a Fortran-ordered result. I want the factorisation options, why the ordering matters, and how multi-column right-hand sides are processed.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77",
+        "networkx/linalg/algebraicconnectivity.py::function::solve::98",
+        "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456064"
+      },
+      "scenario": "The algebraic connectivity solver factorises the Laplacian once with a sparse LU decomposition using a column ordering and diagonal pivoting, then solves each right-hand side column against the stored factorisation."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:6",
+      "form": "title",
+      "query": "Laplacian solver caches sparse LU with column ordering",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77",
+        "networkx/linalg/algebraicconnectivity.py::function::solve::98",
+        "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456064"
+      },
+      "scenario": "The algebraic connectivity solver factorises the Laplacian once with a sparse LU decomposition using a column ordering and diagonal pivoting, then solves each right-hand side column against the stored factorisation."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:6",
+      "form": "how",
+      "query": "How does the eigenvalue solver reuse a factorisation across solves?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77",
+        "networkx/linalg/algebraicconnectivity.py::function::solve::98",
+        "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456064"
+      },
+      "scenario": "The algebraic connectivity solver factorises the Laplacian once with a sparse LU decomposition using a column ordering and diagonal pivoting, then solves each right-hand side column against the stored factorisation."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:6",
+      "form": "why",
+      "query": "Why are my repeated spectral computations on the same graph much faster after the first?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77",
+        "networkx/linalg/algebraicconnectivity.py::function::solve::98",
+        "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456064"
+      },
+      "scenario": "The algebraic connectivity solver factorises the Laplacian once with a sparse LU decomposition using a column ordering and diagonal pivoting, then solves each right-hand side column against the stored factorisation."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:6",
+      "form": "what",
+      "query": "What is the behavior of the LU-based solver for single vectors, matrix right-hand sides, and singular matrices?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/linalg/algebraicconnectivity.py::class::_LUSolver::77",
+        "networkx/linalg/algebraicconnectivity.py::function::solve::98",
+        "networkx/linalg/algebraicconnectivity.py::function::__init__::88"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456064"
+      },
+      "scenario": "The algebraic connectivity solver factorises the Laplacian once with a sparse LU decomposition using a column ordering and diagonal pivoting, then solves each right-hand side column against the stored factorisation."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:7",
+      "form": "issue",
+      "query": "Reading the maximum-flow implementation to understand its edge scanning order, each node's outgoing edges are traversed through a circular helper that returns to the beginning when the iterator is exhausted, and the wraparound is signalled by re-raising rather than returning a sentinel. I want the exact iteration and rewind behaviour, what the caller does with the wraparound signal, and how the current edge is tracked.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/flow/utils.py::class::CurrentEdge::19",
+        "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456016"
+      },
+      "scenario": "The flow algorithms iterate a node's outgoing edges through a circular iterator that rewinds to the start when exhausted and re-raises the stop signal so the caller knows the cycle restarted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:7",
+      "form": "title",
+      "query": "Flow edge scanning wraps around with re-raised stop",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/flow/utils.py::class::CurrentEdge::19",
+        "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456016"
+      },
+      "scenario": "The flow algorithms iterate a node's outgoing edges through a circular iterator that rewinds to the start when exhausted and re-raises the stop signal so the caller knows the cycle restarted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:7",
+      "form": "how",
+      "query": "How does the flow algorithm cycle through a node's outgoing edges?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/flow/utils.py::class::CurrentEdge::19",
+        "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456016"
+      },
+      "scenario": "The flow algorithms iterate a node's outgoing edges through a circular iterator that rewinds to the start when exhausted and re-raises the stop signal so the caller knows the cycle restarted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:7",
+      "form": "why",
+      "query": "Why does the flow implementation revisit edges it has already scanned?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/flow/utils.py::class::CurrentEdge::19",
+        "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456016"
+      },
+      "scenario": "The flow algorithms iterate a node's outgoing edges through a circular iterator that rewinds to the start when exhausted and re-raises the stop signal so the caller knows the cycle restarted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:7",
+      "form": "what",
+      "query": "What is the behavior of the circular edge iterator when a node has no out-edges, the iterator wraps, or edges are added mid-scan?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/flow/utils.py::class::CurrentEdge::19",
+        "networkx/algorithms/flow/utils.py::function::move_to_next::34"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456016"
+      },
+      "scenario": "The flow algorithms iterate a node's outgoing edges through a circular iterator that rewinds to the start when exhausted and re-raises the stop signal so the caller knows the cycle restarted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:8",
+      "form": "issue",
+      "query": "Several NetworkX entry points re-map arguments (like random seeds and graphs) through a shared decorator, and we want to use it in our own extension. It specifies arguments by name, position or nested tuples, errors on duplicates, has an optional try-finally mode, and, unusually, generates the wrapper by assembling Python source. I want the specification grammar, the duplicate rule, the try-finally mode, and how nested decorator stacks are flattened.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/utils/decorators.py::class::argmap::371",
+        "networkx/utils/decorators.py::function::assemble::920",
+        "networkx/utils/decorators.py::function::get_name::1011"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456010"
+      },
+      "scenario": "The argument-mapping decorator transforms selected arguments before a call, accepts argument specifiers by name, index or nested tuples, rejects duplicate specifications, and builds the transformed function by assembling generated source code for the wrapper, recursively flattening nested decorators."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:8",
+      "form": "title",
+      "query": "Argument-mapping decorator builds wrappers from source",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/utils/decorators.py::class::argmap::371",
+        "networkx/utils/decorators.py::function::assemble::920",
+        "networkx/utils/decorators.py::function::get_name::1011"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456010"
+      },
+      "scenario": "The argument-mapping decorator transforms selected arguments before a call, accepts argument specifiers by name, index or nested tuples, rejects duplicate specifications, and builds the transformed function by assembling generated source code for the wrapper, recursively flattening nested decorators."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:8",
+      "form": "how",
+      "query": "How does the argument-mapping decorator specify, validate and wrap its transformations?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/utils/decorators.py::class::argmap::371",
+        "networkx/utils/decorators.py::function::assemble::920",
+        "networkx/utils/decorators.py::function::get_name::1011"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456010"
+      },
+      "scenario": "The argument-mapping decorator transforms selected arguments before a call, accepts argument specifiers by name, index or nested tuples, rejects duplicate specifications, and builds the transformed function by assembling generated source code for the wrapper, recursively flattening nested decorators."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:8",
+      "form": "why",
+      "query": "Why does decorating an already-decorated function still see the original signature?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/utils/decorators.py::class::argmap::371",
+        "networkx/utils/decorators.py::function::assemble::920",
+        "networkx/utils/decorators.py::function::get_name::1011"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456010"
+      },
+      "scenario": "The argument-mapping decorator transforms selected arguments before a call, accepts argument specifiers by name, index or nested tuples, rejects duplicate specifications, and builds the transformed function by assembling generated source code for the wrapper, recursively flattening nested decorators."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:8",
+      "form": "what",
+      "query": "What is the behavior of the argument-mapping decorator for nested tuple specifiers, duplicate arguments, positional indices, and the try-finally mode?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/utils/decorators.py::class::argmap::371",
+        "networkx/utils/decorators.py::function::assemble::920",
+        "networkx/utils/decorators.py::function::get_name::1011"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "class_method",
+        "community": "component::2::456010"
+      },
+      "scenario": "The argument-mapping decorator transforms selected arguments before a call, accepts argument specifiers by name, index or nested tuples, rejects duplicate specifications, and builds the transformed function by assembling generated source code for the wrapper, recursively flattening nested decorators."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:9",
+      "form": "issue",
+      "query": "Generating random graphs with a fixed degree sequence, small sequences succeed immediately while hard ones either take many attempts or fail outright with a generation-failure exception. The generator retries the entire construction a bounded number of times, restarting from scratch whenever the pairing process deadlocks. I want the retry policy, what makes an attempt fail, the node labelling, and the terminal error.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713",
+        "networkx/generators/degree_seq.py::function::generate::790"
+      ],
+      "emitted_edges": [
+        "edge::0c86ca7d9e3216aa"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456032"
+      },
+      "scenario": "Generating a random graph with an exact degree sequence retries the whole construction up to a fixed number of attempts, with each attempt building the graph by pairing stubs and starting over whenever the construction gets stuck, and raising a failure exception when the retry budget is exhausted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:9",
+      "form": "title",
+      "query": "Degree-sequence generation retries whole constructions",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713",
+        "networkx/generators/degree_seq.py::function::generate::790"
+      ],
+      "emitted_edges": [
+        "edge::0c86ca7d9e3216aa"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456032"
+      },
+      "scenario": "Generating a random graph with an exact degree sequence retries the whole construction up to a fixed number of attempts, with each attempt building the graph by pairing stubs and starting over whenever the construction gets stuck, and raising a failure exception when the retry budget is exhausted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:9",
+      "form": "how",
+      "query": "How does the random degree-sequence generator handle construction failures?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713",
+        "networkx/generators/degree_seq.py::function::generate::790"
+      ],
+      "emitted_edges": [
+        "edge::0c86ca7d9e3216aa"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456032"
+      },
+      "scenario": "Generating a random graph with an exact degree sequence retries the whole construction up to a fixed number of attempts, with each attempt building the graph by pairing stubs and starting over whenever the construction gets stuck, and raising a failure exception when the retry budget is exhausted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:9",
+      "form": "why",
+      "query": "Why does my degree sequence sometimes fail to construct a graph at all?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713",
+        "networkx/generators/degree_seq.py::function::generate::790"
+      ],
+      "emitted_edges": [
+        "edge::0c86ca7d9e3216aa"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456032"
+      },
+      "scenario": "Generating a random graph with an exact degree sequence retries the whole construction up to a fixed number of attempts, with each attempt building the graph by pairing stubs and starting over whenever the construction gets stuck, and raising a failure exception when the retry budget is exhausted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:9",
+      "form": "what",
+      "query": "What is the behavior of degree-sequence generation for graphical sequences, non-graphical sequences, and sequences that are graphical but hard to construct?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/generators/degree_seq.py::function::random_degree_sequence_graph::713",
+        "networkx/generators/degree_seq.py::function::generate::790"
+      ],
+      "emitted_edges": [
+        "edge::0c86ca7d9e3216aa"
+      ],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "caller_callee",
+        "community": "component::2::456032"
+      },
+      "scenario": "Generating a random graph with an exact degree sequence retries the whole construction up to a fixed number of attempts, with each attempt building the graph by pairing stubs and starting over whenever the construction gets stuck, and raising a failure exception when the retry budget is exhausted."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:11",
+      "form": "issue",
+      "query": "After upgrading, code that called a removed random tree generator now fails with an AttributeError whose message names the replacement function and the release that removed it. The hook apparently only fires for that one name. I want the exact message, which release it names, and what happens for other missing attributes on the package.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::455263"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::456006"
+      },
+      "scenario": "A lazy attribute hook intercepts lookups of a removed function name and raises an AttributeError redirecting users to its replacement introduced in a specific release."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:11",
+      "form": "title",
+      "query": "Removed random tree function raises redirect error",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::455263"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::456006"
+      },
+      "scenario": "A lazy attribute hook intercepts lookups of a removed function name and raises an AttributeError redirecting users to its replacement introduced in a specific release."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:11",
+      "form": "how",
+      "query": "How does the package report access to a function that was removed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::455263"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::456006"
+      },
+      "scenario": "A lazy attribute hook intercepts lookups of a removed function name and raises an AttributeError redirecting users to its replacement introduced in a specific release."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:11",
+      "form": "why",
+      "query": "Why does my call to the old random tree generator mention a replacement function?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::455263"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::456006"
+      },
+      "scenario": "A lazy attribute hook intercepts lookups of a removed function name and raises an AttributeError redirecting users to its replacement introduced in a specific release."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:11",
+      "form": "what",
+      "query": "What is the behavior of the lazy attribute hook for the removed name, other missing names, and getattr with a default?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "component::1::455263"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "community",
+        "community": "component::2::456006"
+      },
+      "scenario": "A lazy attribute hook intercepts lookups of a removed function name and raises an AttributeError redirecting users to its replacement introduced in a specific release."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:13",
+      "form": "issue",
+      "query": "Using the fast isomorphism matcher to enumerate all matches rather than stopping at the first, I need its enumeration semantics: which constraints distinguish full isomorphism from subgraph monomorphism, how node labels participate, how directedness is handled, and what ordering strategy drives the search. I want the full contract for the all-mappings mode.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456065"
+      },
+      "scenario": "The VF2++ matcher enumerates every mapping between the two graphs that respects node labels, edge direction and the problem type, driven by a precomputed node ordering and candidate matching, and distinguishing isomorphism from monomorphism constraints."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:13",
+      "form": "title",
+      "query": "VF2++ enumerates all mappings with label constraints",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456065"
+      },
+      "scenario": "The VF2++ matcher enumerates every mapping between the two graphs that respects node labels, edge direction and the problem type, driven by a precomputed node ordering and candidate matching, and distinguishing isomorphism from monomorphism constraints."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:13",
+      "form": "how",
+      "query": "How does the fast matcher enumerate every valid mapping between two graphs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456065"
+      },
+      "scenario": "The VF2++ matcher enumerates every mapping between the two graphs that respects node labels, edge direction and the problem type, driven by a precomputed node ordering and candidate matching, and distinguishing isomorphism from monomorphism constraints."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:13",
+      "form": "why",
+      "query": "Why does my all-matches enumeration include mappings the strict isomorphism check rejects?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456065"
+      },
+      "scenario": "The VF2++ matcher enumerates every mapping between the two graphs that respects node labels, edge direction and the problem type, driven by a precomputed node ordering and candidate matching, and distinguishing isomorphism from monomorphism constraints."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:13",
+      "form": "what",
+      "query": "What is the behavior of the matcher enumeration for monomorphism versus isomorphism, labelled nodes, directed edges, and disconnected graphs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/vf2pp.py::function::_all_morphisms::458"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456065"
+      },
+      "scenario": "The VF2++ matcher enumerates every mapping between the two graphs that respects node labels, edge direction and the problem type, driven by a precomputed node ordering and candidate matching, and distinguishing isomorphism from monomorphism constraints."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:14",
+      "form": "issue",
+      "query": "Tracing why the k-edge-connected components algorithm excludes certain nodes, a peeling step first strips every node with degree under k one at a time, each becoming its own component, and only neighbours of just-removed nodes are rechecked for newly dropped degree. The surviving components are then candidates for further analysis. I want the peeling rule, why the recheck set is restricted, and what the pass yields for directed graphs.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456068"
+      },
+      "scenario": "Before searching for k-edge-connected components, a peeling pass repeatedly removes nodes whose degree is below k, yielding each as a singleton and re-examining only the neighbours of removed nodes for newly low degree, then emits the remaining connected components as candidates."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:14",
+      "form": "title",
+      "query": "k-edge peeling removes low-degree nodes as singletons",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456068"
+      },
+      "scenario": "Before searching for k-edge-connected components, a peeling pass repeatedly removes nodes whose degree is below k, yielding each as a singleton and re-examining only the neighbours of removed nodes for newly low degree, then emits the remaining connected components as candidates."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:14",
+      "form": "how",
+      "query": "How does the k-edge-connected component search prune nodes that cannot qualify?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456068"
+      },
+      "scenario": "Before searching for k-edge-connected components, a peeling pass repeatedly removes nodes whose degree is below k, yielding each as a singleton and re-examining only the neighbours of removed nodes for newly low degree, then emits the remaining connected components as candidates."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:14",
+      "form": "why",
+      "query": "Why are low-degree nodes reported as singleton components rather than dropped?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456068"
+      },
+      "scenario": "Before searching for k-edge-connected components, a peeling pass repeatedly removes nodes whose degree is below k, yielding each as a singleton and re-examining only the neighbours of removed nodes for newly low degree, then emits the remaining connected components as candidates."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:14",
+      "form": "what",
+      "query": "What is the behavior of the peeling pass when all nodes have degree below k, removals cascade through neighbour rechecks, or the graph is directed?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/connectivity/edge_kcomponents.py::function::_high_degree_components::482"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456068"
+      },
+      "scenario": "Before searching for k-edge-connected components, a peeling pass repeatedly removes nodes whose degree is below k, yielding each as a singleton and re-examining only the neighbours of removed nodes for newly low degree, then emits the remaining connected components as candidates."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:15",
+      "form": "issue",
+      "query": "Implementing an asteroidal triple detector on top of the library's building blocks, the component structure table marks each vertex's closed neighbourhood with a zero and labels the connected components of the remainder with arbitrary per-vertex labels. I want how rows are built, what the labels mean, how the table is indexed, and why the structure simplifies triple detection.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456011"
+      },
+      "scenario": "The asteroidal-triple test builds a table where, for each vertex, its closed neighbourhood is marked with zero and the components of the graph minus that neighbourhood are labelled with arbitrary component numbers, keyed by vertex pairs."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:15",
+      "form": "title",
+      "query": "Asteroidal component structure labels non-neighbourhood components",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456011"
+      },
+      "scenario": "The asteroidal-triple test builds a table where, for each vertex, its closed neighbourhood is marked with zero and the components of the graph minus that neighbourhood are labelled with arbitrary component numbers, keyed by vertex pairs."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:15",
+      "form": "how",
+      "query": "How is the component structure used for asteroidal triple detection built?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456011"
+      },
+      "scenario": "The asteroidal-triple test builds a table where, for each vertex, its closed neighbourhood is marked with zero and the components of the graph minus that neighbourhood are labelled with arbitrary component numbers, keyed by vertex pairs."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:15",
+      "form": "why",
+      "query": "Why does my component-structure row contain zeros for nodes that are not components?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456011"
+      },
+      "scenario": "The asteroidal-triple test builds a table where, for each vertex, its closed neighbourhood is marked with zero and the components of the graph minus that neighbourhood are labelled with arbitrary component numbers, keyed by vertex pairs."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:15",
+      "form": "what",
+      "query": "What is the behavior of the component structure for isolated vertices, complete graphs, and vertices whose removal leaves one component?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/asteroidal.py::function::create_component_structure::123"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456011"
+      },
+      "scenario": "The asteroidal-triple test builds a table where, for each vertex, its closed neighbourhood is marked with zero and the components of the graph minus that neighbourhood are labelled with arbitrary component numbers, keyed by vertex pairs."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:17",
+      "form": "issue",
+      "query": "Our link-prediction pipeline passes candidate pairs from another source, and occasionally a typo made the scorer fail with a node-not-found error naming the offending node before any scoring happened. With no candidate list, it scores every non-edge of the graph. I want the validation behaviour, the default candidate set, and how lazily the scores are produced.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456027"
+      },
+      "scenario": "Link prediction scoring applies a pair-scoring function over a supplied iterable of node pairs, validating that every node exists and raising a node-not-found error naming the missing node, defaulting to all non-edges of the graph when no iterable is given."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:17",
+      "form": "title",
+      "query": "Link prediction validates candidate pairs up front",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456027"
+      },
+      "scenario": "Link prediction scoring applies a pair-scoring function over a supplied iterable of node pairs, validating that every node exists and raising a node-not-found error naming the missing node, defaulting to all non-edges of the graph when no iterable is given."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:17",
+      "form": "how",
+      "query": "How does the link-prediction framework apply a scorer to candidate pairs?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456027"
+      },
+      "scenario": "Link prediction scoring applies a pair-scoring function over a supplied iterable of node pairs, validating that every node exists and raising a node-not-found error naming the missing node, defaulting to all non-edges of the graph when no iterable is given."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:17",
+      "form": "why",
+      "query": "Why does my link-prediction run fail before scoring with a missing node error?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456027"
+      },
+      "scenario": "Link prediction scoring applies a pair-scoring function over a supplied iterable of node pairs, validating that every node exists and raising a node-not-found error naming the missing node, defaulting to all non-edges of the graph when no iterable is given."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:17",
+      "form": "what",
+      "query": "What is the behavior of the prediction framework for a custom pair list, a list containing absent nodes, and the default of all non-edges?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/link_prediction.py::function::_apply_prediction::22"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456027"
+      },
+      "scenario": "Link prediction scoring applies a pair-scoring function over a supplied iterable of node pairs, validating that every node exists and raising a node-not-found error naming the missing node, defaulting to all non-edges of the graph when no iterable is given."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:18",
+      "form": "issue",
+      "query": "Understanding why the library's single-source shortest path is fast on large graphs, the search runs from both ends and always expands the smaller frontier, using successors for the forward side and predecessors for the backward side on directed graphs, stopping at the first node seen by both. I want the frontier-selection rule, how direction is handled, what happens when source equals target, and what the returned predecessor and successor maps mean.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456062"
+      },
+      "scenario": "The unweighted shortest-path search expands two breadth-first frontiers from source and target, always growing the smaller one, following successors forward and predecessors backward for directed graphs, and returning as soon as a newly discovered node was already found by the other side."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:18",
+      "form": "title",
+      "query": "Bidirectional search grows the smaller frontier",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456062"
+      },
+      "scenario": "The unweighted shortest-path search expands two breadth-first frontiers from source and target, always growing the smaller one, following successors forward and predecessors backward for directed graphs, and returning as soon as a newly discovered node was already found by the other side."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:18",
+      "form": "how",
+      "query": "How does the unweighted shortest path search meet in the middle?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456062"
+      },
+      "scenario": "The unweighted shortest-path search expands two breadth-first frontiers from source and target, always growing the smaller one, following successors forward and predecessors backward for directed graphs, and returning as soon as a newly discovered node was already found by the other side."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:18",
+      "form": "why",
+      "query": "Why is the library's shortest-path search faster than my one-directional BFS?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456062"
+      },
+      "scenario": "The unweighted shortest-path search expands two breadth-first frontiers from source and target, always growing the smaller one, following successors forward and predecessors backward for directed graphs, and returning as soon as a newly discovered node was already found by the other side."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:18",
+      "form": "what",
+      "query": "What is the behavior of the bidirectional search when source equals target, the frontiers differ greatly in size, or no path connects the endpoints?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/shortest_paths/unweighted.py::function::_bidirectional_pred_succ::292"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456062"
+      },
+      "scenario": "The unweighted shortest-path search expands two breadth-first frontiers from source and target, always growing the smaller one, following successors forward and predecessors backward for directed graphs, and returning as soon as a newly discovered node was already found by the other side."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:19",
+      "form": "issue",
+      "query": "Building directed graphs from varied inputs, the constructor accepts edge lists, other graph objects and similar data through a conversion step, then layers name, node and edge data on top, with separate successor and predecessor adjacency stores maintained from the start. I want the construction order, which inputs the conversion handles, and how the two adjacency views stay in sync.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/classes/digraph.py::function::__init__::343"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456005"
+      },
+      "scenario": "Constructing a directed graph initialises empty attribute, node, successor and predecessor dictionaries and, when incoming data is supplied, converts it to a graph through a shared conversion routine before applying name, node and edge data."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:19",
+      "form": "title",
+      "query": "Directed graph construction and incoming data conversion",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/classes/digraph.py::function::__init__::343"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456005"
+      },
+      "scenario": "Constructing a directed graph initialises empty attribute, node, successor and predecessor dictionaries and, when incoming data is supplied, converts it to a graph through a shared conversion routine before applying name, node and edge data."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:19",
+      "form": "how",
+      "query": "How does a directed graph constructor turn incoming data into adjacency structure?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/classes/digraph.py::function::__init__::343"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456005"
+      },
+      "scenario": "Constructing a directed graph initialises empty attribute, node, successor and predecessor dictionaries and, when incoming data is supplied, converts it to a graph through a shared conversion routine before applying name, node and edge data."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:19",
+      "form": "why",
+      "query": "Why does my graph built from another graph share no structure with the original?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/classes/digraph.py::function::__init__::343"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456005"
+      },
+      "scenario": "Constructing a directed graph initialises empty attribute, node, successor and predecessor dictionaries and, when incoming data is supplied, converts it to a graph through a shared conversion routine before applying name, node and edge data."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:19",
+      "form": "what",
+      "query": "What is the behavior of graph construction for an edge list, a graph of the same class, a graph of a different class, and no data at all?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/classes/digraph.py::function::__init__::343"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456005"
+      },
+      "scenario": "Constructing a directed graph initialises empty attribute, node, successor and predecessor dictionaries and, when incoming data is supplied, converts it to a graph through a shared conversion routine before applying name, node and edge data."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:21",
+      "form": "issue",
+      "query": "Counting short cycles in a large directed graph, the enumerator yielded cycles starting with every rotation of the same loop, and profiling showed neighbourhood lookups dominate. The search runs depth-first from a given prefix with a length bound, wraps the graph in a neighbourhood cache, and locks prefix nodes against revisiting. I want the search mechanics, the cache's effect, and which rotations of a cycle are produced.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456029"
+      },
+      "scenario": "Enumerating bounded-length simple cycles runs a depth-first search from a path prefix with a length budget, caching neighbourhood lookups and locking prefix nodes so they cannot be revisited, yielding each cycle that closes back to the start within the bound."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:21",
+      "form": "title",
+      "query": "Bounded cycle enumeration locks prefix and caches neighbourhoods",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456029"
+      },
+      "scenario": "Enumerating bounded-length simple cycles runs a depth-first search from a path prefix with a length budget, caching neighbourhood lookups and locking prefix nodes so they cannot be revisited, yielding each cycle that closes back to the start within the bound."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:21",
+      "form": "how",
+      "query": "How does the bounded-length simple cycle enumeration search and yield cycles?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456029"
+      },
+      "scenario": "Enumerating bounded-length simple cycles runs a depth-first search from a path prefix with a length budget, caching neighbourhood lookups and locking prefix nodes so they cannot be revisited, yielding each cycle that closes back to the start within the bound."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:21",
+      "form": "why",
+      "query": "Why does my cycle enumeration return every rotation of the same cycle?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456029"
+      },
+      "scenario": "Enumerating bounded-length simple cycles runs a depth-first search from a path prefix with a length budget, caching neighbourhood lookups and locking prefix nodes so they cannot be revisited, yielding each cycle that closes back to the start within the bound."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:21",
+      "form": "what",
+      "query": "What is the behavior of bounded cycle enumeration for a length bound of three, a prefix of several nodes, and cycles sharing nodes with the prefix?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/cycles.py::function::_bounded_cycle_search::416"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456029"
+      },
+      "scenario": "Enumerating bounded-length simple cycles runs a depth-first search from a path prefix with a length budget, caching neighbourhood lookups and locking prefix nodes so they cannot be revisited, yielding each cycle that closes back to the start within the bound."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:22",
+      "form": "issue",
+      "query": "Styling arrow labels in a network drawing, we found a helper that places text along an arrow at a configurable relative position with an option to keep it horizontal, attaching to an explicit axes or the current one. I want how the position maps onto the curve, what the horizontal option changes, and how the axes is chosen.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/drawing/nx_pylab.py::function::__init__::116"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456070"
+      },
+      "scenario": "An edge label helper positions text along a drawn arrow at a relative curve position, keeping it horizontal optionally, and attaches it to the given axes or the current one."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:22",
+      "form": "title",
+      "query": "Arrow labels positioned along the curve",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/drawing/nx_pylab.py::function::__init__::116"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456070"
+      },
+      "scenario": "An edge label helper positions text along a drawn arrow at a relative curve position, keeping it horizontal optionally, and attaches it to the given axes or the current one."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:22",
+      "form": "how",
+      "query": "How are text labels placed along drawn edges in the plotting layer?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/drawing/nx_pylab.py::function::__init__::116"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456070"
+      },
+      "scenario": "An edge label helper positions text along a drawn arrow at a relative curve position, keeping it horizontal optionally, and attaches it to the given axes or the current one."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:22",
+      "form": "why",
+      "query": "Why does my edge label sit at the arrow's middle by default?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/drawing/nx_pylab.py::function::__init__::116"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456070"
+      },
+      "scenario": "An edge label helper positions text along a drawn arrow at a relative curve position, keeping it horizontal optionally, and attaches it to the given axes or the current one."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:22",
+      "form": "what",
+      "query": "What is the behavior of edge label placement for positions near zero or one, curved arrows, and the keep-horizontal option?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/drawing/nx_pylab.py::function::__init__::116"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456070"
+      },
+      "scenario": "An edge label helper positions text along a drawn arrow at a relative curve position, keeping it horizontal optionally, and attaches it to the given axes or the current one."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:23",
+      "form": "issue",
+      "query": "Verifying our betweenness centrality numbers against a reference, the accumulation phase pops nodes off the discovery stack in reverse, adds each node's own dependency to its predecessors weighted by the ratio of path counts, and excludes the source node from centrality credit. I want the exact propagation formula, the reverse pop order's role, and why endpoints are excluded.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456047"
+      },
+      "scenario": "The betweenness accumulation step pops nodes in reverse discovery order, propagates each node's dependency to its predecessors scaled by path counts, and adds the accumulated dependency to a node's centrality unless it is the search source."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:23",
+      "form": "title",
+      "query": "Betweenness dependency propagation and source exclusion",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456047"
+      },
+      "scenario": "The betweenness accumulation step pops nodes in reverse discovery order, propagates each node's dependency to its predecessors scaled by path counts, and adds the accumulated dependency to a node's centrality unless it is the search source."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:23",
+      "form": "how",
+      "query": "How does the centrality algorithm accumulate dependencies across shortest paths?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456047"
+      },
+      "scenario": "The betweenness accumulation step pops nodes in reverse discovery order, propagates each node's dependency to its predecessors scaled by path counts, and adds the accumulated dependency to a node's centrality unless it is the search source."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:23",
+      "form": "why",
+      "query": "Why does the source node of each search get no betweenness credit?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456047"
+      },
+      "scenario": "The betweenness accumulation step pops nodes in reverse discovery order, propagates each node's dependency to its predecessors scaled by path counts, and adds the accumulated dependency to a node's centrality unless it is the search source."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:23",
+      "form": "what",
+      "query": "What is the behavior of the dependency accumulation for nodes on no shortest paths, endpoints of paths, and graphs with multiple equal shortest paths?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/centrality/betweenness.py::function::_accumulate_basic::461"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "single",
+        "community": "component::2::456047"
+      },
+      "scenario": "The betweenness accumulation step pops nodes in reverse discovery order, propagates each node's dependency to its predecessors scaled by path counts, and adds the accumulated dependency to a node's centrality unless it is the search source."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:24",
+      "form": "issue",
+      "query": "Choosing a cheap prefilter before full isomorphism checks, the library offers three screening levels: one comparing only degree sequences, one adding triangle counts, and one adding maximal clique counts, all built on a generic comparator that sorts per-node property tuples and bails out as soon as one property level mismatches. I want the three levels' strictness and cost, the early-exit order, and what a true result guarantees.",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69",
+        "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106",
+        "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456072"
+      },
+      "scenario": "Quick isomorphism screening compares per-node property tuples: the strict variant checks degree, triangle and clique counts, the medium variant degree and triangles, and the loosest only degrees, with a shared generic checker building sorted property tables per graph and returning false at the first mismatched property."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:24",
+      "form": "title",
+      "query": "Isomorphism screening levels compare degree, triangles, cliques",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69",
+        "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106",
+        "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456072"
+      },
+      "scenario": "Quick isomorphism screening compares per-node property tuples: the strict variant checks degree, triangle and clique counts, the medium variant degree and triangles, and the loosest only degrees, with a shared generic checker building sorted property tables per graph and returning false at the first mismatched property."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:24",
+      "form": "how",
+      "query": "How do the quick isomorphism prefilters compare graphs and when do they bail out?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69",
+        "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106",
+        "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456072"
+      },
+      "scenario": "Quick isomorphism screening compares per-node property tuples: the strict variant checks degree, triangle and clique counts, the medium variant degree and triangles, and the loosest only degrees, with a shared generic checker building sorted property tables per graph and returning false at the first mismatched property."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:24",
+      "form": "why",
+      "query": "Why did the quick prefilter say two graphs might be isomorphic when they are not?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69",
+        "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106",
+        "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456072"
+      },
+      "scenario": "Quick isomorphism screening compares per-node property tuples: the strict variant checks degree, triangle and clique counts, the medium variant degree and triangles, and the loosest only degrees, with a shared generic checker building sorted property tables per graph and returning false at the first mismatched property."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:24",
+      "form": "what",
+      "query": "What is the behavior of isomorphism screening for each property level, graphs of different sizes, and property sequences matching by multiset but not per node?",
+      "kind": "behaviour",
+      "scenario_kind": "behavior_question",
+      "emitted_nodes": [
+        "networkx/algorithms/isomorphism/isomorph.py::function::_properties_consistent::69",
+        "networkx/algorithms/isomorphism/isomorph.py::function::fast_could_be_isomorphic::106",
+        "networkx/algorithms/isomorphism/isomorph.py::function::faster_could_be_isomorphic::125"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456072"
+      },
+      "scenario": "Quick isomorphism screening compares per-node property tuples: the strict variant checks degree, triangle and clique counts, the medium variant degree and triangles, and the loosest only degrees, with a shared generic checker building sorted property tables per graph and returning false at the first mismatched property."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:25",
+      "form": "issue",
+      "query": "Seeding a layout algorithm with a Python random module instance, our reproducibility broke after the library switched internals to a NumPy-backed adapter that draws integers and choices through the NumPy generator API. One test also asked for an enormous random integer and, instead of failing, got routed through a special shim. I want how the adapter picks elements and ranges, the exclusive-versus-inclusive endpoint behaviour, the oversized-integer fallback, and what the factory accepts as a seed.",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/utils/misc.py::function::choice::400",
+        "networkx/utils/misc.py::function::randint::421",
+        "networkx/utils/misc.py::function::create_py_random_state::462"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456053"
+      },
+      "scenario": "The Python-style random adapter forwards to NumPy generators, picking one array element by random index, drawing range endpoints inclusively, and transparently switching to a bit-level Python shim when a requested upper bound exceeds the 64-bit integer maximum, while the factory accepts none, seeds, or existing generator objects."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:25",
+      "form": "title",
+      "query": "Python random adapter bridges NumPy generators and huge ints",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/utils/misc.py::function::choice::400",
+        "networkx/utils/misc.py::function::randint::421",
+        "networkx/utils/misc.py::function::create_py_random_state::462"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456053"
+      },
+      "scenario": "The Python-style random adapter forwards to NumPy generators, picking one array element by random index, drawing range endpoints inclusively, and transparently switching to a bit-level Python shim when a requested upper bound exceeds the 64-bit integer maximum, while the factory accepts none, seeds, or existing generator objects."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:25",
+      "form": "how",
+      "query": "How does the Python-style random adapter implement choices and integer draws over a NumPy generator?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/utils/misc.py::function::choice::400",
+        "networkx/utils/misc.py::function::randint::421",
+        "networkx/utils/misc.py::function::create_py_random_state::462"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456053"
+      },
+      "scenario": "The Python-style random adapter forwards to NumPy generators, picking one array element by random index, drawing range endpoints inclusively, and transparently switching to a bit-level Python shim when a requested upper bound exceeds the 64-bit integer maximum, while the factory accepts none, seeds, or existing generator objects."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:25",
+      "form": "why",
+      "query": "Why do my seeded layouts differ from runs using the standard random module directly?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/utils/misc.py::function::choice::400",
+        "networkx/utils/misc.py::function::randint::421",
+        "networkx/utils/misc.py::function::create_py_random_state::462"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456053"
+      },
+      "scenario": "The Python-style random adapter forwards to NumPy generators, picking one array element by random index, drawing range endpoints inclusively, and transparently switching to a bit-level Python shim when a requested upper bound exceeds the 64-bit integer maximum, while the factory accepts none, seeds, or existing generator objects."
+    },
+    {
+      "scenario_id": "networkx-networkx-6c1a31d:1:25",
+      "form": "what",
+      "query": "What is the behavior of the random adapter for inclusive ranges, bounds beyond 64-bit integers, and seeds given as none, integers or generator objects?",
+      "kind": "behaviour",
+      "scenario_kind": "bug",
+      "emitted_nodes": [
+        "networkx/utils/misc.py::function::choice::400",
+        "networkx/utils/misc.py::function::randint::421",
+        "networkx/utils/misc.py::function::create_py_random_state::462"
+      ],
+      "emitted_edges": [],
+      "uses_target_name": false,
+      "sampling": {
+        "relation": "same_file",
+        "community": "component::2::456053"
+      },
+      "scenario": "The Python-style random adapter forwards to NumPy generators, picking one array element by random index, drawing range endpoints inclusively, and transparently switching to a bit-level Python shim when a requested upper bound exceeds the 64-bit integer maximum, while the factory accepts none, seeds, or existing generator objects."
+    }
+  ],
+  "skipped": [
+    {
+      "emitted_nodes": [
+        "component::1::454455"
+      ],
+      "reason": "The target is a module export list constant with no behaviour of its own.",
+      "raw": "{\"scenario\": \"A module export list enumerates the public directed-acyclic-graph operations available for wildcard import.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a module export list constant with no behaviour of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "component::1::454644"
+      ],
+      "reason": "The target is a single-name module export list constant with no behaviour of its own.",
+      "raw": "{\"scenario\": \"A module export list restricts wildcard imports of the tree algorithms package to a single function.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target is a single-name module export list constant with no behaviour of its own.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "networkx/utils/heaps.py::function::__init__::144"
+      ],
+      "reason": "The target constructor only initialises null child, sibling and parent pointers; the heap behaviour lives in the push and pop operations.",
+      "raw": "{\"scenario\": \"A pairing-heap tree node stores a key and value plus four initially unset links for leftmost child, next and previous sibling and parent.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target constructor only initialises null child, sibling and parent pointers; the heap behaviour lives in the push and pop operations.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    },
+    {
+      "emitted_nodes": [
+        "networkx/utils/backends.py::function::__init__::2150"
+      ],
+      "reason": "The target constructor only stores a function, its arguments and a null result slot; the deferred evaluation behaviour lives elsewhere.",
+      "raw": "{\"scenario\": \"A lazily-evaluated wrapper stores a callable with its arguments and materialises the value on demand, caching it once computed.\", \"kind\": \"behavior_question\", \"issue\": \"\", \"title\": \"\", \"how\": \"\", \"why\": \"\", \"what\": \"\", \"skip\": true, \"reason\": \"The target constructor only stores a function, its arguments and a null result slot; the deferred evaluation behaviour lives elsewhere.\", \"uses_target_name\": [], \"model\": \"claude-sonnet-4.5\"}"
+    }
+  ]
+}
