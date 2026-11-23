@@ -1,0 +1,2439 @@
+[
+  {
+    "id": "rog_webqsp_test_0000",
+    "graph_id": "rog_webqsp/test/0000",
+    "split": "test",
+    "query": "what is the state flower of arizona",
+    "start_node": "Arizona",
+    "start_nodes": [
+      "Arizona"
+    ],
+    "emitted_nodes": [
+      "Saguaro"
+    ],
+    "emitted_edges": [
+      "e2732",
+      "e2426"
+    ],
+    "optimal_path": [
+      "Arizona",
+      "m.0hz8v06",
+      "Saguaro"
+    ],
+    "source_id": "WebQTest-44"
+  },
+  {
+    "id": "rog_webqsp_test_0001",
+    "graph_id": "rog_webqsp/test/0001",
+    "split": "test",
+    "query": "where was st peter killed",
+    "start_node": "Saint Peter",
+    "start_nodes": [
+      "Saint Peter"
+    ],
+    "emitted_nodes": [
+      "Rome"
+    ],
+    "emitted_edges": [
+      "e6578"
+    ],
+    "optimal_path": [
+      "Saint Peter",
+      "Rome"
+    ],
+    "source_id": "WebQTest-611"
+  },
+  {
+    "id": "rog_webqsp_test_0002",
+    "graph_id": "rog_webqsp/test/0002",
+    "split": "test",
+    "query": "what team did david beckham play for in 2011",
+    "start_node": "David Beckham",
+    "start_nodes": [
+      "David Beckham"
+    ],
+    "emitted_nodes": [
+      "LA Galaxy"
+    ],
+    "emitted_edges": [
+      "e342",
+      "e21"
+    ],
+    "optimal_path": [
+      "David Beckham",
+      "m.0w8w79m",
+      "LA Galaxy"
+    ],
+    "source_id": "WebQTest-121"
+  },
+  {
+    "id": "rog_webqsp_test_0003",
+    "graph_id": "rog_webqsp/test/0003",
+    "split": "test",
+    "query": "what are egyptian money called",
+    "start_node": "Egypt",
+    "start_nodes": [
+      "Egypt"
+    ],
+    "emitted_nodes": [
+      "Egyptian pound"
+    ],
+    "emitted_edges": [
+      "e3302"
+    ],
+    "optimal_path": [
+      "Egypt",
+      "Egyptian pound"
+    ],
+    "source_id": "WebQTest-654"
+  },
+  {
+    "id": "rog_webqsp_test_0004",
+    "graph_id": "rog_webqsp/test/0004",
+    "split": "test",
+    "query": "where does robin williams live 2011",
+    "start_node": "Robin Williams",
+    "start_nodes": [
+      "Robin Williams"
+    ],
+    "emitted_nodes": [
+      "San Francisco",
+      "Bloomfield Hills"
+    ],
+    "emitted_edges": [
+      "e1886",
+      "e4986",
+      "e3543",
+      "e556"
+    ],
+    "optimal_path": [
+      "Robin Williams",
+      "m.0bh5kjj",
+      "San Francisco"
+    ],
+    "source_id": "WebQTest-473"
+  },
+  {
+    "id": "rog_webqsp_test_0005",
+    "graph_id": "rog_webqsp/test/0005",
+    "split": "test",
+    "query": "what did steve mcnair died from",
+    "start_node": "Steve McNair",
+    "start_nodes": [
+      "Steve McNair"
+    ],
+    "emitted_nodes": [
+      "Ballistic trauma"
+    ],
+    "emitted_edges": [
+      "e3660"
+    ],
+    "optimal_path": [
+      "Steve McNair",
+      "Ballistic trauma"
+    ],
+    "source_id": "WebQTest-770"
+  },
+  {
+    "id": "rog_webqsp_test_0006",
+    "graph_id": "rog_webqsp/test/0006",
+    "split": "test",
+    "query": "who did veronica lake mary",
+    "start_node": "Veronica Lake",
+    "start_nodes": [
+      "Veronica Lake"
+    ],
+    "emitted_nodes": [
+      "Joseph A. McCarthy",
+      "Andr\u00e9 de Toth",
+      "Robert Carleton-Munro",
+      "John S. Detlie"
+    ],
+    "emitted_edges": [
+      "e1083",
+      "e3990",
+      "e338",
+      "e2663",
+      "e722",
+      "e1541",
+      "e940",
+      "e422"
+    ],
+    "optimal_path": [
+      "Veronica Lake",
+      "m.0h2qr4m",
+      "Joseph A. McCarthy"
+    ],
+    "source_id": "WebQTest-487"
+  },
+  {
+    "id": "rog_webqsp_test_0007",
+    "graph_id": "rog_webqsp/test/0007",
+    "split": "test",
+    "query": "what language group does germany belong to",
+    "start_node": "German Language",
+    "start_nodes": [
+      "German Language"
+    ],
+    "emitted_nodes": [
+      "Indo-European languages",
+      "Germanic languages",
+      "West Germanic languages"
+    ],
+    "emitted_edges": [
+      "e2644",
+      "e7780",
+      "e3914"
+    ],
+    "optimal_path": [
+      "German Language",
+      "Indo-European languages"
+    ],
+    "source_id": "WebQTest-716"
+  },
+  {
+    "id": "rog_webqsp_test_0008",
+    "graph_id": "rog_webqsp/test/0008",
+    "split": "test",
+    "query": "what did galileo do to become famous",
+    "start_node": "Galileo Galilei",
+    "start_nodes": [
+      "Galileo Galilei"
+    ],
+    "emitted_nodes": [
+      "Mathematician",
+      "Physicist",
+      "Astrologer",
+      "Astronomer",
+      "Scientist"
+    ],
+    "emitted_edges": [
+      "e1900",
+      "e3900",
+      "e8572",
+      "e2232",
+      "e1816"
+    ],
+    "optimal_path": [
+      "Galileo Galilei",
+      "Mathematician"
+    ],
+    "source_id": "WebQTest-582"
+  },
+  {
+    "id": "rog_webqsp_test_0009",
+    "graph_id": "rog_webqsp/test/0009",
+    "split": "test",
+    "query": "who is princess leia in star wars",
+    "start_node": "Leia Organa",
+    "start_nodes": [
+      "Leia Organa"
+    ],
+    "emitted_nodes": [
+      "Carrie Fisher"
+    ],
+    "emitted_edges": [
+      "e162",
+      "e3340"
+    ],
+    "optimal_path": [
+      "Leia Organa",
+      "m.0wc74kc",
+      "Carrie Fisher"
+    ],
+    "source_id": "WebQTest-463"
+  },
+  {
+    "id": "rog_webqsp_test_0010",
+    "graph_id": "rog_webqsp/test/0010",
+    "split": "test",
+    "query": "what is arkansas state capitol",
+    "start_node": "Arkansas State Capitol",
+    "start_nodes": [
+      "Arkansas State Capitol"
+    ],
+    "emitted_nodes": [
+      "Little Rock"
+    ],
+    "emitted_edges": [
+      "e1832"
+    ],
+    "optimal_path": [
+      "Arkansas State Capitol",
+      "Little Rock"
+    ],
+    "source_id": "WebQTest-564"
+  },
+  {
+    "id": "rog_webqsp_test_0011",
+    "graph_id": "rog_webqsp/test/0011",
+    "split": "test",
+    "query": "what time is it in texas houston right now",
+    "start_node": "Houston",
+    "start_nodes": [
+      "Houston"
+    ],
+    "emitted_nodes": [
+      "Central Time Zone"
+    ],
+    "emitted_edges": [
+      "e3322"
+    ],
+    "optimal_path": [
+      "Houston",
+      "Central Time Zone"
+    ],
+    "source_id": "WebQTest-462"
+  },
+  {
+    "id": "rog_webqsp_test_0012",
+    "graph_id": "rog_webqsp/test/0012",
+    "split": "test",
+    "query": "what type of government was formed when italy unified",
+    "start_node": "Italy",
+    "start_nodes": [
+      "Italy"
+    ],
+    "emitted_nodes": [
+      "Unitary state",
+      "Parliamentary republic",
+      "Constitutional republic"
+    ],
+    "emitted_edges": [
+      "e4032",
+      "e1789",
+      "e4408"
+    ],
+    "optimal_path": [
+      "Italy",
+      "Unitary state"
+    ],
+    "source_id": "WebQTest-329"
+  },
+  {
+    "id": "rog_webqsp_test_0013",
+    "graph_id": "rog_webqsp/test/0013",
+    "split": "test",
+    "query": "what countries share borders with spain",
+    "start_node": "Spain",
+    "start_nodes": [
+      "Spain"
+    ],
+    "emitted_nodes": [
+      "France",
+      "Andorra",
+      "Gibraltar",
+      "Portugal",
+      "Morocco"
+    ],
+    "emitted_edges": [
+      "e63",
+      "e10594",
+      "e163",
+      "e583",
+      "e5227",
+      "e1917",
+      "e122",
+      "e4421"
+    ],
+    "optimal_path": [
+      "Spain",
+      "House of Bourbon",
+      "France"
+    ],
+    "source_id": "WebQTest-341"
+  },
+  {
+    "id": "rog_webqsp_test_0014",
+    "graph_id": "rog_webqsp/test/0014",
+    "split": "test",
+    "query": "what was robert burns famous for",
+    "start_node": "Robert Burns",
+    "start_nodes": [
+      "Robert Burns"
+    ],
+    "emitted_nodes": [
+      "Bard",
+      "Author",
+      "Writer",
+      "Poet"
+    ],
+    "emitted_edges": [
+      "e1476",
+      "e5862",
+      "e4200",
+      "e5612"
+    ],
+    "optimal_path": [
+      "Robert Burns",
+      "Bard"
+    ],
+    "source_id": "WebQTest-384"
+  },
+  {
+    "id": "rog_webqsp_test_0015",
+    "graph_id": "rog_webqsp/test/0015",
+    "split": "test",
+    "query": "what is the name of airport in new york",
+    "start_node": "New York City",
+    "start_nodes": [
+      "New York City"
+    ],
+    "emitted_nodes": [
+      "John F. Kennedy International Airport"
+    ],
+    "emitted_edges": [
+      "e891"
+    ],
+    "optimal_path": [
+      "New York City",
+      "John F. Kennedy International Airport"
+    ],
+    "source_id": "WebQTest-984"
+  },
+  {
+    "id": "rog_webqsp_test_0016",
+    "graph_id": "rog_webqsp/test/0016",
+    "split": "test",
+    "query": "what county is st james city fl in",
+    "start_node": "St. James City",
+    "start_nodes": [
+      "St. James City"
+    ],
+    "emitted_nodes": [
+      "Lee County"
+    ],
+    "emitted_edges": [
+      "e1079"
+    ],
+    "optimal_path": [
+      "St. James City",
+      "Lee County"
+    ],
+    "source_id": "WebQTest-675"
+  },
+  {
+    "id": "rog_webqsp_test_0017",
+    "graph_id": "rog_webqsp/test/0017",
+    "split": "test",
+    "query": "where is kansas city",
+    "start_node": "Kansas City",
+    "start_nodes": [
+      "Kansas City"
+    ],
+    "emitted_nodes": [
+      "Platte County"
+    ],
+    "emitted_edges": [
+      "e7091"
+    ],
+    "optimal_path": [
+      "Kansas City",
+      "Platte County"
+    ],
+    "source_id": "WebQTest-953"
+  },
+  {
+    "id": "rog_webqsp_test_0018",
+    "graph_id": "rog_webqsp/test/0018",
+    "split": "test",
+    "query": "what school did martin luther king jr received his doctorate degree from",
+    "start_node": "Martin Luther King, Jr.",
+    "start_nodes": [
+      "Martin Luther King, Jr."
+    ],
+    "emitted_nodes": [
+      "Boston University"
+    ],
+    "emitted_edges": [
+      "e9",
+      "e2986"
+    ],
+    "optimal_path": [
+      "Martin Luther King, Jr.",
+      "m.02wp75f",
+      "Boston University"
+    ],
+    "source_id": "WebQTest-583"
+  },
+  {
+    "id": "rog_webqsp_test_0019",
+    "graph_id": "rog_webqsp/test/0019",
+    "split": "test",
+    "query": "what the time zone in england",
+    "start_node": "England",
+    "start_nodes": [
+      "England"
+    ],
+    "emitted_nodes": [
+      "Greenwich Mean Time Zone"
+    ],
+    "emitted_edges": [
+      "e11702"
+    ],
+    "optimal_path": [
+      "England",
+      "Greenwich Mean Time Zone"
+    ],
+    "source_id": "WebQTest-506"
+  },
+  {
+    "id": "rog_webqsp_test_0020",
+    "graph_id": "rog_webqsp/test/0020",
+    "split": "test",
+    "query": "what type of currency do they use in thailand",
+    "start_node": "Thailand",
+    "start_nodes": [
+      "Thailand"
+    ],
+    "emitted_nodes": [
+      "Thai baht"
+    ],
+    "emitted_edges": [
+      "e3642"
+    ],
+    "optimal_path": [
+      "Thailand",
+      "Thai baht"
+    ],
+    "source_id": "WebQTest-181"
+  },
+  {
+    "id": "rog_webqsp_test_0021",
+    "graph_id": "rog_webqsp/test/0021",
+    "split": "test",
+    "query": "who will play mr gray in the film",
+    "start_node": "Christian Grey",
+    "start_nodes": [
+      "Christian Grey"
+    ],
+    "emitted_nodes": [
+      "Jamie Dornan"
+    ],
+    "emitted_edges": [
+      "e240",
+      "e147"
+    ],
+    "optimal_path": [
+      "Christian Grey",
+      "Male",
+      "Jamie Dornan"
+    ],
+    "source_id": "WebQTest-51"
+  },
+  {
+    "id": "rog_webqsp_test_0022",
+    "graph_id": "rog_webqsp/test/0022",
+    "split": "test",
+    "query": "what league are the indianapolis colts in",
+    "start_node": "Indianapolis Colts",
+    "start_nodes": [
+      "Indianapolis Colts"
+    ],
+    "emitted_nodes": [
+      "AFC South",
+      "American Football Conference",
+      "National Football League"
+    ],
+    "emitted_edges": [
+      "e253",
+      "e5175",
+      "e2410",
+      "e5479"
+    ],
+    "optimal_path": [
+      "Indianapolis Colts",
+      "AFC South"
+    ],
+    "source_id": "WebQTest-418"
+  },
+  {
+    "id": "rog_webqsp_test_0023",
+    "graph_id": "rog_webqsp/test/0023",
+    "split": "test",
+    "query": "who plays kenneth",
+    "start_node": "Kenneth Parcell",
+    "start_nodes": [
+      "Kenneth Parcell"
+    ],
+    "emitted_nodes": [
+      "Jack McBrayer"
+    ],
+    "emitted_edges": [
+      "e110",
+      "e977"
+    ],
+    "optimal_path": [
+      "Kenneth Parcell",
+      "m.03hbzrb",
+      "Jack McBrayer"
+    ],
+    "source_id": "WebQTest-417"
+  },
+  {
+    "id": "rog_webqsp_test_0024",
+    "graph_id": "rog_webqsp/test/0024",
+    "split": "test",
+    "query": "what language do most australians speak",
+    "start_node": "Australia",
+    "start_nodes": [
+      "Australia"
+    ],
+    "emitted_nodes": [
+      "Esperanto Language",
+      "Lojban",
+      "English Language"
+    ],
+    "emitted_edges": [
+      "e7162",
+      "e1808",
+      "e1325"
+    ],
+    "optimal_path": [
+      "Australia",
+      "Esperanto Language"
+    ],
+    "source_id": "WebQTest-513"
+  },
+  {
+    "id": "rog_webqsp_test_0025",
+    "graph_id": "rog_webqsp/test/0025",
+    "split": "test",
+    "query": "what russian language called",
+    "start_node": "Russia",
+    "start_nodes": [
+      "Russia"
+    ],
+    "emitted_nodes": [
+      "Russian Language"
+    ],
+    "emitted_edges": [
+      "e1221"
+    ],
+    "optimal_path": [
+      "Russia",
+      "Russian Language"
+    ],
+    "source_id": "WebQTest-589"
+  },
+  {
+    "id": "rog_webqsp_test_0026",
+    "graph_id": "rog_webqsp/test/0026",
+    "split": "test",
+    "query": "who is richard pryor son",
+    "start_node": "Richard Pryor",
+    "start_nodes": [
+      "Richard Pryor"
+    ],
+    "emitted_nodes": [
+      "Steven Pryor",
+      "Richard Pryor Jr.",
+      "Franklin Pryor"
+    ],
+    "emitted_edges": [
+      "e477",
+      "e5040",
+      "e4119"
+    ],
+    "optimal_path": [
+      "Richard Pryor",
+      "Steven Pryor"
+    ],
+    "source_id": "WebQTest-340"
+  },
+  {
+    "id": "rog_webqsp_test_0027",
+    "graph_id": "rog_webqsp/test/0027",
+    "split": "test",
+    "query": "who was the first president of the afl",
+    "start_node": "American Football League",
+    "start_nodes": [
+      "American Football League"
+    ],
+    "emitted_nodes": [
+      "Bud Adams",
+      "Lamar Hunt"
+    ],
+    "emitted_edges": [
+      "e773",
+      "e458"
+    ],
+    "optimal_path": [
+      "American Football League",
+      "Bud Adams"
+    ],
+    "source_id": "WebQTest-408"
+  },
+  {
+    "id": "rog_webqsp_test_0028",
+    "graph_id": "rog_webqsp/test/0028",
+    "split": "test",
+    "query": "what language do people from greece speak",
+    "start_node": "Greece",
+    "start_nodes": [
+      "Greece"
+    ],
+    "emitted_nodes": [
+      "Albanian language",
+      "Greek Language"
+    ],
+    "emitted_edges": [
+      "e3703",
+      "e1805"
+    ],
+    "optimal_path": [
+      "Greece",
+      "Albanian language"
+    ],
+    "source_id": "WebQTest-810"
+  },
+  {
+    "id": "rog_webqsp_test_0029",
+    "graph_id": "rog_webqsp/test/0029",
+    "split": "test",
+    "query": "what language do chinese people write in",
+    "start_node": "Chinese language",
+    "start_nodes": [
+      "Chinese language"
+    ],
+    "emitted_nodes": [
+      "Simplified Chinese character",
+      "Chinese characters",
+      "N\u00fcshu script",
+      "Traditional Chinese characters",
+      "'Phags-pa script"
+    ],
+    "emitted_edges": [
+      "e1030",
+      "e681",
+      "e1957",
+      "e1606",
+      "e1874"
+    ],
+    "optimal_path": [
+      "Chinese language",
+      "Simplified Chinese character"
+    ],
+    "source_id": "WebQTest-383"
+  },
+  {
+    "id": "rog_webqsp_test_0030",
+    "graph_id": "rog_webqsp/test/0030",
+    "split": "test",
+    "query": "what team did aguero play for",
+    "start_node": "Sergio Ag\u00fcero",
+    "start_nodes": [
+      "Sergio Ag\u00fcero"
+    ],
+    "emitted_nodes": [
+      "Manchester City F.C.",
+      "Atl\u00e9tico Madrid",
+      "Club Atl\u00e9tico Independiente",
+      "Argentina national football team"
+    ],
+    "emitted_edges": [
+      "e438",
+      "e1910",
+      "e35",
+      "e2560",
+      "e1511",
+      "e512",
+      "e1095"
+    ],
+    "optimal_path": [
+      "Sergio Ag\u00fcero",
+      "m.0w9d95t",
+      "Manchester City F.C."
+    ],
+    "source_id": "WebQTest-680"
+  },
+  {
+    "id": "rog_webqsp_test_0031",
+    "graph_id": "rog_webqsp/test/0031",
+    "split": "test",
+    "query": "what 5 countries border switzerland",
+    "start_node": "Switzerland",
+    "start_nodes": [
+      "Switzerland"
+    ],
+    "emitted_nodes": [
+      "France",
+      "Italy",
+      "Germany",
+      "Austria",
+      "Liechtenstein"
+    ],
+    "emitted_edges": [
+      "e11",
+      "e1544",
+      "e9264",
+      "e5516",
+      "e61",
+      "e2395",
+      "e2049"
+    ],
+    "optimal_path": [
+      "Switzerland",
+      "FEMEN",
+      "France"
+    ],
+    "source_id": "WebQTest-888"
+  },
+  {
+    "id": "rog_webqsp_test_0032",
+    "graph_id": "rog_webqsp/test/0032",
+    "split": "test",
+    "query": "what school did sir ernest rutherford go to",
+    "start_node": "Ernest Rutherford",
+    "start_nodes": [
+      "Ernest Rutherford"
+    ],
+    "emitted_nodes": [
+      "University of Cambridge",
+      "Trinity College, Cambridge",
+      "Nelson College",
+      "University of New Zealand",
+      "University of Canterbury"
+    ],
+    "emitted_edges": [
+      "e496",
+      "e169",
+      "e2841",
+      "e3938",
+      "e1515",
+      "e3442",
+      "e3402",
+      "e4642",
+      "e900"
+    ],
+    "optimal_path": [
+      "Ernest Rutherford",
+      "United Kingdom",
+      "University of Cambridge"
+    ],
+    "source_id": "WebQTest-205"
+  },
+  {
+    "id": "rog_webqsp_test_0033",
+    "graph_id": "rog_webqsp/test/0033",
+    "split": "test",
+    "query": "what county is st paul va in",
+    "start_node": "St. Paul",
+    "start_nodes": [
+      "St. Paul"
+    ],
+    "emitted_nodes": [
+      "Wise County",
+      "Russell County"
+    ],
+    "emitted_edges": [
+      "e676",
+      "e2974"
+    ],
+    "optimal_path": [
+      "St. Paul",
+      "Wise County"
+    ],
+    "source_id": "WebQTest-279"
+  },
+  {
+    "id": "rog_webqsp_test_0034",
+    "graph_id": "rog_webqsp/test/0034",
+    "split": "test",
+    "query": "in which continent is germany",
+    "start_node": "Germany",
+    "start_nodes": [
+      "Germany"
+    ],
+    "emitted_nodes": [
+      "Europe"
+    ],
+    "emitted_edges": [
+      "e5338"
+    ],
+    "optimal_path": [
+      "Germany",
+      "Europe"
+    ],
+    "source_id": "WebQTest-218"
+  },
+  {
+    "id": "rog_webqsp_test_0035",
+    "graph_id": "rog_webqsp/test/0035",
+    "split": "test",
+    "query": "who 's dating claire danes",
+    "start_node": "Claire Danes",
+    "start_nodes": [
+      "Claire Danes"
+    ],
+    "emitted_nodes": [
+      "Hugh Dancy"
+    ],
+    "emitted_edges": [
+      "e494",
+      "e802"
+    ],
+    "optimal_path": [
+      "Claire Danes",
+      "m.05nn8xy",
+      "Hugh Dancy"
+    ],
+    "source_id": "WebQTest-278"
+  },
+  {
+    "id": "rog_webqsp_test_0036",
+    "graph_id": "rog_webqsp/test/0036",
+    "split": "test",
+    "query": "where is the ufc headquarters",
+    "start_node": "Ultimate Fighting Championship",
+    "start_nodes": [
+      "Ultimate Fighting Championship"
+    ],
+    "emitted_nodes": [
+      "Las Vegas"
+    ],
+    "emitted_edges": [
+      "e2124",
+      "e2032"
+    ],
+    "optimal_path": [
+      "Ultimate Fighting Championship",
+      "m.03gbyq5",
+      "Las Vegas"
+    ],
+    "source_id": "WebQTest-311"
+  },
+  {
+    "id": "rog_webqsp_test_0037",
+    "graph_id": "rog_webqsp/test/0037",
+    "split": "test",
+    "query": "what is jamie oliver children names",
+    "start_node": "Jamie Oliver",
+    "start_nodes": [
+      "Jamie Oliver"
+    ],
+    "emitted_nodes": [
+      "Poppy Honey Rosie Oliver",
+      "Daisy Boo Pamela Oliver",
+      "Petal Blossom Rainbow Oliver",
+      "Buddy Bear Maurice Oliver"
+    ],
+    "emitted_edges": [
+      "e1403",
+      "e292",
+      "e491",
+      "e2908"
+    ],
+    "optimal_path": [
+      "Jamie Oliver",
+      "Poppy Honey Rosie Oliver"
+    ],
+    "source_id": "WebQTest-304"
+  },
+  {
+    "id": "rog_webqsp_test_0038",
+    "graph_id": "rog_webqsp/test/0038",
+    "split": "test",
+    "query": "what are the official colors of the dallas cowboys",
+    "start_node": "Dallas Cowboys",
+    "start_nodes": [
+      "Dallas Cowboys"
+    ],
+    "emitted_nodes": [
+      "White",
+      "Royal blue",
+      "Blue",
+      "Silver",
+      "Navy Blue"
+    ],
+    "emitted_edges": [
+      "e1604",
+      "e6122",
+      "e1920",
+      "e4774",
+      "e3896"
+    ],
+    "optimal_path": [
+      "Dallas Cowboys",
+      "White"
+    ],
+    "source_id": "WebQTest-302"
+  },
+  {
+    "id": "rog_webqsp_test_0039",
+    "graph_id": "rog_webqsp/test/0039",
+    "split": "test",
+    "query": "where is the time zone line in south dakota",
+    "start_node": "South Dakota",
+    "start_nodes": [
+      "South Dakota"
+    ],
+    "emitted_nodes": [
+      "Mountain Time Zone",
+      "Central Time Zone"
+    ],
+    "emitted_edges": [
+      "e7322",
+      "e6670"
+    ],
+    "optimal_path": [
+      "South Dakota",
+      "Mountain Time Zone"
+    ],
+    "source_id": "WebQTest-439"
+  },
+  {
+    "id": "rog_webqsp_test_0040",
+    "graph_id": "rog_webqsp/test/0040",
+    "split": "test",
+    "query": "what language do navajo people speak",
+    "start_node": "Navajo people",
+    "start_nodes": [
+      "Navajo people"
+    ],
+    "emitted_nodes": [
+      "Navajo Language",
+      "Spanish Language",
+      "English Language"
+    ],
+    "emitted_edges": [
+      "e976",
+      "e264",
+      "e7900"
+    ],
+    "optimal_path": [
+      "Navajo people",
+      "Navajo Language"
+    ],
+    "source_id": "WebQTest-196"
+  },
+  {
+    "id": "rog_webqsp_test_0041",
+    "graph_id": "rog_webqsp/test/0041",
+    "split": "test",
+    "query": "what type of art did leonardo da vinci make",
+    "start_node": "Leonardo da Vinci",
+    "start_nodes": [
+      "Leonardo da Vinci"
+    ],
+    "emitted_nodes": [
+      "Painting",
+      "Sculpture",
+      "Drawing"
+    ],
+    "emitted_edges": [
+      "e5136",
+      "e6858",
+      "e3096"
+    ],
+    "optimal_path": [
+      "Leonardo da Vinci",
+      "Painting"
+    ],
+    "source_id": "WebQTest-645"
+  },
+  {
+    "id": "rog_webqsp_test_0042",
+    "graph_id": "rog_webqsp/test/0042",
+    "split": "test",
+    "query": "what kind of money do they use in germany",
+    "start_node": "Germany",
+    "start_nodes": [
+      "Germany"
+    ],
+    "emitted_nodes": [
+      "Euro"
+    ],
+    "emitted_edges": [
+      "e9448"
+    ],
+    "optimal_path": [
+      "Germany",
+      "Euro"
+    ],
+    "source_id": "WebQTest-481"
+  },
+  {
+    "id": "rog_webqsp_test_0043",
+    "graph_id": "rog_webqsp/test/0043",
+    "split": "test",
+    "query": "which states does the colorado river run through",
+    "start_node": "Colorado River",
+    "start_nodes": [
+      "Colorado River"
+    ],
+    "emitted_nodes": [
+      "Arizona",
+      "Colorado",
+      "Nevada",
+      "California"
+    ],
+    "emitted_edges": [
+      "e3647",
+      "e588",
+      "e719",
+      "e6559"
+    ],
+    "optimal_path": [
+      "Colorado River",
+      "Arizona"
+    ],
+    "source_id": "WebQTest-212"
+  },
+  {
+    "id": "rog_webqsp_test_0044",
+    "graph_id": "rog_webqsp/test/0044",
+    "split": "test",
+    "query": "who is keyshia cole dad",
+    "start_node": "Keyshia Cole",
+    "start_nodes": [
+      "Keyshia Cole"
+    ],
+    "emitted_nodes": [
+      "Sal Gibson",
+      "Francine Lons",
+      "Leon Cole"
+    ],
+    "emitted_edges": [
+      "e6790",
+      "e6587",
+      "e8029"
+    ],
+    "optimal_path": [
+      "Keyshia Cole",
+      "Sal Gibson"
+    ],
+    "source_id": "WebQTest-21"
+  },
+  {
+    "id": "rog_webqsp_test_0045",
+    "graph_id": "rog_webqsp/test/0045",
+    "split": "test",
+    "query": "what timezone is the state of michigan and",
+    "start_node": "Michigan",
+    "start_nodes": [
+      "Michigan"
+    ],
+    "emitted_nodes": [
+      "UTC\u221205:00",
+      "Eastern Time Zone",
+      "Central Time Zone"
+    ],
+    "emitted_edges": [
+      "e6776",
+      "e11604",
+      "e3776"
+    ],
+    "optimal_path": [
+      "Michigan",
+      "UTC\u221205:00"
+    ],
+    "source_id": "WebQTest-636"
+  },
+  {
+    "id": "rog_webqsp_test_0046",
+    "graph_id": "rog_webqsp/test/0046",
+    "split": "test",
+    "query": "what part did winona ryder play in star trek",
+    "start_node": "Star Trek",
+    "start_nodes": [
+      "Star Trek",
+      "Winona Ryder"
+    ],
+    "emitted_nodes": [
+      "Amanda Grayson"
+    ],
+    "emitted_edges": [
+      "e12037"
+    ],
+    "optimal_path": [
+      "Star Trek",
+      "Amanda Grayson"
+    ],
+    "source_id": "WebQTest-456"
+  },
+  {
+    "id": "rog_webqsp_test_0047",
+    "graph_id": "rog_webqsp/test/0047",
+    "split": "test",
+    "query": "who rules denmark right now",
+    "start_node": "Denmark",
+    "start_nodes": [
+      "Denmark"
+    ],
+    "emitted_nodes": [
+      "Helle Thorning-Schmidt",
+      "Margrethe II of Denmark",
+      "Margrethe Vestager"
+    ],
+    "emitted_edges": [
+      "e8227",
+      "e6776",
+      "e6713"
+    ],
+    "optimal_path": [
+      "Denmark",
+      "Helle Thorning-Schmidt"
+    ],
+    "source_id": "WebQTest-186"
+  },
+  {
+    "id": "rog_webqsp_test_0048",
+    "graph_id": "rog_webqsp/test/0048",
+    "split": "test",
+    "query": "what political party does julia gillard belong to",
+    "start_node": "Julia Gillard",
+    "start_nodes": [
+      "Julia Gillard"
+    ],
+    "emitted_nodes": [
+      "Australian Labor Party",
+      "Queensland Labor Party"
+    ],
+    "emitted_edges": [
+      "e342",
+      "e172",
+      "e176",
+      "e33"
+    ],
+    "optimal_path": [
+      "Julia Gillard",
+      "m.046vpjr",
+      "Australian Labor Party"
+    ],
+    "source_id": "WebQTest-650"
+  },
+  {
+    "id": "rog_webqsp_test_0049",
+    "graph_id": "rog_webqsp/test/0049",
+    "split": "test",
+    "query": "what kind of guitar did george harrison use",
+    "start_node": "George Harrison",
+    "start_nodes": [
+      "George Harrison"
+    ],
+    "emitted_nodes": [
+      "Rickenbacker 360/12",
+      "Fender Stratocaster"
+    ],
+    "emitted_edges": [
+      "e7590",
+      "e9105"
+    ],
+    "optimal_path": [
+      "George Harrison",
+      "Rickenbacker 360/12"
+    ],
+    "source_id": "WebQTest-195"
+  },
+  {
+    "id": "rog_webqsp_test_0050",
+    "graph_id": "rog_webqsp/test/0050",
+    "split": "test",
+    "query": "what did shakespeare become famous for",
+    "start_node": "William Shakespeare",
+    "start_nodes": [
+      "William Shakespeare"
+    ],
+    "emitted_nodes": [
+      "Author",
+      "Actor",
+      "Playwright",
+      "Lyricist",
+      "Poet"
+    ],
+    "emitted_edges": [
+      "e6592",
+      "e2418",
+      "e6606",
+      "e8006",
+      "e4643"
+    ],
+    "optimal_path": [
+      "William Shakespeare",
+      "Author"
+    ],
+    "source_id": "WebQTest-316"
+  },
+  {
+    "id": "rog_webqsp_test_0051",
+    "graph_id": "rog_webqsp/test/0051",
+    "split": "test",
+    "query": "who are the senators of hawaii 2012",
+    "start_node": "Hawaii",
+    "start_nodes": [
+      "Hawaii"
+    ],
+    "emitted_nodes": [
+      "Mazie Hirono"
+    ],
+    "emitted_edges": [
+      "e258",
+      "e3513"
+    ],
+    "optimal_path": [
+      "Hawaii",
+      "United States of America",
+      "Mazie Hirono"
+    ],
+    "source_id": "WebQTest-671"
+  },
+  {
+    "id": "rog_webqsp_test_0052",
+    "graph_id": "rog_webqsp/test/0052",
+    "split": "test",
+    "query": "what money do i use in costa rica",
+    "start_node": "Costa Rica",
+    "start_nodes": [
+      "Costa Rica"
+    ],
+    "emitted_nodes": [
+      "Costa Rican col\u00f3n"
+    ],
+    "emitted_edges": [
+      "e2142"
+    ],
+    "optimal_path": [
+      "Costa Rica",
+      "Costa Rican col\u00f3n"
+    ],
+    "source_id": "WebQTest-547"
+  },
+  {
+    "id": "rog_webqsp_test_0053",
+    "graph_id": "rog_webqsp/test/0053",
+    "split": "test",
+    "query": "what did george orwell died of",
+    "start_node": "George Orwell",
+    "start_nodes": [
+      "George Orwell"
+    ],
+    "emitted_nodes": [
+      "Tuberculosis"
+    ],
+    "emitted_edges": [
+      "e7626"
+    ],
+    "optimal_path": [
+      "George Orwell",
+      "Tuberculosis"
+    ],
+    "source_id": "WebQTest-52"
+  },
+  {
+    "id": "rog_webqsp_test_0054",
+    "graph_id": "rog_webqsp/test/0054",
+    "split": "test",
+    "query": "who is thor heyerdahl",
+    "start_node": "Thor Heyerdahl",
+    "start_nodes": [
+      "Thor Heyerdahl"
+    ],
+    "emitted_nodes": [
+      "Ethnographer",
+      "Film director",
+      "Scientist",
+      "Film Producer",
+      "Cinematographer",
+      "Adventurer"
+    ],
+    "emitted_edges": [
+      "e1892",
+      "e1744",
+      "e1242",
+      "e2460",
+      "e132",
+      "e1478"
+    ],
+    "optimal_path": [
+      "Thor Heyerdahl",
+      "Ethnographer"
+    ],
+    "source_id": "WebQTest-704"
+  },
+  {
+    "id": "rog_webqsp_test_0055",
+    "graph_id": "rog_webqsp/test/0055",
+    "split": "test",
+    "query": "who did steve spurrier play pro football for",
+    "start_node": "Steve Spurrier",
+    "start_nodes": [
+      "Steve Spurrier"
+    ],
+    "emitted_nodes": [
+      "San Francisco 49ers",
+      "Tampa Bay Buccaneers"
+    ],
+    "emitted_edges": [
+      "e191",
+      "e878",
+      "e459",
+      "e1976"
+    ],
+    "optimal_path": [
+      "Steve Spurrier",
+      "m.0hpcpht",
+      "San Francisco 49ers"
+    ],
+    "source_id": "WebQTest-1025"
+  },
+  {
+    "id": "rog_webqsp_test_0056",
+    "graph_id": "rog_webqsp/test/0056",
+    "split": "test",
+    "query": "what was the cause of death for bruce lee",
+    "start_node": "Bruce Lee",
+    "start_nodes": [
+      "Bruce Lee"
+    ],
+    "emitted_nodes": [
+      "Cerebral edema"
+    ],
+    "emitted_edges": [
+      "e4614"
+    ],
+    "optimal_path": [
+      "Bruce Lee",
+      "Cerebral edema"
+    ],
+    "source_id": "WebQTest-249"
+  },
+  {
+    "id": "rog_webqsp_test_0057",
+    "graph_id": "rog_webqsp/test/0057",
+    "split": "test",
+    "query": "what is the capital of australia victoria state",
+    "start_node": "Victoria",
+    "start_nodes": [
+      "Victoria"
+    ],
+    "emitted_nodes": [
+      "Melbourne"
+    ],
+    "emitted_edges": [
+      "e192"
+    ],
+    "optimal_path": [
+      "Victoria",
+      "Melbourne"
+    ],
+    "source_id": "WebQTest-699"
+  },
+  {
+    "id": "rog_webqsp_test_0058",
+    "graph_id": "rog_webqsp/test/0058",
+    "split": "test",
+    "query": "where do ireland play rugby union",
+    "start_node": "Ireland national rugby union team",
+    "start_nodes": [
+      "Ireland national rugby union team"
+    ],
+    "emitted_nodes": [
+      "Aviva Stadium"
+    ],
+    "emitted_edges": [
+      "e10"
+    ],
+    "optimal_path": [
+      "Ireland national rugby union team",
+      "Aviva Stadium"
+    ],
+    "source_id": "WebQTest-996"
+  },
+  {
+    "id": "rog_webqsp_test_0059",
+    "graph_id": "rog_webqsp/test/0059",
+    "split": "test",
+    "query": "who did reese witherspoon get married to",
+    "start_node": "Reese Witherspoon",
+    "start_nodes": [
+      "Reese Witherspoon"
+    ],
+    "emitted_nodes": [
+      "Jim Toth"
+    ],
+    "emitted_edges": [
+      "e1548",
+      "e4402"
+    ],
+    "optimal_path": [
+      "Reese Witherspoon",
+      "Tennessee James Toth",
+      "Jim Toth"
+    ],
+    "source_id": "WebQTest-308"
+  },
+  {
+    "id": "rog_webqsp_test_0060",
+    "graph_id": "rog_webqsp/test/0060",
+    "split": "test",
+    "query": "what happened to dunkirk during ww2",
+    "start_node": "Dunkirk",
+    "start_nodes": [
+      "Dunkirk"
+    ],
+    "emitted_nodes": [
+      "Siege of Dunkirk",
+      "Battle of Dunkirk"
+    ],
+    "emitted_edges": [
+      "e599",
+      "e72"
+    ],
+    "optimal_path": [
+      "Dunkirk",
+      "Siege of Dunkirk"
+    ],
+    "source_id": "WebQTest-989"
+  },
+  {
+    "id": "rog_webqsp_test_0061",
+    "graph_id": "rog_webqsp/test/0061",
+    "split": "test",
+    "query": "what does bolivia border",
+    "start_node": "Bolivia",
+    "start_nodes": [
+      "Bolivia"
+    ],
+    "emitted_nodes": [
+      "Peru",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Paraguay"
+    ],
+    "emitted_edges": [
+      "e4",
+      "e3232",
+      "e205",
+      "e1561",
+      "e2342",
+      "e138",
+      "e2888",
+      "e218",
+      "e6275"
+    ],
+    "optimal_path": [
+      "Bolivia",
+      "Sim\u00f3n Bol\u00edvar",
+      "Peru"
+    ],
+    "source_id": "WebQTest-823"
+  },
+  {
+    "id": "rog_webqsp_test_0062",
+    "graph_id": "rog_webqsp/test/0062",
+    "split": "test",
+    "query": "what year did the seahawks win the superbowl",
+    "start_node": "Seattle Seahawks",
+    "start_nodes": [
+      "Seattle Seahawks"
+    ],
+    "emitted_nodes": [
+      "Super Bowl XLVIII"
+    ],
+    "emitted_edges": [
+      "e1673"
+    ],
+    "optimal_path": [
+      "Seattle Seahawks",
+      "Super Bowl XLVIII"
+    ],
+    "source_id": "WebQTest-163"
+  },
+  {
+    "id": "rog_webqsp_test_0063",
+    "graph_id": "rog_webqsp/test/0063",
+    "split": "test",
+    "query": "where did the latin language originate from",
+    "start_node": "Latin Language",
+    "start_nodes": [
+      "Latin Language"
+    ],
+    "emitted_nodes": [
+      "Indo-European languages",
+      "Italic languages"
+    ],
+    "emitted_edges": [
+      "e1168",
+      "e709"
+    ],
+    "optimal_path": [
+      "Latin Language",
+      "Indo-European languages"
+    ],
+    "source_id": "WebQTest-284"
+  },
+  {
+    "id": "rog_webqsp_test_0064",
+    "graph_id": "rog_webqsp/test/0064",
+    "split": "test",
+    "query": "where do the seattle seahawks play",
+    "start_node": "Seattle Seahawks",
+    "start_nodes": [
+      "Seattle Seahawks"
+    ],
+    "emitted_nodes": [
+      "CenturyLink Field"
+    ],
+    "emitted_edges": [
+      "e323"
+    ],
+    "optimal_path": [
+      "Seattle Seahawks",
+      "CenturyLink Field"
+    ],
+    "source_id": "WebQTest-784"
+  },
+  {
+    "id": "rog_webqsp_test_0065",
+    "graph_id": "rog_webqsp/test/0065",
+    "split": "test",
+    "query": "where did al qaeda attack",
+    "start_node": "Al-Qaeda",
+    "start_nodes": [
+      "Al-Qaeda"
+    ],
+    "emitted_nodes": [
+      "September 11 attacks",
+      "Taliban insurgency"
+    ],
+    "emitted_edges": [
+      "e647",
+      "e24",
+      "e1166"
+    ],
+    "optimal_path": [
+      "Al-Qaeda",
+      "September 11 attacks"
+    ],
+    "source_id": "WebQTest-502"
+  },
+  {
+    "id": "rog_webqsp_test_0066",
+    "graph_id": "rog_webqsp/test/0066",
+    "split": "test",
+    "query": "where was the temple of karnak built",
+    "start_node": "Karnak",
+    "start_nodes": [
+      "Karnak"
+    ],
+    "emitted_nodes": [
+      "Luxor Governorate",
+      "Egypt"
+    ],
+    "emitted_edges": [
+      "e2447",
+      "e1046"
+    ],
+    "optimal_path": [
+      "Karnak",
+      "Luxor Governorate"
+    ],
+    "source_id": "WebQTest-331"
+  },
+  {
+    "id": "rog_webqsp_test_0067",
+    "graph_id": "rog_webqsp/test/0067",
+    "split": "test",
+    "query": "where does the celtics practice",
+    "start_node": "Boston Celtics",
+    "start_nodes": [
+      "Boston Celtics"
+    ],
+    "emitted_nodes": [
+      "TD Garden",
+      "XL Center"
+    ],
+    "emitted_edges": [
+      "e981",
+      "e1253"
+    ],
+    "optimal_path": [
+      "Boston Celtics",
+      "TD Garden"
+    ],
+    "source_id": "WebQTest-870"
+  },
+  {
+    "id": "rog_webqsp_test_0068",
+    "graph_id": "rog_webqsp/test/0068",
+    "split": "test",
+    "query": "what country did adolf hitler control",
+    "start_node": "Adolf Hitler",
+    "start_nodes": [
+      "Adolf Hitler"
+    ],
+    "emitted_nodes": [
+      "Nazi Germany"
+    ],
+    "emitted_edges": [
+      "e338",
+      "e127"
+    ],
+    "optimal_path": [
+      "Adolf Hitler",
+      "Berlin",
+      "Nazi Germany"
+    ],
+    "source_id": "WebQTest-54"
+  },
+  {
+    "id": "rog_webqsp_test_0069",
+    "graph_id": "rog_webqsp/test/0069",
+    "split": "test",
+    "query": "where is denmark situated",
+    "start_node": "Denmark",
+    "start_nodes": [
+      "Denmark"
+    ],
+    "emitted_nodes": [
+      "Scandinavia",
+      "Nordic countries"
+    ],
+    "emitted_edges": [
+      "e8591",
+      "e455"
+    ],
+    "optimal_path": [
+      "Denmark",
+      "Scandinavia"
+    ],
+    "source_id": "WebQTest-514"
+  },
+  {
+    "id": "rog_webqsp_test_0070",
+    "graph_id": "rog_webqsp/test/0070",
+    "split": "test",
+    "query": "what superbowl did the baltimore ravens win",
+    "start_node": "Baltimore Ravens",
+    "start_nodes": [
+      "Baltimore Ravens"
+    ],
+    "emitted_nodes": [
+      "Super Bowl XXXV",
+      "2013 AFC Championship Game",
+      "Super Bowl XLVII",
+      "2001 AFC Championship Game"
+    ],
+    "emitted_edges": [
+      "e4450",
+      "e3083",
+      "e2404",
+      "e3357"
+    ],
+    "optimal_path": [
+      "Baltimore Ravens",
+      "Super Bowl XXXV"
+    ],
+    "source_id": "WebQTest-915"
+  },
+  {
+    "id": "rog_webqsp_test_0071",
+    "graph_id": "rog_webqsp/test/0071",
+    "split": "test",
+    "query": "who does peyton manning play football for",
+    "start_node": "Peyton Manning",
+    "start_nodes": [
+      "Peyton Manning"
+    ],
+    "emitted_nodes": [
+      "Denver Broncos"
+    ],
+    "emitted_edges": [
+      "e100",
+      "e1596"
+    ],
+    "optimal_path": [
+      "Peyton Manning",
+      "m.0jh9fcj",
+      "Denver Broncos"
+    ],
+    "source_id": "WebQTest-110"
+  },
+  {
+    "id": "rog_webqsp_test_0072",
+    "graph_id": "rog_webqsp/test/0072",
+    "split": "test",
+    "query": "where was martin luther king jr raised",
+    "start_node": "Martin Luther King, Jr.",
+    "start_nodes": [
+      "Martin Luther King, Jr."
+    ],
+    "emitted_nodes": [
+      "Atlanta"
+    ],
+    "emitted_edges": [
+      "e9686"
+    ],
+    "optimal_path": [
+      "Martin Luther King, Jr.",
+      "Atlanta"
+    ],
+    "source_id": "WebQTest-267"
+  },
+  {
+    "id": "rog_webqsp_test_0073",
+    "graph_id": "rog_webqsp/test/0073",
+    "split": "test",
+    "query": "who is michael j fox wife",
+    "start_node": "Michael J. Fox",
+    "start_nodes": [
+      "Michael J. Fox"
+    ],
+    "emitted_nodes": [
+      "Tracy Pollan"
+    ],
+    "emitted_edges": [
+      "e73",
+      "e507"
+    ],
+    "optimal_path": [
+      "Michael J. Fox",
+      "m.0z80nnc",
+      "Tracy Pollan"
+    ],
+    "source_id": "WebQTest-132"
+  },
+  {
+    "id": "rog_webqsp_test_0074",
+    "graph_id": "rog_webqsp/test/0074",
+    "split": "test",
+    "query": "where did benjamin franklin work",
+    "start_node": "Benjamin Franklin",
+    "start_nodes": [
+      "Benjamin Franklin"
+    ],
+    "emitted_nodes": [
+      "United States Postal Service",
+      "James Franklin Printing Shop",
+      "Josiah Franklin"
+    ],
+    "emitted_edges": [
+      "e165",
+      "e1522",
+      "e3500",
+      "e5567",
+      "e246"
+    ],
+    "optimal_path": [
+      "Benjamin Franklin",
+      "m.040vj_w",
+      "United States Postal Service"
+    ],
+    "source_id": "WebQTest-986"
+  },
+  {
+    "id": "rog_webqsp_test_0075",
+    "graph_id": "rog_webqsp/test/0075",
+    "split": "test",
+    "query": "what is the zip code for azle texas",
+    "start_node": "Azle",
+    "start_nodes": [
+      "Azle"
+    ],
+    "emitted_nodes": [
+      "76098",
+      "76020"
+    ],
+    "emitted_edges": [
+      "e810",
+      "e2298"
+    ],
+    "optimal_path": [
+      "Azle",
+      "76098"
+    ],
+    "source_id": "WebQTest-893"
+  },
+  {
+    "id": "rog_webqsp_test_0076",
+    "graph_id": "rog_webqsp/test/0076",
+    "split": "test",
+    "query": "where do john lennon die",
+    "start_node": "John Lennon",
+    "start_nodes": [
+      "John Lennon"
+    ],
+    "emitted_nodes": [
+      "New York City"
+    ],
+    "emitted_edges": [
+      "e653"
+    ],
+    "optimal_path": [
+      "John Lennon",
+      "New York City"
+    ],
+    "source_id": "WebQTest-805"
+  },
+  {
+    "id": "rog_webqsp_test_0077",
+    "graph_id": "rog_webqsp/test/0077",
+    "split": "test",
+    "query": "where obama went to school",
+    "start_node": "Barack Obama",
+    "start_nodes": [
+      "Barack Obama"
+    ],
+    "emitted_nodes": [
+      "Occidental College",
+      "Punahou School",
+      "State Elementary School Menteng 01",
+      "Noelani Elementary School",
+      "Harvard Law School",
+      "Columbia University",
+      "St. Francis of Assisi Catholic School"
+    ],
+    "emitted_edges": [
+      "e332",
+      "e3922",
+      "e1016",
+      "e1559",
+      "e760",
+      "e144",
+      "e4589",
+      "e2293",
+      "e1101",
+      "e9242",
+      "e5857",
+      "e6420",
+      "e1689",
+      "e7340"
+    ],
+    "optimal_path": [
+      "Barack Obama",
+      "m.02nqgpk",
+      "Occidental College"
+    ],
+    "source_id": "WebQTest-255"
+  },
+  {
+    "id": "rog_webqsp_test_0078",
+    "graph_id": "rog_webqsp/test/0078",
+    "split": "test",
+    "query": "what is the government system of malaysia",
+    "start_node": "Malaysia",
+    "start_nodes": [
+      "Malaysia"
+    ],
+    "emitted_nodes": [
+      "Parliamentary system",
+      "Elective monarchy",
+      "Democracy",
+      "Constitutional monarchy"
+    ],
+    "emitted_edges": [
+      "e1011",
+      "e1190",
+      "e521",
+      "e2270"
+    ],
+    "optimal_path": [
+      "Malaysia",
+      "Parliamentary system"
+    ],
+    "source_id": "WebQTest-516"
+  },
+  {
+    "id": "rog_webqsp_test_0079",
+    "graph_id": "rog_webqsp/test/0079",
+    "split": "test",
+    "query": "who does albert pujols play for 2012",
+    "start_node": "Albert Pujols",
+    "start_nodes": [
+      "Albert Pujols"
+    ],
+    "emitted_nodes": [
+      "Scottsdale Scorpions",
+      "Los Angeles Angels of Anaheim"
+    ],
+    "emitted_edges": [
+      "e873",
+      "e868",
+      "e381",
+      "e452"
+    ],
+    "optimal_path": [
+      "Albert Pujols",
+      "m.05kb0jt",
+      "Scottsdale Scorpions"
+    ],
+    "source_id": "WebQTest-313"
+  },
+  {
+    "id": "rog_webqsp_test_0080",
+    "graph_id": "rog_webqsp/test/0080",
+    "split": "test",
+    "query": "who was vice president after kennedy died",
+    "start_node": "John F. Kennedy",
+    "start_nodes": [
+      "John F. Kennedy"
+    ],
+    "emitted_nodes": [
+      "Lyndon B. Johnson"
+    ],
+    "emitted_edges": [
+      "e3417"
+    ],
+    "optimal_path": [
+      "John F. Kennedy",
+      "Lyndon B. Johnson"
+    ],
+    "source_id": "WebQTest-13"
+  },
+  {
+    "id": "rog_webqsp_test_0081",
+    "graph_id": "rog_webqsp/test/0081",
+    "split": "test",
+    "query": "what type of government does france use",
+    "start_node": "France",
+    "start_nodes": [
+      "France"
+    ],
+    "emitted_nodes": [
+      "Semi-presidential system",
+      "Unitary state",
+      "Constitutional republic"
+    ],
+    "emitted_edges": [
+      "e2834",
+      "e637",
+      "e3205"
+    ],
+    "optimal_path": [
+      "France",
+      "Semi-presidential system"
+    ],
+    "source_id": "WebQTest-185"
+  },
+  {
+    "id": "rog_webqsp_test_0082",
+    "graph_id": "rog_webqsp/test/0082",
+    "split": "test",
+    "query": "where did djokovic come from",
+    "start_node": "Novak Djokovic",
+    "start_nodes": [
+      "Novak Djokovic"
+    ],
+    "emitted_nodes": [
+      "Serbia"
+    ],
+    "emitted_edges": [
+      "e1130"
+    ],
+    "optimal_path": [
+      "Novak Djokovic",
+      "Serbia"
+    ],
+    "source_id": "WebQTest-600"
+  },
+  {
+    "id": "rog_webqsp_test_0083",
+    "graph_id": "rog_webqsp/test/0083",
+    "split": "test",
+    "query": "what year did the golden state warriors win their first nba championship",
+    "start_node": "Golden State Warriors",
+    "start_nodes": [
+      "Golden State Warriors"
+    ],
+    "emitted_nodes": [
+      "1975 NBA Finals"
+    ],
+    "emitted_edges": [
+      "e574"
+    ],
+    "optimal_path": [
+      "Golden State Warriors",
+      "1975 NBA Finals"
+    ],
+    "source_id": "WebQTest-911"
+  },
+  {
+    "id": "rog_webqsp_test_0084",
+    "graph_id": "rog_webqsp/test/0084",
+    "split": "test",
+    "query": "who is the king of cambodia now",
+    "start_node": "Cambodia",
+    "start_nodes": [
+      "Cambodia"
+    ],
+    "emitted_nodes": [
+      "Norodom Sihamoni"
+    ],
+    "emitted_edges": [
+      "e167"
+    ],
+    "optimal_path": [
+      "Cambodia",
+      "Norodom Sihamoni"
+    ],
+    "source_id": "WebQTest-918"
+  },
+  {
+    "id": "rog_webqsp_test_0085",
+    "graph_id": "rog_webqsp/test/0085",
+    "split": "test",
+    "query": "what did king henry viii rule",
+    "start_node": "Henry VIII of England",
+    "start_nodes": [
+      "Henry VIII of England"
+    ],
+    "emitted_nodes": [
+      "England"
+    ],
+    "emitted_edges": [
+      "e1971"
+    ],
+    "optimal_path": [
+      "Henry VIII of England",
+      "England"
+    ],
+    "source_id": "WebQTest-585"
+  },
+  {
+    "id": "rog_webqsp_test_0086",
+    "graph_id": "rog_webqsp/test/0086",
+    "split": "test",
+    "query": "what town was martin luther king assassinated in",
+    "start_node": "Martin Luther King, Jr.",
+    "start_nodes": [
+      "Martin Luther King, Jr."
+    ],
+    "emitted_nodes": [
+      "Memphis"
+    ],
+    "emitted_edges": [
+      "e7120"
+    ],
+    "optimal_path": [
+      "Martin Luther King, Jr.",
+      "Memphis"
+    ],
+    "source_id": "WebQTest-23"
+  },
+  {
+    "id": "rog_webqsp_test_0087",
+    "graph_id": "rog_webqsp/test/0087",
+    "split": "test",
+    "query": "what are abraham sons names",
+    "start_node": "Abraham",
+    "start_nodes": [
+      "Abraham"
+    ],
+    "emitted_nodes": [
+      "Midian",
+      "Isaac",
+      "Medan",
+      "Ishmael",
+      "Zimran",
+      "Jokshan",
+      "Ishbak",
+      "Shuah"
+    ],
+    "emitted_edges": [
+      "e1112",
+      "e2951",
+      "e1085",
+      "e243",
+      "e761",
+      "e1289",
+      "e759",
+      "e703"
+    ],
+    "optimal_path": [
+      "Abraham",
+      "Midian"
+    ],
+    "source_id": "WebQTest-125"
+  },
+  {
+    "id": "rog_webqsp_test_0088",
+    "graph_id": "rog_webqsp/test/0088",
+    "split": "test",
+    "query": "what county is san diego ca",
+    "start_node": "San Diego",
+    "start_nodes": [
+      "San Diego"
+    ],
+    "emitted_nodes": [
+      "San Diego County"
+    ],
+    "emitted_edges": [
+      "e2514"
+    ],
+    "optimal_path": [
+      "San Diego",
+      "San Diego County"
+    ],
+    "source_id": "WebQTest-962"
+  },
+  {
+    "id": "rog_webqsp_test_0089",
+    "graph_id": "rog_webqsp/test/0089",
+    "split": "test",
+    "query": "who will coach carolina panthers in 2013",
+    "start_node": "Carolina Panthers",
+    "start_nodes": [
+      "Carolina Panthers"
+    ],
+    "emitted_nodes": [
+      "Ron Rivera"
+    ],
+    "emitted_edges": [
+      "e206"
+    ],
+    "optimal_path": [
+      "Carolina Panthers",
+      "Ron Rivera"
+    ],
+    "source_id": "WebQTest-861"
+  },
+  {
+    "id": "rog_webqsp_test_0090",
+    "graph_id": "rog_webqsp/test/0090",
+    "split": "test",
+    "query": "what currency is used in panama",
+    "start_node": "Panama",
+    "start_nodes": [
+      "Panama"
+    ],
+    "emitted_nodes": [
+      "Panamanian balboa",
+      "United States Dollar"
+    ],
+    "emitted_edges": [
+      "e1944",
+      "e3277"
+    ],
+    "optimal_path": [
+      "Panama",
+      "Panamanian balboa"
+    ],
+    "source_id": "WebQTest-469"
+  },
+  {
+    "id": "rog_webqsp_test_0091",
+    "graph_id": "rog_webqsp/test/0091",
+    "split": "test",
+    "query": "what is the new movie john carter about",
+    "start_node": "John Carter",
+    "start_nodes": [
+      "John Carter"
+    ],
+    "emitted_nodes": [
+      "Action Film",
+      "Adventure Film",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "emitted_edges": [
+      "e6018",
+      "e336",
+      "e5322",
+      "e892"
+    ],
+    "optimal_path": [
+      "John Carter",
+      "Action Film"
+    ],
+    "source_id": "WebQTest-780"
+  },
+  {
+    "id": "rog_webqsp_test_0092",
+    "graph_id": "rog_webqsp/test/0092",
+    "split": "test",
+    "query": "who plays voldemort",
+    "start_node": "Lord Voldemort",
+    "start_nodes": [
+      "Lord Voldemort"
+    ],
+    "emitted_nodes": [
+      "Richard Bremmer",
+      "Frank Dillane",
+      "Hero Fiennes-Tiffin",
+      "Ralph Fiennes",
+      "Christian Coulson"
+    ],
+    "emitted_edges": [
+      "e94",
+      "e2179",
+      "e575",
+      "e1307",
+      "e269",
+      "e7747"
+    ],
+    "optimal_path": [
+      "Lord Voldemort",
+      "Male",
+      "Richard Bremmer"
+    ],
+    "source_id": "WebQTest-927"
+  },
+  {
+    "id": "rog_webqsp_test_0093",
+    "graph_id": "rog_webqsp/test/0093",
+    "split": "test",
+    "query": "who plays the voice of kitt in knight rider",
+    "start_node": "Knight Rider",
+    "start_nodes": [
+      "Knight Rider"
+    ],
+    "emitted_nodes": [
+      "William Daniels"
+    ],
+    "emitted_edges": [
+      "e682",
+      "e424"
+    ],
+    "optimal_path": [
+      "Knight Rider",
+      "m.03lj4m5",
+      "William Daniels"
+    ],
+    "source_id": "WebQTest-68"
+  },
+  {
+    "id": "rog_webqsp_test_0094",
+    "graph_id": "rog_webqsp/test/0094",
+    "split": "test",
+    "query": "what did the ancient romans speak",
+    "start_node": "Roman Empire",
+    "start_nodes": [
+      "Roman Empire"
+    ],
+    "emitted_nodes": [
+      "Latin Language"
+    ],
+    "emitted_edges": [
+      "e1264"
+    ],
+    "optimal_path": [
+      "Roman Empire",
+      "Latin Language"
+    ],
+    "source_id": "WebQTest-490"
+  },
+  {
+    "id": "rog_webqsp_test_0095",
+    "graph_id": "rog_webqsp/test/0095",
+    "split": "test",
+    "query": "what killed john bonham",
+    "start_node": "John Bonham",
+    "start_nodes": [
+      "John Bonham"
+    ],
+    "emitted_nodes": [
+      "Inhalation of vomit"
+    ],
+    "emitted_edges": [
+      "e259"
+    ],
+    "optimal_path": [
+      "John Bonham",
+      "Inhalation of vomit"
+    ],
+    "source_id": "WebQTest-441"
+  },
+  {
+    "id": "rog_webqsp_test_0096",
+    "graph_id": "rog_webqsp/test/0096",
+    "split": "test",
+    "query": "where did venus williams come from",
+    "start_node": "Venus Williams",
+    "start_nodes": [
+      "Venus Williams"
+    ],
+    "emitted_nodes": [
+      "Lynwood"
+    ],
+    "emitted_edges": [
+      "e935"
+    ],
+    "optimal_path": [
+      "Venus Williams",
+      "Lynwood"
+    ],
+    "source_id": "WebQTest-468"
+  },
+  {
+    "id": "rog_webqsp_test_0097",
+    "graph_id": "rog_webqsp/test/0097",
+    "split": "test",
+    "query": "who plays chuck bass in gossip girl",
+    "start_node": "Chuck Bass",
+    "start_nodes": [
+      "Chuck Bass",
+      "Gossip Girl"
+    ],
+    "emitted_nodes": [
+      "Ed Westwick"
+    ],
+    "emitted_edges": [
+      "e1801"
+    ],
+    "optimal_path": [
+      "Chuck Bass",
+      "Ed Westwick"
+    ],
+    "source_id": "WebQTest-711"
+  },
+  {
+    "id": "rog_webqsp_test_0098",
+    "graph_id": "rog_webqsp/test/0098",
+    "split": "test",
+    "query": "who plays john connor",
+    "start_node": "John Connor",
+    "start_nodes": [
+      "John Connor"
+    ],
+    "emitted_nodes": [
+      "Christian Bale",
+      "Edward Furlong",
+      "Nick Stahl",
+      "Michael Edwards",
+      "Dalton Abbott"
+    ],
+    "emitted_edges": [
+      "e59",
+      "e68",
+      "e209",
+      "e237",
+      "e346",
+      "e1479",
+      "e587",
+      "e1009"
+    ],
+    "optimal_path": [
+      "John Connor",
+      "m.04m5b3q",
+      "Christian Bale"
+    ],
+    "source_id": "WebQTest-1028"
+  },
+  {
+    "id": "rog_webqsp_test_0099",
+    "graph_id": "rog_webqsp/test/0099",
+    "split": "test",
+    "query": "what book did tupac write",
+    "start_node": "Tupac Shakur",
+    "start_nodes": [
+      "Tupac Shakur"
+    ],
+    "emitted_nodes": [
+      "The Rose That Grew from Concrete",
+      "Tupac",
+      "The rose that grew from concrete"
+    ],
+    "emitted_edges": [
+      "e1519",
+      "e1600",
+      "e186"
+    ],
+    "optimal_path": [
+      "Tupac Shakur",
+      "The Rose That Grew from Concrete"
+    ],
+    "source_id": "WebQTest-382"
+  }
+]

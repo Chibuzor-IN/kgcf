@@ -1,0 +1,2352 @@
+[
+  {
+    "id": "rog_cwq_test_0000",
+    "graph_id": "rog_cwq/test/0000",
+    "split": "test",
+    "query": "What nation that neighbors France is the home of Prignon Fant\u00c3\u00b4me La Gourmande beer?",
+    "start_node": "Prignon Fant\u00f4me La Gourmande",
+    "start_nodes": [
+      "Prignon Fant\u00f4me La Gourmande",
+      "Country",
+      "France"
+    ],
+    "emitted_nodes": [
+      "Belgium"
+    ],
+    "emitted_edges": [
+      "e9916"
+    ],
+    "optimal_path": [
+      "Prignon Fant\u00f4me La Gourmande",
+      "Belgium"
+    ],
+    "source_id": "WebQTrn-241_e4ddf37f1344bc533ac60131a15569f9"
+  },
+  {
+    "id": "rog_cwq_test_0001",
+    "graph_id": "rog_cwq/test/0001",
+    "split": "test",
+    "query": "Who is the actor that played Jacob Black in the film with a character named Ms. Cope?",
+    "start_node": "Jacob Black",
+    "start_nodes": [
+      "Jacob Black",
+      "Ms. Cope"
+    ],
+    "emitted_nodes": [
+      "Taylor Lautner"
+    ],
+    "emitted_edges": [
+      "e284",
+      "e3027"
+    ],
+    "optimal_path": [
+      "Jacob Black",
+      "m.05tflhw",
+      "Taylor Lautner"
+    ],
+    "source_id": "WebQTrn-2039_9a7450b35d7a9ae892c106403e0e4e3b"
+  },
+  {
+    "id": "rog_cwq_test_0002",
+    "graph_id": "rog_cwq/test/0002",
+    "split": "test",
+    "query": "Which system of money is utilized in the country that includes, Santiago de Cuba Province?",
+    "start_node": "Santiago de Cuba Province",
+    "start_nodes": [
+      "Santiago de Cuba Province"
+    ],
+    "emitted_nodes": [
+      "Cuban peso",
+      "Cuban convertible peso"
+    ],
+    "emitted_edges": [
+      "e872",
+      "e540",
+      "e1912"
+    ],
+    "optimal_path": [
+      "Santiago de Cuba Province",
+      "Cuba",
+      "Cuban peso"
+    ],
+    "source_id": "WebQTrn-3694_4089d6d7ba86121ff285b80865682a7c"
+  },
+  {
+    "id": "rog_cwq_test_0003",
+    "graph_id": "rog_cwq/test/0003",
+    "split": "test",
+    "query": "Where did Kevin Hart attend university, that has greater than 9153 postgraduates?",
+    "start_node": "Kevin Hart",
+    "start_nodes": [
+      "Kevin Hart"
+    ],
+    "emitted_nodes": [
+      "Temple University"
+    ],
+    "emitted_edges": [
+      "e1259",
+      "e2276"
+    ],
+    "optimal_path": [
+      "Kevin Hart",
+      "m.0n1khzm",
+      "Temple University"
+    ],
+    "source_id": "WebQTrn-3376_ba923c7252439706e2733b02103b7ba5"
+  },
+  {
+    "id": "rog_cwq_test_0004",
+    "graph_id": "rog_cwq/test/0004",
+    "split": "test",
+    "query": "What educational institution has a football sports team named Northern Colorado Bears is in Greeley, Colorado?",
+    "start_node": "Northern Colorado Bears football",
+    "start_nodes": [
+      "Northern Colorado Bears football",
+      "College/University",
+      "Greeley"
+    ],
+    "emitted_nodes": [
+      "University of Northern Colorado"
+    ],
+    "emitted_edges": [
+      "e4216"
+    ],
+    "optimal_path": [
+      "Northern Colorado Bears football",
+      "University of Northern Colorado"
+    ],
+    "source_id": "WebQTrn-3251_d8cddfe5e947e414b7735780ef1efff8"
+  },
+  {
+    "id": "rog_cwq_test_0005",
+    "graph_id": "rog_cwq/test/0005",
+    "split": "test",
+    "query": "Who is the man in the position of head coach of the squad that earned victory in the 2011 AFC Championship Game?",
+    "start_node": "2011 AFC Championship Game",
+    "start_nodes": [
+      "2011 AFC Championship Game"
+    ],
+    "emitted_nodes": [
+      "Mike Tomlin"
+    ],
+    "emitted_edges": [
+      "e572",
+      "e1406"
+    ],
+    "optimal_path": [
+      "2011 AFC Championship Game",
+      "Pittsburgh Steelers",
+      "Mike Tomlin"
+    ],
+    "source_id": "WebQTrn-237_f43785599ba51bf943f98f8d9bbf102a"
+  },
+  {
+    "id": "rog_cwq_test_0006",
+    "graph_id": "rog_cwq/test/0006",
+    "split": "test",
+    "query": "What country that borders Germany has the smallest ISO numeric?",
+    "start_node": "Germany",
+    "start_nodes": [
+      "Germany",
+      "Country"
+    ],
+    "emitted_nodes": [
+      "Austria"
+    ],
+    "emitted_edges": [
+      "e67",
+      "e8340"
+    ],
+    "optimal_path": [
+      "Germany",
+      "1900 Summer Olympics",
+      "Austria"
+    ],
+    "source_id": "WebQTrn-849_87460bf17e29c445a270424ee7c886ce"
+  },
+  {
+    "id": "rog_cwq_test_0007",
+    "graph_id": "rog_cwq/test/0007",
+    "split": "test",
+    "query": "What movie was Miley Cyrus in with a character named Theresa Russo?",
+    "start_node": "g.121sxjvg",
+    "start_nodes": [
+      "g.121sxjvg",
+      "Miley Cyrus"
+    ],
+    "emitted_nodes": [
+      "Wizards on Deck with Hannah Montana"
+    ],
+    "emitted_edges": [
+      "e491",
+      "e7968"
+    ],
+    "optimal_path": [
+      "g.121sxjvg",
+      "m.010tvsqx",
+      "Wizards on Deck with Hannah Montana"
+    ],
+    "source_id": "WebQTest-1923_53fa50559ec52976eb1f02fc6bd5ae76"
+  },
+  {
+    "id": "rog_cwq_test_0008",
+    "graph_id": "rog_cwq/test/0008",
+    "split": "test",
+    "query": "What was the occupation of the person who said \"War is too important a matter to be left to the military.\"?",
+    "start_node": "War is too important a matter to be left to the military.",
+    "start_nodes": [
+      "War is too important a matter to be left to the military."
+    ],
+    "emitted_nodes": [
+      "Statesman",
+      "Publisher",
+      "Physician",
+      "Writer",
+      "Journalist"
+    ],
+    "emitted_edges": [
+      "e126",
+      "e190",
+      "e148",
+      "e140",
+      "e228",
+      "e246"
+    ],
+    "optimal_path": [
+      "War is too important a matter to be left to the military.",
+      "Georges Cl\u00e9menceau",
+      "Statesman"
+    ],
+    "source_id": "WebQTest-43_6988da193226944bb48ca59b2115a2b6"
+  },
+  {
+    "id": "rog_cwq_test_0009",
+    "graph_id": "rog_cwq/test/0009",
+    "split": "test",
+    "query": "What movie has Charlie Hunnam been in, and the netflix_id is smallest?",
+    "start_node": "Charlie Hunnam",
+    "start_nodes": [
+      "Charlie Hunnam"
+    ],
+    "emitted_nodes": [
+      "Abandon"
+    ],
+    "emitted_edges": [
+      "e755",
+      "e1266"
+    ],
+    "optimal_path": [
+      "Charlie Hunnam",
+      "m.03js8v1",
+      "Abandon"
+    ],
+    "source_id": "WebQTest-537_a52d362d7abdae05ae86743bdb72a808"
+  },
+  {
+    "id": "rog_cwq_test_0010",
+    "graph_id": "rog_cwq/test/0010",
+    "split": "test",
+    "query": "People from the country that contains Nord-Est Department speak what  languages today?",
+    "start_node": "Nord-Est Department",
+    "start_nodes": [
+      "Nord-Est Department"
+    ],
+    "emitted_nodes": [
+      "Haitian Creole",
+      "French"
+    ],
+    "emitted_edges": [
+      "e285",
+      "e1756",
+      "e1362"
+    ],
+    "optimal_path": [
+      "Nord-Est Department",
+      "Haiti",
+      "Haitian Creole"
+    ],
+    "source_id": "WebQTest-100_524908899a8aa334a18a0ac00f8f2fe6"
+  },
+  {
+    "id": "rog_cwq_test_0011",
+    "graph_id": "rog_cwq/test/0011",
+    "split": "test",
+    "query": "What historical figure died on 912 BC and was a child of King Solomon?",
+    "start_node": "Solomon",
+    "start_nodes": [
+      "Solomon"
+    ],
+    "emitted_nodes": [
+      "Rehoboam"
+    ],
+    "emitted_edges": [
+      "e806"
+    ],
+    "optimal_path": [
+      "Solomon",
+      "Rehoboam"
+    ],
+    "source_id": "WebQTest-1667_00790b1fc8cab3b0beea1a08d4c633d9"
+  },
+  {
+    "id": "rog_cwq_test_0012",
+    "graph_id": "rog_cwq/test/0012",
+    "split": "test",
+    "query": "What country in Eastern Europe uses Yugoslave dinar as its currency?",
+    "start_node": "Eastern Europe",
+    "start_nodes": [
+      "Eastern Europe",
+      "Yugoslav dinar",
+      "Country"
+    ],
+    "emitted_nodes": [
+      "Socialist Federal Republic of Yugoslavia"
+    ],
+    "emitted_edges": [
+      "e1043"
+    ],
+    "optimal_path": [
+      "Eastern Europe",
+      "Socialist Federal Republic of Yugoslavia"
+    ],
+    "source_id": "WebQTrn-513_45edfb1ca18b998b529351260be38b7f"
+  },
+  {
+    "id": "rog_cwq_test_0013",
+    "graph_id": "rog_cwq/test/0013",
+    "split": "test",
+    "query": "What did Randy Jackson play in the award nominated When You Love a Woman?",
+    "start_node": "Randy Jackson",
+    "start_nodes": [
+      "Randy Jackson",
+      "When You Love a Woman"
+    ],
+    "emitted_nodes": [
+      "Bass guitar",
+      "Vocals"
+    ],
+    "emitted_edges": [
+      "e4468",
+      "e634",
+      "e5478"
+    ],
+    "optimal_path": [
+      "Randy Jackson",
+      "Bass guitar"
+    ],
+    "source_id": "WebQTrn-1731_3467cbed7c9d384097348cdf566f8fbb"
+  },
+  {
+    "id": "rog_cwq_test_0014",
+    "graph_id": "rog_cwq/test/0014",
+    "split": "test",
+    "query": "What Portuguese speaking country that had consumer price index of 0.05?",
+    "start_node": "Portuguese Language",
+    "start_nodes": [
+      "Portuguese Language"
+    ],
+    "emitted_nodes": [
+      "Brazil"
+    ],
+    "emitted_edges": [
+      "e3406"
+    ],
+    "optimal_path": [
+      "Portuguese Language",
+      "Brazil"
+    ],
+    "source_id": "WebQTrn-60_613f4cd41111963e0f501de6dcdf3f7a"
+  },
+  {
+    "id": "rog_cwq_test_0015",
+    "graph_id": "rog_cwq/test/0015",
+    "split": "test",
+    "query": "What movie directed by Angelina Jolie did C.J. Valleroy play in?",
+    "start_node": "Angelina Jolie",
+    "start_nodes": [
+      "Angelina Jolie",
+      "g.11b7g7ybfr"
+    ],
+    "emitted_nodes": [
+      "Unbroken"
+    ],
+    "emitted_edges": [
+      "e2063"
+    ],
+    "optimal_path": [
+      "Angelina Jolie",
+      "Unbroken"
+    ],
+    "source_id": "WebQTrn-124_a91831e360cbb879545474e6db3851c6"
+  },
+  {
+    "id": "rog_cwq_test_0016",
+    "graph_id": "rog_cwq/test/0016",
+    "split": "test",
+    "query": "Which language do people from Denmark speak, and that start with the initials, fa?",
+    "start_node": "Denmark",
+    "start_nodes": [
+      "Denmark"
+    ],
+    "emitted_nodes": [
+      "Faroese"
+    ],
+    "emitted_edges": [
+      "e7775"
+    ],
+    "optimal_path": [
+      "Denmark",
+      "Faroese"
+    ],
+    "source_id": "WebQTrn-3384_8728d31e67df2c6d6395deed585552cc"
+  },
+  {
+    "id": "rog_cwq_test_0017",
+    "graph_id": "rog_cwq/test/0017",
+    "split": "test",
+    "query": "Which German speaking country has an ISO less than 056?",
+    "start_node": "German Language",
+    "start_nodes": [
+      "German Language"
+    ],
+    "emitted_nodes": [
+      "Austria"
+    ],
+    "emitted_edges": [
+      "e3723"
+    ],
+    "optimal_path": [
+      "German Language",
+      "Austria"
+    ],
+    "source_id": "WebQTest-1251_128642d73ca29b533dcf6eb1ae0bfa36"
+  },
+  {
+    "id": "rog_cwq_test_0018",
+    "graph_id": "rog_cwq/test/0018",
+    "split": "test",
+    "query": "What wars has France fought in and was the subject of Courage Under Fire?",
+    "start_node": "Courage Under Fire",
+    "start_nodes": [
+      "Courage Under Fire",
+      "France"
+    ],
+    "emitted_nodes": [
+      "Gulf War"
+    ],
+    "emitted_edges": [
+      "e1291"
+    ],
+    "optimal_path": [
+      "Courage Under Fire",
+      "Gulf War"
+    ],
+    "source_id": "WebQTrn-2653_7c505eeeebb378fcfa65dc771f8239fd"
+  },
+  {
+    "id": "rog_cwq_test_0019",
+    "graph_id": "rog_cwq/test/0019",
+    "split": "test",
+    "query": "What nation to which Japan exports is a political division within the United Arab Emirates?",
+    "start_node": "United Arab Emirates",
+    "start_nodes": [
+      "United Arab Emirates",
+      "Japan"
+    ],
+    "emitted_nodes": [
+      "Dubai"
+    ],
+    "emitted_edges": [
+      "e2323"
+    ],
+    "optimal_path": [
+      "United Arab Emirates",
+      "Dubai"
+    ],
+    "source_id": "WebQTrn-3543_c48e6de5044e564c757dd8332cdd7570"
+  },
+  {
+    "id": "rog_cwq_test_0020",
+    "graph_id": "rog_cwq/test/0020",
+    "split": "test",
+    "query": "What educational institution with football sports team named Iowa Hawkeyes did Tennessee Williams go to college?",
+    "start_node": "Iowa Hawkeyes football",
+    "start_nodes": [
+      "Iowa Hawkeyes football",
+      "College/University",
+      "Tennessee Williams"
+    ],
+    "emitted_nodes": [
+      "University of Iowa"
+    ],
+    "emitted_edges": [
+      "e2187"
+    ],
+    "optimal_path": [
+      "Iowa Hawkeyes football",
+      "University of Iowa"
+    ],
+    "source_id": "WebQTest-983_7874451c1469f33f1951049e3629d620"
+  },
+  {
+    "id": "rog_cwq_test_0021",
+    "graph_id": "rog_cwq/test/0021",
+    "split": "test",
+    "query": "What was the name in \"Juice\" of the lyricist for \"Panther Power\"?",
+    "start_node": "Juice",
+    "start_nodes": [
+      "Juice",
+      "Panther Power"
+    ],
+    "emitted_nodes": [
+      "Bishop"
+    ],
+    "emitted_edges": [
+      "e7314",
+      "e6806"
+    ],
+    "optimal_path": [
+      "Juice",
+      "m.0j_81z",
+      "Bishop"
+    ],
+    "source_id": "WebQTrn-64_025fdfafd914ff922ab8144f527c06ec"
+  },
+  {
+    "id": "rog_cwq_test_0022",
+    "graph_id": "rog_cwq/test/0022",
+    "split": "test",
+    "query": "Which location in the Anadyr Timezone has the biggest population?",
+    "start_node": "Anadyr Time Zone",
+    "start_nodes": [
+      "Anadyr Time Zone",
+      "Country"
+    ],
+    "emitted_nodes": [
+      "India"
+    ],
+    "emitted_edges": [
+      "e1398",
+      "e765"
+    ],
+    "optimal_path": [
+      "Anadyr Time Zone",
+      "Asia",
+      "India"
+    ],
+    "source_id": "WebQTrn-1864_67ecd1c247c3b2c9545fbcf1ad8d9d00"
+  },
+  {
+    "id": "rog_cwq_test_0023",
+    "graph_id": "rog_cwq/test/0023",
+    "split": "test",
+    "query": "Who did Armie Hammer play in The Social Network?",
+    "start_node": "Armie Hammer",
+    "start_nodes": [
+      "Armie Hammer",
+      "The Social Network"
+    ],
+    "emitted_nodes": [
+      "Tyler Winklevoss",
+      "Cameron Winklevoss"
+    ],
+    "emitted_edges": [
+      "e368",
+      "e645",
+      "e1479",
+      "e90"
+    ],
+    "optimal_path": [
+      "Armie Hammer",
+      "m.0dl5j8l",
+      "Tyler Winklevoss"
+    ],
+    "source_id": "WebQTest-106_8a7ae3422867fd4b2d40b06930915468"
+  },
+  {
+    "id": "rog_cwq_test_0024",
+    "graph_id": "rog_cwq/test/0024",
+    "split": "test",
+    "query": "What film that was released on 27 June 2000 featured Logan Lerman?",
+    "start_node": "Logan Lerman",
+    "start_nodes": [
+      "Logan Lerman"
+    ],
+    "emitted_nodes": [
+      "The Patriot"
+    ],
+    "emitted_edges": [
+      "e2650",
+      "e1550"
+    ],
+    "optimal_path": [
+      "Logan Lerman",
+      "m.0gy20nh",
+      "The Patriot"
+    ],
+    "source_id": "WebQTest-1528_e4576358163b568a25b6d3037836e483"
+  },
+  {
+    "id": "rog_cwq_test_0025",
+    "graph_id": "rog_cwq/test/0025",
+    "split": "test",
+    "query": "In which thriller movies does Taylor Lautner appear?",
+    "start_node": "Thriller",
+    "start_nodes": [
+      "Thriller",
+      "Taylor Lautner"
+    ],
+    "emitted_nodes": [
+      "Abduction"
+    ],
+    "emitted_edges": [
+      "e1983"
+    ],
+    "optimal_path": [
+      "Thriller",
+      "Abduction"
+    ],
+    "source_id": "WebQTrn-25_a87e077f0e759349480a544bd66cfe40"
+  },
+  {
+    "id": "rog_cwq_test_0026",
+    "graph_id": "rog_cwq/test/0026",
+    "split": "test",
+    "query": "What type of religiong with a religious sacred site of Lumbini is in the United States?",
+    "start_node": "Lumbini",
+    "start_nodes": [
+      "Lumbini",
+      "United States of America"
+    ],
+    "emitted_nodes": [
+      "Buddhism"
+    ],
+    "emitted_edges": [
+      "e731"
+    ],
+    "optimal_path": [
+      "Lumbini",
+      "Buddhism"
+    ],
+    "source_id": "WebQTest-1091_d3301dedbdcb2d171a75be1631e8cec5"
+  },
+  {
+    "id": "rog_cwq_test_0027",
+    "graph_id": "rog_cwq/test/0027",
+    "split": "test",
+    "query": "What movie was Tupac in that was produced by Columbia Pictures?",
+    "start_node": "Columbia Pictures",
+    "start_nodes": [
+      "Columbia Pictures",
+      "Tupac Shakur"
+    ],
+    "emitted_nodes": [
+      "Poetic Justice"
+    ],
+    "emitted_edges": [
+      "e10171"
+    ],
+    "optimal_path": [
+      "Columbia Pictures",
+      "Poetic Justice"
+    ],
+    "source_id": "WebQTrn-2784_a610062e405b459ea2d34dc14f20bb05"
+  },
+  {
+    "id": "rog_cwq_test_0028",
+    "graph_id": "rog_cwq/test/0028",
+    "split": "test",
+    "query": "What was the name of JFK's brothers that were buried in Arlington National Cemetary?",
+    "start_node": "Male",
+    "start_nodes": [
+      "Male",
+      "John F. Kennedy",
+      "Arlington National Cemetery"
+    ],
+    "emitted_nodes": [
+      "Ted Kennedy",
+      "Robert F. Kennedy"
+    ],
+    "emitted_edges": [
+      "e12809",
+      "e11549"
+    ],
+    "optimal_path": [
+      "Male",
+      "Ted Kennedy"
+    ],
+    "source_id": "WebQTest-743_d3eeae86c5754c57ae7e3d61ba9bc1e2"
+  },
+  {
+    "id": "rog_cwq_test_0029",
+    "graph_id": "rog_cwq/test/0029",
+    "split": "test",
+    "query": "What art style was done by the person who lived at Le Chateau-Cambresis?",
+    "start_node": "Le Cateau-Cambr\u00e9sis",
+    "start_nodes": [
+      "Le Cateau-Cambr\u00e9sis"
+    ],
+    "emitted_nodes": [
+      "Modern art",
+      "Impressionism",
+      "Neo-impressionism",
+      "Fauvism",
+      "Modernism"
+    ],
+    "emitted_edges": [
+      "e740",
+      "e626",
+      "e450",
+      "e421",
+      "e1229",
+      "e444"
+    ],
+    "optimal_path": [
+      "Le Cateau-Cambr\u00e9sis",
+      "Henri Matisse",
+      "Modern art"
+    ],
+    "source_id": "WebQTrn-2738_910f8908e2d53dfb850b7b52b74e4a51"
+  },
+  {
+    "id": "rog_cwq_test_0030",
+    "graph_id": "rog_cwq/test/0030",
+    "split": "test",
+    "query": "The land that holds the Gilbert Islands also gets Japan exports is called what?",
+    "start_node": "Gilbert Islands",
+    "start_nodes": [
+      "Gilbert Islands",
+      "Japan"
+    ],
+    "emitted_nodes": [
+      "Kiribati"
+    ],
+    "emitted_edges": [
+      "e678"
+    ],
+    "optimal_path": [
+      "Gilbert Islands",
+      "Kiribati"
+    ],
+    "source_id": "WebQTrn-3084_a9122e6c3ec58aea7483e18c7074128a"
+  },
+  {
+    "id": "rog_cwq_test_0031",
+    "graph_id": "rog_cwq/test/0031",
+    "split": "test",
+    "query": "Kathmandu is the capital of the country with which main trading partners of China?",
+    "start_node": "Kathmandu",
+    "start_nodes": [
+      "Kathmandu",
+      "China"
+    ],
+    "emitted_nodes": [
+      "Nepal"
+    ],
+    "emitted_edges": [
+      "e2082"
+    ],
+    "optimal_path": [
+      "Kathmandu",
+      "Nepal"
+    ],
+    "source_id": "WebQTrn-2664_2443c92c04f3e7c7a3b1808feb3dbc83"
+  },
+  {
+    "id": "rog_cwq_test_0032",
+    "graph_id": "rog_cwq/test/0032",
+    "split": "test",
+    "query": "What structure opened in 1922 in Hollywood, CA?",
+    "start_node": "Hollywood",
+    "start_nodes": [
+      "Hollywood"
+    ],
+    "emitted_nodes": [
+      "Grauman's Egyptian Theatre"
+    ],
+    "emitted_edges": [
+      "e4015"
+    ],
+    "optimal_path": [
+      "Hollywood",
+      "Grauman's Egyptian Theatre"
+    ],
+    "source_id": "WebQTest-1012_73741811f34519b29f7d19ccfd4d9553"
+  },
+  {
+    "id": "rog_cwq_test_0033",
+    "graph_id": "rog_cwq/test/0033",
+    "split": "test",
+    "query": "The subject of the film King: A Filmed Record... Montgomery to Memphis was shot at what location?",
+    "start_node": "King: A Filmed Record... Montgomery to Memphis",
+    "start_nodes": [
+      "King: A Filmed Record... Montgomery to Memphis"
+    ],
+    "emitted_nodes": [
+      "Memphis"
+    ],
+    "emitted_edges": [
+      "e3132",
+      "e5357"
+    ],
+    "optimal_path": [
+      "King: A Filmed Record... Montgomery to Memphis",
+      "United States of America",
+      "Memphis"
+    ],
+    "source_id": "WebQTrn-125_003c6a046c47526d922683f22cf0e983"
+  },
+  {
+    "id": "rog_cwq_test_0034",
+    "graph_id": "rog_cwq/test/0034",
+    "split": "test",
+    "query": "What type of paintings were created by the subject of the movie \"Frida Still Life\"?",
+    "start_node": "Frida Still Life",
+    "start_nodes": [
+      "Frida Still Life"
+    ],
+    "emitted_nodes": [
+      "Magic realism",
+      "Modern art",
+      "Surrealism"
+    ],
+    "emitted_edges": [
+      "e3409",
+      "e957",
+      "e3260",
+      "e6064"
+    ],
+    "optimal_path": [
+      "Frida Still Life",
+      "Frida Kahlo",
+      "Magic realism"
+    ],
+    "source_id": "WebQTrn-1484_c4d4e06a9ed122d9ffa605447e7772ac"
+  },
+  {
+    "id": "rog_cwq_test_0035",
+    "graph_id": "rog_cwq/test/0035",
+    "split": "test",
+    "query": "What countries are in the Atlantic Time Zone in the Caribbean?",
+    "start_node": "Atlantic Time Zone",
+    "start_nodes": [
+      "Atlantic Time Zone",
+      "Caribbean",
+      "Country"
+    ],
+    "emitted_nodes": [
+      "British Virgin Islands",
+      "Netherlands Antilles"
+    ],
+    "emitted_edges": [
+      "e6167",
+      "e10005"
+    ],
+    "optimal_path": [
+      "Atlantic Time Zone",
+      "British Virgin Islands"
+    ],
+    "source_id": "WebQTrn-1812_82e069064d66663276c549f47e5e179d"
+  },
+  {
+    "id": "rog_cwq_test_0036",
+    "graph_id": "rog_cwq/test/0036",
+    "split": "test",
+    "query": "What country with a GDP Growth Rate Percentage of -0.008502 once do people speak Portuguese?",
+    "start_node": "Portuguese Language",
+    "start_nodes": [
+      "Portuguese Language"
+    ],
+    "emitted_nodes": [
+      "Portugal"
+    ],
+    "emitted_edges": [
+      "e691"
+    ],
+    "optimal_path": [
+      "Portuguese Language",
+      "Portugal"
+    ],
+    "source_id": "WebQTrn-60_04667677f6f3316e60026dce2852bcf9"
+  },
+  {
+    "id": "rog_cwq_test_0037",
+    "graph_id": "rog_cwq/test/0037",
+    "split": "test",
+    "query": "What Taylor Swift's film that was released on 4-8-2009?",
+    "start_node": "Taylor Swift",
+    "start_nodes": [
+      "Taylor Swift"
+    ],
+    "emitted_nodes": [
+      "Hannah Montana: The Movie"
+    ],
+    "emitted_edges": [
+      "e1048",
+      "e7765"
+    ],
+    "optimal_path": [
+      "Taylor Swift",
+      "English Language",
+      "Hannah Montana: The Movie"
+    ],
+    "source_id": "WebQTest-538_640cc950e66a4149ed4a37ed9ddbf51c"
+  },
+  {
+    "id": "rog_cwq_test_0038",
+    "graph_id": "rog_cwq/test/0038",
+    "split": "test",
+    "query": "What film that has a character named Charles De Batz-Castelmore does Logan Lerman play in?",
+    "start_node": "g.1226g4g7",
+    "start_nodes": [
+      "g.1226g4g7",
+      "Logan Lerman"
+    ],
+    "emitted_nodes": [
+      "The Three Musketeers"
+    ],
+    "emitted_edges": [
+      "e1565"
+    ],
+    "optimal_path": [
+      "g.1226g4g7",
+      "The Three Musketeers"
+    ],
+    "source_id": "WebQTest-1528_a2694b95163afd08c03e36c6c195cab6"
+  },
+  {
+    "id": "rog_cwq_test_0039",
+    "graph_id": "rog_cwq/test/0039",
+    "split": "test",
+    "query": "What countries in the Chamorro Time Zone are in Oceania?",
+    "start_node": "Chamorro Time Zone",
+    "start_nodes": [
+      "Chamorro Time Zone",
+      "Oceania"
+    ],
+    "emitted_nodes": [
+      "Guam",
+      "Northern Mariana Islands"
+    ],
+    "emitted_edges": [
+      "e744",
+      "e4135"
+    ],
+    "optimal_path": [
+      "Chamorro Time Zone",
+      "Guam"
+    ],
+    "source_id": "WebQTest-1000_058203c22235854bf96557ab2b7c383e"
+  },
+  {
+    "id": "rog_cwq_test_0040",
+    "graph_id": "rog_cwq/test/0040",
+    "split": "test",
+    "query": "What is the capital city of the area impacted by the cyclone Typhoon Whang?",
+    "start_node": "Typoon Whang",
+    "start_nodes": [
+      "Typoon Whang"
+    ],
+    "emitted_nodes": [
+      "Seoul"
+    ],
+    "emitted_edges": [
+      "e3985",
+      "e627"
+    ],
+    "optimal_path": [
+      "Typoon Whang",
+      "South Korea",
+      "Seoul"
+    ],
+    "source_id": "WebQTrn-3166_ce0b2dd544240a0334daa2db22ca156f"
+  },
+  {
+    "id": "rog_cwq_test_0041",
+    "graph_id": "rog_cwq/test/0041",
+    "split": "test",
+    "query": "What college had Tennessee Williams attend it and has a sports team named Iowa Hawkeyes men's basketball?",
+    "start_node": "Iowa Hawkeyes men's basketball",
+    "start_nodes": [
+      "Iowa Hawkeyes men's basketball",
+      "College/University",
+      "Tennessee Williams"
+    ],
+    "emitted_nodes": [
+      "University of Iowa"
+    ],
+    "emitted_edges": [
+      "e1446"
+    ],
+    "optimal_path": [
+      "Iowa Hawkeyes men's basketball",
+      "University of Iowa"
+    ],
+    "source_id": "WebQTest-983_2b8a0e496d4a177a1779f2fee9daa362"
+  },
+  {
+    "id": "rog_cwq_test_0042",
+    "graph_id": "rog_cwq/test/0042",
+    "split": "test",
+    "query": "Which country that once had a CPI inflation rate of -1.61 speaks Portuguese?",
+    "start_node": "Portuguese Language",
+    "start_nodes": [
+      "Portuguese Language"
+    ],
+    "emitted_nodes": [
+      "Macau"
+    ],
+    "emitted_edges": [
+      "e1857"
+    ],
+    "optimal_path": [
+      "Portuguese Language",
+      "Macau"
+    ],
+    "source_id": "WebQTrn-60_22027d5bb310c0d956b5f22248a6811c"
+  },
+  {
+    "id": "rog_cwq_test_0043",
+    "graph_id": "rog_cwq/test/0043",
+    "split": "test",
+    "query": "Mary is a notable figure in which religion that is observed in Indonesia?",
+    "start_node": "Mary",
+    "start_nodes": [
+      "Mary",
+      "Indonesia"
+    ],
+    "emitted_nodes": [
+      "Catholicism"
+    ],
+    "emitted_edges": [
+      "e4658"
+    ],
+    "optimal_path": [
+      "Mary",
+      "Catholicism"
+    ],
+    "source_id": "WebQTest-61_8f0d44a78a2e50f47729db23c5850da0"
+  },
+  {
+    "id": "rog_cwq_test_0044",
+    "graph_id": "rog_cwq/test/0044",
+    "split": "test",
+    "query": "What is the type of currency that one is advised to bring when visiting the nation where the Red Sea Governorate 2013 was located?",
+    "start_node": "Red Sea Governorate",
+    "start_nodes": [
+      "Red Sea Governorate"
+    ],
+    "emitted_nodes": [
+      "Egyptian pound"
+    ],
+    "emitted_edges": [
+      "e83",
+      "e3770"
+    ],
+    "optimal_path": [
+      "Red Sea Governorate",
+      "Egypt",
+      "Egyptian pound"
+    ],
+    "source_id": "WebQTrn-105_c0495334f4678f947149a7a30d8e49a0"
+  },
+  {
+    "id": "rog_cwq_test_0045",
+    "graph_id": "rog_cwq/test/0045",
+    "split": "test",
+    "query": "What continent is the country in the Eastern Time Zone that Falkland Island belong to located in?",
+    "start_node": "Eastern Time Zone",
+    "start_nodes": [
+      "Eastern Time Zone",
+      "Continent",
+      "Falkland Islands"
+    ],
+    "emitted_nodes": [
+      "Americas"
+    ],
+    "emitted_edges": [
+      "e2131"
+    ],
+    "optimal_path": [
+      "Eastern Time Zone",
+      "Americas"
+    ],
+    "source_id": "WebQTrn-2576_872253e47dd6ddaa213ff31eeda8783b"
+  },
+  {
+    "id": "rog_cwq_test_0046",
+    "graph_id": "rog_cwq/test/0046",
+    "split": "test",
+    "query": "What is the spoken language used in the  country with second level division Comendador, El\u00c3\u00adas Pi\u00c3\u00b1a speak?",
+    "start_node": "Comendador, El\u00edas Pi\u00f1a",
+    "start_nodes": [
+      "Comendador, El\u00edas Pi\u00f1a"
+    ],
+    "emitted_nodes": [
+      "Haitian Creole",
+      "Saman\u00e1 English",
+      "Spanish Language"
+    ],
+    "emitted_edges": [
+      "e782",
+      "e4109",
+      "e1181",
+      "e176"
+    ],
+    "optimal_path": [
+      "Comendador, El\u00edas Pi\u00f1a",
+      "Dominican Republic",
+      "Haitian Creole"
+    ],
+    "source_id": "WebQTrn-1646_de5bb2b6c6727d40089ae17f2650f97d"
+  },
+  {
+    "id": "rog_cwq_test_0047",
+    "graph_id": "rog_cwq/test/0047",
+    "split": "test",
+    "query": "Who did the voice for Lola Bunny and was nominated for a BAFTA award?",
+    "start_node": "Lola Bunny",
+    "start_nodes": [
+      "Lola Bunny",
+      "Voice",
+      "BAFTA Award for Best Original Screenplay"
+    ],
+    "emitted_nodes": [
+      "Kristen Wiig"
+    ],
+    "emitted_edges": [
+      "e118",
+      "e649"
+    ],
+    "optimal_path": [
+      "Lola Bunny",
+      "m.0gl1bzt",
+      "Kristen Wiig"
+    ],
+    "source_id": "WebQTest-1965_b7c82cd0420f9f1934037e1625db4685"
+  },
+  {
+    "id": "rog_cwq_test_0048",
+    "graph_id": "rog_cwq/test/0048",
+    "split": "test",
+    "query": "In what year did the Dodgers win the World Series with sports championship results were 4-1?",
+    "start_node": "Los Angeles Dodgers",
+    "start_nodes": [
+      "Los Angeles Dodgers"
+    ],
+    "emitted_nodes": [
+      "1988 World Series"
+    ],
+    "emitted_edges": [
+      "e2642"
+    ],
+    "optimal_path": [
+      "Los Angeles Dodgers",
+      "1988 World Series"
+    ],
+    "source_id": "WebQTrn-750_f63c455920e1886995fc0bf2f8d2527f"
+  },
+  {
+    "id": "rog_cwq_test_0049",
+    "graph_id": "rog_cwq/test/0049",
+    "split": "test",
+    "query": "What religion is practiced in Indonesia and has a sacred site of Mecca?",
+    "start_node": "Mecca",
+    "start_nodes": [
+      "Mecca",
+      "Indonesia"
+    ],
+    "emitted_nodes": [
+      "Islam"
+    ],
+    "emitted_edges": [
+      "e4062"
+    ],
+    "optimal_path": [
+      "Mecca",
+      "Islam"
+    ],
+    "source_id": "WebQTest-61_09020cbb000c86fda5910ec084690246"
+  },
+  {
+    "id": "rog_cwq_test_0050",
+    "graph_id": "rog_cwq/test/0050",
+    "split": "test",
+    "query": "What inspiration of F. Scott Fitzgerald said, \"Business today consists in persuading crowds\"?",
+    "start_node": "Business today consists in persuading crowds.",
+    "start_nodes": [
+      "Business today consists in persuading crowds.",
+      "F. Scott Fitzgerald"
+    ],
+    "emitted_nodes": [
+      "T. S. Eliot"
+    ],
+    "emitted_edges": [
+      "e10721"
+    ],
+    "optimal_path": [
+      "Business today consists in persuading crowds.",
+      "T. S. Eliot"
+    ],
+    "source_id": "WebQTrn-894_d4bc649d0d9285fcf788058ec07823ef"
+  },
+  {
+    "id": "rog_cwq_test_0051",
+    "graph_id": "rog_cwq/test/0051",
+    "split": "test",
+    "query": "What genre of music is in the album Nightingale and also written by Vivaldi?",
+    "start_node": "Antonio Vivaldi",
+    "start_nodes": [
+      "Antonio Vivaldi",
+      "Nightingale"
+    ],
+    "emitted_nodes": [
+      "Classical music"
+    ],
+    "emitted_edges": [
+      "e7490"
+    ],
+    "optimal_path": [
+      "Antonio Vivaldi",
+      "Classical music"
+    ],
+    "source_id": "WebQTrn-2331_0418d3a7dafa31d4a8c99233f8b93fc2"
+  },
+  {
+    "id": "rog_cwq_test_0052",
+    "graph_id": "rog_cwq/test/0052",
+    "split": "test",
+    "query": "Where is the state with the capitol of Frankfort located?",
+    "start_node": "Frankfort",
+    "start_nodes": [
+      "Frankfort"
+    ],
+    "emitted_nodes": [
+      "Contiguous United States",
+      "United States of America",
+      "United States, with Territories"
+    ],
+    "emitted_edges": [
+      "e1168",
+      "e4385",
+      "e1856",
+      "e1383",
+      "e1456"
+    ],
+    "optimal_path": [
+      "Frankfort",
+      "Eastern Time Zone",
+      "Contiguous United States"
+    ],
+    "source_id": "WebQTrn-2286_e0906c845ea8b2e22e08e1b0e6eb9b43"
+  },
+  {
+    "id": "rog_cwq_test_0053",
+    "graph_id": "rog_cwq/test/0053",
+    "split": "test",
+    "query": "Which film had Lois lowry as it's wirter and starrted musical artist Taylor Swift?",
+    "start_node": "Lois Lowry",
+    "start_nodes": [
+      "Lois Lowry",
+      "Taylor Swift"
+    ],
+    "emitted_nodes": [
+      "The Giver"
+    ],
+    "emitted_edges": [
+      "e1156"
+    ],
+    "optimal_path": [
+      "Lois Lowry",
+      "The Giver"
+    ],
+    "source_id": "WebQTest-538_e650705713c2b0f407612c8935722c71"
+  },
+  {
+    "id": "rog_cwq_test_0054",
+    "graph_id": "rog_cwq/test/0054",
+    "split": "test",
+    "query": "Stelly McBeam is the team mascot for the sports team with who as head coach?",
+    "start_node": "Steely McBeam",
+    "start_nodes": [
+      "Steely McBeam"
+    ],
+    "emitted_nodes": [
+      "Mike Tomlin"
+    ],
+    "emitted_edges": [
+      "e273",
+      "e60"
+    ],
+    "optimal_path": [
+      "Steely McBeam",
+      "Pittsburgh Steelers",
+      "Mike Tomlin"
+    ],
+    "source_id": "WebQTrn-237_abc143e50fcf4915c8267215915795b5"
+  },
+  {
+    "id": "rog_cwq_test_0055",
+    "graph_id": "rog_cwq/test/0055",
+    "split": "test",
+    "query": "What is the mascot of the sports team whose owner is Mark Attanasio?",
+    "start_node": "Mark Attanasio",
+    "start_nodes": [
+      "Mark Attanasio"
+    ],
+    "emitted_nodes": [
+      "Hank",
+      "Bernie Brewer",
+      "Bonnie Brewer"
+    ],
+    "emitted_edges": [
+      "e2921",
+      "e711",
+      "e695",
+      "e2025"
+    ],
+    "optimal_path": [
+      "Mark Attanasio",
+      "Milwaukee Brewers",
+      "Hank"
+    ],
+    "source_id": "WebQTest-534_7184f912d2d2be62d80145479b29c642"
+  },
+  {
+    "id": "rog_cwq_test_0056",
+    "graph_id": "rog_cwq/test/0056",
+    "split": "test",
+    "query": "Which man is the leader of the country that uses Libya, Libya, Libya as its national anthem?",
+    "start_node": "Prime Minister of Libya",
+    "start_nodes": [
+      "Prime Minister of Libya",
+      "Libya, Libya, Libya"
+    ],
+    "emitted_nodes": [
+      "Abdullah al-Thani"
+    ],
+    "emitted_edges": [
+      "e54",
+      "e953"
+    ],
+    "optimal_path": [
+      "Prime Minister of Libya",
+      "m.0105y7bt",
+      "Abdullah al-Thani"
+    ],
+    "source_id": "WebQTest-590_6aad73acb74f304bc9acae44314164be"
+  },
+  {
+    "id": "rog_cwq_test_0057",
+    "graph_id": "rog_cwq/test/0057",
+    "split": "test",
+    "query": "Who held his governmental position from before Janaury 6, 2003 and was the 2009 Governor of Arizona?",
+    "start_node": "Governor",
+    "start_nodes": [
+      "Governor",
+      "Arizona"
+    ],
+    "emitted_nodes": [
+      "Janet Napolitano"
+    ],
+    "emitted_edges": [
+      "e5449",
+      "e2872"
+    ],
+    "optimal_path": [
+      "Governor",
+      "m.04j8y5g",
+      "Janet Napolitano"
+    ],
+    "source_id": "WebQTest-1686_554811ebe1463287ee640a214683ea57"
+  },
+  {
+    "id": "rog_cwq_test_0058",
+    "graph_id": "rog_cwq/test/0058",
+    "split": "test",
+    "query": "What museum is located in Vienna, Austria,and was established the latest?",
+    "start_node": "Vienna",
+    "start_nodes": [
+      "Vienna"
+    ],
+    "emitted_nodes": [
+      "Sigmund Freud Museum"
+    ],
+    "emitted_edges": [
+      "e563"
+    ],
+    "optimal_path": [
+      "Vienna",
+      "Sigmund Freud Museum"
+    ],
+    "source_id": "WebQTest-361_c4a62b0d37183dfdd1ca06ad4dfafcf5"
+  },
+  {
+    "id": "rog_cwq_test_0059",
+    "graph_id": "rog_cwq/test/0059",
+    "split": "test",
+    "query": "What college with the least number of undergraduates did Charles Drew attend?",
+    "start_node": "Charles R. Drew",
+    "start_nodes": [
+      "Charles R. Drew",
+      "College/University"
+    ],
+    "emitted_nodes": [
+      "McGill University Faculty of Medicine"
+    ],
+    "emitted_edges": [
+      "e1652",
+      "e307"
+    ],
+    "optimal_path": [
+      "Charles R. Drew",
+      "m.0n0w451",
+      "McGill University Faculty of Medicine"
+    ],
+    "source_id": "WebQTrn-1557_83b3d35e3fcf2d866fb2ab3dc21034c0"
+  },
+  {
+    "id": "rog_cwq_test_0060",
+    "graph_id": "rog_cwq/test/0060",
+    "split": "test",
+    "query": "What is the movie about a child prodigy that Ron Howard did?",
+    "start_node": "Child prodigy",
+    "start_nodes": [
+      "Child prodigy",
+      "Ron Howard"
+    ],
+    "emitted_nodes": [
+      "Village of the Giants"
+    ],
+    "emitted_edges": [
+      "e1808"
+    ],
+    "optimal_path": [
+      "Child prodigy",
+      "Village of the Giants"
+    ],
+    "source_id": "WebQTrn-567_df97b91c1a9dfe15bdad689feb59f791"
+  },
+  {
+    "id": "rog_cwq_test_0061",
+    "graph_id": "rog_cwq/test/0061",
+    "split": "test",
+    "query": "What country do they speak Portuguese where the GDP real adjusted value was once 100349905926?",
+    "start_node": "Portuguese Language",
+    "start_nodes": [
+      "Portuguese Language"
+    ],
+    "emitted_nodes": [
+      "South Africa"
+    ],
+    "emitted_edges": [
+      "e2115"
+    ],
+    "optimal_path": [
+      "Portuguese Language",
+      "South Africa"
+    ],
+    "source_id": "WebQTrn-60_39ba4faa87698cb0767d1a5ee7ce1827"
+  },
+  {
+    "id": "rog_cwq_test_0062",
+    "graph_id": "rog_cwq/test/0062",
+    "split": "test",
+    "query": "What is the predominant religion where the leader is Ovadia Yosef?",
+    "start_node": "Ovadia Yosef",
+    "start_nodes": [
+      "Ovadia Yosef"
+    ],
+    "emitted_nodes": [
+      "Judaism"
+    ],
+    "emitted_edges": [
+      "e3894"
+    ],
+    "optimal_path": [
+      "Ovadia Yosef",
+      "Judaism"
+    ],
+    "source_id": "WebQTest-1384_744a496b907e407b16bc5d7c197dc3f0"
+  },
+  {
+    "id": "rog_cwq_test_0063",
+    "graph_id": "rog_cwq/test/0063",
+    "split": "test",
+    "query": "What is the state's flower of the state that have Honolulu County in it?",
+    "start_node": "State flower",
+    "start_nodes": [
+      "State flower",
+      "Honolulu County"
+    ],
+    "emitted_nodes": [
+      "Hawaiian hibiscus"
+    ],
+    "emitted_edges": [
+      "e116",
+      "e2718"
+    ],
+    "optimal_path": [
+      "State flower",
+      "m.0hz9k44",
+      "Hawaiian hibiscus"
+    ],
+    "source_id": "WebQTest-450_2ed540621cbcd0bcda8774699532cf98"
+  },
+  {
+    "id": "rog_cwq_test_0064",
+    "graph_id": "rog_cwq/test/0064",
+    "split": "test",
+    "query": "In which city, did the author that published, A Catcher in the Rye, died?",
+    "start_node": "A Catcher in the Rye",
+    "start_nodes": [
+      "A Catcher in the Rye"
+    ],
+    "emitted_nodes": [
+      "Cornish"
+    ],
+    "emitted_edges": [
+      "e417",
+      "e610"
+    ],
+    "optimal_path": [
+      "A Catcher in the Rye",
+      "J. D. Salinger",
+      "Cornish"
+    ],
+    "source_id": "WebQTrn-2809_76ad44c32bce2694411c86576bbec2e7"
+  },
+  {
+    "id": "rog_cwq_test_0065",
+    "graph_id": "rog_cwq/test/0065",
+    "split": "test",
+    "query": "What actor was featured in Mike and Dave Need Wedding Dates and didthe voice of Darth Vader?",
+    "start_node": "Voice",
+    "start_nodes": [
+      "Voice",
+      "g.11b6v7j7y9",
+      "Darth Vader"
+    ],
+    "emitted_nodes": [
+      "Zac Efron"
+    ],
+    "emitted_edges": [
+      "e3365",
+      "e4"
+    ],
+    "optimal_path": [
+      "Voice",
+      "m.0y5kksv",
+      "Zac Efron"
+    ],
+    "source_id": "WebQTest-1171_a8ed8aa8e8eaf11e4b00b81b2ac2ac23"
+  },
+  {
+    "id": "rog_cwq_test_0066",
+    "graph_id": "rog_cwq/test/0066",
+    "split": "test",
+    "query": "What country that imports from Japan and uses Australian dollar?",
+    "start_node": "Australian dollar",
+    "start_nodes": [
+      "Australian dollar",
+      "Japan"
+    ],
+    "emitted_nodes": [
+      "Kiribati",
+      "Tuvalu"
+    ],
+    "emitted_edges": [
+      "e768",
+      "e667"
+    ],
+    "optimal_path": [
+      "Australian dollar",
+      "Kiribati"
+    ],
+    "source_id": "WebQTrn-3084_62ea63f7954eccb68d685d3695c0b84d"
+  },
+  {
+    "id": "rog_cwq_test_0067",
+    "graph_id": "rog_cwq/test/0067",
+    "split": "test",
+    "query": "In which movies, does Logan Lerman act in, that was edited by Mary Jo Markey?",
+    "start_node": "Mary Jo Markey",
+    "start_nodes": [
+      "Mary Jo Markey",
+      "Logan Lerman"
+    ],
+    "emitted_nodes": [
+      "The Perks of Being a Wallflower"
+    ],
+    "emitted_edges": [
+      "e3446"
+    ],
+    "optimal_path": [
+      "Mary Jo Markey",
+      "The Perks of Being a Wallflower"
+    ],
+    "source_id": "WebQTest-1528_e09ecb1702e4df28fe6e7dd0fe299a54"
+  },
+  {
+    "id": "rog_cwq_test_0068",
+    "graph_id": "rog_cwq/test/0068",
+    "split": "test",
+    "query": "What religion with a place of worship named Madayi Palli is practiced in Afghanistan?",
+    "start_node": "Madayi Palli",
+    "start_nodes": [
+      "Madayi Palli",
+      "Afghanistan"
+    ],
+    "emitted_nodes": [
+      "Sunni Islam"
+    ],
+    "emitted_edges": [
+      "e3239"
+    ],
+    "optimal_path": [
+      "Madayi Palli",
+      "Sunni Islam"
+    ],
+    "source_id": "WebQTrn-1077_71f8695fd9d505f04a479ec4bf7a65c8"
+  },
+  {
+    "id": "rog_cwq_test_0069",
+    "graph_id": "rog_cwq/test/0069",
+    "split": "test",
+    "query": "What Pacific Time Zone location is in downtown Sacramento?",
+    "start_node": "Sacramento",
+    "start_nodes": [
+      "Sacramento",
+      "Pacific Time Zone"
+    ],
+    "emitted_nodes": [
+      "Raging Waters Sacramento",
+      "Folsom Lake"
+    ],
+    "emitted_edges": [
+      "e1449",
+      "e7492"
+    ],
+    "optimal_path": [
+      "Sacramento",
+      "Raging Waters Sacramento"
+    ],
+    "source_id": "WebQTest-1513_020f93c678f201a55199a0c40d829467"
+  },
+  {
+    "id": "rog_cwq_test_0070",
+    "graph_id": "rog_cwq/test/0070",
+    "split": "test",
+    "query": "Which State's capital is Denver and the Colorado River runs through it?",
+    "start_node": "Colorado River",
+    "start_nodes": [
+      "Colorado River",
+      "Denver"
+    ],
+    "emitted_nodes": [
+      "Colorado"
+    ],
+    "emitted_edges": [
+      "e490"
+    ],
+    "optimal_path": [
+      "Colorado River",
+      "Colorado"
+    ],
+    "source_id": "WebQTest-212_0415f406246ee6468d7eb40867780498"
+  },
+  {
+    "id": "rog_cwq_test_0071",
+    "graph_id": "rog_cwq/test/0071",
+    "split": "test",
+    "query": "What educational institution with The Temple newspaper did Kevin Hart go to?",
+    "start_node": "The Temple News",
+    "start_nodes": [
+      "The Temple News",
+      "Kevin Hart"
+    ],
+    "emitted_nodes": [
+      "Temple University"
+    ],
+    "emitted_edges": [
+      "e183"
+    ],
+    "optimal_path": [
+      "The Temple News",
+      "Temple University"
+    ],
+    "source_id": "WebQTrn-3376_13cf1a3ce233a65b8b835b6e2f5c86fe"
+  },
+  {
+    "id": "rog_cwq_test_0072",
+    "graph_id": "rog_cwq/test/0072",
+    "split": "test",
+    "query": "What governor of Arizona in 2009 ended his/her governmental position earliest?",
+    "start_node": "Governor",
+    "start_nodes": [
+      "Governor",
+      "Arizona"
+    ],
+    "emitted_nodes": [
+      "Janet Napolitano"
+    ],
+    "emitted_edges": [
+      "e5449",
+      "e2872"
+    ],
+    "optimal_path": [
+      "Governor",
+      "m.04j8y5g",
+      "Janet Napolitano"
+    ],
+    "source_id": "WebQTest-1686_9f2fd1f7d2cee3d36d73ff5e3ef8b2c1"
+  },
+  {
+    "id": "rog_cwq_test_0073",
+    "graph_id": "rog_cwq/test/0073",
+    "split": "test",
+    "query": "What Superbowls did the team owned by John Mara win?",
+    "start_node": "John Mara",
+    "start_nodes": [
+      "John Mara",
+      "Super bowl"
+    ],
+    "emitted_nodes": [
+      "Super Bowl XLVI",
+      "Super Bowl XLII",
+      "Super Bowl XXI",
+      "Super Bowl XXV"
+    ],
+    "emitted_edges": [
+      "e999",
+      "e2415",
+      "e3942",
+      "e3077",
+      "e3539"
+    ],
+    "optimal_path": [
+      "John Mara",
+      "New York Giants",
+      "Super Bowl XLVI"
+    ],
+    "source_id": "WebQTrn-1001_79bdd4bc7e7acdf09d75459e5efe7293"
+  },
+  {
+    "id": "rog_cwq_test_0074",
+    "graph_id": "rog_cwq/test/0074",
+    "split": "test",
+    "query": "What is the birth place of the artist that had The Best Damn World Tour?",
+    "start_node": "The Best Damn World Tour",
+    "start_nodes": [
+      "The Best Damn World Tour"
+    ],
+    "emitted_nodes": [
+      "Belleville"
+    ],
+    "emitted_edges": [
+      "e264",
+      "e1520"
+    ],
+    "optimal_path": [
+      "The Best Damn World Tour",
+      "Avril Lavigne",
+      "Belleville"
+    ],
+    "source_id": "WebQTrn-846_581ac098af1edbcc3d96a126843bb703"
+  },
+  {
+    "id": "rog_cwq_test_0075",
+    "graph_id": "rog_cwq/test/0075",
+    "split": "test",
+    "query": "What team in the American League West was founded in 1965?",
+    "start_node": "American League West",
+    "start_nodes": [
+      "American League West"
+    ],
+    "emitted_nodes": [
+      "California Angels"
+    ],
+    "emitted_edges": [
+      "e1078",
+      "e2351"
+    ],
+    "optimal_path": [
+      "American League West",
+      "Los Angeles Angels of Anaheim",
+      "California Angels"
+    ],
+    "source_id": "WebQTrn-2152_1694f4392eb0ff79149337ee3f622d91"
+  },
+  {
+    "id": "rog_cwq_test_0076",
+    "graph_id": "rog_cwq/test/0076",
+    "split": "test",
+    "query": "Which nation is a major trading partner with China and has the Malagasy ariary as its unit of currency?",
+    "start_node": "Malagasy ariary",
+    "start_nodes": [
+      "Malagasy ariary",
+      "China"
+    ],
+    "emitted_nodes": [
+      "Madagascar"
+    ],
+    "emitted_edges": [
+      "e8376"
+    ],
+    "optimal_path": [
+      "Malagasy ariary",
+      "Madagascar"
+    ],
+    "source_id": "WebQTrn-2664_9f8fc8341d7c53fe16d94a6a23638ec4"
+  },
+  {
+    "id": "rog_cwq_test_0077",
+    "graph_id": "rog_cwq/test/0077",
+    "split": "test",
+    "query": "Which Canadian Province was the locatiuon for the TV show the Lottery?",
+    "start_node": "The Lottery",
+    "start_nodes": [
+      "The Lottery"
+    ],
+    "emitted_nodes": [
+      "Qu\u00e9bec"
+    ],
+    "emitted_edges": [
+      "e1361",
+      "e4578"
+    ],
+    "optimal_path": [
+      "The Lottery",
+      "Montreal",
+      "Qu\u00e9bec"
+    ],
+    "source_id": "WebQTest-1376_b1915c7cd7f743656108611e5095c2e0"
+  },
+  {
+    "id": "rog_cwq_test_0078",
+    "graph_id": "rog_cwq/test/0078",
+    "split": "test",
+    "query": "Where would you find the location that contains the second level division Arrondissement of Aalst?",
+    "start_node": "Arrondissement of Aalst",
+    "start_nodes": [
+      "Arrondissement of Aalst"
+    ],
+    "emitted_nodes": [
+      "Europe",
+      "Eurasia",
+      "Western Europe"
+    ],
+    "emitted_edges": [
+      "e1842",
+      "e382",
+      "e4664",
+      "e1992"
+    ],
+    "optimal_path": [
+      "Arrondissement of Aalst",
+      "Belgium",
+      "Europe"
+    ],
+    "source_id": "WebQTrn-493_c2e01273b1cae913cfd0b14905db6862"
+  },
+  {
+    "id": "rog_cwq_test_0079",
+    "graph_id": "rog_cwq/test/0079",
+    "split": "test",
+    "query": "What venue does the basketball team owned by Leslie Alexander play at?",
+    "start_node": "Leslie Alexander",
+    "start_nodes": [
+      "Leslie Alexander"
+    ],
+    "emitted_nodes": [
+      "Toyota Center",
+      "Lakewood Church Central Campus"
+    ],
+    "emitted_edges": [
+      "e5060",
+      "e5030",
+      "e3362"
+    ],
+    "optimal_path": [
+      "Leslie Alexander",
+      "Houston Rockets",
+      "Toyota Center"
+    ],
+    "source_id": "WebQTrn-2569_91d303bf23f9a9eeb4e2fb2c28cf04b2"
+  },
+  {
+    "id": "rog_cwq_test_0080",
+    "graph_id": "rog_cwq/test/0080",
+    "split": "test",
+    "query": "Which German bordering country appointed Georges Pompidou to governmental position?",
+    "start_node": "Georges Pompidou",
+    "start_nodes": [
+      "Georges Pompidou",
+      "Germany",
+      "Country"
+    ],
+    "emitted_nodes": [
+      "France"
+    ],
+    "emitted_edges": [
+      "e2878"
+    ],
+    "optimal_path": [
+      "Georges Pompidou",
+      "France"
+    ],
+    "source_id": "WebQTrn-849_0fa6de9f0673eb4f7bf3120f89f5bd44"
+  },
+  {
+    "id": "rog_cwq_test_0081",
+    "graph_id": "rog_cwq/test/0081",
+    "split": "test",
+    "query": "Which of JFK's brothers held his governmental position from after November 6, 1962?",
+    "start_node": "Male",
+    "start_nodes": [
+      "Male",
+      "John F. Kennedy"
+    ],
+    "emitted_nodes": [
+      "Robert F. Kennedy"
+    ],
+    "emitted_edges": [
+      "e12521"
+    ],
+    "optimal_path": [
+      "Male",
+      "Robert F. Kennedy"
+    ],
+    "source_id": "WebQTest-743_c4d6520c1e12c95284381591bde82c86"
+  },
+  {
+    "id": "rog_cwq_test_0082",
+    "graph_id": "rog_cwq/test/0082",
+    "split": "test",
+    "query": "What language is spoken in the place where the Welsummer breed originated in?",
+    "start_node": "Welsummer",
+    "start_nodes": [
+      "Welsummer"
+    ],
+    "emitted_nodes": [
+      "Dutch Language",
+      "Frisian languages",
+      "West Flemish"
+    ],
+    "emitted_edges": [
+      "e1892",
+      "e1742",
+      "e3399",
+      "e581"
+    ],
+    "optimal_path": [
+      "Welsummer",
+      "Netherlands",
+      "Dutch Language"
+    ],
+    "source_id": "WebQTrn-412_ab1bb43ab53738e4074e77d778e39129"
+  },
+  {
+    "id": "rog_cwq_test_0083",
+    "graph_id": "rog_cwq/test/0083",
+    "split": "test",
+    "query": "What states through which the Colorado River flows have administrative division location symbols that were adapted prior to 1899?",
+    "start_node": "Colorado River",
+    "start_nodes": [
+      "Colorado River"
+    ],
+    "emitted_nodes": [
+      "Nevada",
+      "Colorado"
+    ],
+    "emitted_edges": [
+      "e12297",
+      "e2532"
+    ],
+    "optimal_path": [
+      "Colorado River",
+      "Nevada"
+    ],
+    "source_id": "WebQTest-212_ad6c1696e1a8f74cb595b7febc03c00b"
+  },
+  {
+    "id": "rog_cwq_test_0084",
+    "graph_id": "rog_cwq/test/0084",
+    "split": "test",
+    "query": "What religion that is practiced in the United States has The Bible as its religious text?",
+    "start_node": "The Bible",
+    "start_nodes": [
+      "The Bible",
+      "United States of America"
+    ],
+    "emitted_nodes": [
+      "Christianity"
+    ],
+    "emitted_edges": [
+      "e1973"
+    ],
+    "optimal_path": [
+      "The Bible",
+      "Christianity"
+    ],
+    "source_id": "WebQTest-1091_9be8c18e016b713cbb7f7feb6badebc7"
+  },
+  {
+    "id": "rog_cwq_test_0085",
+    "graph_id": "rog_cwq/test/0085",
+    "split": "test",
+    "query": "Who fought in the Battle of Vicksburg that was also a military combatant involved in the Battle of Dinwiddie Court House?",
+    "start_node": "Battle of Dinwiddie Court House",
+    "start_nodes": [
+      "Battle of Dinwiddie Court House",
+      "Siege of Vicksburg"
+    ],
+    "emitted_nodes": [
+      "Confederate States of America",
+      "Union"
+    ],
+    "emitted_edges": [
+      "e2204",
+      "e2404"
+    ],
+    "optimal_path": [
+      "Battle of Dinwiddie Court House",
+      "Confederate States of America"
+    ],
+    "source_id": "WebQTest-1797_0a8f3340ee0c947b08068918a7bd18d6"
+  },
+  {
+    "id": "rog_cwq_test_0086",
+    "graph_id": "rog_cwq/test/0086",
+    "split": "test",
+    "query": "What team that has a mascot named Mariner Moose is in the American League West?",
+    "start_node": "American League West",
+    "start_nodes": [
+      "American League West",
+      "Mariner Moose"
+    ],
+    "emitted_nodes": [
+      "Seattle Mariners"
+    ],
+    "emitted_edges": [
+      "e2620"
+    ],
+    "optimal_path": [
+      "American League West",
+      "Seattle Mariners"
+    ],
+    "source_id": "WebQTrn-2152_3cdf60c15a8355981dd92e3c57ac2eed"
+  },
+  {
+    "id": "rog_cwq_test_0087",
+    "graph_id": "rog_cwq/test/0087",
+    "split": "test",
+    "query": "What country contains Hawke's Bay and is the main trading partner of China?",
+    "start_node": "Hawke's Bay",
+    "start_nodes": [
+      "Hawke's Bay",
+      "China"
+    ],
+    "emitted_nodes": [
+      "New Zealand"
+    ],
+    "emitted_edges": [
+      "e1556"
+    ],
+    "optimal_path": [
+      "Hawke's Bay",
+      "New Zealand"
+    ],
+    "source_id": "WebQTrn-2664_56426be0d7b0e75f58d47948c71dc75d"
+  },
+  {
+    "id": "rog_cwq_test_0088",
+    "graph_id": "rog_cwq/test/0088",
+    "split": "test",
+    "query": "What language, with the initials EL, do the people of Cyprus speak?",
+    "start_node": "Cyprus",
+    "start_nodes": [
+      "Cyprus"
+    ],
+    "emitted_nodes": [
+      "Greek Language"
+    ],
+    "emitted_edges": [
+      "e694"
+    ],
+    "optimal_path": [
+      "Cyprus",
+      "Greek Language"
+    ],
+    "source_id": "WebQTrn-2875_625df54cc64b9a3383407af99190cb04"
+  },
+  {
+    "id": "rog_cwq_test_0089",
+    "graph_id": "rog_cwq/test/0089",
+    "split": "test",
+    "query": "What film directed by Angelina Jolie was written by Joel Coen?",
+    "start_node": "Joel Coen",
+    "start_nodes": [
+      "Joel Coen",
+      "Angelina Jolie"
+    ],
+    "emitted_nodes": [
+      "Unbroken"
+    ],
+    "emitted_edges": [
+      "e2485"
+    ],
+    "optimal_path": [
+      "Joel Coen",
+      "Unbroken"
+    ],
+    "source_id": "WebQTrn-124_f3b167daf756d47d1ecd11a01d3ab353"
+  },
+  {
+    "id": "rog_cwq_test_0090",
+    "graph_id": "rog_cwq/test/0090",
+    "split": "test",
+    "query": "What movie was nominiated with an award titled \"as Robby Ray Stewart\" and featured Taylor Swift?",
+    "start_node": "Taylor Swift",
+    "start_nodes": [
+      "Taylor Swift"
+    ],
+    "emitted_nodes": [
+      "Hannah Montana: The Movie"
+    ],
+    "emitted_edges": [
+      "e1048",
+      "e7765"
+    ],
+    "optimal_path": [
+      "Taylor Swift",
+      "English Language",
+      "Hannah Montana: The Movie"
+    ],
+    "source_id": "WebQTest-538_e767ac9ea2c1ea9896e9267b30ea9306"
+  },
+  {
+    "id": "rog_cwq_test_0091",
+    "graph_id": "rog_cwq/test/0091",
+    "split": "test",
+    "query": "What work did the person do who said, \"Forgiveness is God's command\"?",
+    "start_node": "Forgiveness is God's command.",
+    "start_nodes": [
+      "Forgiveness is God's command."
+    ],
+    "emitted_nodes": [
+      "Professor",
+      "Monk",
+      "Theologian",
+      "Physician",
+      "Priest",
+      "Writer"
+    ],
+    "emitted_edges": [
+      "e212",
+      "e1556",
+      "e943",
+      "e1676",
+      "e456",
+      "e518",
+      "e918"
+    ],
+    "optimal_path": [
+      "Forgiveness is God's command.",
+      "Martin Luther",
+      "Professor"
+    ],
+    "source_id": "WebQTrn-634_290076b4968a6b1f5f7b5425d3a5e9f0"
+  },
+  {
+    "id": "rog_cwq_test_0092",
+    "graph_id": "rog_cwq/test/0092",
+    "split": "test",
+    "query": "Where is Steven Nash from in the Eastern Time Zone?",
+    "start_node": "Steve Nash",
+    "start_nodes": [
+      "Steve Nash",
+      "Eastern Time Zone"
+    ],
+    "emitted_nodes": [
+      "Canada"
+    ],
+    "emitted_edges": [
+      "e946"
+    ],
+    "optimal_path": [
+      "Steve Nash",
+      "Canada"
+    ],
+    "source_id": "WebQTest-1340_872253e47dd6ddaa213ff31eeda8783b"
+  },
+  {
+    "id": "rog_cwq_test_0093",
+    "graph_id": "rog_cwq/test/0093",
+    "split": "test",
+    "query": "What educational institution with Le Delit Francais newspaper did Charles Drew attend?",
+    "start_node": "Le D\u00e9lit fran\u00e7ais",
+    "start_nodes": [
+      "Le D\u00e9lit fran\u00e7ais",
+      "Charles R. Drew",
+      "College/University"
+    ],
+    "emitted_nodes": [
+      "McGill University"
+    ],
+    "emitted_edges": [
+      "e2234"
+    ],
+    "optimal_path": [
+      "Le D\u00e9lit fran\u00e7ais",
+      "McGill University"
+    ],
+    "source_id": "WebQTrn-1557_edfd3507d32929ce0e9d844f7a2674de"
+  },
+  {
+    "id": "rog_cwq_test_0094",
+    "graph_id": "rog_cwq/test/0094",
+    "split": "test",
+    "query": "What type of music, that influenced Les Fradkin, did Vivaldi write?",
+    "start_node": "Antonio Vivaldi",
+    "start_nodes": [
+      "Antonio Vivaldi",
+      "Les Fradkin"
+    ],
+    "emitted_nodes": [
+      "Baroque music"
+    ],
+    "emitted_edges": [
+      "e5292"
+    ],
+    "optimal_path": [
+      "Antonio Vivaldi",
+      "Baroque music"
+    ],
+    "source_id": "WebQTrn-2331_004e525a273499742af4251d024bc66f"
+  },
+  {
+    "id": "rog_cwq_test_0095",
+    "graph_id": "rog_cwq/test/0095",
+    "split": "test",
+    "query": "What movies was originally released in 2002-10-18 and starred actor Charlie Hunnam?",
+    "start_node": "Charlie Hunnam",
+    "start_nodes": [
+      "Charlie Hunnam"
+    ],
+    "emitted_nodes": [
+      "Abandon"
+    ],
+    "emitted_edges": [
+      "e755",
+      "e1266"
+    ],
+    "optimal_path": [
+      "Charlie Hunnam",
+      "m.03js8v1",
+      "Abandon"
+    ],
+    "source_id": "WebQTest-537_3f765ae8a25eecea63667cdb84f5500a"
+  },
+  {
+    "id": "rog_cwq_test_0096",
+    "graph_id": "rog_cwq/test/0096",
+    "split": "test",
+    "query": "Who founded New York University, which held his governmental position from after 1795-03-04?",
+    "start_node": "New York University",
+    "start_nodes": [
+      "New York University"
+    ],
+    "emitted_nodes": [
+      "Albert Gallatin"
+    ],
+    "emitted_edges": [
+      "e2351"
+    ],
+    "optimal_path": [
+      "New York University",
+      "Albert Gallatin"
+    ],
+    "source_id": "WebQTest-1560_1bee868ed5551a3cfdba70a720adbc04"
+  },
+  {
+    "id": "rog_cwq_test_0097",
+    "graph_id": "rog_cwq/test/0097",
+    "split": "test",
+    "query": "What is the official language of the area where the government of Ukraine is?",
+    "start_node": "Government of Ukraine",
+    "start_nodes": [
+      "Government of Ukraine"
+    ],
+    "emitted_nodes": [
+      "Albanian language",
+      "Tatar Language",
+      "Moldovan language",
+      "Romanian Language",
+      "Hungarian language",
+      "Russian Language",
+      "Ukrainian Language"
+    ],
+    "emitted_edges": [
+      "e1301",
+      "e873",
+      "e2494",
+      "e168",
+      "e910",
+      "e244",
+      "e201",
+      "e361"
+    ],
+    "optimal_path": [
+      "Government of Ukraine",
+      "Ukraine",
+      "Albanian language"
+    ],
+    "source_id": "WebQTrn-2319_0ab11fcdcb73b6d87813cedc74e5a858"
+  },
+  {
+    "id": "rog_cwq_test_0098",
+    "graph_id": "rog_cwq/test/0098",
+    "split": "test",
+    "query": "When did the team with Crazy crab as their mascot win the world series?",
+    "start_node": "Crazy Crab",
+    "start_nodes": [
+      "Crazy Crab"
+    ],
+    "emitted_nodes": [
+      "2014 World Series"
+    ],
+    "emitted_edges": [
+      "e486",
+      "e212"
+    ],
+    "optimal_path": [
+      "Crazy Crab",
+      "San Francisco Giants",
+      "2014 World Series"
+    ],
+    "source_id": "WebQTrn-810_e3d40457273785e46c5b71732713a5f4"
+  },
+  {
+    "id": "rog_cwq_test_0099",
+    "graph_id": "rog_cwq/test/0099",
+    "split": "test",
+    "query": "Which nation uses the CFP Franc as currency and is located in Oceania?",
+    "start_node": "CFP franc",
+    "start_nodes": [
+      "CFP franc",
+      "Oceania"
+    ],
+    "emitted_nodes": [
+      "New Caledonia"
+    ],
+    "emitted_edges": [
+      "e3691"
+    ],
+    "optimal_path": [
+      "CFP franc",
+      "New Caledonia"
+    ],
+    "source_id": "WebQTest-1000_a1edafe051cb7bc171f2beb523d3a90c"
+  }
+]

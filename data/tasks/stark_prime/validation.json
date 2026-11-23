@@ -1,0 +1,2377 @@
+[
+  {
+    "id": "stark_prime_validation_0000",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Find health conditions linked to the ADH6 gene that should not be managed with Glimepiride.",
+    "start_node": "p7266",
+    "start_nodes": [
+      "p7266",
+      "p15770"
+    ],
+    "emitted_nodes": [
+      "p30035"
+    ],
+    "emitted_edges": [
+      "e3383858"
+    ],
+    "optimal_path": [
+      "p7266",
+      "p30035"
+    ],
+    "source_id": 10291
+  },
+  {
+    "id": "stark_prime_validation_0001",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What disease is associated with acrocephalopolydactyly, characterized by deformities in leg bones, congenital heart defects, and atypical facial bone development involving premature skull fusion?",
+    "start_node": "p28984",
+    "start_nodes": [
+      "p28984",
+      "p44403",
+      "p63426"
+    ],
+    "emitted_nodes": [
+      "p30316",
+      "p31475",
+      "p28844",
+      "p32485"
+    ],
+    "emitted_edges": [
+      "e3538244",
+      "e3538246",
+      "e7805493",
+      "e3545956"
+    ],
+    "optimal_path": [
+      "p28984",
+      "p30316"
+    ],
+    "source_id": 2526
+  },
+  {
+    "id": "stark_prime_validation_0002",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein, serving as a part of the intraflagellar transport system, has the ability to bind with IFT122 and is linked to the identical ciliopathic condition associated with IFT122?",
+    "start_node": "p128624",
+    "start_nodes": [
+      "p128624",
+      "p10422"
+    ],
+    "emitted_nodes": [
+      "p11002",
+      "p7467",
+      "p12727"
+    ],
+    "emitted_edges": [
+      "e4424007",
+      "e4423705",
+      "e4376353"
+    ],
+    "optimal_path": [
+      "p128624",
+      "p11002"
+    ],
+    "source_id": 8012
+  },
+  {
+    "id": "stark_prime_validation_0003",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you provide information on which proteins or genes interact with Cytoplasmic Polyadenylation Element Binding Protein 3 (CPEB3), considering its role as an endocytic accessory protein specialized for the activity-dependent internalization of AMPA receptors, and its association with the gene or protein implicated in Ribose 5-Phosphate Isomerase A (RPIA) deficiency, a condition marked by the inability to convert Ribose-5-phosphate (R5P) into Ribulose-5-phosphate (RU5P)?",
+    "start_node": "p7829",
+    "start_nodes": [
+      "p7829",
+      "p54287",
+      "p10854"
+    ],
+    "emitted_nodes": [
+      "p711"
+    ],
+    "emitted_edges": [
+      "e95801"
+    ],
+    "optimal_path": [
+      "p7829",
+      "p711"
+    ],
+    "source_id": 9407
+  },
+  {
+    "id": "stark_prime_validation_0004",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What medical conditions are associated with both dystonia and limb swelling?",
+    "start_node": "p27743",
+    "start_nodes": [
+      "p27743"
+    ],
+    "emitted_nodes": [
+      "p29657"
+    ],
+    "emitted_edges": [
+      "e3538456"
+    ],
+    "optimal_path": [
+      "p27743",
+      "p29657"
+    ],
+    "source_id": 2222
+  },
+  {
+    "id": "stark_prime_validation_0005",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify the gene or protein involved in myxoid liposarcoma that also regulates RNA polymerase II and III.",
+    "start_node": "p31225",
+    "start_nodes": [
+      "p31225",
+      "p89227",
+      "p33520"
+    ],
+    "emitted_nodes": [
+      "p2348"
+    ],
+    "emitted_edges": [
+      "e3504213"
+    ],
+    "optimal_path": [
+      "p31225",
+      "p2348"
+    ],
+    "source_id": 1725
+  },
+  {
+    "id": "stark_prime_validation_0006",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What are the observed effects or phenotypes associated with the subtype of brain sarcoma?",
+    "start_node": "p38202",
+    "start_nodes": [
+      "p38202",
+      "p24575"
+    ],
+    "emitted_nodes": [
+      "p22759"
+    ],
+    "emitted_edges": [
+      "e7806253",
+      "e7623829"
+    ],
+    "optimal_path": [
+      "p38202",
+      "p28513",
+      "p22759"
+    ],
+    "source_id": 8067
+  },
+  {
+    "id": "stark_prime_validation_0007",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify common gene targets for both Fluocinolone acetonide and Flurandrenolide.",
+    "start_node": "p14021",
+    "start_nodes": [
+      "p14021",
+      "p14029"
+    ],
+    "emitted_nodes": [
+      "p1424"
+    ],
+    "emitted_edges": [
+      "e7557077"
+    ],
+    "optimal_path": [
+      "p14021",
+      "p1424"
+    ],
+    "source_id": 7128
+  },
+  {
+    "id": "stark_prime_validation_0008",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein interacts with the extracellular space, binds to insulin-like growth factors, is involved in insulin-like growth factor binding activity, and triggers both calcium signaling and mTOR phosphorylation?",
+    "start_node": "p54852",
+    "start_nodes": [
+      "p54852",
+      "p53733",
+      "p124245",
+      "p1558"
+    ],
+    "emitted_nodes": [
+      "p59588"
+    ],
+    "emitted_edges": [
+      "e7859004"
+    ],
+    "optimal_path": [
+      "p54852",
+      "p59588"
+    ],
+    "source_id": 1505
+  },
+  {
+    "id": "stark_prime_validation_0009",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you find a drug that synergizes pharmacodynamically with Florbetaben (18F) and targets the PGD2 synthase gene for therapy?",
+    "start_node": "p15883",
+    "start_nodes": [
+      "p15883"
+    ],
+    "emitted_nodes": [
+      "p19696"
+    ],
+    "emitted_edges": [
+      "e2081806"
+    ],
+    "optimal_path": [
+      "p15883",
+      "p19696"
+    ],
+    "source_id": 5619
+  },
+  {
+    "id": "stark_prime_validation_0010",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which biological processes are involved in the interaction with genes or proteins linked to cerebral hypomyelination?",
+    "start_node": "p84443",
+    "start_nodes": [
+      "p84443"
+    ],
+    "emitted_nodes": [
+      "p46572",
+      "p48013"
+    ],
+    "emitted_edges": [
+      "e3218105",
+      "e4097148",
+      "e4346460"
+    ],
+    "optimal_path": [
+      "p84443",
+      "p5339",
+      "p46572"
+    ],
+    "source_id": 5925
+  },
+  {
+    "id": "stark_prime_validation_0011",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which cell structures or organelles engage in interactions with genes or proteins that Ubidecarenone targets?",
+    "start_node": "p14108",
+    "start_nodes": [
+      "p14108"
+    ],
+    "emitted_nodes": [
+      "p126092",
+      "p126001",
+      "p125973",
+      "p125013",
+      "p125974"
+    ],
+    "emitted_edges": [
+      "e7569651",
+      "e4015014",
+      "e7572165",
+      "e4030574",
+      "e4085492",
+      "e3996438",
+      "e4087802"
+    ],
+    "optimal_path": [
+      "p14108",
+      "p2894",
+      "p126092"
+    ],
+    "source_id": 7235
+  },
+  {
+    "id": "stark_prime_validation_0012",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What drugs are currently known to target the EGLN1 gene/protein interactions?",
+    "start_node": "p3866",
+    "start_nodes": [
+      "p3866"
+    ],
+    "emitted_nodes": [
+      "p19265"
+    ],
+    "emitted_edges": [
+      "e7588474"
+    ],
+    "optimal_path": [
+      "p3866",
+      "p19265"
+    ],
+    "source_id": 2882
+  },
+  {
+    "id": "stark_prime_validation_0013",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Hello, I've been diagnosed with gonorrhea and am on Alimemazine. Could you suggest an effective treatment that's compatible with my current medication and also provides broad coverage for recurrent bacterial infections?",
+    "start_node": "p35983",
+    "start_nodes": [
+      "p35983",
+      "p23984",
+      "p17243"
+    ],
+    "emitted_nodes": [
+      "p15300",
+      "p15914",
+      "p14936",
+      "p15322",
+      "p15293",
+      "p15326"
+    ],
+    "emitted_edges": [
+      "e525343",
+      "e525379",
+      "e525377",
+      "e525347",
+      "e525375",
+      "e525339"
+    ],
+    "optimal_path": [
+      "p35983",
+      "p15300"
+    ],
+    "source_id": 778
+  },
+  {
+    "id": "stark_prime_validation_0014",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins are not expressed in either lung tissue or the deltoid muscle?",
+    "start_node": "p64487",
+    "start_nodes": [
+      "p64487",
+      "p63382",
+      "p63921"
+    ],
+    "emitted_nodes": [
+      "p9976"
+    ],
+    "emitted_edges": [
+      "e7361363"
+    ],
+    "optimal_path": [
+      "p64487",
+      "p9976"
+    ],
+    "source_id": 10309
+  },
+  {
+    "id": "stark_prime_validation_0015",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you identify any pharmaceutical agents carried by genes or proteins that associate with the sorting endosome capable of sequestering in excess of two radicals for detoxification purposes?",
+    "start_node": "p125776",
+    "start_nodes": [
+      "p125776"
+    ],
+    "emitted_nodes": [
+      "p14109"
+    ],
+    "emitted_edges": [
+      "e4069687",
+      "e7557262"
+    ],
+    "optimal_path": [
+      "p125776",
+      "p5638",
+      "p14109"
+    ],
+    "source_id": 9657
+  },
+  {
+    "id": "stark_prime_validation_0016",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you pinpoint which signal transduction route directly interacts with the ISL1 gene/protein and is vital for maintaining glucose homeostasis?",
+    "start_node": "p8162",
+    "start_nodes": [
+      "p8162",
+      "p42383",
+      "p46539"
+    ],
+    "emitted_nodes": [
+      "p128400"
+    ],
+    "emitted_edges": [
+      "e4401158"
+    ],
+    "optimal_path": [
+      "p8162",
+      "p128400"
+    ],
+    "source_id": 3541
+  },
+  {
+    "id": "stark_prime_validation_0017",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you find a liquid medication that interacts with the SEC14L4 transporter protein and also enhances the effects of Orlistat?",
+    "start_node": "p4988",
+    "start_nodes": [
+      "p4988",
+      "p14721"
+    ],
+    "emitted_nodes": [
+      "p14109",
+      "p14110"
+    ],
+    "emitted_edges": [
+      "e7599842",
+      "e7599846"
+    ],
+    "optimal_path": [
+      "p4988",
+      "p14109"
+    ],
+    "source_id": 3739
+  },
+  {
+    "id": "stark_prime_validation_0018",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which specific effects or phenotypes manifest in individuals with the subtype of histrionic personality disorder?",
+    "start_node": "p36021",
+    "start_nodes": [
+      "p36021"
+    ],
+    "emitted_nodes": [
+      "p22436"
+    ],
+    "emitted_edges": [
+      "e3368955"
+    ],
+    "optimal_path": [
+      "p36021",
+      "p22436"
+    ],
+    "source_id": 10067
+  },
+  {
+    "id": "stark_prime_validation_0019",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What type of leiomyosarcoma commonly manifests with fatigue, fever, and muscle pain?",
+    "start_node": "p36535",
+    "start_nodes": [
+      "p36535"
+    ],
+    "emitted_nodes": [
+      "p37674"
+    ],
+    "emitted_edges": [
+      "e7804198"
+    ],
+    "optimal_path": [
+      "p36535",
+      "p37674"
+    ],
+    "source_id": 5630
+  },
+  {
+    "id": "stark_prime_validation_0020",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "I would like to know the mutual gene targets to which both Ciclesonide and Fluocinolone acetonide bind.",
+    "start_node": "p14021",
+    "start_nodes": [
+      "p14021",
+      "p14036"
+    ],
+    "emitted_nodes": [
+      "p1424"
+    ],
+    "emitted_edges": [
+      "e7557077"
+    ],
+    "optimal_path": [
+      "p14021",
+      "p1424"
+    ],
+    "source_id": 10413
+  },
+  {
+    "id": "stark_prime_validation_0021",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify pathways associated with the regulation of interferon-gamma (IFNG) signaling which also interact with common genes or proteins.",
+    "start_node": "p3495",
+    "start_nodes": [
+      "p3495"
+    ],
+    "emitted_nodes": [
+      "p62925"
+    ],
+    "emitted_edges": [
+      "e4399832"
+    ],
+    "optimal_path": [
+      "p3495",
+      "p62925"
+    ],
+    "source_id": 8181
+  },
+  {
+    "id": "stark_prime_validation_0022",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What are the known precursor or derivative conditions of nasopharyngeal carcinoma according to the latest hierarchical medical disease classifications?",
+    "start_node": "p38386",
+    "start_nodes": [
+      "p38386"
+    ],
+    "emitted_nodes": [
+      "p98960"
+    ],
+    "emitted_edges": [
+      "e3548934"
+    ],
+    "optimal_path": [
+      "p38386",
+      "p98960"
+    ],
+    "source_id": 689
+  },
+  {
+    "id": "stark_prime_validation_0023",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify medications influenced by genes or proteins that have a role in synaptic vesicle interactions.",
+    "start_node": "p55927",
+    "start_nodes": [
+      "p55927",
+      "p55634"
+    ],
+    "emitted_nodes": [
+      "p14012"
+    ],
+    "emitted_edges": [
+      "e4050837",
+      "e7590340"
+    ],
+    "optimal_path": [
+      "p55927",
+      "p611",
+      "p14012"
+    ],
+    "source_id": 10805
+  },
+  {
+    "id": "stark_prime_validation_0024",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which saturated fatty acid, present in fats and waxes, utilizes the same gene or protein as a transporter as the antibiotic delafloxacin?",
+    "start_node": "p14459",
+    "start_nodes": [
+      "p14459"
+    ],
+    "emitted_nodes": [
+      "p14354",
+      "p14355",
+      "p14357",
+      "p14358",
+      "p14394"
+    ],
+    "emitted_edges": [
+      "e7558001",
+      "e7557782",
+      "e7557784",
+      "e878194",
+      "e877691",
+      "e7557790",
+      "e7557862"
+    ],
+    "optimal_path": [
+      "p14459",
+      "p4315",
+      "p14354"
+    ],
+    "source_id": 10162
+  },
+  {
+    "id": "stark_prime_validation_0025",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which drugs in our database primarily target the ACCS gene/protein for interaction?",
+    "start_node": "p11102",
+    "start_nodes": [
+      "p11102"
+    ],
+    "emitted_nodes": [
+      "p19669"
+    ],
+    "emitted_edges": [
+      "e7590812"
+    ],
+    "optimal_path": [
+      "p11102",
+      "p19669"
+    ],
+    "source_id": 284
+  },
+  {
+    "id": "stark_prime_validation_0026",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you explain the mechanism by which caffeine affects DNA-dependent protein kinase activity, and how it concurrently acts to increase CNS stimulation, leading to enhanced alertness?",
+    "start_node": "p115203",
+    "start_nodes": [
+      "p115203",
+      "p53938",
+      "p53856"
+    ],
+    "emitted_nodes": [
+      "p14783"
+    ],
+    "emitted_edges": [
+      "e3903055",
+      "e7596364"
+    ],
+    "optimal_path": [
+      "p115203",
+      "p3666",
+      "p14783"
+    ],
+    "source_id": 9408
+  },
+  {
+    "id": "stark_prime_validation_0027",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you recommend a headache medication suitable for frequent migraine and cluster headache sufferers that is also safe for individuals at risk for Reye syndrome?",
+    "start_node": "p83911",
+    "start_nodes": [
+      "p83911"
+    ],
+    "emitted_nodes": [
+      "p20185"
+    ],
+    "emitted_edges": [
+      "e524685"
+    ],
+    "optimal_path": [
+      "p83911",
+      "p20185"
+    ],
+    "source_id": 2324
+  },
+  {
+    "id": "stark_prime_validation_0028",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify genes or proteins that interact with ITGB3, are linked to keloid susceptibility, and show primary expression in the calyx.",
+    "start_node": "p2515",
+    "start_nodes": [
+      "p2515",
+      "p39821"
+    ],
+    "emitted_nodes": [
+      "p34888"
+    ],
+    "emitted_edges": [
+      "e130752"
+    ],
+    "optimal_path": [
+      "p2515",
+      "p34888"
+    ],
+    "source_id": 1896
+  },
+  {
+    "id": "stark_prime_validation_0029",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Please list the genes and proteins involved in the SLIT/ROBO expression regulation pathway that also interact with MEIS1 at the protein level.",
+    "start_node": "p5578",
+    "start_nodes": [
+      "p5578"
+    ],
+    "emitted_nodes": [
+      "p9833"
+    ],
+    "emitted_edges": [
+      "e7477636"
+    ],
+    "optimal_path": [
+      "p5578",
+      "p9833"
+    ],
+    "source_id": 5119
+  },
+  {
+    "id": "stark_prime_validation_0030",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you recommend any treatments for red, inflamed skin consistent with a skin irritation that are safe for someone with a condition of excess iron storage in the organs?",
+    "start_node": "p16341",
+    "start_nodes": [
+      "p16341",
+      "p62050"
+    ],
+    "emitted_nodes": [
+      "p14678"
+    ],
+    "emitted_edges": [
+      "e471372",
+      "e471429"
+    ],
+    "optimal_path": [
+      "p16341",
+      "p36048",
+      "p14678"
+    ],
+    "source_id": 528
+  },
+  {
+    "id": "stark_prime_validation_0031",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What disease is associated with oromandibular-limb hypogenesis syndrome and leads to a fibrous band forming between the tongue and either the hard palate or maxillary alveolar ridge?",
+    "start_node": "p38131",
+    "start_nodes": [
+      "p38131"
+    ],
+    "emitted_nodes": [
+      "p97962"
+    ],
+    "emitted_edges": [
+      "e3540994"
+    ],
+    "optimal_path": [
+      "p38131",
+      "p97962"
+    ],
+    "source_id": 3862
+  },
+  {
+    "id": "stark_prime_validation_0032",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you identify medications that target both LCTL and LCT enzymes?",
+    "start_node": "p59707",
+    "start_nodes": [
+      "p59707"
+    ],
+    "emitted_nodes": [
+      "p18060"
+    ],
+    "emitted_edges": [
+      "e451711"
+    ],
+    "optimal_path": [
+      "p59707",
+      "p18060"
+    ],
+    "source_id": 3420
+  },
+  {
+    "id": "stark_prime_validation_0033",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you give me a list of medications that target the GGCX gene/protein for their pharmacological effects?",
+    "start_node": "p5362",
+    "start_nodes": [
+      "p5362"
+    ],
+    "emitted_nodes": [
+      "p17125"
+    ],
+    "emitted_edges": [
+      "e7575456"
+    ],
+    "optimal_path": [
+      "p5362",
+      "p17125"
+    ],
+    "source_id": 618
+  },
+  {
+    "id": "stark_prime_validation_0034",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you suggest a medication suitable for treating hypertension, angina, and intermittent claudication with a half-life close to 5 hours?",
+    "start_node": "p85857",
+    "start_nodes": [
+      "p85857",
+      "p36035"
+    ],
+    "emitted_nodes": [
+      "p15186"
+    ],
+    "emitted_edges": [
+      "e3571977"
+    ],
+    "optimal_path": [
+      "p85857",
+      "p15186"
+    ],
+    "source_id": 4004
+  },
+  {
+    "id": "stark_prime_validation_0035",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify genes or proteins that interact with KAT8 and share an associated effect or phenotype.",
+    "start_node": "p5047",
+    "start_nodes": [
+      "p5047"
+    ],
+    "emitted_nodes": [
+      "p7959"
+    ],
+    "emitted_edges": [
+      "e7541942"
+    ],
+    "optimal_path": [
+      "p5047",
+      "p7959"
+    ],
+    "source_id": 10179
+  },
+  {
+    "id": "stark_prime_validation_0036",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which disease is associated with mutations in the EPAS1 gene alongside sdhd, sdhc, sdhb, and sdhaf2 genes?",
+    "start_node": "p2083",
+    "start_nodes": [
+      "p2083",
+      "p11193",
+      "p8167",
+      "p5268",
+      "p11585"
+    ],
+    "emitted_nodes": [
+      "p33431"
+    ],
+    "emitted_edges": [
+      "e3506320"
+    ],
+    "optimal_path": [
+      "p2083",
+      "p33431"
+    ],
+    "source_id": 5578
+  },
+  {
+    "id": "stark_prime_validation_0037",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify proteins or genes that interact with TUSC3 and are concurrently linked to a common disease.",
+    "start_node": "p10712",
+    "start_nodes": [
+      "p10712"
+    ],
+    "emitted_nodes": [
+      "p11458"
+    ],
+    "emitted_edges": [
+      "e337456"
+    ],
+    "optimal_path": [
+      "p10712",
+      "p11458"
+    ],
+    "source_id": 8528
+  },
+  {
+    "id": "stark_prime_validation_0038",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Hello, I've learned about myocarditis and tinnitus and am curious about any medications that might increase the risk of these conditions. Additionally, I'm taking Levocarnitine and would like to know if there are complementary drugs that can enhance its efficacy. Thank you for your assistance!",
+    "start_node": "p89572",
+    "start_nodes": [
+      "p89572",
+      "p36041",
+      "p24568",
+      "p16322"
+    ],
+    "emitted_nodes": [
+      "p14758"
+    ],
+    "emitted_edges": [
+      "e3655039"
+    ],
+    "optimal_path": [
+      "p89572",
+      "p14758"
+    ],
+    "source_id": 3096
+  },
+  {
+    "id": "stark_prime_validation_0039",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "List drugs that target the beta-2 adrenergic receptor, are not recommended for thyrotoxicosis, and increase cAMP levels by stimulating adenylate cyclase.",
+    "start_node": "p29175",
+    "start_nodes": [
+      "p29175"
+    ],
+    "emitted_nodes": [
+      "p14848",
+      "p15874",
+      "p16532",
+      "p15254",
+      "p15479",
+      "p16536",
+      "p15868",
+      "p17560"
+    ],
+    "emitted_edges": [
+      "e509435",
+      "e509387",
+      "e509297",
+      "e509315",
+      "e509471",
+      "e509321",
+      "e508901",
+      "e509075"
+    ],
+    "optimal_path": [
+      "p29175",
+      "p14848"
+    ],
+    "source_id": 2790
+  },
+  {
+    "id": "stark_prime_validation_0040",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you recommend a medication that's effective for Wernicke-Korsakoff syndrome and also eases stress, improves sleep, relieves muscle tension, and reduces tremors?",
+    "start_node": "p30715",
+    "start_nodes": [
+      "p30715"
+    ],
+    "emitted_nodes": [
+      "p20129",
+      "p15570",
+      "p14245"
+    ],
+    "emitted_edges": [
+      "e528143",
+      "e528151",
+      "e528155"
+    ],
+    "optimal_path": [
+      "p30715",
+      "p20129"
+    ],
+    "source_id": 3770
+  },
+  {
+    "id": "stark_prime_validation_0041",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What's the most common type of invasive ductal carcinoma found in women?",
+    "start_node": "p36240",
+    "start_nodes": [
+      "p36240"
+    ],
+    "emitted_nodes": [
+      "p36772"
+    ],
+    "emitted_edges": [
+      "e3533854",
+      "e7805111"
+    ],
+    "optimal_path": [
+      "p36240",
+      "p37334",
+      "p36772"
+    ],
+    "source_id": 1644
+  },
+  {
+    "id": "stark_prime_validation_0042",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which medication, known for its role in inhibiting androgen receptors for prostate cancer treatment, exhibits a synergistic effect when used in conjunction with a medication that lists spinal dysraphism as a potential adverse reaction?",
+    "start_node": "p35966",
+    "start_nodes": [
+      "p35966",
+      "p89142",
+      "p33734",
+      "p35612"
+    ],
+    "emitted_nodes": [
+      "p14408",
+      "p15668",
+      "p14470"
+    ],
+    "emitted_edges": [
+      "e505841",
+      "e505835",
+      "e490631",
+      "e569887"
+    ],
+    "optimal_path": [
+      "p35966",
+      "p14408"
+    ],
+    "source_id": 10471
+  },
+  {
+    "id": "stark_prime_validation_0043",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which liver cell proliferation diseases linked to the ITIH3 gene should not be treated with Tranexamic acid?",
+    "start_node": "p16593",
+    "start_nodes": [
+      "p16593",
+      "p64545",
+      "p11817"
+    ],
+    "emitted_nodes": [
+      "p36634",
+      "p29646"
+    ],
+    "emitted_edges": [
+      "e532128",
+      "e532130"
+    ],
+    "optimal_path": [
+      "p16593",
+      "p36634"
+    ],
+    "source_id": 7571
+  },
+  {
+    "id": "stark_prime_validation_0044",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which cellular structures engage with the genetic elements or protein molecules that are influenced by the medication Azilsartan medoxomil?",
+    "start_node": "p16214",
+    "start_nodes": [
+      "p16214"
+    ],
+    "emitted_nodes": [
+      "p55522",
+      "p55842",
+      "p56263"
+    ],
+    "emitted_edges": [
+      "e7570331",
+      "e3972546",
+      "e4004114",
+      "e3979134"
+    ],
+    "optimal_path": [
+      "p16214",
+      "p2667",
+      "p55522"
+    ],
+    "source_id": 8047
+  },
+  {
+    "id": "stark_prime_validation_0045",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Is there any known interaction or association between the gene/protein that interacts with CYP21A2, which is implicated in Adrenogenital Syndrome type 3 (AH3), and the gene/protein responsible for Hereditary Spastic Paraplegia type 13 (SPG13)?",
+    "start_node": "p27630",
+    "start_nodes": [
+      "p27630",
+      "p35510",
+      "p24287",
+      "p30156",
+      "p3894",
+      "p22677",
+      "p37226"
+    ],
+    "emitted_nodes": [
+      "p1455"
+    ],
+    "emitted_edges": [
+      "e3511497"
+    ],
+    "optimal_path": [
+      "p27630",
+      "p1455"
+    ],
+    "source_id": 7730
+  },
+  {
+    "id": "stark_prime_validation_0046",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you identify the condition linked to rheumatic heart disease, involving chest pain that radiates to the left shoulder and neck, and can lead to pericardial effusion with serious cardiac risks?",
+    "start_node": "p36433",
+    "start_nodes": [
+      "p36433",
+      "p35669"
+    ],
+    "emitted_nodes": [
+      "p99569"
+    ],
+    "emitted_edges": [
+      "e3551648"
+    ],
+    "optimal_path": [
+      "p36433",
+      "p99569"
+    ],
+    "source_id": 1366
+  },
+  {
+    "id": "stark_prime_validation_0047",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins are present in the pericardial tissue but not expressed in hair follicles?",
+    "start_node": "p63382",
+    "start_nodes": [
+      "p63382"
+    ],
+    "emitted_nodes": [
+      "p1403"
+    ],
+    "emitted_edges": [
+      "e7906516",
+      "e6150199"
+    ],
+    "optimal_path": [
+      "p63382",
+      "p64813",
+      "p1403"
+    ],
+    "source_id": 7608
+  },
+  {
+    "id": "stark_prime_validation_0048",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins are found in the lacrimal gland but not expressed in the cardiac muscle tissue?",
+    "start_node": "p64258",
+    "start_nodes": [
+      "p64258",
+      "p64814"
+    ],
+    "emitted_nodes": [
+      "p4055"
+    ],
+    "emitted_edges": [
+      "e6256607"
+    ],
+    "optimal_path": [
+      "p64258",
+      "p4055"
+    ],
+    "source_id": 10997
+  },
+  {
+    "id": "stark_prime_validation_0049",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What are the observed effects or phenotypic manifestations associated with vasomotor rhinitis subtypes?",
+    "start_node": "p83791",
+    "start_nodes": [
+      "p83791",
+      "p37811"
+    ],
+    "emitted_nodes": [
+      "p25610",
+      "p23083"
+    ],
+    "emitted_edges": [
+      "e3467759",
+      "e3212766",
+      "e476997",
+      "e3572400"
+    ],
+    "optimal_path": [
+      "p83791",
+      "p4315",
+      "p25610"
+    ],
+    "source_id": 8731
+  },
+  {
+    "id": "stark_prime_validation_0050",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What medical condition corresponds with symptoms of fat loss in the limbs and skin thickening in the hands and feet, which may be connected to familial genetic lipodystrophy?",
+    "start_node": "p38009",
+    "start_nodes": [
+      "p38009",
+      "p31864"
+    ],
+    "emitted_nodes": [
+      "p31568"
+    ],
+    "emitted_edges": [
+      "e7812625"
+    ],
+    "optimal_path": [
+      "p38009",
+      "p31568"
+    ],
+    "source_id": 1108
+  },
+  {
+    "id": "stark_prime_validation_0051",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify the common gene targets that interact with both 2,6-dibromo-4-[(E)-2-phenylethenyl]phenol and 2,5-dichloro-N-(3,5-dibromo-4-hydroxyphenyl)benzamide.",
+    "start_node": "p14098",
+    "start_nodes": [
+      "p14098",
+      "p14091"
+    ],
+    "emitted_nodes": [
+      "p111"
+    ],
+    "emitted_edges": [
+      "e7557239"
+    ],
+    "optimal_path": [
+      "p14098",
+      "p111"
+    ],
+    "source_id": 7342
+  },
+  {
+    "id": "stark_prime_validation_0052",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify a gene or protein that interacts with WNT5A, where both exhibit a shared association with a specific phenotype or effect.",
+    "start_node": "p5158",
+    "start_nodes": [
+      "p5158"
+    ],
+    "emitted_nodes": [
+      "p3557"
+    ],
+    "emitted_edges": [
+      "e143485"
+    ],
+    "optimal_path": [
+      "p5158",
+      "p3557"
+    ],
+    "source_id": 9225
+  },
+  {
+    "id": "stark_prime_validation_0053",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which phenotypic expressions or effects are associated with a specific subtype of skin sarcoma?",
+    "start_node": "p36524",
+    "start_nodes": [
+      "p36524",
+      "p24575",
+      "p36540"
+    ],
+    "emitted_nodes": [
+      "p22571",
+      "p22574",
+      "p22581",
+      "p24359",
+      "p25385",
+      "p23273"
+    ],
+    "emitted_edges": [
+      "e7819679",
+      "e7763749",
+      "e3529616",
+      "e3368753",
+      "e7763747",
+      "e7763743",
+      "e7763741",
+      "e3368755"
+    ],
+    "optimal_path": [
+      "p36524",
+      "p33089",
+      "p22571"
+    ],
+    "source_id": 8476
+  },
+  {
+    "id": "stark_prime_validation_0054",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Please find a gene or protein linked to intellectual disability, capable of binding metal ions, and functioning as a homodimeric dipeptidase.",
+    "start_node": "p35692",
+    "start_nodes": [
+      "p35692",
+      "p22675"
+    ],
+    "emitted_nodes": [
+      "p12767"
+    ],
+    "emitted_edges": [
+      "e3450727"
+    ],
+    "optimal_path": [
+      "p35692",
+      "p12767"
+    ],
+    "source_id": 4341
+  },
+  {
+    "id": "stark_prime_validation_0055",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which protein or gene is involved in the function of the glomerular podocyte slit diaphragm but is not present in either the corpus callosum or amniotic fluid?",
+    "start_node": "p127163",
+    "start_nodes": [
+      "p127163",
+      "p64766",
+      "p63235"
+    ],
+    "emitted_nodes": [
+      "p7280"
+    ],
+    "emitted_edges": [
+      "e4086165"
+    ],
+    "optimal_path": [
+      "p127163",
+      "p7280"
+    ],
+    "source_id": 8306
+  },
+  {
+    "id": "stark_prime_validation_0056",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which anatomical structures lack the expression of genes or proteins that are involved in enhancing glutamate secretion?",
+    "start_node": "p42536",
+    "start_nodes": [
+      "p42536",
+      "p44672"
+    ],
+    "emitted_nodes": [
+      "p63235",
+      "p64902",
+      "p64778",
+      "p63180",
+      "p64876",
+      "p63824",
+      "p63952",
+      "p66747"
+    ],
+    "emitted_edges": [
+      "e4228563",
+      "e7336098",
+      "e4228565",
+      "e6118720",
+      "e6118696",
+      "e7336096",
+      "e6118716",
+      "e6118590",
+      "e6118600",
+      "e7336112"
+    ],
+    "optimal_path": [
+      "p42536",
+      "p11312",
+      "p63235"
+    ],
+    "source_id": 11012
+  },
+  {
+    "id": "stark_prime_validation_0057",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Hello, could you help me identify potential conditions I may have inherited? Our family has a history of hereditary hyperbilirubinemia, but I'm curious about similar disorders that don't involve accumulation in liver cells. Additionally, I'm interested in learning about any recessive genetic diseases that might affect me, given that both my parents are carriers of a particular gene variant.",
+    "start_node": "p38312",
+    "start_nodes": [
+      "p38312",
+      "p23285",
+      "p36645",
+      "p64545"
+    ],
+    "emitted_nodes": [
+      "p27728"
+    ],
+    "emitted_edges": [
+      "e7812871"
+    ],
+    "optimal_path": [
+      "p38312",
+      "p27728"
+    ],
+    "source_id": 135
+  },
+  {
+    "id": "stark_prime_validation_0058",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify genes or proteins that interact with Mitofusin 2 (MFN2) and share a common phenotype or effect.",
+    "start_node": "p6167",
+    "start_nodes": [
+      "p6167"
+    ],
+    "emitted_nodes": [
+      "p763"
+    ],
+    "emitted_edges": [
+      "e73093"
+    ],
+    "optimal_path": [
+      "p6167",
+      "p763"
+    ],
+    "source_id": 10934
+  },
+  {
+    "id": "stark_prime_validation_0059",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which condition, characterized by unusually low blood pressure, would preclude the use of medications designated for human African trypanosomiasis therapy?",
+    "start_node": "p32503",
+    "start_nodes": [
+      "p32503",
+      "p63240",
+      "p36216"
+    ],
+    "emitted_nodes": [
+      "p33605"
+    ],
+    "emitted_edges": [
+      "e534497",
+      "e481972"
+    ],
+    "optimal_path": [
+      "p32503",
+      "p14696",
+      "p33605"
+    ],
+    "source_id": 10394
+  },
+  {
+    "id": "stark_prime_validation_0060",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What disease associated with the SLC4A1 gene is characterized by severe fatigue?",
+    "start_node": "p1604",
+    "start_nodes": [
+      "p1604",
+      "p25620"
+    ],
+    "emitted_nodes": [
+      "p84098",
+      "p30435",
+      "p33128",
+      "p36268",
+      "p38965",
+      "p37183"
+    ],
+    "emitted_edges": [
+      "e3500070",
+      "e3517176",
+      "e3496032",
+      "e3506402",
+      "e3517178",
+      "e3500044"
+    ],
+    "optimal_path": [
+      "p1604",
+      "p84098"
+    ],
+    "source_id": 1450
+  },
+  {
+    "id": "stark_prime_validation_0061",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein engages with von Willebrand factor in order to possibly influence the expression and functional dynamics of HMOX1?",
+    "start_node": "p3192",
+    "start_nodes": [
+      "p3192"
+    ],
+    "emitted_nodes": [
+      "p8454"
+    ],
+    "emitted_edges": [
+      "e3392110",
+      "e3395459"
+    ],
+    "optimal_path": [
+      "p3192",
+      "p36691",
+      "p8454"
+    ],
+    "source_id": 9438
+  },
+  {
+    "id": "stark_prime_validation_0062",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein is concurrently missing from the corpus callosum and the nephron's tubular structure?",
+    "start_node": "p64766",
+    "start_nodes": [
+      "p64766"
+    ],
+    "emitted_nodes": [
+      "p8750"
+    ],
+    "emitted_edges": [
+      "e7358449"
+    ],
+    "optimal_path": [
+      "p64766",
+      "p8750"
+    ],
+    "source_id": 5829
+  },
+  {
+    "id": "stark_prime_validation_0063",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you give me a list of medications that target the APP gene or protein and accumulate in brain beta-amyloid plaques?",
+    "start_node": "p63430",
+    "start_nodes": [
+      "p63430"
+    ],
+    "emitted_nodes": [
+      "p15883",
+      "p19557",
+      "p19558"
+    ],
+    "emitted_edges": [
+      "e5695283",
+      "e7568330",
+      "e5909211",
+      "e7590344",
+      "e7590346"
+    ],
+    "optimal_path": [
+      "p63430",
+      "p8389",
+      "p15883"
+    ],
+    "source_id": 936
+  },
+  {
+    "id": "stark_prime_validation_0064",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "I am looking for diseases that lack any associated medications indicated for treatment and have a connection to Adrenal Insufficiency.",
+    "start_node": "p24492",
+    "start_nodes": [
+      "p24492",
+      "p32384"
+    ],
+    "emitted_nodes": [
+      "p27364"
+    ],
+    "emitted_edges": [
+      "e7608452"
+    ],
+    "optimal_path": [
+      "p24492",
+      "p27364"
+    ],
+    "source_id": 9258
+  },
+  {
+    "id": "stark_prime_validation_0065",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you suggest some medications used to treat advanced colorectal cancer that work by targeting the EGFR?",
+    "start_node": "p125",
+    "start_nodes": [
+      "p125",
+      "p28849",
+      "p35612"
+    ],
+    "emitted_nodes": [
+      "p17711"
+    ],
+    "emitted_edges": [
+      "e7581010"
+    ],
+    "optimal_path": [
+      "p125",
+      "p17711"
+    ],
+    "source_id": 17
+  },
+  {
+    "id": "stark_prime_validation_0066",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which diseases associated with BMPR2 gene anomalies also cause elevated androgen production?",
+    "start_node": "p5433",
+    "start_nodes": [
+      "p5433"
+    ],
+    "emitted_nodes": [
+      "p94764"
+    ],
+    "emitted_edges": [
+      "e3489662"
+    ],
+    "optimal_path": [
+      "p5433",
+      "p94764"
+    ],
+    "source_id": 877
+  },
+  {
+    "id": "stark_prime_validation_0067",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What is the subordinate biological pathway interacting with the B4GAT1 gene/protein in relation to the O-glycosylation of proteins with the thrombospondin type 1 repeat domain?",
+    "start_node": "p3702",
+    "start_nodes": [
+      "p3702"
+    ],
+    "emitted_nodes": [
+      "p62745"
+    ],
+    "emitted_edges": [
+      "e4375412"
+    ],
+    "optimal_path": [
+      "p3702",
+      "p62745"
+    ],
+    "source_id": 5437
+  },
+  {
+    "id": "stark_prime_validation_0068",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you provide a list of glaucoma treatments that are safe to use alongside Doxorubicin?",
+    "start_node": "p29229",
+    "start_nodes": [
+      "p29229",
+      "p14275"
+    ],
+    "emitted_nodes": [
+      "p15221"
+    ],
+    "emitted_edges": [
+      "e508539"
+    ],
+    "optimal_path": [
+      "p29229",
+      "p15221"
+    ],
+    "source_id": 4978
+  },
+  {
+    "id": "stark_prime_validation_0069",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you give me a list of medications that target both the PDPK1 and PIM1 genes?",
+    "start_node": "p2747",
+    "start_nodes": [
+      "p2747",
+      "p1815"
+    ],
+    "emitted_nodes": [
+      "p18761"
+    ],
+    "emitted_edges": [
+      "e7586050"
+    ],
+    "optimal_path": [
+      "p2747",
+      "p18761"
+    ],
+    "source_id": 1527
+  },
+  {
+    "id": "stark_prime_validation_0070",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which conditions are linked to mutations in the FOXE1 gene, should not be treated with Dicoumarol, and may lead to an excess of mucopolysaccharides in the dermis presenting with swelling similar to pseudoxanthoma elasticum?",
+    "start_node": "p13586",
+    "start_nodes": [
+      "p13586",
+      "p14143"
+    ],
+    "emitted_nodes": [
+      "p31732"
+    ],
+    "emitted_edges": [
+      "e3508468"
+    ],
+    "optimal_path": [
+      "p13586",
+      "p31732"
+    ],
+    "source_id": 6089
+  },
+  {
+    "id": "stark_prime_validation_0071",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which disease is a direct subclass or derivative of a Unicervical bicornuate uterus?",
+    "start_node": "p39214",
+    "start_nodes": [
+      "p39214"
+    ],
+    "emitted_nodes": [
+      "p98042",
+      "p39212"
+    ],
+    "emitted_edges": [
+      "e3541572",
+      "e3541571"
+    ],
+    "optimal_path": [
+      "p39214",
+      "p98042"
+    ],
+    "source_id": 4985
+  },
+  {
+    "id": "stark_prime_validation_0072",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What condition might a physician treat with Trimethaphan in cases of pulmonary edema, yet advise against using Pentostatin?",
+    "start_node": "p14853",
+    "start_nodes": [
+      "p14853",
+      "p84373",
+      "p22262",
+      "p19250"
+    ],
+    "emitted_nodes": [
+      "p83901"
+    ],
+    "emitted_edges": [
+      "e515618"
+    ],
+    "optimal_path": [
+      "p14853",
+      "p83901"
+    ],
+    "source_id": 3409
+  },
+  {
+    "id": "stark_prime_validation_0073",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Is there an interaction between the MRPS34 gene/protein, a component essential for mitoribosome functionality and the mitochondrial OXPHOS system in humans, and MRPS2, and do they share an association with a common medical condition?",
+    "start_node": "p6918",
+    "start_nodes": [
+      "p6918"
+    ],
+    "emitted_nodes": [
+      "p6185"
+    ],
+    "emitted_edges": [
+      "e7385063"
+    ],
+    "optimal_path": [
+      "p6918",
+      "p6185"
+    ],
+    "source_id": 9189
+  },
+  {
+    "id": "stark_prime_validation_0074",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What is the name of the gene or protein that facilitates copper transfer to the CuA site of cytochrome c oxidase in mitochondrial assembly and is linked to the development of fatal infantile cardioencephalomyopathy due to cytochrome c oxidase deficiency?",
+    "start_node": "p14012",
+    "start_nodes": [
+      "p14012"
+    ],
+    "emitted_nodes": [
+      "p5488",
+      "p4984"
+    ],
+    "emitted_edges": [
+      "e7597701",
+      "e7558717",
+      "e183755"
+    ],
+    "optimal_path": [
+      "p14012",
+      "p5488"
+    ],
+    "source_id": 264
+  },
+  {
+    "id": "stark_prime_validation_0075",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins have been documented to simultaneously interact with NPR1 and natriuretic peptide B, and have also been linked to a common disease in past research?",
+    "start_node": "p8643",
+    "start_nodes": [
+      "p8643"
+    ],
+    "emitted_nodes": [
+      "p172"
+    ],
+    "emitted_edges": [
+      "e32335"
+    ],
+    "optimal_path": [
+      "p8643",
+      "p172"
+    ],
+    "source_id": 5932
+  },
+  {
+    "id": "stark_prime_validation_0076",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What drugs have been found to regulate ALOX5 and also serve as substrates for CYP2C9?",
+    "start_node": "p3631",
+    "start_nodes": [
+      "p3631",
+      "p7880"
+    ],
+    "emitted_nodes": [
+      "p14226"
+    ],
+    "emitted_edges": [
+      "e7573128"
+    ],
+    "optimal_path": [
+      "p3631",
+      "p14226"
+    ],
+    "source_id": 1235
+  },
+  {
+    "id": "stark_prime_validation_0077",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which diseases associated with the AASS gene could cause abnormal EEG results in a patient?",
+    "start_node": "p13472",
+    "start_nodes": [
+      "p13472"
+    ],
+    "emitted_nodes": [
+      "p28325"
+    ],
+    "emitted_edges": [
+      "e3519232"
+    ],
+    "optimal_path": [
+      "p13472",
+      "p28325"
+    ],
+    "source_id": 2072
+  },
+  {
+    "id": "stark_prime_validation_0078",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you give me a list of drugs that target the mannose-6-phosphate receptor (M6PR) for therapeutic interactions?",
+    "start_node": "p3982",
+    "start_nodes": [
+      "p3982"
+    ],
+    "emitted_nodes": [
+      "p19717"
+    ],
+    "emitted_edges": [
+      "e7593354"
+    ],
+    "optimal_path": [
+      "p3982",
+      "p19717"
+    ],
+    "source_id": 577
+  },
+  {
+    "id": "stark_prime_validation_0079",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What are the observed effects or phenotypes associated with mesenchymal cell neoplasm subtypes?",
+    "start_node": "p36741",
+    "start_nodes": [
+      "p36741"
+    ],
+    "emitted_nodes": [
+      "p22190",
+      "p23277",
+      "p23280"
+    ],
+    "emitted_edges": [
+      "e3527803",
+      "e3368565",
+      "e7794571",
+      "e7794569"
+    ],
+    "optimal_path": [
+      "p36741",
+      "p33672",
+      "p22190"
+    ],
+    "source_id": 6329
+  },
+  {
+    "id": "stark_prime_validation_0080",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein is not expressed in the spleen as well as the nasal cavity epithelial tissue?",
+    "start_node": "p64544",
+    "start_nodes": [
+      "p64544"
+    ],
+    "emitted_nodes": [
+      "p78586"
+    ],
+    "emitted_edges": [
+      "e8098186"
+    ],
+    "optimal_path": [
+      "p64544",
+      "p78586"
+    ],
+    "source_id": 8340
+  },
+  {
+    "id": "stark_prime_validation_0081",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you supply a list of cellular pathways that are directly upstream or downstream from 'Gap Junction Degradation' and 'Gap Junction Assembly'?",
+    "start_node": "p62540",
+    "start_nodes": [
+      "p62540",
+      "p62538"
+    ],
+    "emitted_nodes": [
+      "p62537"
+    ],
+    "emitted_edges": [
+      "e4367345"
+    ],
+    "optimal_path": [
+      "p62540",
+      "p62537"
+    ],
+    "source_id": 5613
+  },
+  {
+    "id": "stark_prime_validation_0082",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins interact with calmodulin, participate in the TRP channels pathway, and sense osmotic pressure changes?",
+    "start_node": "p128182",
+    "start_nodes": [
+      "p128182"
+    ],
+    "emitted_nodes": [
+      "p7570"
+    ],
+    "emitted_edges": [
+      "e4425467"
+    ],
+    "optimal_path": [
+      "p128182",
+      "p7570"
+    ],
+    "source_id": 274
+  },
+  {
+    "id": "stark_prime_validation_0083",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Please list diseases that show edema symptoms and are categorized under Flaviviridae infectious diseases.",
+    "start_node": "p22262",
+    "start_nodes": [
+      "p22262"
+    ],
+    "emitted_nodes": [
+      "p33321"
+    ],
+    "emitted_edges": [
+      "e7780246"
+    ],
+    "optimal_path": [
+      "p22262",
+      "p33321"
+    ],
+    "source_id": 2380
+  },
+  {
+    "id": "stark_prime_validation_0084",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Identify the common gene targets that interact with both Dimethyl sulfoxide (DMSO) and 8-anilinonaphthalene-1-sulfonic acid (ANS).",
+    "start_node": "p14063",
+    "start_nodes": [
+      "p14063",
+      "p14077"
+    ],
+    "emitted_nodes": [
+      "p111"
+    ],
+    "emitted_edges": [
+      "e7557169"
+    ],
+    "optimal_path": [
+      "p14063",
+      "p111"
+    ],
+    "source_id": 6319
+  },
+  {
+    "id": "stark_prime_validation_0085",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein, playing a role in the coagulation cascade, has interactive functions with both Factor V (F5) and thrombin, while also sharing analogous effects or phenotypes with these clotting elements?",
+    "start_node": "p40698",
+    "start_nodes": [
+      "p40698",
+      "p15910"
+    ],
+    "emitted_nodes": [
+      "p29"
+    ],
+    "emitted_edges": [
+      "e3774158",
+      "e4181619"
+    ],
+    "optimal_path": [
+      "p40698",
+      "p113958",
+      "p29"
+    ],
+    "source_id": 8578
+  },
+  {
+    "id": "stark_prime_validation_0086",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which cellular components are involved in interactions with genes or proteins that are the targets of Trans-O-Hydroxy-Alpha-Methyl Cinnamate?",
+    "start_node": "p19676",
+    "start_nodes": [
+      "p19676"
+    ],
+    "emitted_nodes": [
+      "p56174",
+      "p124245"
+    ],
+    "emitted_edges": [
+      "e7590883",
+      "e3948910",
+      "e3939710"
+    ],
+    "optimal_path": [
+      "p19676",
+      "p9136",
+      "p56174"
+    ],
+    "source_id": 8637
+  },
+  {
+    "id": "stark_prime_validation_0087",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which anatomical structures lack the expression of genes or proteins involved in the regulation of neural retina development?",
+    "start_node": "p50664",
+    "start_nodes": [
+      "p50664",
+      "p100226",
+      "p63440"
+    ],
+    "emitted_nodes": [
+      "p66747",
+      "p65509"
+    ],
+    "emitted_edges": [
+      "e4348237",
+      "e7344646",
+      "e7344644"
+    ],
+    "optimal_path": [
+      "p50664",
+      "p12154",
+      "p66747"
+    ],
+    "source_id": 8823
+  },
+  {
+    "id": "stark_prime_validation_0088",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins are known to interact with the nucleus, bind proteins, and play a role in chromatin assembly?",
+    "start_node": "p43156",
+    "start_nodes": [
+      "p43156",
+      "p56073",
+      "p56173"
+    ],
+    "emitted_nodes": [
+      "p11819"
+    ],
+    "emitted_edges": [
+      "e4328015"
+    ],
+    "optimal_path": [
+      "p43156",
+      "p11819"
+    ],
+    "source_id": 1846
+  },
+  {
+    "id": "stark_prime_validation_0089",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Is there a list of medications that interact synergistically with Testosterone undecanoate for conditions they both treat and also possess a stronger affinity for mimicking the biological effects of natural progesterone?",
+    "start_node": "p14478",
+    "start_nodes": [
+      "p14478",
+      "p14208",
+      "p14685"
+    ],
+    "emitted_nodes": [
+      "p14221"
+    ],
+    "emitted_edges": [
+      "e799611"
+    ],
+    "optimal_path": [
+      "p14478",
+      "p14221"
+    ],
+    "source_id": 10980
+  },
+  {
+    "id": "stark_prime_validation_0090",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which illnesses are linked to MIR221 and should be avoided when taking Desloratadine?",
+    "start_node": "p34229",
+    "start_nodes": [
+      "p34229",
+      "p17237"
+    ],
+    "emitted_nodes": [
+      "p33575"
+    ],
+    "emitted_edges": [
+      "e7797925"
+    ],
+    "optimal_path": [
+      "p34229",
+      "p33575"
+    ],
+    "source_id": 5852
+  },
+  {
+    "id": "stark_prime_validation_0091",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which current research drugs in solid form are aimed at interacting with genes or proteins linked to the CCR4 chemokine receptor binding?",
+    "start_node": "p119708",
+    "start_nodes": [
+      "p119708",
+      "p54045",
+      "p5824"
+    ],
+    "emitted_nodes": [
+      "p18224",
+      "p18223"
+    ],
+    "emitted_edges": [
+      "e3931739",
+      "e7583802",
+      "e7583800"
+    ],
+    "optimal_path": [
+      "p119708",
+      "p1944",
+      "p18224"
+    ],
+    "source_id": 7832
+  },
+  {
+    "id": "stark_prime_validation_0092",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Can you find a biological pathway that interacts with the POU5F1 gene/protein and also has gene silencing functions during cell differentiation?",
+    "start_node": "p760",
+    "start_nodes": [
+      "p760",
+      "p40405"
+    ],
+    "emitted_nodes": [
+      "p128502",
+      "p62734"
+    ],
+    "emitted_edges": [
+      "e4414250",
+      "e4414254"
+    ],
+    "optimal_path": [
+      "p760",
+      "p128502"
+    ],
+    "source_id": 3015
+  },
+  {
+    "id": "stark_prime_validation_0093",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which genes or proteins interact with the 'Signaling by BMP' pathway and exhibit heparin-binding functionality?",
+    "start_node": "p129129",
+    "start_nodes": [
+      "p129129"
+    ],
+    "emitted_nodes": [
+      "p35334"
+    ],
+    "emitted_edges": [
+      "e4430387"
+    ],
+    "optimal_path": [
+      "p129129",
+      "p35334"
+    ],
+    "source_id": 3171
+  },
+  {
+    "id": "stark_prime_validation_0094",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Could you find drugs that target the ATP1A1 gene/protein and show synergy with Simendan?",
+    "start_node": "p4360",
+    "start_nodes": [
+      "p4360",
+      "p20909"
+    ],
+    "emitted_nodes": [
+      "p17627"
+    ],
+    "emitted_edges": [
+      "e7580204"
+    ],
+    "optimal_path": [
+      "p4360",
+      "p17627"
+    ],
+    "source_id": 4110
+  },
+  {
+    "id": "stark_prime_validation_0095",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Which gene or protein is consistently unexpressed in the left ventricle of the heart as well as in the spleen?",
+    "start_node": "p64544",
+    "start_nodes": [
+      "p64544"
+    ],
+    "emitted_nodes": [
+      "p78586"
+    ],
+    "emitted_edges": [
+      "e8098186"
+    ],
+    "optimal_path": [
+      "p64544",
+      "p78586"
+    ],
+    "source_id": 6030
+  },
+  {
+    "id": "stark_prime_validation_0096",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "What condition is associated with MSTO1 gene mutations and impacts patient well-being?",
+    "start_node": "p7422",
+    "start_nodes": [
+      "p7422"
+    ],
+    "emitted_nodes": [
+      "p30636"
+    ],
+    "emitted_edges": [
+      "e3520802"
+    ],
+    "optimal_path": [
+      "p7422",
+      "p30636"
+    ],
+    "source_id": 604
+  },
+  {
+    "id": "stark_prime_validation_0097",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "I'm looking for a biological pathway associated with the event where DNA glycosylase is displaced by APEX1, where both APEX1 and DNA glycosylase interact with the same gene or protein.",
+    "start_node": "p1726",
+    "start_nodes": [
+      "p1726"
+    ],
+    "emitted_nodes": [
+      "p62903"
+    ],
+    "emitted_edges": [
+      "e4398566"
+    ],
+    "optimal_path": [
+      "p1726",
+      "p62903"
+    ],
+    "source_id": 6094
+  },
+  {
+    "id": "stark_prime_validation_0098",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Search for a biological pathway involving the interaction between SLIT2:ROBO1 and RHOA, leading to enhanced RHOA activity, where both entities potentially engage with a common gene or protein.",
+    "start_node": "p7077",
+    "start_nodes": [
+      "p7077",
+      "p5899",
+      "p2002"
+    ],
+    "emitted_nodes": [
+      "p62659"
+    ],
+    "emitted_edges": [
+      "e4452758"
+    ],
+    "optimal_path": [
+      "p7077",
+      "p62659"
+    ],
+    "source_id": 6437
+  },
+  {
+    "id": "stark_prime_validation_0099",
+    "graph_id": "stark_prime/validation",
+    "split": "validation",
+    "query": "Please find genes and proteins involved with the RUNX2 pathway, with a focus on those essential for cellular adhesion and motility.",
+    "start_node": "p2027",
+    "start_nodes": [
+      "p2027"
+    ],
+    "emitted_nodes": [
+      "p1057",
+      "p58666",
+      "p9165",
+      "p1556",
+      "p3380"
+    ],
+    "emitted_edges": [
+      "e334663",
+      "e4448340",
+      "e4452779",
+      "e3213670",
+      "e3213731",
+      "e3815016",
+      "e3817761",
+      "e91248"
+    ],
+    "optimal_path": [
+      "p2027",
+      "p1057"
+    ],
+    "source_id": 2361
+  }
+]

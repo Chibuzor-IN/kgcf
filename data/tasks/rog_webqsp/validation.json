@@ -1,0 +1,2442 @@
+[
+  {
+    "id": "rog_webqsp_validation_0000",
+    "graph_id": "rog_webqsp/validation/0000",
+    "split": "validation",
+    "query": "what all does google have",
+    "start_node": "Google",
+    "start_nodes": [
+      "Google"
+    ],
+    "emitted_nodes": [
+      "Google AdWords",
+      "Google Apps for Work",
+      "Google Maps API for Business",
+      "Google Earth Enterprise",
+      "Google Chrome",
+      "Google Maps Engine"
+    ],
+    "emitted_edges": [
+      "e1224",
+      "e166",
+      "e3537",
+      "e226",
+      "e482",
+      "e1304",
+      "e2580",
+      "e3160"
+    ],
+    "optimal_path": [
+      "Google",
+      "m.0q4_swv",
+      "Google AdWords"
+    ],
+    "source_id": "WebQTrn-1340"
+  },
+  {
+    "id": "rog_webqsp_validation_0001",
+    "graph_id": "rog_webqsp/validation/0001",
+    "split": "validation",
+    "query": "who won the presidential race in venezuela",
+    "start_node": "Venezuela",
+    "start_nodes": [
+      "Venezuela"
+    ],
+    "emitted_nodes": [
+      "Rafael Caldera",
+      "Luis Herrera Campins",
+      "Nicol\u00e1s Maduro",
+      "Carlos Andr\u00e9s P\u00e9rez",
+      "Hugo Ch\u00e1vez",
+      "Jaime Lusinchi"
+    ],
+    "emitted_edges": [
+      "e2681",
+      "e3185",
+      "e1929",
+      "e6656",
+      "e1575",
+      "e2769",
+      "e546",
+      "e3437",
+      "e6753"
+    ],
+    "optimal_path": [
+      "Venezuela",
+      "m.010gfltx",
+      "Rafael Caldera"
+    ],
+    "source_id": "WebQTrn-2328"
+  },
+  {
+    "id": "rog_webqsp_validation_0002",
+    "graph_id": "rog_webqsp/validation/0002",
+    "split": "validation",
+    "query": "what year did dwayne wade came to the nba",
+    "start_node": "Dwyane Wade",
+    "start_nodes": [
+      "Dwyane Wade"
+    ],
+    "emitted_nodes": [
+      "2003 NBA draft"
+    ],
+    "emitted_edges": [
+      "e440",
+      "e1012"
+    ],
+    "optimal_path": [
+      "Dwyane Wade",
+      "m.02h7nlr",
+      "2003 NBA draft"
+    ],
+    "source_id": "WebQTrn-2267"
+  },
+  {
+    "id": "rog_webqsp_validation_0003",
+    "graph_id": "rog_webqsp/validation/0003",
+    "split": "validation",
+    "query": "what movie did marlee matlin won an academy award for",
+    "start_node": "Marlee Matlin",
+    "start_nodes": [
+      "Marlee Matlin"
+    ],
+    "emitted_nodes": [
+      "Children of a Lesser God"
+    ],
+    "emitted_edges": [
+      "e223",
+      "e1639"
+    ],
+    "optimal_path": [
+      "Marlee Matlin",
+      "m.09090wd",
+      "Children of a Lesser God"
+    ],
+    "source_id": "WebQTrn-957"
+  },
+  {
+    "id": "rog_webqsp_validation_0004",
+    "graph_id": "rog_webqsp/validation/0004",
+    "split": "validation",
+    "query": "when did aldi originate",
+    "start_node": "ALDI",
+    "start_nodes": [
+      "ALDI"
+    ],
+    "emitted_nodes": [
+      "Essen"
+    ],
+    "emitted_edges": [
+      "e1390"
+    ],
+    "optimal_path": [
+      "ALDI",
+      "Essen"
+    ],
+    "source_id": "WebQTrn-1682"
+  },
+  {
+    "id": "rog_webqsp_validation_0005",
+    "graph_id": "rog_webqsp/validation/0005",
+    "split": "validation",
+    "query": "what is venus named for",
+    "start_node": "Venus",
+    "start_nodes": [
+      "Venus"
+    ],
+    "emitted_nodes": [
+      "Venus"
+    ],
+    "emitted_edges": [],
+    "optimal_path": [
+      "Venus"
+    ],
+    "source_id": "WebQTrn-747"
+  },
+  {
+    "id": "rog_webqsp_validation_0006",
+    "graph_id": "rog_webqsp/validation/0006",
+    "split": "validation",
+    "query": "what type of music is tchaikovsky",
+    "start_node": "Pyotr Ilyich Tchaikovsky",
+    "start_nodes": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "emitted_nodes": [
+      "Ballet",
+      "Art song",
+      "Opera",
+      "Classical music"
+    ],
+    "emitted_edges": [
+      "e4988",
+      "e7852",
+      "e7320",
+      "e7804"
+    ],
+    "optimal_path": [
+      "Pyotr Ilyich Tchaikovsky",
+      "Ballet"
+    ],
+    "source_id": "WebQTrn-1271"
+  },
+  {
+    "id": "rog_webqsp_validation_0007",
+    "graph_id": "rog_webqsp/validation/0007",
+    "split": "validation",
+    "query": "where was avril lavigne born",
+    "start_node": "Avril Lavigne",
+    "start_nodes": [
+      "Avril Lavigne"
+    ],
+    "emitted_nodes": [
+      "Belleville"
+    ],
+    "emitted_edges": [
+      "e7106"
+    ],
+    "optimal_path": [
+      "Avril Lavigne",
+      "Belleville"
+    ],
+    "source_id": "WebQTrn-846"
+  },
+  {
+    "id": "rog_webqsp_validation_0008",
+    "graph_id": "rog_webqsp/validation/0008",
+    "split": "validation",
+    "query": "what is the name of the new orleans saints football stadium",
+    "start_node": "New Orleans Saints",
+    "start_nodes": [
+      "New Orleans Saints"
+    ],
+    "emitted_nodes": [
+      "Mercedes-Benz Superdome"
+    ],
+    "emitted_edges": [
+      "e6737"
+    ],
+    "optimal_path": [
+      "New Orleans Saints",
+      "Mercedes-Benz Superdome"
+    ],
+    "source_id": "WebQTrn-1111"
+  },
+  {
+    "id": "rog_webqsp_validation_0009",
+    "graph_id": "rog_webqsp/validation/0009",
+    "split": "validation",
+    "query": "who is angelina jolie husband name",
+    "start_node": "Angelina Jolie",
+    "start_nodes": [
+      "Angelina Jolie"
+    ],
+    "emitted_nodes": [
+      "Brad Pitt"
+    ],
+    "emitted_edges": [
+      "e85",
+      "e1167"
+    ],
+    "optimal_path": [
+      "Angelina Jolie",
+      "m.064bh_m",
+      "Brad Pitt"
+    ],
+    "source_id": "WebQTrn-1756"
+  },
+  {
+    "id": "rog_webqsp_validation_0010",
+    "graph_id": "rog_webqsp/validation/0010",
+    "split": "validation",
+    "query": "where do navajo indians live",
+    "start_node": "Navajo people",
+    "start_nodes": [
+      "Navajo people"
+    ],
+    "emitted_nodes": [
+      "New Mexico",
+      "Arizona",
+      "California",
+      "Utah",
+      "Southwestern United States",
+      "Navajo Nation"
+    ],
+    "emitted_edges": [
+      "e6210",
+      "e1836",
+      "e7332",
+      "e3794",
+      "e550",
+      "e6806"
+    ],
+    "optimal_path": [
+      "Navajo people",
+      "New Mexico"
+    ],
+    "source_id": "WebQTrn-2588"
+  },
+  {
+    "id": "rog_webqsp_validation_0011",
+    "graph_id": "rog_webqsp/validation/0011",
+    "split": "validation",
+    "query": "what happened to nagasaki",
+    "start_node": "Nagasaki",
+    "start_nodes": [
+      "Nagasaki"
+    ],
+    "emitted_nodes": [
+      "Shinee World 2014",
+      "Miss International 1986",
+      "Atomic bombings of Hiroshima and Nagasaki"
+    ],
+    "emitted_edges": [
+      "e730",
+      "e191",
+      "e6"
+    ],
+    "optimal_path": [
+      "Nagasaki",
+      "Shinee World 2014"
+    ],
+    "source_id": "WebQTrn-1873"
+  },
+  {
+    "id": "rog_webqsp_validation_0012",
+    "graph_id": "rog_webqsp/validation/0012",
+    "split": "validation",
+    "query": "who started the federal reserve board",
+    "start_node": "Federal Reserve System",
+    "start_nodes": [
+      "Federal Reserve System"
+    ],
+    "emitted_nodes": [
+      "Woodrow Wilson",
+      "Franklin D. Roosevelt",
+      "Paul Warburg",
+      "Carter Glass"
+    ],
+    "emitted_edges": [
+      "e1996",
+      "e599",
+      "e3510",
+      "e2031"
+    ],
+    "optimal_path": [
+      "Federal Reserve System",
+      "Woodrow Wilson"
+    ],
+    "source_id": "WebQTrn-2921"
+  },
+  {
+    "id": "rog_webqsp_validation_0013",
+    "graph_id": "rog_webqsp/validation/0013",
+    "split": "validation",
+    "query": "what do they speak iceland",
+    "start_node": "Iceland",
+    "start_nodes": [
+      "Iceland"
+    ],
+    "emitted_nodes": [
+      "Icelandic Language"
+    ],
+    "emitted_edges": [
+      "e6422"
+    ],
+    "optimal_path": [
+      "Iceland",
+      "Icelandic Language"
+    ],
+    "source_id": "WebQTrn-2651"
+  },
+  {
+    "id": "rog_webqsp_validation_0014",
+    "graph_id": "rog_webqsp/validation/0014",
+    "split": "validation",
+    "query": "where is the capital city of assyrians",
+    "start_node": "Assyria",
+    "start_nodes": [
+      "Assyria"
+    ],
+    "emitted_nodes": [
+      "Assur",
+      "Nineveh"
+    ],
+    "emitted_edges": [
+      "e770",
+      "e1218"
+    ],
+    "optimal_path": [
+      "Assyria",
+      "Assur"
+    ],
+    "source_id": "WebQTrn-3093"
+  },
+  {
+    "id": "rog_webqsp_validation_0015",
+    "graph_id": "rog_webqsp/validation/0015",
+    "split": "validation",
+    "query": "what team did albert pujols play for",
+    "start_node": "Albert Pujols",
+    "start_nodes": [
+      "Albert Pujols"
+    ],
+    "emitted_nodes": [
+      "Scottsdale Scorpions",
+      "St. Louis Cardinals",
+      "Los Angeles Angels of Anaheim"
+    ],
+    "emitted_edges": [
+      "e873",
+      "e868",
+      "e4",
+      "e1244",
+      "e381",
+      "e452"
+    ],
+    "optimal_path": [
+      "Albert Pujols",
+      "m.05kb0jt",
+      "Scottsdale Scorpions"
+    ],
+    "source_id": "WebQTrn-2539"
+  },
+  {
+    "id": "rog_webqsp_validation_0016",
+    "graph_id": "rog_webqsp/validation/0016",
+    "split": "validation",
+    "query": "who was carrie underwood in soul surfer",
+    "start_node": "Carrie Underwood",
+    "start_nodes": [
+      "Carrie Underwood",
+      "Soul Surfer"
+    ],
+    "emitted_nodes": [
+      "Sarah Hill"
+    ],
+    "emitted_edges": [
+      "e474",
+      "e6793"
+    ],
+    "optimal_path": [
+      "Carrie Underwood",
+      "m.0gbz1tr",
+      "Sarah Hill"
+    ],
+    "source_id": "WebQTrn-741"
+  },
+  {
+    "id": "rog_webqsp_validation_0017",
+    "graph_id": "rog_webqsp/validation/0017",
+    "split": "validation",
+    "query": "who controls panama",
+    "start_node": "Panama",
+    "start_nodes": [
+      "Panama"
+    ],
+    "emitted_nodes": [
+      "Juan Carlos Varela"
+    ],
+    "emitted_edges": [
+      "e5485"
+    ],
+    "optimal_path": [
+      "Panama",
+      "Juan Carlos Varela"
+    ],
+    "source_id": "WebQTrn-1706"
+  },
+  {
+    "id": "rog_webqsp_validation_0018",
+    "graph_id": "rog_webqsp/validation/0018",
+    "split": "validation",
+    "query": "how much indiana jones movies are there",
+    "start_node": "Indiana Jones",
+    "start_nodes": [
+      "Indiana Jones"
+    ],
+    "emitted_nodes": [
+      "Indiana Jones and the Raiders of the Lost Ark",
+      "Indiana Jones and the Temple of Doom",
+      "Indiana Jones and the Kingdom of the Crystal Skull",
+      "Indiana Jones and the Last Crusade"
+    ],
+    "emitted_edges": [
+      "e4165",
+      "e1266",
+      "e2431",
+      "e265"
+    ],
+    "optimal_path": [
+      "Indiana Jones",
+      "Indiana Jones and the Raiders of the Lost Ark"
+    ],
+    "source_id": "WebQTrn-2914"
+  },
+  {
+    "id": "rog_webqsp_validation_0019",
+    "graph_id": "rog_webqsp/validation/0019",
+    "split": "validation",
+    "query": "who played luke skywalker in star wars episode 4",
+    "start_node": "Luke Skywalker",
+    "start_nodes": [
+      "Luke Skywalker"
+    ],
+    "emitted_nodes": [
+      "Mark Hamill"
+    ],
+    "emitted_edges": [
+      "e584",
+      "e979"
+    ],
+    "optimal_path": [
+      "Luke Skywalker",
+      "m.010fs6tg",
+      "Mark Hamill"
+    ],
+    "source_id": "WebQTrn-579"
+  },
+  {
+    "id": "rog_webqsp_validation_0020",
+    "graph_id": "rog_webqsp/validation/0020",
+    "split": "validation",
+    "query": "where was brad paisley born and raised",
+    "start_node": "Brad Paisley",
+    "start_nodes": [
+      "Brad Paisley"
+    ],
+    "emitted_nodes": [
+      "Glen Dale"
+    ],
+    "emitted_edges": [
+      "e6510"
+    ],
+    "optimal_path": [
+      "Brad Paisley",
+      "Glen Dale"
+    ],
+    "source_id": "WebQTrn-2215"
+  },
+  {
+    "id": "rog_webqsp_validation_0021",
+    "graph_id": "rog_webqsp/validation/0021",
+    "split": "validation",
+    "query": "who became president when jfk was killed",
+    "start_node": "John F. Kennedy",
+    "start_nodes": [
+      "John F. Kennedy"
+    ],
+    "emitted_nodes": [
+      "Lyndon B. Johnson"
+    ],
+    "emitted_edges": [
+      "e3417"
+    ],
+    "optimal_path": [
+      "John F. Kennedy",
+      "Lyndon B. Johnson"
+    ],
+    "source_id": "WebQTrn-1239"
+  },
+  {
+    "id": "rog_webqsp_validation_0022",
+    "graph_id": "rog_webqsp/validation/0022",
+    "split": "validation",
+    "query": "what company did henry ford work for",
+    "start_node": "Henry Ford",
+    "start_nodes": [
+      "Henry Ford"
+    ],
+    "emitted_nodes": [
+      "James F. Flower & Bros",
+      "Ford Motor Company",
+      "Detroit Dry Dock Co",
+      "Henry Ford Company",
+      "Edison Illuminating Company"
+    ],
+    "emitted_edges": [
+      "e1760",
+      "e2845",
+      "e86",
+      "e163",
+      "e731",
+      "e2547",
+      "e599",
+      "e187"
+    ],
+    "optimal_path": [
+      "Henry Ford",
+      "m.04hys3g",
+      "James F. Flower & Bros"
+    ],
+    "source_id": "WebQTrn-361"
+  },
+  {
+    "id": "rog_webqsp_validation_0023",
+    "graph_id": "rog_webqsp/validation/0023",
+    "split": "validation",
+    "query": "where does sally pearson live",
+    "start_node": "Sally Pearson",
+    "start_nodes": [
+      "Sally Pearson"
+    ],
+    "emitted_nodes": [
+      "Gold Coast"
+    ],
+    "emitted_edges": [
+      "e1017",
+      "e406"
+    ],
+    "optimal_path": [
+      "Sally Pearson",
+      "m.0kd9tb9",
+      "Gold Coast"
+    ],
+    "source_id": "WebQTrn-2828"
+  },
+  {
+    "id": "rog_webqsp_validation_0024",
+    "graph_id": "rog_webqsp/validation/0024",
+    "split": "validation",
+    "query": "who was the president of pakistan in 1980",
+    "start_node": "Pakistan",
+    "start_nodes": [
+      "Pakistan"
+    ],
+    "emitted_nodes": [
+      "Muhammad Zia-ul-Haq"
+    ],
+    "emitted_edges": [
+      "e7917"
+    ],
+    "optimal_path": [
+      "Pakistan",
+      "Muhammad Zia-ul-Haq"
+    ],
+    "source_id": "WebQTrn-1430"
+  },
+  {
+    "id": "rog_webqsp_validation_0025",
+    "graph_id": "rog_webqsp/validation/0025",
+    "split": "validation",
+    "query": "what is vanderbilt university mascot",
+    "start_node": "Vanderbilt University",
+    "start_nodes": [
+      "Vanderbilt University"
+    ],
+    "emitted_nodes": [
+      "Vanderbilt University Mr. Commodore"
+    ],
+    "emitted_edges": [
+      "e222"
+    ],
+    "optimal_path": [
+      "Vanderbilt University",
+      "Vanderbilt University Mr. Commodore"
+    ],
+    "source_id": "WebQTrn-2505"
+  },
+  {
+    "id": "rog_webqsp_validation_0026",
+    "graph_id": "rog_webqsp/validation/0026",
+    "split": "validation",
+    "query": "where is oceania on a map",
+    "start_node": "Oceania",
+    "start_nodes": [
+      "Oceania"
+    ],
+    "emitted_nodes": [
+      "Pacific Ocean",
+      "DVD Region 4"
+    ],
+    "emitted_edges": [
+      "e652",
+      "e5824"
+    ],
+    "optimal_path": [
+      "Oceania",
+      "Pacific Ocean"
+    ],
+    "source_id": "WebQTrn-1424"
+  },
+  {
+    "id": "rog_webqsp_validation_0027",
+    "graph_id": "rog_webqsp/validation/0027",
+    "split": "validation",
+    "query": "who won golden boot",
+    "start_node": "Premier League Golden Boot",
+    "start_nodes": [
+      "Premier League Golden Boot"
+    ],
+    "emitted_nodes": [
+      "Robin van Persie",
+      "Cristiano Ronaldo"
+    ],
+    "emitted_edges": [
+      "e9",
+      "e7",
+      "e1",
+      "e11"
+    ],
+    "optimal_path": [
+      "Premier League Golden Boot",
+      "m.0w41162",
+      "Robin van Persie"
+    ],
+    "source_id": "WebQTrn-206"
+  },
+  {
+    "id": "rog_webqsp_validation_0028",
+    "graph_id": "rog_webqsp/validation/0028",
+    "split": "validation",
+    "query": "who speaks farsi",
+    "start_node": "Persian Language",
+    "start_nodes": [
+      "Persian Language"
+    ],
+    "emitted_nodes": [
+      "Tajikistan",
+      "Seljuk Empire",
+      "Canada",
+      "Oman",
+      "Uzbekistan",
+      "Bahrain",
+      "Iraq",
+      "Iran"
+    ],
+    "emitted_edges": [
+      "e3855",
+      "e6764",
+      "e4068",
+      "e1194",
+      "e4219",
+      "e2579",
+      "e1288",
+      "e415"
+    ],
+    "optimal_path": [
+      "Persian Language",
+      "Tajikistan"
+    ],
+    "source_id": "WebQTrn-376"
+  },
+  {
+    "id": "rog_webqsp_validation_0029",
+    "graph_id": "rog_webqsp/validation/0029",
+    "split": "validation",
+    "query": "who the voice of jack skellington",
+    "start_node": "Jack Skellington",
+    "start_nodes": [
+      "Jack Skellington"
+    ],
+    "emitted_nodes": [
+      "Danny Elfman",
+      "Chris Sarandon"
+    ],
+    "emitted_edges": [
+      "e72",
+      "e961",
+      "e402",
+      "e1419"
+    ],
+    "optimal_path": [
+      "Jack Skellington",
+      "Singer",
+      "Danny Elfman"
+    ],
+    "source_id": "WebQTrn-1629"
+  },
+  {
+    "id": "rog_webqsp_validation_0030",
+    "graph_id": "rog_webqsp/validation/0030",
+    "split": "validation",
+    "query": "what 3 states border the pacific ocean",
+    "start_node": "Pacific Ocean",
+    "start_nodes": [
+      "Pacific Ocean"
+    ],
+    "emitted_nodes": [
+      "Oregon",
+      "California",
+      "Washington"
+    ],
+    "emitted_edges": [
+      "e4649",
+      "e6894",
+      "e22",
+      "e2875",
+      "e616",
+      "e4690"
+    ],
+    "optimal_path": [
+      "Pacific Ocean",
+      "Siltcoos River",
+      "Oregon"
+    ],
+    "source_id": "WebQTrn-844"
+  },
+  {
+    "id": "rog_webqsp_validation_0031",
+    "graph_id": "rog_webqsp/validation/0031",
+    "split": "validation",
+    "query": "when was the last time the ny giants played in the superbowl",
+    "start_node": "New York Giants",
+    "start_nodes": [
+      "New York Giants"
+    ],
+    "emitted_nodes": [
+      "Super Bowl XLVI"
+    ],
+    "emitted_edges": [
+      "e599"
+    ],
+    "optimal_path": [
+      "New York Giants",
+      "Super Bowl XLVI"
+    ],
+    "source_id": "WebQTrn-1428"
+  },
+  {
+    "id": "rog_webqsp_validation_0032",
+    "graph_id": "rog_webqsp/validation/0032",
+    "split": "validation",
+    "query": "what club team does ronaldinho play for",
+    "start_node": "Ronaldinho",
+    "start_nodes": [
+      "Ronaldinho"
+    ],
+    "emitted_nodes": [
+      "Brazil national football team",
+      "Quer\u00e9taro F.C."
+    ],
+    "emitted_edges": [
+      "e868",
+      "e64",
+      "e25",
+      "e78"
+    ],
+    "optimal_path": [
+      "Ronaldinho",
+      "m.0j3_kkz",
+      "Brazil national football team"
+    ],
+    "source_id": "WebQTrn-1897"
+  },
+  {
+    "id": "rog_webqsp_validation_0033",
+    "graph_id": "rog_webqsp/validation/0033",
+    "split": "validation",
+    "query": "who played juni in spy kids 4",
+    "start_node": "Spy Kids: All the Time in the World",
+    "start_nodes": [
+      "Spy Kids: All the Time in the World"
+    ],
+    "emitted_nodes": [
+      "Daryl Sabara"
+    ],
+    "emitted_edges": [
+      "e2072",
+      "e4383"
+    ],
+    "optimal_path": [
+      "Spy Kids: All the Time in the World",
+      "United States of America",
+      "Daryl Sabara"
+    ],
+    "source_id": "WebQTrn-700"
+  },
+  {
+    "id": "rog_webqsp_validation_0034",
+    "graph_id": "rog_webqsp/validation/0034",
+    "split": "validation",
+    "query": "who is the publisher of the wall street journal",
+    "start_node": "The Wall Street Journal",
+    "start_nodes": [
+      "The Wall Street Journal"
+    ],
+    "emitted_nodes": [
+      "News Corporation",
+      "Dow Jones & Company"
+    ],
+    "emitted_edges": [
+      "e7743",
+      "e6284"
+    ],
+    "optimal_path": [
+      "The Wall Street Journal",
+      "News Corporation"
+    ],
+    "source_id": "WebQTrn-1843"
+  },
+  {
+    "id": "rog_webqsp_validation_0035",
+    "graph_id": "rog_webqsp/validation/0035",
+    "split": "validation",
+    "query": "where was lance armstrong born and in what year",
+    "start_node": "Lance Armstrong",
+    "start_nodes": [
+      "Lance Armstrong"
+    ],
+    "emitted_nodes": [
+      "Plano"
+    ],
+    "emitted_edges": [
+      "e708"
+    ],
+    "optimal_path": [
+      "Lance Armstrong",
+      "Plano"
+    ],
+    "source_id": "WebQTrn-1515"
+  },
+  {
+    "id": "rog_webqsp_validation_0036",
+    "graph_id": "rog_webqsp/validation/0036",
+    "split": "validation",
+    "query": "what has lucy hale played in",
+    "start_node": "Lucy Hale",
+    "start_nodes": [
+      "Lucy Hale"
+    ],
+    "emitted_nodes": [
+      "The Sisterhood of the Traveling Pants 2",
+      "Killer in the Family",
+      "A Cinderella Story: Once Upon a Song",
+      "Sorority Wars",
+      "Fear Island",
+      "Scream 4",
+      "Tinker Bell: Secret of the Wings"
+    ],
+    "emitted_edges": [
+      "e26",
+      "e1135",
+      "e1570",
+      "e78",
+      "e1337",
+      "e2159",
+      "e767",
+      "e1637",
+      "e2107",
+      "e2179"
+    ],
+    "optimal_path": [
+      "Lucy Hale",
+      "United States of America",
+      "The Sisterhood of the Traveling Pants 2"
+    ],
+    "source_id": "WebQTrn-2730"
+  },
+  {
+    "id": "rog_webqsp_validation_0037",
+    "graph_id": "rog_webqsp/validation/0037",
+    "split": "validation",
+    "query": "where did nick clegg go to prep school",
+    "start_node": "Nick Clegg",
+    "start_nodes": [
+      "Nick Clegg"
+    ],
+    "emitted_nodes": [
+      "Caldicott School"
+    ],
+    "emitted_edges": [
+      "e182",
+      "e139"
+    ],
+    "optimal_path": [
+      "Nick Clegg",
+      "m.0bwt91_",
+      "Caldicott School"
+    ],
+    "source_id": "WebQTrn-2991"
+  },
+  {
+    "id": "rog_webqsp_validation_0038",
+    "graph_id": "rog_webqsp/validation/0038",
+    "split": "validation",
+    "query": "what date did the san francisco giants win the world series",
+    "start_node": "San Francisco Giants",
+    "start_nodes": [
+      "San Francisco Giants"
+    ],
+    "emitted_nodes": [
+      "2014 World Series"
+    ],
+    "emitted_edges": [
+      "e92"
+    ],
+    "optimal_path": [
+      "San Francisco Giants",
+      "2014 World Series"
+    ],
+    "source_id": "WebQTrn-810"
+  },
+  {
+    "id": "rog_webqsp_validation_0039",
+    "graph_id": "rog_webqsp/validation/0039",
+    "split": "validation",
+    "query": "where does the appalachian trail run through",
+    "start_node": "Appalachian National Scenic Trail",
+    "start_nodes": [
+      "Appalachian National Scenic Trail"
+    ],
+    "emitted_nodes": [
+      "Eastern United States",
+      "International Appalachian Trail",
+      "Appalachian Mountains"
+    ],
+    "emitted_edges": [
+      "e2825",
+      "e3440",
+      "e2020"
+    ],
+    "optimal_path": [
+      "Appalachian National Scenic Trail",
+      "Eastern United States"
+    ],
+    "source_id": "WebQTrn-2786"
+  },
+  {
+    "id": "rog_webqsp_validation_0040",
+    "graph_id": "rog_webqsp/validation/0040",
+    "split": "validation",
+    "query": "who played dorothy in the wizard of oz movie",
+    "start_node": "The Wizard of Oz",
+    "start_nodes": [
+      "The Wizard of Oz",
+      "Dorothy Gale"
+    ],
+    "emitted_nodes": [
+      "Judy Garland"
+    ],
+    "emitted_edges": [
+      "e3726"
+    ],
+    "optimal_path": [
+      "The Wizard of Oz",
+      "Judy Garland"
+    ],
+    "source_id": "WebQTrn-557"
+  },
+  {
+    "id": "rog_webqsp_validation_0041",
+    "graph_id": "rog_webqsp/validation/0041",
+    "split": "validation",
+    "query": "what are all the names of harry potter",
+    "start_node": "Harry Potter",
+    "start_nodes": [
+      "Harry Potter"
+    ],
+    "emitted_nodes": [
+      "Harry Potter and the Chamber of Secrets",
+      "Harry Potter and the Philosopher's Stone",
+      "Harry Potter and the Deathly Hallows",
+      "Harry Potter and the Order of the Phoenix",
+      "Harry Potter and the Half-Blood Prince",
+      "Harry Potter and the Goblet of Fire",
+      "Harry Potter and the Prisoner of Azkaban"
+    ],
+    "emitted_edges": [
+      "e2017",
+      "e1524",
+      "e3617",
+      "e2816",
+      "e1106",
+      "e1162",
+      "e1764"
+    ],
+    "optimal_path": [
+      "Harry Potter",
+      "Harry Potter and the Chamber of Secrets"
+    ],
+    "source_id": "WebQTrn-218"
+  },
+  {
+    "id": "rog_webqsp_validation_0042",
+    "graph_id": "rog_webqsp/validation/0042",
+    "split": "validation",
+    "query": "what was francisco vasquez de coronado known for",
+    "start_node": "Francisco V\u00e1zquez de Coronado",
+    "start_nodes": [
+      "Francisco V\u00e1zquez de Coronado"
+    ],
+    "emitted_nodes": [
+      "Conquistador"
+    ],
+    "emitted_edges": [
+      "e1916"
+    ],
+    "optimal_path": [
+      "Francisco V\u00e1zquez de Coronado",
+      "Conquistador"
+    ],
+    "source_id": "WebQTrn-1485"
+  },
+  {
+    "id": "rog_webqsp_validation_0043",
+    "graph_id": "rog_webqsp/validation/0043",
+    "split": "validation",
+    "query": "who is golfer dustin johnson dating",
+    "start_node": "Dustin Johnson",
+    "start_nodes": [
+      "Dustin Johnson"
+    ],
+    "emitted_nodes": [
+      "Paulina Gretzky"
+    ],
+    "emitted_edges": [
+      "e301",
+      "e201"
+    ],
+    "optimal_path": [
+      "Dustin Johnson",
+      "m.0wpd79b",
+      "Paulina Gretzky"
+    ],
+    "source_id": "WebQTrn-1791"
+  },
+  {
+    "id": "rog_webqsp_validation_0044",
+    "graph_id": "rog_webqsp/validation/0044",
+    "split": "validation",
+    "query": "what country columbus was born",
+    "start_node": "Christopher Columbus",
+    "start_nodes": [
+      "Christopher Columbus"
+    ],
+    "emitted_nodes": [
+      "Italy"
+    ],
+    "emitted_edges": [
+      "e1772",
+      "e926"
+    ],
+    "optimal_path": [
+      "Christopher Columbus",
+      "A History of the Life and Voyages of Christopher Columbus",
+      "Italy"
+    ],
+    "source_id": "WebQTrn-2903"
+  },
+  {
+    "id": "rog_webqsp_validation_0045",
+    "graph_id": "rog_webqsp/validation/0045",
+    "split": "validation",
+    "query": "what state did woodrow wilson represent",
+    "start_node": "Woodrow Wilson",
+    "start_nodes": [
+      "Woodrow Wilson"
+    ],
+    "emitted_nodes": [
+      "New Jersey"
+    ],
+    "emitted_edges": [
+      "e864",
+      "e4"
+    ],
+    "optimal_path": [
+      "Woodrow Wilson",
+      "United States of America",
+      "New Jersey"
+    ],
+    "source_id": "WebQTrn-1170"
+  },
+  {
+    "id": "rog_webqsp_validation_0046",
+    "graph_id": "rog_webqsp/validation/0046",
+    "split": "validation",
+    "query": "who is the head coach of the tennessee titans",
+    "start_node": "Tennessee Titans",
+    "start_nodes": [
+      "Tennessee Titans"
+    ],
+    "emitted_nodes": [
+      "Ken Whisenhunt"
+    ],
+    "emitted_edges": [
+      "e2915"
+    ],
+    "optimal_path": [
+      "Tennessee Titans",
+      "Ken Whisenhunt"
+    ],
+    "source_id": "WebQTrn-969"
+  },
+  {
+    "id": "rog_webqsp_validation_0047",
+    "graph_id": "rog_webqsp/validation/0047",
+    "split": "validation",
+    "query": "what airlines fly into ontario international airport",
+    "start_node": "Ontario International Airport",
+    "start_nodes": [
+      "Ontario International Airport"
+    ],
+    "emitted_nodes": [
+      "UPS Airlines",
+      "Great Lakes Airlines",
+      "Ameriflight",
+      "West Air"
+    ],
+    "emitted_edges": [
+      "e402",
+      "e52",
+      "e1236",
+      "e1859"
+    ],
+    "optimal_path": [
+      "Ontario International Airport",
+      "UPS Airlines"
+    ],
+    "source_id": "WebQTrn-2454"
+  },
+  {
+    "id": "rog_webqsp_validation_0048",
+    "graph_id": "rog_webqsp/validation/0048",
+    "split": "validation",
+    "query": "what is the currency used in tunisia",
+    "start_node": "Tunisia",
+    "start_nodes": [
+      "Tunisia"
+    ],
+    "emitted_nodes": [
+      "Tunisian dinar"
+    ],
+    "emitted_edges": [
+      "e2489"
+    ],
+    "optimal_path": [
+      "Tunisia",
+      "Tunisian dinar"
+    ],
+    "source_id": "WebQTrn-1109"
+  },
+  {
+    "id": "rog_webqsp_validation_0049",
+    "graph_id": "rog_webqsp/validation/0049",
+    "split": "validation",
+    "query": "who was judy garland married to",
+    "start_node": "Judy Garland",
+    "start_nodes": [
+      "Judy Garland"
+    ],
+    "emitted_nodes": [
+      "Sidney Luft",
+      "Mickey Deans",
+      "Mark Herron",
+      "Vincente Minnelli",
+      "David Rose"
+    ],
+    "emitted_edges": [
+      "e2377",
+      "e889",
+      "e5352",
+      "e1207",
+      "e2047",
+      "e3189",
+      "e1319",
+      "e1358",
+      "e2492",
+      "e2643"
+    ],
+    "optimal_path": [
+      "Judy Garland",
+      "m.02kkltn",
+      "Sidney Luft"
+    ],
+    "source_id": "WebQTrn-428"
+  },
+  {
+    "id": "rog_webqsp_validation_0050",
+    "graph_id": "rog_webqsp/validation/0050",
+    "split": "validation",
+    "query": "who played carlton banks",
+    "start_node": "Carlton Banks",
+    "start_nodes": [
+      "Carlton Banks"
+    ],
+    "emitted_nodes": [
+      "Alfonso Ribeiro"
+    ],
+    "emitted_edges": [
+      "e154",
+      "e69"
+    ],
+    "optimal_path": [
+      "Carlton Banks",
+      "Male",
+      "Alfonso Ribeiro"
+    ],
+    "source_id": "WebQTrn-1741"
+  },
+  {
+    "id": "rog_webqsp_validation_0051",
+    "graph_id": "rog_webqsp/validation/0051",
+    "split": "validation",
+    "query": "what did nick clegg study at university",
+    "start_node": "Nick Clegg",
+    "start_nodes": [
+      "Nick Clegg"
+    ],
+    "emitted_nodes": [
+      "Social anthropology",
+      "Political philosophy"
+    ],
+    "emitted_edges": [
+      "e931",
+      "e860",
+      "e870",
+      "e997"
+    ],
+    "optimal_path": [
+      "Nick Clegg",
+      "m.03lt24k",
+      "Social anthropology"
+    ],
+    "source_id": "WebQTrn-143"
+  },
+  {
+    "id": "rog_webqsp_validation_0052",
+    "graph_id": "rog_webqsp/validation/0052",
+    "split": "validation",
+    "query": "where did dr martin luther king get his doctorate",
+    "start_node": "Martin Luther King, Jr.",
+    "start_nodes": [
+      "Martin Luther King, Jr."
+    ],
+    "emitted_nodes": [
+      "Boston University"
+    ],
+    "emitted_edges": [
+      "e9",
+      "e2986"
+    ],
+    "optimal_path": [
+      "Martin Luther King, Jr.",
+      "m.02wp75f",
+      "Boston University"
+    ],
+    "source_id": "WebQTrn-3034"
+  },
+  {
+    "id": "rog_webqsp_validation_0053",
+    "graph_id": "rog_webqsp/validation/0053",
+    "split": "validation",
+    "query": "who did ben stiller play in megamind",
+    "start_node": "Ben Stiller",
+    "start_nodes": [
+      "Ben Stiller",
+      "MegaMind"
+    ],
+    "emitted_nodes": [
+      "Bernard"
+    ],
+    "emitted_edges": [
+      "e3638",
+      "e1995"
+    ],
+    "optimal_path": [
+      "Ben Stiller",
+      "m.0fndj1l",
+      "Bernard"
+    ],
+    "source_id": "WebQTrn-196"
+  },
+  {
+    "id": "rog_webqsp_validation_0054",
+    "graph_id": "rog_webqsp/validation/0054",
+    "split": "validation",
+    "query": "what was the name of martin luther king jr parents",
+    "start_node": "Martin Luther King, Jr.",
+    "start_nodes": [
+      "Martin Luther King, Jr."
+    ],
+    "emitted_nodes": [
+      "Alberta Williams King",
+      "Martin Luther King, Sr."
+    ],
+    "emitted_edges": [
+      "e6902",
+      "e832"
+    ],
+    "optimal_path": [
+      "Martin Luther King, Jr.",
+      "Alberta Williams King"
+    ],
+    "source_id": "WebQTrn-2056"
+  },
+  {
+    "id": "rog_webqsp_validation_0055",
+    "graph_id": "rog_webqsp/validation/0055",
+    "split": "validation",
+    "query": "who was real housewives brandi married to",
+    "start_node": "Brandi Glanville",
+    "start_nodes": [
+      "Brandi Glanville"
+    ],
+    "emitted_nodes": [
+      "Eddie Cibrian"
+    ],
+    "emitted_edges": [
+      "e328",
+      "e701"
+    ],
+    "optimal_path": [
+      "Brandi Glanville",
+      "Mason Edward Cibrian",
+      "Eddie Cibrian"
+    ],
+    "source_id": "WebQTrn-297"
+  },
+  {
+    "id": "rog_webqsp_validation_0056",
+    "graph_id": "rog_webqsp/validation/0056",
+    "split": "validation",
+    "query": "what kind of government did benito mussolini have",
+    "start_node": "Benito Mussolini",
+    "start_nodes": [
+      "Benito Mussolini"
+    ],
+    "emitted_nodes": [
+      "Republican Fascist Party",
+      "National Fascist Party",
+      "Italian Socialist Party"
+    ],
+    "emitted_edges": [
+      "e1250",
+      "e796",
+      "e3536",
+      "e2022",
+      "e3623"
+    ],
+    "optimal_path": [
+      "Benito Mussolini",
+      "m.0pcl_06",
+      "Republican Fascist Party"
+    ],
+    "source_id": "WebQTrn-349"
+  },
+  {
+    "id": "rog_webqsp_validation_0057",
+    "graph_id": "rog_webqsp/validation/0057",
+    "split": "validation",
+    "query": "on what continent is canada found",
+    "start_node": "Canada",
+    "start_nodes": [
+      "Canada"
+    ],
+    "emitted_nodes": [
+      "Americas",
+      "North America"
+    ],
+    "emitted_edges": [
+      "e3760",
+      "e64"
+    ],
+    "optimal_path": [
+      "Canada",
+      "Americas"
+    ],
+    "source_id": "WebQTrn-2850"
+  },
+  {
+    "id": "rog_webqsp_validation_0058",
+    "graph_id": "rog_webqsp/validation/0058",
+    "split": "validation",
+    "query": "where kurdish people from",
+    "start_node": "Kurds",
+    "start_nodes": [
+      "Kurds"
+    ],
+    "emitted_nodes": [
+      "Asia"
+    ],
+    "emitted_edges": [
+      "e4936"
+    ],
+    "optimal_path": [
+      "Kurds",
+      "Asia"
+    ],
+    "source_id": "WebQTrn-2395"
+  },
+  {
+    "id": "rog_webqsp_validation_0059",
+    "graph_id": "rog_webqsp/validation/0059",
+    "split": "validation",
+    "query": "what is the present form of government in iran",
+    "start_node": "Iran",
+    "start_nodes": [
+      "Iran"
+    ],
+    "emitted_nodes": [
+      "Parliamentary system",
+      "Theocracy",
+      "Presidential system",
+      "Unitary state",
+      "Islamic republic"
+    ],
+    "emitted_edges": [
+      "e1479",
+      "e268",
+      "e3371",
+      "e284",
+      "e1122"
+    ],
+    "optimal_path": [
+      "Iran",
+      "Parliamentary system"
+    ],
+    "source_id": "WebQTrn-1758"
+  },
+  {
+    "id": "rog_webqsp_validation_0060",
+    "graph_id": "rog_webqsp/validation/0060",
+    "split": "validation",
+    "query": "what is time zone in new orleans",
+    "start_node": "New Orleans",
+    "start_nodes": [
+      "New Orleans"
+    ],
+    "emitted_nodes": [
+      "Central Time Zone"
+    ],
+    "emitted_edges": [
+      "e8010"
+    ],
+    "optimal_path": [
+      "New Orleans",
+      "Central Time Zone"
+    ],
+    "source_id": "WebQTrn-2639"
+  },
+  {
+    "id": "rog_webqsp_validation_0061",
+    "graph_id": "rog_webqsp/validation/0061",
+    "split": "validation",
+    "query": "when did the raiders win the superbowl",
+    "start_node": "Oakland Raiders",
+    "start_nodes": [
+      "Oakland Raiders"
+    ],
+    "emitted_nodes": [
+      "2003 AFC Championship Game",
+      "1967 American Football League Championship Game",
+      "Super Bowl XVIII",
+      "Super Bowl XI",
+      "Super Bowl XV"
+    ],
+    "emitted_edges": [
+      "e1491",
+      "e3836",
+      "e3443",
+      "e1603",
+      "e2783"
+    ],
+    "optimal_path": [
+      "Oakland Raiders",
+      "2003 AFC Championship Game"
+    ],
+    "source_id": "WebQTrn-1091"
+  },
+  {
+    "id": "rog_webqsp_validation_0062",
+    "graph_id": "rog_webqsp/validation/0062",
+    "split": "validation",
+    "query": "who was judy collins married to",
+    "start_node": "Judy Collins",
+    "start_nodes": [
+      "Judy Collins"
+    ],
+    "emitted_nodes": [
+      "Louis Nelson",
+      "Peter Taylor"
+    ],
+    "emitted_edges": [
+      "e3301",
+      "e2952",
+      "e2108",
+      "e1152"
+    ],
+    "optimal_path": [
+      "Judy Collins",
+      "m.0l_w561",
+      "Louis Nelson"
+    ],
+    "source_id": "WebQTrn-901"
+  },
+  {
+    "id": "rog_webqsp_validation_0063",
+    "graph_id": "rog_webqsp/validation/0063",
+    "split": "validation",
+    "query": "where do audi come from",
+    "start_node": "Audi",
+    "start_nodes": [
+      "Audi"
+    ],
+    "emitted_nodes": [
+      "Ingolstadt"
+    ],
+    "emitted_edges": [
+      "e2980",
+      "e2010"
+    ],
+    "optimal_path": [
+      "Audi",
+      "m.02t7b7x",
+      "Ingolstadt"
+    ],
+    "source_id": "WebQTrn-639"
+  },
+  {
+    "id": "rog_webqsp_validation_0064",
+    "graph_id": "rog_webqsp/validation/0064",
+    "split": "validation",
+    "query": "where did emily murphy go to school",
+    "start_node": "Emily Murphy",
+    "start_nodes": [
+      "Emily Murphy"
+    ],
+    "emitted_nodes": [
+      "Bishop Strachan School"
+    ],
+    "emitted_edges": [
+      "e491",
+      "e2008"
+    ],
+    "optimal_path": [
+      "Emily Murphy",
+      "m.0n10kr4",
+      "Bishop Strachan School"
+    ],
+    "source_id": "WebQTrn-931"
+  },
+  {
+    "id": "rog_webqsp_validation_0065",
+    "graph_id": "rog_webqsp/validation/0065",
+    "split": "validation",
+    "query": "what timezone is toronto gmt",
+    "start_node": "Toronto",
+    "start_nodes": [
+      "Toronto"
+    ],
+    "emitted_nodes": [
+      "Eastern Time Zone"
+    ],
+    "emitted_edges": [
+      "e4470"
+    ],
+    "optimal_path": [
+      "Toronto",
+      "Eastern Time Zone"
+    ],
+    "source_id": "WebQTrn-1574"
+  },
+  {
+    "id": "rog_webqsp_validation_0066",
+    "graph_id": "rog_webqsp/validation/0066",
+    "split": "validation",
+    "query": "what country did truman lead",
+    "start_node": "Harry S. Truman",
+    "start_nodes": [
+      "Harry S. Truman"
+    ],
+    "emitted_nodes": [
+      "United States of America"
+    ],
+    "emitted_edges": [
+      "e3424"
+    ],
+    "optimal_path": [
+      "Harry S. Truman",
+      "United States of America"
+    ],
+    "source_id": "WebQTrn-2510"
+  },
+  {
+    "id": "rog_webqsp_validation_0067",
+    "graph_id": "rog_webqsp/validation/0067",
+    "split": "validation",
+    "query": "what is the dominant language of jamaica",
+    "start_node": "Jamaica",
+    "start_nodes": [
+      "Jamaica"
+    ],
+    "emitted_nodes": [
+      "Jamaican English"
+    ],
+    "emitted_edges": [
+      "e4284"
+    ],
+    "optimal_path": [
+      "Jamaica",
+      "Jamaican English"
+    ],
+    "source_id": "WebQTrn-2860"
+  },
+  {
+    "id": "rog_webqsp_validation_0068",
+    "graph_id": "rog_webqsp/validation/0068",
+    "split": "validation",
+    "query": "what is anderson silva trained in",
+    "start_node": "Anderson Silva",
+    "start_nodes": [
+      "Anderson Silva"
+    ],
+    "emitted_nodes": [
+      "Mixed Martial Artist",
+      "Actor"
+    ],
+    "emitted_edges": [
+      "e1036",
+      "e40"
+    ],
+    "optimal_path": [
+      "Anderson Silva",
+      "Mixed Martial Artist"
+    ],
+    "source_id": "WebQTrn-536"
+  },
+  {
+    "id": "rog_webqsp_validation_0069",
+    "graph_id": "rog_webqsp/validation/0069",
+    "split": "validation",
+    "query": "what art movement was pablo picasso part of",
+    "start_node": "Pablo Picasso",
+    "start_nodes": [
+      "Pablo Picasso"
+    ],
+    "emitted_nodes": [
+      "Picasso's African Period",
+      "Modern art",
+      "Picasso's Rose Period",
+      "Analytic cubism",
+      "Synthetic cubism",
+      "Cubism",
+      "Picasso's Blue Period",
+      "Surrealism"
+    ],
+    "emitted_edges": [
+      "e1896",
+      "e1308",
+      "e3381",
+      "e1076",
+      "e2920",
+      "e10646",
+      "e277",
+      "e7228"
+    ],
+    "optimal_path": [
+      "Pablo Picasso",
+      "Picasso's African Period"
+    ],
+    "source_id": "WebQTrn-2891"
+  },
+  {
+    "id": "rog_webqsp_validation_0070",
+    "graph_id": "rog_webqsp/validation/0070",
+    "split": "validation",
+    "query": "where did phil mickelson go to college",
+    "start_node": "Phil Mickelson",
+    "start_nodes": [
+      "Phil Mickelson"
+    ],
+    "emitted_nodes": [
+      "Arizona State University"
+    ],
+    "emitted_edges": [
+      "e414",
+      "e443"
+    ],
+    "optimal_path": [
+      "Phil Mickelson",
+      "United States of America",
+      "Arizona State University"
+    ],
+    "source_id": "WebQTrn-1525"
+  },
+  {
+    "id": "rog_webqsp_validation_0071",
+    "graph_id": "rog_webqsp/validation/0071",
+    "split": "validation",
+    "query": "what college did ron jaworski go to",
+    "start_node": "Ron Jaworski",
+    "start_nodes": [
+      "Ron Jaworski"
+    ],
+    "emitted_nodes": [
+      "Youngstown State University"
+    ],
+    "emitted_edges": [
+      "e880",
+      "e1476"
+    ],
+    "optimal_path": [
+      "Ron Jaworski",
+      "m.02kykk7",
+      "Youngstown State University"
+    ],
+    "source_id": "WebQTrn-2182"
+  },
+  {
+    "id": "rog_webqsp_validation_0072",
+    "graph_id": "rog_webqsp/validation/0072",
+    "split": "validation",
+    "query": "what money does guatemala use",
+    "start_node": "Guatemala",
+    "start_nodes": [
+      "Guatemala"
+    ],
+    "emitted_nodes": [
+      "Guatemalan quetzal"
+    ],
+    "emitted_edges": [
+      "e3113"
+    ],
+    "optimal_path": [
+      "Guatemala",
+      "Guatemalan quetzal"
+    ],
+    "source_id": "WebQTrn-2057"
+  },
+  {
+    "id": "rog_webqsp_validation_0073",
+    "graph_id": "rog_webqsp/validation/0073",
+    "split": "validation",
+    "query": "who played carl fredricksen in up",
+    "start_node": "Up",
+    "start_nodes": [
+      "Up"
+    ],
+    "emitted_nodes": [
+      "Jeremy Leary",
+      "Ed Asner"
+    ],
+    "emitted_edges": [
+      "e3409",
+      "e3503",
+      "e276",
+      "e7706"
+    ],
+    "optimal_path": [
+      "Up",
+      "m.0cgjx90",
+      "Jeremy Leary"
+    ],
+    "source_id": "WebQTrn-1962"
+  },
+  {
+    "id": "rog_webqsp_validation_0074",
+    "graph_id": "rog_webqsp/validation/0074",
+    "split": "validation",
+    "query": "what does united church of christ believe",
+    "start_node": "United Church of Christ",
+    "start_nodes": [
+      "United Church of Christ"
+    ],
+    "emitted_nodes": [
+      "Christianity"
+    ],
+    "emitted_edges": [
+      "e325"
+    ],
+    "optimal_path": [
+      "United Church of Christ",
+      "Christianity"
+    ],
+    "source_id": "WebQTrn-3087"
+  },
+  {
+    "id": "rog_webqsp_validation_0075",
+    "graph_id": "rog_webqsp/validation/0075",
+    "split": "validation",
+    "query": "what kind of money do you use in costa rica",
+    "start_node": "Costa Rica",
+    "start_nodes": [
+      "Costa Rica"
+    ],
+    "emitted_nodes": [
+      "Costa Rican col\u00f3n"
+    ],
+    "emitted_edges": [
+      "e2142"
+    ],
+    "optimal_path": [
+      "Costa Rica",
+      "Costa Rican col\u00f3n"
+    ],
+    "source_id": "WebQTrn-1728"
+  },
+  {
+    "id": "rog_webqsp_validation_0076",
+    "graph_id": "rog_webqsp/validation/0076",
+    "split": "validation",
+    "query": "what does the adriatic sea border",
+    "start_node": "Adriatic Sea",
+    "start_nodes": [
+      "Adriatic Sea"
+    ],
+    "emitted_nodes": [
+      "Albania"
+    ],
+    "emitted_edges": [
+      "e812",
+      "e97"
+    ],
+    "optimal_path": [
+      "Adriatic Sea",
+      "m.04dsr50",
+      "Albania"
+    ],
+    "source_id": "WebQTrn-1433"
+  },
+  {
+    "id": "rog_webqsp_validation_0077",
+    "graph_id": "rog_webqsp/validation/0077",
+    "split": "validation",
+    "query": "what does a american rottweiler look like",
+    "start_node": "Rottweiler",
+    "start_nodes": [
+      "Rottweiler"
+    ],
+    "emitted_nodes": [
+      "Black",
+      "Tan",
+      "Mahogany"
+    ],
+    "emitted_edges": [
+      "e578",
+      "e488",
+      "e785"
+    ],
+    "optimal_path": [
+      "Rottweiler",
+      "Black"
+    ],
+    "source_id": "WebQTrn-2660"
+  },
+  {
+    "id": "rog_webqsp_validation_0078",
+    "graph_id": "rog_webqsp/validation/0078",
+    "split": "validation",
+    "query": "who inspired antonio vivaldi",
+    "start_node": "Antonio Vivaldi",
+    "start_nodes": [
+      "Antonio Vivaldi"
+    ],
+    "emitted_nodes": [
+      "Johann Sebastian Bach"
+    ],
+    "emitted_edges": [
+      "e7174"
+    ],
+    "optimal_path": [
+      "Antonio Vivaldi",
+      "Johann Sebastian Bach"
+    ],
+    "source_id": "WebQTrn-2685"
+  },
+  {
+    "id": "rog_webqsp_validation_0079",
+    "graph_id": "rog_webqsp/validation/0079",
+    "split": "validation",
+    "query": "what language is mainly spoken in england",
+    "start_node": "England",
+    "start_nodes": [
+      "England"
+    ],
+    "emitted_nodes": [
+      "Old English"
+    ],
+    "emitted_edges": [
+      "e1138"
+    ],
+    "optimal_path": [
+      "England",
+      "Old English"
+    ],
+    "source_id": "WebQTrn-1215"
+  },
+  {
+    "id": "rog_webqsp_validation_0080",
+    "graph_id": "rog_webqsp/validation/0080",
+    "split": "validation",
+    "query": "where is the mozambique located",
+    "start_node": "Mozambique",
+    "start_nodes": [
+      "Mozambique"
+    ],
+    "emitted_nodes": [
+      "Africa",
+      "Southern Sun Hotel Group"
+    ],
+    "emitted_edges": [
+      "e2328",
+      "e1096"
+    ],
+    "optimal_path": [
+      "Mozambique",
+      "Africa"
+    ],
+    "source_id": "WebQTrn-1019"
+  },
+  {
+    "id": "rog_webqsp_validation_0081",
+    "graph_id": "rog_webqsp/validation/0081",
+    "split": "validation",
+    "query": "what state was hillary clinton a senator for",
+    "start_node": "Hillary Rodham Clinton",
+    "start_nodes": [
+      "Hillary Rodham Clinton"
+    ],
+    "emitted_nodes": [
+      "New York"
+    ],
+    "emitted_edges": [
+      "e2747",
+      "e3816"
+    ],
+    "optimal_path": [
+      "Hillary Rodham Clinton",
+      "m.0c1q6yx",
+      "New York"
+    ],
+    "source_id": "WebQTrn-1201"
+  },
+  {
+    "id": "rog_webqsp_validation_0082",
+    "graph_id": "rog_webqsp/validation/0082",
+    "split": "validation",
+    "query": "which countries does south africa export to",
+    "start_node": "South Africa",
+    "start_nodes": [
+      "South Africa"
+    ],
+    "emitted_nodes": [
+      "Angola",
+      "Tanzania"
+    ],
+    "emitted_edges": [
+      "e588",
+      "e3157",
+      "e1219"
+    ],
+    "optimal_path": [
+      "South Africa",
+      "Africa",
+      "Angola"
+    ],
+    "source_id": "WebQTrn-858"
+  },
+  {
+    "id": "rog_webqsp_validation_0083",
+    "graph_id": "rog_webqsp/validation/0083",
+    "split": "validation",
+    "query": "who was francis drake married to",
+    "start_node": "Francis Drake",
+    "start_nodes": [
+      "Francis Drake"
+    ],
+    "emitted_nodes": [
+      "Elizabeth Sydenham",
+      "Mary Newman"
+    ],
+    "emitted_edges": [
+      "e1044",
+      "e767",
+      "e517",
+      "e443"
+    ],
+    "optimal_path": [
+      "Francis Drake",
+      "m.0k1nmzh",
+      "Elizabeth Sydenham"
+    ],
+    "source_id": "WebQTrn-2228"
+  },
+  {
+    "id": "rog_webqsp_validation_0084",
+    "graph_id": "rog_webqsp/validation/0084",
+    "split": "validation",
+    "query": "where was tommy emmanuel born",
+    "start_node": "Tommy Emmanuel",
+    "start_nodes": [
+      "Tommy Emmanuel"
+    ],
+    "emitted_nodes": [
+      "Muswellbrook"
+    ],
+    "emitted_edges": [
+      "e1668"
+    ],
+    "optimal_path": [
+      "Tommy Emmanuel",
+      "Muswellbrook"
+    ],
+    "source_id": "WebQTrn-1935"
+  },
+  {
+    "id": "rog_webqsp_validation_0085",
+    "graph_id": "rog_webqsp/validation/0085",
+    "split": "validation",
+    "query": "who did plaxico burress sign with 2012",
+    "start_node": "Plaxico Burress",
+    "start_nodes": [
+      "Plaxico Burress"
+    ],
+    "emitted_nodes": [
+      "Pittsburgh Steelers"
+    ],
+    "emitted_edges": [
+      "e897",
+      "e1622"
+    ],
+    "optimal_path": [
+      "Plaxico Burress",
+      "m.0ndqs6y",
+      "Pittsburgh Steelers"
+    ],
+    "source_id": "WebQTrn-2499"
+  },
+  {
+    "id": "rog_webqsp_validation_0086",
+    "graph_id": "rog_webqsp/validation/0086",
+    "split": "validation",
+    "query": "what currency does brazil use",
+    "start_node": "Brazil",
+    "start_nodes": [
+      "Brazil"
+    ],
+    "emitted_nodes": [
+      "Brazilian real"
+    ],
+    "emitted_edges": [
+      "e2523"
+    ],
+    "optimal_path": [
+      "Brazil",
+      "Brazilian real"
+    ],
+    "source_id": "WebQTrn-1150"
+  },
+  {
+    "id": "rog_webqsp_validation_0087",
+    "graph_id": "rog_webqsp/validation/0087",
+    "split": "validation",
+    "query": "where did marco rubio go to college",
+    "start_node": "Marco Rubio",
+    "start_nodes": [
+      "Marco Rubio"
+    ],
+    "emitted_nodes": [
+      "Santa Fe College",
+      "University of Florida",
+      "University of Miami",
+      "Tarkio College",
+      "University of Miami School of Law"
+    ],
+    "emitted_edges": [
+      "e1632",
+      "e2165",
+      "e4679",
+      "e1270",
+      "e5617",
+      "e4359",
+      "e3071"
+    ],
+    "optimal_path": [
+      "Marco Rubio",
+      "United States of America",
+      "Santa Fe College"
+    ],
+    "source_id": "WebQTrn-2922"
+  },
+  {
+    "id": "rog_webqsp_validation_0088",
+    "graph_id": "rog_webqsp/validation/0088",
+    "split": "validation",
+    "query": "who are senators from new jersey",
+    "start_node": "New Jersey",
+    "start_nodes": [
+      "New Jersey"
+    ],
+    "emitted_nodes": [
+      "Bob Menendez",
+      "Cory Booker"
+    ],
+    "emitted_edges": [
+      "e17",
+      "e8583",
+      "e8357"
+    ],
+    "optimal_path": [
+      "New Jersey",
+      "United States of America",
+      "Bob Menendez"
+    ],
+    "source_id": "WebQTrn-1067"
+  },
+  {
+    "id": "rog_webqsp_validation_0089",
+    "graph_id": "rog_webqsp/validation/0089",
+    "split": "validation",
+    "query": "where did newt gingrich attend college",
+    "start_node": "Newt Gingrich",
+    "start_nodes": [
+      "Newt Gingrich"
+    ],
+    "emitted_nodes": [
+      "Tulane University",
+      "Emory University"
+    ],
+    "emitted_edges": [
+      "e3613",
+      "e5084",
+      "e2933",
+      "e8"
+    ],
+    "optimal_path": [
+      "Newt Gingrich",
+      "m.02wp72t",
+      "Tulane University"
+    ],
+    "source_id": "WebQTrn-2358"
+  },
+  {
+    "id": "rog_webqsp_validation_0090",
+    "graph_id": "rog_webqsp/validation/0090",
+    "split": "validation",
+    "query": "what is shakira 's nationality",
+    "start_node": "Shakira",
+    "start_nodes": [
+      "Shakira"
+    ],
+    "emitted_nodes": [
+      "Colombia"
+    ],
+    "emitted_edges": [
+      "e3768"
+    ],
+    "optimal_path": [
+      "Shakira",
+      "Colombia"
+    ],
+    "source_id": "WebQTrn-608"
+  },
+  {
+    "id": "rog_webqsp_validation_0091",
+    "graph_id": "rog_webqsp/validation/0091",
+    "split": "validation",
+    "query": "what type of government does japan currently have",
+    "start_node": "Japan",
+    "start_nodes": [
+      "Japan"
+    ],
+    "emitted_nodes": [
+      "Parliamentary system",
+      "Unitary state",
+      "Constitutional monarchy"
+    ],
+    "emitted_edges": [
+      "e3893",
+      "e2889",
+      "e1620"
+    ],
+    "optimal_path": [
+      "Japan",
+      "Parliamentary system"
+    ],
+    "source_id": "WebQTrn-2429"
+  },
+  {
+    "id": "rog_webqsp_validation_0092",
+    "graph_id": "rog_webqsp/validation/0092",
+    "split": "validation",
+    "query": "who played as barney",
+    "start_node": "Barney & Friends",
+    "start_nodes": [
+      "Barney & Friends"
+    ],
+    "emitted_nodes": [
+      "David Joyner",
+      "Dean Wendt",
+      "Bob West",
+      "Carey Stinson"
+    ],
+    "emitted_edges": [
+      "e2193",
+      "e345",
+      "e1221",
+      "e1123",
+      "e847",
+      "e384",
+      "e546",
+      "e1315"
+    ],
+    "optimal_path": [
+      "Barney & Friends",
+      "m.0j_84dr",
+      "David Joyner"
+    ],
+    "source_id": "WebQTrn-2754"
+  },
+  {
+    "id": "rog_webqsp_validation_0093",
+    "graph_id": "rog_webqsp/validation/0093",
+    "split": "validation",
+    "query": "what college did kris humphries play for",
+    "start_node": "Kris Humphries",
+    "start_nodes": [
+      "Kris Humphries"
+    ],
+    "emitted_nodes": [
+      "University of Minnesota"
+    ],
+    "emitted_edges": [
+      "e1647",
+      "e3794"
+    ],
+    "optimal_path": [
+      "Kris Humphries",
+      "m.040qdx8",
+      "University of Minnesota"
+    ],
+    "source_id": "WebQTrn-2424"
+  },
+  {
+    "id": "rog_webqsp_validation_0094",
+    "graph_id": "rog_webqsp/validation/0094",
+    "split": "validation",
+    "query": "what did king george vi die of",
+    "start_node": "George VI",
+    "start_nodes": [
+      "George VI"
+    ],
+    "emitted_nodes": [
+      "Lung cancer"
+    ],
+    "emitted_edges": [
+      "e7444"
+    ],
+    "optimal_path": [
+      "George VI",
+      "Lung cancer"
+    ],
+    "source_id": "WebQTrn-1257"
+  },
+  {
+    "id": "rog_webqsp_validation_0095",
+    "graph_id": "rog_webqsp/validation/0095",
+    "split": "validation",
+    "query": "who speaks stewie on family guy",
+    "start_node": "Family Guy",
+    "start_nodes": [
+      "Family Guy"
+    ],
+    "emitted_nodes": [
+      "Seth MacFarlane"
+    ],
+    "emitted_edges": [
+      "e1198"
+    ],
+    "optimal_path": [
+      "Family Guy",
+      "Seth MacFarlane"
+    ],
+    "source_id": "WebQTrn-2609"
+  },
+  {
+    "id": "rog_webqsp_validation_0096",
+    "graph_id": "rog_webqsp/validation/0096",
+    "split": "validation",
+    "query": "what did sammy davis jr die of",
+    "start_node": "Sammy Davis, Jr.",
+    "start_nodes": [
+      "Sammy Davis, Jr."
+    ],
+    "emitted_nodes": [
+      "Laryngeal cancer",
+      "Complication"
+    ],
+    "emitted_edges": [
+      "e740",
+      "e306"
+    ],
+    "optimal_path": [
+      "Sammy Davis, Jr.",
+      "Laryngeal cancer"
+    ],
+    "source_id": "WebQTrn-2263"
+  },
+  {
+    "id": "rog_webqsp_validation_0097",
+    "graph_id": "rog_webqsp/validation/0097",
+    "split": "validation",
+    "query": "what countries are the mediterranean",
+    "start_node": "Mediterranean Sea",
+    "start_nodes": [
+      "Mediterranean Sea"
+    ],
+    "emitted_nodes": [
+      "France",
+      "Monaco",
+      "Spain",
+      "Turkey"
+    ],
+    "emitted_edges": [
+      "e422",
+      "e875",
+      "e2580",
+      "e1838",
+      "e135",
+      "e7056"
+    ],
+    "optimal_path": [
+      "Mediterranean Sea",
+      "France"
+    ],
+    "source_id": "WebQTrn-2631"
+  },
+  {
+    "id": "rog_webqsp_validation_0098",
+    "graph_id": "rog_webqsp/validation/0098",
+    "split": "validation",
+    "query": "who played danielle rousseau on lost",
+    "start_node": "Lost",
+    "start_nodes": [
+      "Lost"
+    ],
+    "emitted_nodes": [
+      "Danielle Rousseau"
+    ],
+    "emitted_edges": [
+      "e1090",
+      "e2030"
+    ],
+    "optimal_path": [
+      "Lost",
+      "m.0kj8gs2",
+      "Danielle Rousseau"
+    ],
+    "source_id": "WebQTrn-1799"
+  },
+  {
+    "id": "rog_webqsp_validation_0099",
+    "graph_id": "rog_webqsp/validation/0099",
+    "split": "validation",
+    "query": "where was kennedy when he got shot",
+    "start_node": "John F. Kennedy",
+    "start_nodes": [
+      "John F. Kennedy"
+    ],
+    "emitted_nodes": [
+      "Dallas"
+    ],
+    "emitted_edges": [
+      "e3212"
+    ],
+    "optimal_path": [
+      "John F. Kennedy",
+      "Dallas"
+    ],
+    "source_id": "WebQTrn-164"
+  }
+]

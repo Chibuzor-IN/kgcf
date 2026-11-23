@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "2wiki_validation_0000",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where does the director of film Man Of God (Film) work at?",
+    "start_node": "Man of God",
+    "start_nodes": [
+      "Man of God"
+    ],
+    "emitted_nodes": [
+      "University of Southern California"
+    ],
+    "emitted_edges": [
+      "e397110",
+      "e476512"
+    ],
+    "optimal_path": [
+      "Man of God",
+      "Jefery Levy",
+      "University of Southern California"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0001",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of Oliver Penrose's father?",
+    "start_node": "Oliver Penrose",
+    "start_nodes": [
+      "Oliver Penrose"
+    ],
+    "emitted_nodes": [
+      "London"
+    ],
+    "emitted_edges": [
+      "e52776",
+      "e463766"
+    ],
+    "optimal_path": [
+      "Oliver Penrose",
+      "Lionel Penrose",
+      "London"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0002",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where does Babe Paley's husband work at?",
+    "start_node": "Barbara \"Babe\" Cushing Mortimer Paley",
+    "start_nodes": [
+      "Barbara \"Babe\" Cushing Mortimer Paley"
+    ],
+    "emitted_nodes": [
+      "Columbia Broadcasting System"
+    ],
+    "emitted_edges": [
+      "e470970",
+      "e470972"
+    ],
+    "optimal_path": [
+      "Barbara \"Babe\" Cushing Mortimer Paley",
+      "William S. Paley",
+      "Columbia Broadcasting System"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0003",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is John Butler Of Clonamicklon's paternal grandfather?",
+    "start_node": "John Butler of Clonamicklon",
+    "start_nodes": [
+      "John Butler of Clonamicklon"
+    ],
+    "emitted_nodes": [
+      "Theobald Butler"
+    ],
+    "emitted_edges": [
+      "e478980",
+      "e384804"
+    ],
+    "optimal_path": [
+      "John Butler of Clonamicklon",
+      "Edmund Butler, Earl of Carrick",
+      "Theobald Butler"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0004",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country Edmund I's father is from?",
+    "start_node": "Edmund I",
+    "start_nodes": [
+      "Edmund I"
+    ],
+    "emitted_nodes": [
+      "Wessex"
+    ],
+    "emitted_edges": [
+      "e162558",
+      "e213044"
+    ],
+    "optimal_path": [
+      "Edmund I",
+      "Edward the Elder",
+      "Wessex"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0005",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country Lu\u00eds Of Portugal, Duke Of Beja's mother is from?",
+    "start_node": "Lu\u00eds of Portugal, Duke of Beja",
+    "start_nodes": [
+      "Lu\u00eds of Portugal, Duke of Beja"
+    ],
+    "emitted_nodes": [
+      "Spanish"
+    ],
+    "emitted_edges": [
+      "e74542",
+      "e416596"
+    ],
+    "optimal_path": [
+      "Lu\u00eds of Portugal, Duke of Beja",
+      "Maria of Aragon",
+      "Spanish"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0006",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is John Manners-Sutton (1752\u20131826)'s uncle?",
+    "start_node": "John Manners-Sutton",
+    "start_nodes": [
+      "John Manners-Sutton"
+    ],
+    "emitted_nodes": [
+      "Lord Robert Manners-Sutton"
+    ],
+    "emitted_edges": [
+      "e457434",
+      "e466816"
+    ],
+    "optimal_path": [
+      "John Manners-Sutton",
+      "Lord George Manners-Sutton",
+      "Lord Robert Manners-Sutton"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0007",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of Hilda Gonz\u00e1lez De Duhalde's husband?",
+    "start_node": "Hilda Beatriz Gonz\u00e1lez de Duhalde",
+    "start_nodes": [
+      "Hilda Beatriz Gonz\u00e1lez de Duhalde"
+    ],
+    "emitted_nodes": [
+      "Lomas de Zamora"
+    ],
+    "emitted_edges": [
+      "e477892",
+      "e477894"
+    ],
+    "optimal_path": [
+      "Hilda Beatriz Gonz\u00e1lez de Duhalde",
+      "Eduardo Duhalde",
+      "Lomas de Zamora"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0008",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did Diane Meyer Simon's husband graduate from?",
+    "start_node": "Diane Meyer Simon",
+    "start_nodes": [
+      "Diane Meyer Simon"
+    ],
+    "emitted_nodes": [
+      "City College of New York"
+    ],
+    "emitted_edges": [
+      "e345316",
+      "e479276"
+    ],
+    "optimal_path": [
+      "Diane Meyer Simon",
+      "Herbert Simon",
+      "City College of New York"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0009",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the performer of song The Autumn Waltz?",
+    "start_node": "The Autumn Waltz",
+    "start_nodes": [
+      "The Autumn Waltz"
+    ],
+    "emitted_nodes": [
+      "New York"
+    ],
+    "emitted_edges": [
+      "e39962",
+      "e204744"
+    ],
+    "optimal_path": [
+      "The Autumn Waltz",
+      "Tony Bennett",
+      "New York"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0010",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of William Duckett (Mp)'s father?",
+    "start_node": "William Duckett",
+    "start_nodes": [
+      "William Duckett"
+    ],
+    "emitted_nodes": [
+      "Calstone"
+    ],
+    "emitted_edges": [
+      "e478724",
+      "e478726"
+    ],
+    "optimal_path": [
+      "William Duckett",
+      "John Duckett",
+      "Calstone"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0011",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the child of the performer of song Ajax, Ol\u00e9 Ol\u00e9 Ol\u00e9?",
+    "start_node": "Ajax, Ol\u00e9 Ol\u00e9 Ol\u00e9",
+    "start_nodes": [
+      "Ajax, Ol\u00e9 Ol\u00e9 Ol\u00e9"
+    ],
+    "emitted_nodes": [
+      "Willeke Alberti"
+    ],
+    "emitted_edges": [
+      "e279636",
+      "e468810"
+    ],
+    "optimal_path": [
+      "Ajax, Ol\u00e9 Ol\u00e9 Ol\u00e9",
+      "Willy Alberti",
+      "Willeke Alberti"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0012",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film Humko Deewana Kar Gaye?",
+    "start_node": "Humko Deewana Kar Gaye",
+    "start_nodes": [
+      "Humko Deewana Kar Gaye"
+    ],
+    "emitted_nodes": [
+      "India"
+    ],
+    "emitted_edges": [
+      "e376060",
+      "e152698"
+    ],
+    "optimal_path": [
+      "Humko Deewana Kar Gaye",
+      "Raj Kanwar",
+      "India"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0013",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is the director of film On The Trail Of Igor Rizzi?",
+    "start_node": "On the Trail of Igor Rizzi",
+    "start_nodes": [
+      "On the Trail of Igor Rizzi"
+    ],
+    "emitted_nodes": [
+      "French"
+    ],
+    "emitted_edges": [
+      "e465258",
+      "e89224"
+    ],
+    "optimal_path": [
+      "On the Trail of Igor Rizzi",
+      "No\u00ebl Mitrani",
+      "French"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0014",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film Life Classes born?",
+    "start_node": "Life Classes",
+    "start_nodes": [
+      "Life Classes"
+    ],
+    "emitted_nodes": [
+      "St. John's"
+    ],
+    "emitted_edges": [
+      "e464696",
+      "e464698"
+    ],
+    "optimal_path": [
+      "Life Classes",
+      "William D. MacGillivray",
+      "St. John's"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0015",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the director of film Rive Droite, Rive Gauche study?",
+    "start_node": "Rive droite, rive gauche",
+    "start_nodes": [
+      "Rive droite, rive gauche"
+    ],
+    "emitted_nodes": [
+      "Washington and Lee"
+    ],
+    "emitted_edges": [
+      "e476498",
+      "e476500"
+    ],
+    "optimal_path": [
+      "Rive droite, rive gauche",
+      "Philippe Labro",
+      "Washington and Lee"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0016",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the place of death of Boles\u0142aw Ii The Generous's father?",
+    "start_node": "Boles\u0142aw II the Generous",
+    "start_nodes": [
+      "Boles\u0142aw II the Generous"
+    ],
+    "emitted_nodes": [
+      "Pozna\u0144"
+    ],
+    "emitted_edges": [
+      "e459544",
+      "e469814"
+    ],
+    "optimal_path": [
+      "Boles\u0142aw II the Generous",
+      "Casimir I the Restorer",
+      "Pozna\u0144"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0017",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the performer of song Come Closer (Chris Andrews Song)?",
+    "start_node": "Come Closer",
+    "start_nodes": [
+      "Come Closer"
+    ],
+    "emitted_nodes": [
+      "Hazleton, Pennsylvania"
+    ],
+    "emitted_edges": [
+      "e471502",
+      "e471504"
+    ],
+    "optimal_path": [
+      "Come Closer",
+      "Eddie Rambeau",
+      "Hazleton, Pennsylvania"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0018",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country the composer of song Hey Gyp (Dig The Slowness) is from?",
+    "start_node": "Hey Gyp (Dig the Slowness)",
+    "start_nodes": [
+      "Hey Gyp (Dig the Slowness)"
+    ],
+    "emitted_nodes": [
+      "British"
+    ],
+    "emitted_edges": [
+      "e461068",
+      "e141784"
+    ],
+    "optimal_path": [
+      "Hey Gyp (Dig the Slowness)",
+      "Donovan",
+      "British"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0019",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the date of death of Francisco De Benavides's father?",
+    "start_node": "Francisco IV de Benavides",
+    "start_nodes": [
+      "Francisco IV de Benavides"
+    ],
+    "emitted_nodes": [
+      "March 19, 1666"
+    ],
+    "emitted_edges": [
+      "e154286",
+      "e456078"
+    ],
+    "optimal_path": [
+      "Francisco IV de Benavides",
+      "Diego de Benavides, 8th Count of Santisteban",
+      "March 19, 1666"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0020",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Marian Danysz's paternal grandfather?",
+    "start_node": "Marian Danysz",
+    "start_nodes": [
+      "Marian Danysz"
+    ],
+    "emitted_nodes": [
+      "Jean Danysz"
+    ],
+    "emitted_edges": [
+      "e155066",
+      "e473140"
+    ],
+    "optimal_path": [
+      "Marian Danysz",
+      "Jan Kazimierz Danysz",
+      "Jean Danysz"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0021",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the performer of song Yo No Tengo Nah?",
+    "start_node": "Yo No Tengo Nah",
+    "start_nodes": [
+      "Yo No Tengo Nah"
+    ],
+    "emitted_nodes": [
+      "Toa Baja, Puerto Rico"
+    ],
+    "emitted_edges": [
+      "e473400",
+      "e437200"
+    ],
+    "optimal_path": [
+      "Yo No Tengo Nah",
+      "Kany Garc\u00eda",
+      "Toa Baja, Puerto Rico"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0022",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Pyotr Karatygin's sibling-in-law?",
+    "start_node": "Pyotr Karatygin",
+    "start_nodes": [
+      "Pyotr Karatygin"
+    ],
+    "emitted_nodes": [
+      "Alexandra Kolosova"
+    ],
+    "emitted_edges": [
+      "e476204",
+      "e476206"
+    ],
+    "optimal_path": [
+      "Pyotr Karatygin",
+      "Vasily Karatygin",
+      "Alexandra Kolosova"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0023",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where does Chrissy Gephardt's father work at?",
+    "start_node": "Christine Leigh Gephardt",
+    "start_nodes": [
+      "Christine Leigh Gephardt"
+    ],
+    "emitted_nodes": [
+      "Goldman"
+    ],
+    "emitted_edges": [
+      "e475132",
+      "e475134"
+    ],
+    "optimal_path": [
+      "Christine Leigh Gephardt",
+      "Dick Gephardt",
+      "Goldman"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0024",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the paternal grandfather of Ibrahim Ibn Al-Walid?",
+    "start_node": "Ibrahim ibn al-Walid",
+    "start_nodes": [
+      "Ibrahim ibn al-Walid"
+    ],
+    "emitted_nodes": [
+      "Abd al-Malik ibn Marwan"
+    ],
+    "emitted_edges": [
+      "e119386",
+      "e190206"
+    ],
+    "optimal_path": [
+      "Ibrahim ibn al-Walid",
+      "Al-Walid I",
+      "Abd al-Malik ibn Marwan"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0025",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the performer of song I Won?",
+    "start_node": "I Won",
+    "start_nodes": [
+      "I Won"
+    ],
+    "emitted_nodes": [
+      "Atlanta, Georgia"
+    ],
+    "emitted_edges": [
+      "e474024",
+      "e353198"
+    ],
+    "optimal_path": [
+      "I Won",
+      "Future",
+      "Atlanta, Georgia"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0026",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality of the company that published Adventure Cyclist Magazine?",
+    "start_node": "Adventure Cyclist is an association magazine",
+    "start_nodes": [
+      "Adventure Cyclist is an association magazine"
+    ],
+    "emitted_nodes": [
+      "U.S."
+    ],
+    "emitted_edges": [
+      "e475422",
+      "e475424"
+    ],
+    "optimal_path": [
+      "Adventure Cyclist is an association magazine",
+      "Adventure Cycling Association",
+      "U.S."
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0027",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film White Vengeance?",
+    "start_node": "White Vengeance",
+    "start_nodes": [
+      "White Vengeance"
+    ],
+    "emitted_nodes": [
+      "Hong Kong"
+    ],
+    "emitted_edges": [
+      "e459906",
+      "e456162"
+    ],
+    "optimal_path": [
+      "White Vengeance",
+      "Daniel Lee",
+      "Hong Kong"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0028",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Teriimaevarua Iii's paternal grandmother?",
+    "start_node": "Ari'i-Otare Terii-maeva-rua III",
+    "start_nodes": [
+      "Ari'i-Otare Terii-maeva-rua III"
+    ],
+    "emitted_nodes": [
+      "P\u014dmare IV"
+    ],
+    "emitted_edges": [
+      "e456090",
+      "e456092"
+    ],
+    "optimal_path": [
+      "Ari'i-Otare Terii-maeva-rua III",
+      "Tamatoa V",
+      "P\u014dmare IV"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0029",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the performer of song Girlfriend (Alicia Keys Song) study?",
+    "start_node": "Girlfriend",
+    "start_nodes": [
+      "Girlfriend"
+    ],
+    "emitted_nodes": [
+      "Columbia"
+    ],
+    "emitted_edges": [
+      "e464818",
+      "e77524"
+    ],
+    "optimal_path": [
+      "Girlfriend",
+      "Alicia Keys",
+      "Columbia"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0030",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the place of death of Alexander Carl Otto Westphal's father?",
+    "start_node": "Alexander Carl Otto Westphal",
+    "start_nodes": [
+      "Alexander Carl Otto Westphal"
+    ],
+    "emitted_nodes": [
+      "Kreuzlingen"
+    ],
+    "emitted_edges": [
+      "e454066",
+      "e454068"
+    ],
+    "optimal_path": [
+      "Alexander Carl Otto Westphal",
+      "Carl Friedrich Otto Westphal",
+      "Kreuzlingen"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0031",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the director of film Wolves Of The North die?",
+    "start_node": "Wolves of the North",
+    "start_nodes": [
+      "Wolves of the North"
+    ],
+    "emitted_nodes": [
+      "Hollywood"
+    ],
+    "emitted_edges": [
+      "e159464",
+      "e456306"
+    ],
+    "optimal_path": [
+      "Wolves of the North",
+      "William Duncan",
+      "Hollywood"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0032",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Sancho Iii Of Castile's paternal grandmother?",
+    "start_node": "Sancho III of Castile",
+    "start_nodes": [
+      "Sancho III of Castile"
+    ],
+    "emitted_nodes": [
+      "Urraca of Le\u00f3n"
+    ],
+    "emitted_edges": [
+      "e474566",
+      "e472666"
+    ],
+    "optimal_path": [
+      "Sancho III of Castile",
+      "Alfonso VII of Le\u00f3n and Castile",
+      "Urraca of Le\u00f3n"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0033",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the paternal grandfather of Alessandro Ruspoli, 9Th Prince Of Cerveteri?",
+    "start_node": "Alessandro Ruspoli, 9th Prince of Cerveteri",
+    "start_nodes": [
+      "Alessandro Ruspoli, 9th Prince of Cerveteri"
+    ],
+    "emitted_nodes": [
+      "Alessandro Ruspoli, 7th Prince of Cerveteri"
+    ],
+    "emitted_edges": [
+      "e457240",
+      "e476272"
+    ],
+    "optimal_path": [
+      "Alessandro Ruspoli, 9th Prince of Cerveteri",
+      "Francesco Ruspoli, 8th Prince of Cerveteri",
+      "Alessandro Ruspoli, 7th Prince of Cerveteri"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0034",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the paternal grandfather of Hugh Montgomerie, 7Th Earl Of Eglinton?",
+    "start_node": "Hugh Montgomerie, 7th Earl of Eglinton",
+    "start_nodes": [
+      "Hugh Montgomerie, 7th Earl of Eglinton"
+    ],
+    "emitted_nodes": [
+      "Robert Seton, 1st Earl of Winton"
+    ],
+    "emitted_edges": [
+      "e458414",
+      "e458416"
+    ],
+    "optimal_path": [
+      "Hugh Montgomerie, 7th Earl of Eglinton",
+      "Alexander Montgomerie, 6th Earl of Eglinton",
+      "Robert Seton, 1st Earl of Winton"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0035",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Catherine Woodville, Duchess Of Buckingham's maternal grandmother?",
+    "start_node": "Catherine Woodville, Duchess of Buckingham",
+    "start_nodes": [
+      "Catherine Woodville, Duchess of Buckingham"
+    ],
+    "emitted_nodes": [
+      "Margherita del Balzo"
+    ],
+    "emitted_edges": [
+      "e457290",
+      "e25160"
+    ],
+    "optimal_path": [
+      "Catherine Woodville, Duchess of Buckingham",
+      "Jacquetta of Luxembourg",
+      "Margherita del Balzo"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0036",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Philibert I, Duke Of Savoy's mother-in-law?",
+    "start_node": "Philibert I, Duke of Savoy",
+    "start_nodes": [
+      "Philibert I, Duke of Savoy"
+    ],
+    "emitted_nodes": [
+      "Bona of Savoy"
+    ],
+    "emitted_edges": [
+      "e424252",
+      "e462320"
+    ],
+    "optimal_path": [
+      "Philibert I, Duke of Savoy",
+      "Bianca Maria Sforza",
+      "Bona of Savoy"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0037",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film Gunsmoke (Film)?",
+    "start_node": "Gunsmoke",
+    "start_nodes": [
+      "Gunsmoke"
+    ],
+    "emitted_nodes": [
+      "Gura Humorului"
+    ],
+    "emitted_edges": [
+      "e154068",
+      "e24192"
+    ],
+    "optimal_path": [
+      "Gunsmoke",
+      "Nathan Juran",
+      "Gura Humorului"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0038",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of Albert, Margrave Of Baden-Hachberg's father?",
+    "start_node": "Albert, Margrave of Baden-Hachberg",
+    "start_nodes": [
+      "Albert, Margrave of Baden-Hachberg"
+    ],
+    "emitted_nodes": [
+      "Pforzheim"
+    ],
+    "emitted_edges": [
+      "e328506",
+      "e460794"
+    ],
+    "optimal_path": [
+      "Albert, Margrave of Baden-Hachberg",
+      "Charles I of Baden",
+      "Pforzheim"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0039",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Archduchess Rosa Of Austria's mother-in-law?",
+    "start_node": "Archduchess Rosa of Austria",
+    "start_nodes": [
+      "Archduchess Rosa of Austria"
+    ],
+    "emitted_nodes": [
+      "Archduchess Margarete Sophie of Austria"
+    ],
+    "emitted_edges": [
+      "e212220",
+      "e472152"
+    ],
+    "optimal_path": [
+      "Archduchess Rosa of Austria",
+      "Philipp Albrecht, Duke of W\u00fcrttemberg",
+      "Archduchess Margarete Sophie of Austria"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0040",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the place of burial of Xerxes Of Sophene's father?",
+    "start_node": "Xerxes  was king of Sophene",
+    "start_nodes": [
+      "Xerxes  was king of Sophene"
+    ],
+    "emitted_nodes": [
+      "Arsameia"
+    ],
+    "emitted_edges": [
+      "e463030",
+      "e463032"
+    ],
+    "optimal_path": [
+      "Xerxes  was king of Sophene",
+      "Arsames I",
+      "Arsameia"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0041",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the performer of song How Can I Tell Her It'S Over die?",
+    "start_node": "How Can I Tell Her It's Over",
+    "start_nodes": [
+      "How Can I Tell Her It's Over"
+    ],
+    "emitted_nodes": [
+      "Branson, Missouri"
+    ],
+    "emitted_edges": [
+      "e463266",
+      "e12240"
+    ],
+    "optimal_path": [
+      "How Can I Tell Her It's Over",
+      "Andy Williams",
+      "Branson, Missouri"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0042",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Charles D'\u00c9vreux's paternal grandfather?",
+    "start_node": "Charles d'\u00c9vreux",
+    "start_nodes": [
+      "Charles d'\u00c9vreux"
+    ],
+    "emitted_nodes": [
+      "Philip III of France"
+    ],
+    "emitted_edges": [
+      "e415446",
+      "e266138"
+    ],
+    "optimal_path": [
+      "Charles d'\u00c9vreux",
+      "Louis, Count of \u00c9vreux",
+      "Philip III of France"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0043",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is the director of film Human Flow?",
+    "start_node": "Human Flow",
+    "start_nodes": [
+      "Human Flow"
+    ],
+    "emitted_nodes": [
+      "Chinese"
+    ],
+    "emitted_edges": [
+      "e104458",
+      "e474828"
+    ],
+    "optimal_path": [
+      "Human Flow",
+      "Ai Weiwei",
+      "Chinese"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0044",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country John Ii, Duke Of Lorraine's father is from?",
+    "start_node": "John II, Duke of Lorraine",
+    "start_nodes": [
+      "John II, Duke of Lorraine"
+    ],
+    "emitted_nodes": [
+      "French"
+    ],
+    "emitted_edges": [
+      "e246018",
+      "e424902"
+    ],
+    "optimal_path": [
+      "John II, Duke of Lorraine",
+      "Ren\u00e9 of Anjou",
+      "French"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0045",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the director of film R\u0119ce Do G\u00f3ry study?",
+    "start_node": "R\u0119ce do g\u00f3ry",
+    "start_nodes": [
+      "R\u0119ce do g\u00f3ry"
+    ],
+    "emitted_nodes": [
+      "National Film School in \u0141\u00f3d\u017a"
+    ],
+    "emitted_edges": [
+      "e454144",
+      "e274636"
+    ],
+    "optimal_path": [
+      "R\u0119ce do g\u00f3ry",
+      "Jerzy Skolimowski",
+      "National Film School in \u0141\u00f3d\u017a"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0046",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the maternal grandmother of Princess Anna Elisabeth Louise Of Brandenburg-Schwedt?",
+    "start_node": "Princess Anna Elisabeth Louise of Brandenburg-Schwedt",
+    "start_nodes": [
+      "Princess Anna Elisabeth Louise of Brandenburg-Schwedt"
+    ],
+    "emitted_nodes": [
+      "Sophia Dorothea of Hanover"
+    ],
+    "emitted_edges": [
+      "e118186",
+      "e477354"
+    ],
+    "optimal_path": [
+      "Princess Anna Elisabeth Louise of Brandenburg-Schwedt",
+      "Princess Sophia Dorothea of Prussia",
+      "Sophia Dorothea of Hanover"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0047",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film In The Soup (1936 Film) born?",
+    "start_node": "In the Soup",
+    "start_nodes": [
+      "In the Soup"
+    ],
+    "emitted_nodes": [
+      "Weston-super-Mare, Somerset"
+    ],
+    "emitted_edges": [
+      "e100272",
+      "e10768"
+    ],
+    "optimal_path": [
+      "In the Soup",
+      "Henry Edwards",
+      "Weston-super-Mare, Somerset"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0048",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the date of death of Bernhard Albrecht Of Limburg And Bronckhorst's father?",
+    "start_node": "Bernhard Albrecht, count of Limburg and Bronckhorst",
+    "start_nodes": [
+      "Bernhard Albrecht, count of Limburg and Bronckhorst"
+    ],
+    "emitted_nodes": [
+      "7 August 1621"
+    ],
+    "emitted_edges": [
+      "e354758",
+      "e457634"
+    ],
+    "optimal_path": [
+      "Bernhard Albrecht, count of Limburg and Bronckhorst",
+      "Jobst of Limburg",
+      "7 August 1621"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0049",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Princess Auguste Of Bavaria (1875\u20131964)'s mother-in-law?",
+    "start_node": "Princess Auguste of Bavaria",
+    "start_nodes": [
+      "Princess Auguste of Bavaria"
+    ],
+    "emitted_nodes": [
+      "Clotilde of Saxe-Coburg and Gotha"
+    ],
+    "emitted_edges": [
+      "e463418",
+      "e371102"
+    ],
+    "optimal_path": [
+      "Princess Auguste of Bavaria",
+      "Archduke Joseph August of Austria",
+      "Clotilde of Saxe-Coburg and Gotha"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0050",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Louis I, Cardinal Of Guise's father?",
+    "start_node": "Louis I, Cardinal of Guise",
+    "start_nodes": [
+      "Louis I, Cardinal of Guise"
+    ],
+    "emitted_nodes": [
+      "Claude of Lorraine, duke of Guise"
+    ],
+    "emitted_edges": [
+      "e115204",
+      "e281142"
+    ],
+    "optimal_path": [
+      "Louis I, Cardinal of Guise",
+      "Antoinette de Bourbon",
+      "Claude of Lorraine, duke of Guise"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0051",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film Midnight Secrets born?",
+    "start_node": "Midnight Secrets",
+    "start_nodes": [
+      "Midnight Secrets"
+    ],
+    "emitted_nodes": [
+      "Memphis, Tennessee"
+    ],
+    "emitted_edges": [
+      "e200292",
+      "e93428"
+    ],
+    "optimal_path": [
+      "Midnight Secrets",
+      "Jack Nelson",
+      "Memphis, Tennessee"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0052",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the date of birth of the composer of film Kalle Stropp, Grodan Boll Och Deras V\u00e4nner?",
+    "start_node": "Kalle Stropp, Grodan Boll och deras v\u00e4nner",
+    "start_nodes": [
+      "Kalle Stropp, Grodan Boll och deras v\u00e4nner"
+    ],
+    "emitted_nodes": [
+      "26 October 1919"
+    ],
+    "emitted_edges": [
+      "e468780",
+      "e468782"
+    ],
+    "optimal_path": [
+      "Kalle Stropp, Grodan Boll och deras v\u00e4nner",
+      "Thomas Funck",
+      "26 October 1919"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0053",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the spouse of the director of film A Bullet Is Waiting?",
+    "start_node": "A Bullet Is Waiting",
+    "start_nodes": [
+      "A Bullet Is Waiting"
+    ],
+    "emitted_nodes": [
+      "Maureen O'Sullivan"
+    ],
+    "emitted_edges": [
+      "e158464",
+      "e74004"
+    ],
+    "optimal_path": [
+      "A Bullet Is Waiting",
+      "John Farrow",
+      "Maureen O'Sullivan"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0054",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Maquiztzin's sibling-in-law?",
+    "start_node": "Maquiztzin",
+    "start_nodes": [
+      "Maquiztzin"
+    ],
+    "emitted_nodes": [
+      "Chimalpopoca"
+    ],
+    "emitted_edges": [
+      "e463876",
+      "e457596"
+    ],
+    "optimal_path": [
+      "Maquiztzin",
+      "Tlacaelel",
+      "Chimalpopoca"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0055",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film Undiscovered?",
+    "start_node": "Undiscovered",
+    "start_nodes": [
+      "Undiscovered"
+    ],
+    "emitted_nodes": [
+      "Irish"
+    ],
+    "emitted_edges": [
+      "e213216",
+      "e474306"
+    ],
+    "optimal_path": [
+      "Undiscovered",
+      "Meiert Avis",
+      "Irish"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0056",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the cause of death of Lady Sarah Chatto's mother?",
+    "start_node": "Lady Sarah Frances Elizabeth Chatto",
+    "start_nodes": [
+      "Lady Sarah Frances Elizabeth Chatto"
+    ],
+    "emitted_nodes": [
+      "stroke"
+    ],
+    "emitted_edges": [
+      "e460304",
+      "e460306"
+    ],
+    "optimal_path": [
+      "Lady Sarah Frances Elizabeth Chatto",
+      "Princess Margaret",
+      "stroke"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0057",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is the director of film They Call It Love?",
+    "start_node": "They Call It Love",
+    "start_nodes": [
+      "They Call It Love"
+    ],
+    "emitted_nodes": [
+      "American"
+    ],
+    "emitted_edges": [
+      "e453970",
+      "e453972"
+    ],
+    "optimal_path": [
+      "They Call It Love",
+      "John Reinhardt",
+      "American"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0058",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of Minnie Cumnock Blodgett's husband?",
+    "start_node": "Minnie Cumnock Blodgett",
+    "start_nodes": [
+      "Minnie Cumnock Blodgett"
+    ],
+    "emitted_nodes": [
+      "Hersey, Michigan"
+    ],
+    "emitted_edges": [
+      "e457552",
+      "e457554"
+    ],
+    "optimal_path": [
+      "Minnie Cumnock Blodgett",
+      "John W. Blodgett",
+      "Hersey, Michigan"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0059",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Marcus Antonius Creticus's father-in-law?",
+    "start_node": "Marcus Antonius Creticus",
+    "start_nodes": [
+      "Marcus Antonius Creticus"
+    ],
+    "emitted_nodes": [
+      "Lucius Julius Caesar"
+    ],
+    "emitted_edges": [
+      "e476718",
+      "e404392"
+    ],
+    "optimal_path": [
+      "Marcus Antonius Creticus",
+      "Julia",
+      "Lucius Julius Caesar"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0060",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film The Last Word (1975 Film)?",
+    "start_node": "The Last Word",
+    "start_nodes": [
+      "The Last Word"
+    ],
+    "emitted_nodes": [
+      "Berlin"
+    ],
+    "emitted_edges": [
+      "e474284",
+      "e474286"
+    ],
+    "optimal_path": [
+      "The Last Word",
+      "Robert van Ackeren",
+      "Berlin"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0061",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the father of Tony Bettenhausen Jr. born?",
+    "start_node": "Tony Lee Bettenhausen Jr.",
+    "start_nodes": [
+      "Tony Lee Bettenhausen Jr."
+    ],
+    "emitted_nodes": [
+      "Tinley Park"
+    ],
+    "emitted_edges": [
+      "e175852",
+      "e464912"
+    ],
+    "optimal_path": [
+      "Tony Lee Bettenhausen Jr.",
+      "Tony Bettenhausen",
+      "Tinley Park"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0062",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film Small Town Boy?",
+    "start_node": "Small Town Boy",
+    "start_nodes": [
+      "Small Town Boy"
+    ],
+    "emitted_nodes": [
+      "Orlando, Florida"
+    ],
+    "emitted_edges": [
+      "e9340",
+      "e55548"
+    ],
+    "optimal_path": [
+      "Small Town Boy",
+      "Glenn Tryon",
+      "Orlando, Florida"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0063",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film Age-Old Friends born?",
+    "start_node": "Age-Old Friends",
+    "start_nodes": [
+      "Age-Old Friends"
+    ],
+    "emitted_nodes": [
+      "Winnipeg, Manitoba"
+    ],
+    "emitted_edges": [
+      "e52610",
+      "e453980"
+    ],
+    "optimal_path": [
+      "Age-Old Friends",
+      "Allan Kroeker",
+      "Winnipeg, Manitoba"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0064",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did the performer of song Why Can'T He Be You die?",
+    "start_node": "Why Can't He Be You",
+    "start_nodes": [
+      "Why Can't He Be You"
+    ],
+    "emitted_nodes": [
+      "Camden"
+    ],
+    "emitted_edges": [
+      "e93866",
+      "e147284"
+    ],
+    "optimal_path": [
+      "Why Can't He Be You",
+      "Patsy Cline",
+      "Camden"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0065",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film The Saddest Music In The World born?",
+    "start_node": "The Saddest Music in the World",
+    "start_nodes": [
+      "The Saddest Music in the World"
+    ],
+    "emitted_nodes": [
+      "Winnipeg, Manitoba"
+    ],
+    "emitted_edges": [
+      "e50680",
+      "e350034"
+    ],
+    "optimal_path": [
+      "The Saddest Music in the World",
+      "Guy Maddin",
+      "Winnipeg, Manitoba"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0066",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the maternal grandfather of Princess Elisabeth Of Saxe-Altenburg (1826\u20131896)?",
+    "start_node": "Princess Elisabeth of Saxe-Altenburg (1826\u20131896)",
+    "start_nodes": [
+      "Princess Elisabeth of Saxe-Altenburg (1826\u20131896)"
+    ],
+    "emitted_nodes": [
+      "Duke Louis of W\u00fcrttemberg"
+    ],
+    "emitted_edges": [
+      "e170380",
+      "e278494"
+    ],
+    "optimal_path": [
+      "Princess Elisabeth of Saxe-Altenburg (1826\u20131896)",
+      "Duchess Amelia of W\u00fcrttemberg",
+      "Duke Louis of W\u00fcrttemberg"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0067",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the paternal grandmother of Archduchess Dolores Of Austria?",
+    "start_node": "Archduchess Dolores of Austria",
+    "start_nodes": [
+      "Archduchess Dolores of Austria"
+    ],
+    "emitted_nodes": [
+      "Princess Maria Immaculata of Bourbon-Two Sicilies"
+    ],
+    "emitted_edges": [
+      "e127214",
+      "e92124"
+    ],
+    "optimal_path": [
+      "Archduchess Dolores of Austria",
+      "Archduke Leopold Salvator of Austria",
+      "Princess Maria Immaculata of Bourbon-Two Sicilies"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0068",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film The White Terror (Film)?",
+    "start_node": "The White Terror",
+    "start_nodes": [
+      "The White Terror"
+    ],
+    "emitted_nodes": [
+      "D\u00fcsseldorf"
+    ],
+    "emitted_edges": [
+      "e64926",
+      "e16180"
+    ],
+    "optimal_path": [
+      "The White Terror",
+      "Harry Piel",
+      "D\u00fcsseldorf"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0069",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is Ilghazi's father?",
+    "start_node": "Ilghazi",
+    "start_nodes": [
+      "Ilghazi"
+    ],
+    "emitted_nodes": [
+      "Seljuq empire"
+    ],
+    "emitted_edges": [
+      "e405020",
+      "e476312"
+    ],
+    "optimal_path": [
+      "Ilghazi",
+      "Artuq",
+      "Seljuq empire"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0070",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the place of death of the director of film Hitch Hike Lady?",
+    "start_node": "Hitch Hike Lady",
+    "start_nodes": [
+      "Hitch Hike Lady"
+    ],
+    "emitted_nodes": [
+      "Los Angeles"
+    ],
+    "emitted_edges": [
+      "e198968",
+      "e108796"
+    ],
+    "optimal_path": [
+      "Hitch Hike Lady",
+      "Aubrey Scotto",
+      "Los Angeles"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0071",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is the paternal grandfather of Shams Al-Dawla?",
+    "start_node": "Shams al-Dawla",
+    "start_nodes": [
+      "Shams al-Dawla"
+    ],
+    "emitted_nodes": [
+      "Rukn al-Dawla"
+    ],
+    "emitted_edges": [
+      "e472250",
+      "e259432"
+    ],
+    "optimal_path": [
+      "Shams al-Dawla",
+      "Fakhr al-Dawla",
+      "Rukn al-Dawla"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0072",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Henry I Of Cyprus's maternal grandmother?",
+    "start_node": "Henry I of Cyprus",
+    "start_nodes": [
+      "Henry I of Cyprus"
+    ],
+    "emitted_nodes": [
+      "Isabella I of Jerusalem"
+    ],
+    "emitted_edges": [
+      "e229424",
+      "e48886"
+    ],
+    "optimal_path": [
+      "Henry I of Cyprus",
+      "Alice of Champagne",
+      "Isabella I of Jerusalem"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0073",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Euphemia Of Masovia's paternal grandfather?",
+    "start_node": "Euphemia of Masovia",
+    "start_nodes": [
+      "Euphemia of Masovia"
+    ],
+    "emitted_nodes": [
+      "Siemowit III, Duke of Masovia"
+    ],
+    "emitted_edges": [
+      "e470222",
+      "e225490"
+    ],
+    "optimal_path": [
+      "Euphemia of Masovia",
+      "Siemowit IV",
+      "Siemowit III, Duke of Masovia"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0074",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the date of death of Victor-Fran\u00e7ois, 8Th Duc De Broglie's father?",
+    "start_node": "Victor-Fran\u00e7ois Marie L\u00e9on, 8th duc de Broglie",
+    "start_nodes": [
+      "Victor-Fran\u00e7ois Marie L\u00e9on, 8th duc de Broglie"
+    ],
+    "emitted_nodes": [
+      "24 December 1976"
+    ],
+    "emitted_edges": [
+      "e11130",
+      "e470658"
+    ],
+    "optimal_path": [
+      "Victor-Fran\u00e7ois Marie L\u00e9on, 8th duc de Broglie",
+      "Jean de Broglie",
+      "24 December 1976"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0075",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did Flavia Maximiana Theodora's husband die?",
+    "start_node": "Flavia Maximiana Theodora",
+    "start_nodes": [
+      "Flavia Maximiana Theodora"
+    ],
+    "emitted_nodes": [
+      "Eboracum"
+    ],
+    "emitted_edges": [
+      "e470744",
+      "e24786"
+    ],
+    "optimal_path": [
+      "Flavia Maximiana Theodora",
+      "Constantius Chlorus",
+      "Eboracum"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0076",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Henry Fitzroy, 1St Duke Of Grafton's stepmother?",
+    "start_node": "Henry FitzRoy, 1st Duke of Grafton",
+    "start_nodes": [
+      "Henry FitzRoy, 1st Duke of Grafton"
+    ],
+    "emitted_nodes": [
+      "Catherine of Braganza"
+    ],
+    "emitted_edges": [
+      "e21900",
+      "e121366"
+    ],
+    "optimal_path": [
+      "Henry FitzRoy, 1st Duke of Grafton",
+      "Charles II",
+      "Catherine of Braganza"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0077",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality of the company that manufactured Bottle Caps (Candy)?",
+    "start_node": "Bottle Caps",
+    "start_nodes": [
+      "Bottle Caps"
+    ],
+    "emitted_nodes": [
+      "Swiss"
+    ],
+    "emitted_edges": [
+      "e470068",
+      "e470070"
+    ],
+    "optimal_path": [
+      "Bottle Caps",
+      "Nestl\u00e9",
+      "Swiss"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0078",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of Bea Ballard's father?",
+    "start_node": "Bea Ballard",
+    "start_nodes": [
+      "Bea Ballard"
+    ],
+    "emitted_nodes": [
+      "Shanghai"
+    ],
+    "emitted_edges": [
+      "e455600",
+      "e455602"
+    ],
+    "optimal_path": [
+      "Bea Ballard",
+      "J. G. Ballard",
+      "Shanghai"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0079",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the place of burial of the composer of film How Stella Got Her Groove Back?",
+    "start_node": "How Stella Got Her Groove Back",
+    "start_nodes": [
+      "How Stella Got Her Groove Back"
+    ],
+    "emitted_nodes": [
+      "Westwood Village Memorial Park Cemetery"
+    ],
+    "emitted_edges": [
+      "e475062",
+      "e475064"
+    ],
+    "optimal_path": [
+      "How Stella Got Her Groove Back",
+      "Michel Colombier",
+      "Westwood Village Memorial Park Cemetery"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0080",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "When did Walter James, 2Nd Baron Northbourne's father die?",
+    "start_node": "Walter Henry James, 2nd Baron Northbourne",
+    "start_nodes": [
+      "Walter Henry James, 2nd Baron Northbourne"
+    ],
+    "emitted_nodes": [
+      "4 February 1893"
+    ],
+    "emitted_edges": [
+      "e476290",
+      "e476292"
+    ],
+    "optimal_path": [
+      "Walter Henry James, 2nd Baron Northbourne",
+      "Walter James, 1st Baron Northbourne",
+      "4 February 1893"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0081",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Queen Gongye's father-in-law?",
+    "start_node": "Queen Gongye",
+    "start_nodes": [
+      "Queen Gongye"
+    ],
+    "emitted_nodes": [
+      "Yejong"
+    ],
+    "emitted_edges": [
+      "e459298",
+      "e218230"
+    ],
+    "optimal_path": [
+      "Queen Gongye",
+      "Injong",
+      "Yejong"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0082",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country Nathalie Santer-Bj\u00f8rndalen's husband is from?",
+    "start_node": "Nathalie Santer",
+    "start_nodes": [
+      "Nathalie Santer"
+    ],
+    "emitted_nodes": [
+      "Norwegian"
+    ],
+    "emitted_edges": [
+      "e461732",
+      "e461734"
+    ],
+    "optimal_path": [
+      "Nathalie Santer",
+      "Ole Einar Bj\u00f8rndalen",
+      "Norwegian"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0083",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the director of film Budak Nafsu?",
+    "start_node": "Budak Nafsu",
+    "start_nodes": [
+      "Budak Nafsu"
+    ],
+    "emitted_nodes": [
+      "Jakarta"
+    ],
+    "emitted_edges": [
+      "e100410",
+      "e279460"
+    ],
+    "optimal_path": [
+      "Budak Nafsu",
+      "Sjumandjaja",
+      "Jakarta"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0084",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Mara Brankovi\u0107's mother-in-law?",
+    "start_node": "Mara Brankovi\u0107",
+    "start_nodes": [
+      "Mara Brankovi\u0107"
+    ],
+    "emitted_nodes": [
+      "Emine Hatun"
+    ],
+    "emitted_edges": [
+      "e94236",
+      "e456520"
+    ],
+    "optimal_path": [
+      "Mara Brankovi\u0107",
+      "Murad II",
+      "Emine Hatun"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0085",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where did Prince Ferdinand Of Bavaria's mother die?",
+    "start_node": "Infante Ferdinand of Bavaria",
+    "start_nodes": [
+      "Infante Ferdinand of Bavaria"
+    ],
+    "emitted_nodes": [
+      "Munich"
+    ],
+    "emitted_edges": [
+      "e316648",
+      "e457058"
+    ],
+    "optimal_path": [
+      "Infante Ferdinand of Bavaria",
+      "Infanta Mar\u00eda de la Paz of Spain",
+      "Munich"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0086",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the wife of Fritz Perls born?",
+    "start_node": "Fritz Perls",
+    "start_nodes": [
+      "Fritz Perls"
+    ],
+    "emitted_nodes": [
+      "Pforzheim"
+    ],
+    "emitted_edges": [
+      "e305262",
+      "e476684"
+    ],
+    "optimal_path": [
+      "Fritz Perls",
+      "Laura Perls",
+      "Pforzheim"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0087",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is the director of film Ramata (Film)?",
+    "start_node": "Ramata",
+    "start_nodes": [
+      "Ramata"
+    ],
+    "emitted_nodes": [
+      "Central African Republic"
+    ],
+    "emitted_edges": [
+      "e470226",
+      "e470228"
+    ],
+    "optimal_path": [
+      "Ramata",
+      "L\u00e9andre-Alain Baker",
+      "Central African Republic"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0088",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What is the place of birth of the performer of song Afterglow (Tina Turner Song)?",
+    "start_node": "Afterglow",
+    "start_nodes": [
+      "Afterglow"
+    ],
+    "emitted_nodes": [
+      "Nutbush"
+    ],
+    "emitted_edges": [
+      "e456426",
+      "e219986"
+    ],
+    "optimal_path": [
+      "Afterglow",
+      "Tina Turner",
+      "Nutbush"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0089",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where does Kitty Dukakis's husband work at?",
+    "start_node": "Kitty Dukakis",
+    "start_nodes": [
+      "Kitty Dukakis"
+    ],
+    "emitted_nodes": [
+      "UCLA"
+    ],
+    "emitted_edges": [
+      "e85066",
+      "e454784"
+    ],
+    "optimal_path": [
+      "Kitty Dukakis",
+      "Michael Dukakis",
+      "UCLA"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0090",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Which country Jessie Harlan Lincoln's father is from?",
+    "start_node": "Jessie Harlan Lincoln",
+    "start_nodes": [
+      "Jessie Harlan Lincoln"
+    ],
+    "emitted_nodes": [
+      "American"
+    ],
+    "emitted_edges": [
+      "e12252",
+      "e157108"
+    ],
+    "optimal_path": [
+      "Jessie Harlan Lincoln",
+      "Robert Todd Lincoln",
+      "American"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0091",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Bertha Of Savoy's father-in-law?",
+    "start_node": "Bertha of Savoy",
+    "start_nodes": [
+      "Bertha of Savoy"
+    ],
+    "emitted_nodes": [
+      "Henry III"
+    ],
+    "emitted_edges": [
+      "e81092",
+      "e366176"
+    ],
+    "optimal_path": [
+      "Bertha of Savoy",
+      "Henry IV",
+      "Henry III"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0092",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where does Louisa Charlotte Tyndall's husband work at?",
+    "start_node": "Louisa Charlotte Tyndall",
+    "start_nodes": [
+      "Louisa Charlotte Tyndall"
+    ],
+    "emitted_nodes": [
+      "Royal Institution"
+    ],
+    "emitted_edges": [
+      "e475112",
+      "e475114"
+    ],
+    "optimal_path": [
+      "Louisa Charlotte Tyndall",
+      "John Tyndall",
+      "Royal Institution"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0093",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the composer of film Jiban Trishna born?",
+    "start_node": "Jiban Trishna",
+    "start_nodes": [
+      "Jiban Trishna"
+    ],
+    "emitted_nodes": [
+      "Assam"
+    ],
+    "emitted_edges": [
+      "e470854",
+      "e470856"
+    ],
+    "optimal_path": [
+      "Jiban Trishna",
+      "Bhupen Hazarika",
+      "Assam"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0094",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film Doctor Krishna born?",
+    "start_node": "Doctor Krishna",
+    "start_nodes": [
+      "Doctor Krishna"
+    ],
+    "emitted_nodes": [
+      "Karnataka"
+    ],
+    "emitted_edges": [
+      "e477140",
+      "e50284"
+    ],
+    "optimal_path": [
+      "Doctor Krishna",
+      "Phani Ramachandra",
+      "Karnataka"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0095",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "When was the company that published Pharmacoeconomics (Journal) founded?",
+    "start_node": "PharmacoEconomics",
+    "start_nodes": [
+      "PharmacoEconomics"
+    ],
+    "emitted_nodes": [
+      "2015"
+    ],
+    "emitted_edges": [
+      "e468062",
+      "e468064"
+    ],
+    "optimal_path": [
+      "PharmacoEconomics",
+      "Springer Nature",
+      "2015"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0096",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Who is Busba Kitiyakara's paternal grandfather?",
+    "start_node": "Busba Kitiyakara",
+    "start_nodes": [
+      "Busba Kitiyakara"
+    ],
+    "emitted_nodes": [
+      "Kitiyakara Voralaksana"
+    ],
+    "emitted_edges": [
+      "e454484",
+      "e213302"
+    ],
+    "optimal_path": [
+      "Busba Kitiyakara",
+      "Nakkhatra Mangala",
+      "Kitiyakara Voralaksana"
+    ],
+    "type": "inference"
+  },
+  {
+    "id": "2wiki_validation_0097",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the director of film The Endless Road born?",
+    "start_node": "The Endless Road",
+    "start_nodes": [
+      "The Endless Road"
+    ],
+    "emitted_nodes": [
+      "Berlin"
+    ],
+    "emitted_edges": [
+      "e461136",
+      "e67782"
+    ],
+    "optimal_path": [
+      "The Endless Road",
+      "Hans Schweikart",
+      "Berlin"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0098",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "Where was the husband of Maria Kaczy\u0144ska born?",
+    "start_node": "Maria Helena Kaczy\u0144ska",
+    "start_nodes": [
+      "Maria Helena Kaczy\u0144ska"
+    ],
+    "emitted_nodes": [
+      "Warsaw"
+    ],
+    "emitted_edges": [
+      "e472694",
+      "e472696"
+    ],
+    "optimal_path": [
+      "Maria Helena Kaczy\u0144ska",
+      "Lech Kaczy\u0144ski",
+      "Warsaw"
+    ],
+    "type": "compositional"
+  },
+  {
+    "id": "2wiki_validation_0099",
+    "graph_id": "2wiki/validation",
+    "split": "validation",
+    "query": "What nationality is the performer of song Heart Attack (Enrique Iglesias Song)?",
+    "start_node": "\"Heart Attack",
+    "start_nodes": [
+      "\"Heart Attack"
+    ],
+    "emitted_nodes": [
+      "Spanish"
+    ],
+    "emitted_edges": [
+      "e466352",
+      "e466354"
+    ],
+    "optimal_path": [
+      "\"Heart Attack",
+      "Enrique Iglesias",
+      "Spanish"
+    ],
+    "type": "compositional"
+  }
+]
