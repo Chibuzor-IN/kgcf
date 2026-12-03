@@ -43,7 +43,7 @@ Each row is one crawl step: the query, the current node and one yes/no question 
 
 ## Results
 
-Precision / recall on full crawls (emit 0.5, traverse 0.1, up to 100 held-out tasks per dataset), for the best model (`0.8b-noids-v3-delta`):
+Precision / recall on full crawls (emit 0.5, traverse 0.1, up to 100 held-out tasks per dataset), for the best model:
 
 | Dataset | Precision / recall |
 |---|---|
