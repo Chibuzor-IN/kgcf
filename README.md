@@ -6,14 +6,14 @@ It is deliberately generic: the same harness has run on movie trivia (MetaQA), F
 
 ## How it works
 
-- **Decision model (Kev):** a fine-tuned Qwen3.5-0.8B classifier. Given the query, the current node and its neighbors, it returns a relevance score for each neighbor in one forward pass (~7 ms per step on an RTX 5090), instead of generating text.
+- **Decision model ([Kev](https://github.com/jaredpalmer/kev)):** a fine-tuned Qwen3.5-0.8B classifier. Given the query, the current node and its neighbors, it returns a relevance score for each neighbor in one forward pass (~7 ms per step on an RTX 5090), instead of generating text.
 - **Priority queue:** each neighbor is queued with its relevance score combined with its parent's, kept in log space so long paths don't underflow. Memory use grows with the queue, not with the size of the graph.
 - **Two cutoffs:** a *traverse* cutoff decides which neighbors are worth exploring, and an *emit* cutoff decides which are returned. A neighbor above the emit cutoff is emitted along with the edge to it.
 - **Query rewriter (experimental):** `rewriter_rl.py` trains Qwen3-1.7B with GRPO to rewrite raw issue text into 1–6 crawl queries. It isn't wired into the crawler yet.
 
 ## Running
 
-KGCF talks to a Kev server over HTTP (default `http://127.0.0.1:8009`). From the `kev` repo:
+KGCF talks to a Kev server over HTTP (default `http://127.0.0.1:8009`). From the [kev repo](https://github.com/jaredpalmer/kev):
 
 ```bash
 python -m kev.serve --run <path to a Kev checkpoint> --port 8009
